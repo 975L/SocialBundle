@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.44.3
+
+Failed publish run logs its reason
+
+- A failed run of `c975l:social:publish` logs its reason (30/11/2026)
+- The private address redirect test redirects over https (30/11/2026)
+
 ## v2.44.2
 
 Markdown lint allows the centred README banner

@@ -56,10 +56,10 @@ class PublicWebTest extends TestCase
         $exporter->read(new SocialContent('1', 'Title', 'https://93.184.216.34', imageUrl: $url));
     }
 
-    // A public page cannot hand the request over to a private address
+    // A public page cannot hand the request over to a private address. Over https: since Symfony 8.2 an https to http redirect is no longer followed at all
     public function testARedirectToAPrivateAddressIsRefused(): void
     {
-        $client = new MockHttpClient(new MockResponse('', ['http_code' => 302, 'redirect_url' => 'http://127.0.0.1/admin', 'response_headers' => ['location: http://127.0.0.1/admin']]));
+        $client = new MockHttpClient(new MockResponse('', ['http_code' => 302, 'redirect_url' => 'https://127.0.0.1/admin', 'response_headers' => ['location: https://127.0.0.1/admin']]));
 
         $this->expectException(TransportException::class);
 

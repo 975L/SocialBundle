@@ -17,6 +17,8 @@ use c975L\SocialBundle\Service\ProductionGuard;
 use c975L\SocialBundle\Service\SocialAdminMailer;
 use c975L\SocialBundle\Service\SocialPlanner;
 use c975L\SocialBundle\Service\SocialPublisher;
+use Psr\Log\LoggerInterface;
+use Psr\Log\NullLogger;
 use Symfony\Component\Console\Attribute\AsCommand;
 use Symfony\Component\Console\Command\Command;
 use Symfony\Component\Console\Input\InputInterface;
@@ -39,6 +41,7 @@ class PublishCommand extends Command
         private readonly SocialAdminMailer $mailer,
         private readonly TranslatorInterface $translator,
         private readonly ProductionGuard $productionGuard,
+        private readonly LoggerInterface $logger = new NullLogger(),
     ) {
         parent::__construct();
     }
@@ -71,6 +74,8 @@ class PublishCommand extends Command
                 ? $this->socialPublisher->prepareUrl($url, $this->planner->round(\is_string($at) ? new \DateTimeImmutable($at) : $this->planner->nextQuarter(new \DateTimeImmutable())), $dryRun)
                 : $this->socialPublisher->publishPlanned($dryRun);
         } catch (\Throwable $exception) {
+            // The scheduler drops the output, the log keeps the reason - an unsent post being sent by the next run
+            $this->logger->error('Social publish failed: {reason}', ['reason' => $exception->getMessage(), 'exception' => $exception]);
             $io->error($exception->getMessage());
 
             return Command::FAILURE;

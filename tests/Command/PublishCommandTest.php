@@ -18,6 +18,7 @@ use c975L\SocialBundle\Service\SocialAdminMailer;
 use c975L\SocialBundle\Service\SocialPlanner;
 use c975L\SocialBundle\Service\SocialPublisher;
 use PHPUnit\Framework\TestCase;
+use Psr\Log\LoggerInterface;
 use Symfony\Component\Console\Command\Command;
 use Symfony\Component\Console\Tester\CommandTester;
 use Symfony\Contracts\Translation\TranslatorInterface;
@@ -33,11 +34,14 @@ class PublishCommandTest extends TestCase
     /**
      * @param array<string, array<string, mixed>> $report
      */
-    private function createTester(array $report, ?\Throwable $failure = null, string $environment = 'prod'): CommandTester
+    private function createTester(array $report, ?\Throwable $failure = null, string $environment = 'prod', ?LoggerInterface $logger = null): CommandTester
     {
         $socialPublisher = $this->createStub(SocialPublisher::class);
-        $socialPublisher->method('publishPlanned')->willReturnCallback(function (bool $dryRun) use ($report): array {
+        $socialPublisher->method('publishPlanned')->willReturnCallback(function (bool $dryRun) use ($report, $failure): array {
             $this->called = ['method' => 'publishPlanned', 'dryRun' => $dryRun];
+            if (null !== $failure) {
+                throw $failure;
+            }
 
             return $report;
         });
@@ -63,7 +67,7 @@ class PublishCommandTest extends TestCase
         $translator = $this->createStub(TranslatorInterface::class);
         $translator->method('trans')->willReturnArgument(0);
 
-        return new CommandTester(new PublishCommand($socialPublisher, new SocialPlanner(), $repository, $mailer, $translator, new ProductionGuard($environment)));
+        return new CommandTester(new PublishCommand($socialPublisher, new SocialPlanner(), $repository, $mailer, $translator, new ProductionGuard($environment), $logger ?? $this->createStub(LoggerInterface::class)));
     }
 
     // Outside production a planned run sends nothing, a copy of production's database posting on its accounts otherwise - "--force" for a deliberate test
@@ -164,6 +168,17 @@ class PublishCommandTest extends TestCase
 
         $this->assertSame(Command::FAILURE, $tester->execute(['--url' => 'https://example.org/page']));
         $this->assertStringContainsString('answered 404', $tester->getDisplay());
+    }
+
+    // A planned run that fails logs its reason, the scheduler dropping the output
+    public function testAFailedPlannedRunLogsItsReason(): void
+    {
+        $logger = $this->createMock(LoggerInterface::class);
+        $logger->expects($this->once())->method('error')->with('Social publish failed: {reason}', $this->callback(static fn (array $context): bool => 'Database unreachable.' === $context['reason']));
+        $tester = $this->createTester([], new \RuntimeException('Database unreachable.'), 'prod', $logger);
+
+        $this->assertSame(Command::FAILURE, $tester->execute([]));
+        $this->assertStringContainsString('Database unreachable', $tester->getDisplay());
     }
 
     // A refusal of the run is emailed with the address sending the post again; a run where every network took its post emails nothing
