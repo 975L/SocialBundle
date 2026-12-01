@@ -700,7 +700,7 @@ Only the opening step of each carries an `url` (an `AdminUrlGenerator` index, or
 
 ## MCP tools
 
-The calendar brings its tools to the site's MCP endpoint, `/api/mcp`, which c975l/core-bundle serves and opens (see its README, "Opening the site to AI agents"): `Mcp\SocialMcpProvider`, under the `social` key of the agent tokens, for an account holding `site-role-editor` as on the back office (`Mcp\SocialMcpAccess`), the template week's tools joined from `Mcp\SocialSlotTools`, the series' from `Mcp\SocialSeriesTools`. Nothing an agent does approves, sends or deletes a post, nor rewrites a series.
+The calendar brings its tools to the site's MCP endpoint, `/api/mcp`, which c975l/core-bundle serves and opens (see its README, "Opening the site to AI agents"): `Mcp\SocialMcpProvider`, under the `social` key of the agent tokens, for an account holding `site-role-editor` as on the back office (`Mcp\SocialMcpAccess`), the template week's tools joined from `Mcp\SocialSlotTools`, the series' from `Mcp\SocialSeriesTools`. Approving, sending at once, deleting a post and writing the site-wide social settings are `site-role-admin`'s, through `Mcp\SocialAdminTools` and the services and forms their screens use. Connecting a network stays on the back office.
 
 | Tool | Does |
 | --- | --- |
@@ -716,6 +716,11 @@ The calendar brings its tools to the site's MCP endpoint, `/api/mcp`, which c975
 | `social_series` | The series holding posts, the one ending first first: `mode`, `pace` (`frequency`, `interval`, `weekdays`), `networks`, how many posts are `coming` and how many of them are `drafts`, the moment of the `last` post and the `slots` it is prolonged on |
 | `social_series_get` | A `series` with the same, its `count`, `text`, `sources` and `story`, and its `posts` to come, each with its id, moment and state |
 | `social_series_prolong` | A `series` prolonged `until` a day (`YYYY-MM-DD`, 92 days ahead at most, `SocialSeriesTools::MAX_DAYS`) as `c975l:social:series:prolong` does (`Service\SocialSeriesProlonger`), on its slots or at its pace: only drafts are made, how many said with its new `last` moment, whether the rounds fell `short` of the day and the minutes `passed_over` with the post holding them; an imported series, an ended one (prolonged from the back office), or one without any post left, is refused |
+| `social_approve` | Admin: a `post` approved for its moment (`approved`, true by default), refused while a network does not take its media (`SocialMediaChecker::check()`), or its approval taken back |
+| `social_publish_now` | Admin: a `post` sent at once through `SocialPublisher::publish()`, with what each network answered |
+| `social_delete` | Admin: a `post` deleted through `SocialPublisher::delete()`, what went out kept, one being sent refused |
+| `social_settings` | The links to the site's own accounts (`links`) and its share buttons (`share_buttons`), as their singleton blocks hold them |
+| `social_settings_edit` | Admin: the `links` or `share_buttons` written through their screen's own form (`SocialLinksType`, `ShareButtonsSettingsType`), only the fields given |
 
 ---
 

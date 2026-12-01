@@ -76,14 +76,14 @@ class MetaGraphClientTest extends TestCase
 
     public function testAnAccountManagingNoPageCannotBeConnected(): void
     {
-        $this->expectExceptionMessage('manages no Page');
+        $this->expectExceptionMessageIsOrContains('manages no Page');
 
         $this->client([new MockResponse('{"access_token":"s"}'), new MockResponse('{"access_token":"l"}'), new MockResponse('{"data":[]}')])->connect('code', 'https://example.org/callback');
     }
 
     public function testARefusalThrowsWithMetasMessage(): void
     {
-        $this->expectExceptionMessage('Invalid OAuth access token');
+        $this->expectExceptionMessageIsOrContains('Invalid OAuth access token');
 
         $this->client([new MockResponse('{"error":{"message":"Invalid OAuth access token"}}', ['http_code' => 400])])->request('GET', '/me', []);
     }
@@ -91,7 +91,7 @@ class MetaGraphClientTest extends TestCase
     // A page that is no answer, even with a 200, never reads as an answer without an id
     public function testAnHtmlPageIsARefusalWhateverItsStatus(): void
     {
-        $this->expectExceptionMessage('Meta refused /me');
+        $this->expectExceptionMessageIsOrContains('Meta refused /me');
 
         $this->client([new MockResponse('<html></html>')])->request('GET', '/me', []);
     }

@@ -230,7 +230,7 @@ class MetaPublishersTest extends TestCase
             return array_shift($answers) ?? throw new \RuntimeException('Meta refused ' . $path . ': (#10) permission');
         });
 
-        $this->expectExceptionMessage('(#10) permission');
+        $this->expectExceptionMessageIsOrContains('(#10) permission');
 
         try {
             new InstagramPublisher($graph, $this->login(), $this->exporter('https://example.org/medias/social/a.jpg'), $this->config(), 0)->story($this->content());

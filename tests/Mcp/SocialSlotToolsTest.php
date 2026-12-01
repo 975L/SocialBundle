@@ -83,7 +83,7 @@ class SocialSlotToolsTest extends TestCase
         $entityManager = $this->createMock(EntityManagerInterface::class);
         $entityManager->expects($this->never())->method('flush');
 
-        $this->expectExceptionMessage('weekday: label.social_slot_missing');
+        $this->expectExceptionMessageIsOrContains('weekday: label.social_slot_missing');
         $this->tools(entityManager: $entityManager, validator: $validator)->save('item-1', SocialSlot::WEEK, '09:00');
     }
 

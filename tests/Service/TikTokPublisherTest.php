@@ -132,7 +132,7 @@ class TikTokPublisherTest extends TestCase
     // A privacy the account stopped offering since the approval throws, asked live just before posting
     public function testAPrivacyNoLongerOfferedIsNotSent(): void
     {
-        $this->expectExceptionMessage('no longer offers this privacy');
+        $this->expectExceptionMessageIsOrContains('no longer offers this privacy');
 
         try {
             $this->publisher()->withOptions(['privacy' => 'PUBLIC_TO_EVERYONE', 'consent' => true])->publish('Le Cap Nord', $this->content(), $this->video());
@@ -144,7 +144,7 @@ class TikTokPublisherTest extends TestCase
     // The processing followed until it ends, a failure thrown with TikTok's reason so the target says it
     public function testAFailedProcessingSaysTikToksReason(): void
     {
-        $this->expectExceptionMessage('TikTok could not post the video: duration_check_failed');
+        $this->expectExceptionMessageIsOrContains('TikTok could not post the video: duration_check_failed');
 
         $this->publisher([['status' => 'PROCESSING_DOWNLOAD', 'reason' => null], ['status' => 'FAILED', 'reason' => 'duration_check_failed']])->withOptions(self::CHOICES)->publish('Le Cap Nord', $this->content(), $this->video());
     }
@@ -152,7 +152,7 @@ class TikTokPublisherTest extends TestCase
     // Only a complete publication ends the wait, a status TikTok left empty being followed further
     public function testOnlyACompletePublicationEndsTheWait(): void
     {
-        $this->expectExceptionMessage('TikTok could not post the video: spam_risk');
+        $this->expectExceptionMessageIsOrContains('TikTok could not post the video: spam_risk');
 
         $this->publisher([['status' => '', 'reason' => null], ['status' => 'FAILED', 'reason' => 'spam_risk']])->withOptions(self::CHOICES)->publish('Le Cap Nord', $this->content(), $this->video());
     }
@@ -172,7 +172,7 @@ class TikTokPublisherTest extends TestCase
     // A post with no video throws rather than falling back on the content's picture
     public function testAPostWithoutVideoThrows(): void
     {
-        $this->expectExceptionMessage('TikTok takes a video only');
+        $this->expectExceptionMessageIsOrContains('TikTok takes a video only');
 
         $this->publisher()->withOptions(self::CHOICES)->publish('Le Cap Nord', $this->content());
     }

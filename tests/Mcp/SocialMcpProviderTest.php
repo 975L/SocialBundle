@@ -10,9 +10,11 @@
 
 namespace c975L\SocialBundle\Tests\Mcp;
 
+use c975L\ConfigBundle\Mcp\McpGuard;
 use c975L\ConfigBundle\Service\ConfigServiceInterface;
 use c975L\SocialBundle\Entity\SocialPost;
 use c975L\SocialBundle\Entity\SocialPostTarget;
+use c975L\SocialBundle\Mcp\SocialAdminTools;
 use c975L\SocialBundle\Mcp\SocialMcpAccess;
 use c975L\SocialBundle\Mcp\SocialMcpProvider;
 use c975L\SocialBundle\Mcp\SocialSeriesTools;
@@ -20,18 +22,22 @@ use c975L\SocialBundle\Mcp\SocialSlotTools;
 use c975L\SocialBundle\Repository\SocialPostRepository;
 use c975L\SocialBundle\Repository\SocialSeriesRepository;
 use c975L\SocialBundle\Repository\SocialSlotRepository;
+use c975L\SocialBundle\Service\SocialMediaChecker;
 use c975L\SocialBundle\Service\SocialPlanner;
 use c975L\SocialBundle\Service\SocialPublisher;
 use c975L\SocialBundle\Service\SocialSeriesProlonger;
 use c975L\SocialBundle\Service\SocialSlotCalendar;
 use c975L\SocialBundle\Service\SocialSlotPlan;
 use c975L\SocialBundle\Service\SocialSlotRelayer;
+use c975L\UiBundle\Repository\BlockRepository;
 use Doctrine\ORM\EntityManagerInterface;
 use Mcp\Server\Exception\ToolCallException;
 use PHPUnit\Framework\TestCase;
 use Symfony\Bundle\SecurityBundle\Security;
 use Symfony\Component\Clock\MockClock;
+use Symfony\Component\Form\FormFactoryInterface;
 use Symfony\Component\Validator\Validator\ValidatorInterface;
+use Symfony\Contracts\Translation\TranslatorInterface;
 
 class SocialMcpProviderTest extends TestCase
 {
@@ -41,9 +47,9 @@ class SocialMcpProviderTest extends TestCase
         $tools = iterator_to_array($this->provider()->getMcpTools(), false);
 
         $this->assertSame('social', $this->provider()->getMcpKey());
-        $this->assertSame(['social_list', 'social_get', 'social_create', 'social_edit', 'social_slots', 'social_slot_save', 'social_slot_delete', 'social_plan', 'social_slot_relay', 'social_series', 'social_series_get', 'social_series_prolong'], array_map(static fn ($tool): string => $tool->name, $tools));
-        $this->assertSame([false, false, true, true, false, true, true, false, true, false, false, true], array_map(static fn ($tool): bool => $tool->writes, $tools));
-        $this->assertSame([false, false, false, false, false, false, true, false, false, false, false, false], array_map(static fn ($tool): bool => $tool->destroys, $tools));
+        $this->assertSame(['social_list', 'social_get', 'social_create', 'social_edit', 'social_slots', 'social_slot_save', 'social_slot_delete', 'social_plan', 'social_slot_relay', 'social_series', 'social_series_get', 'social_series_prolong', 'social_approve', 'social_publish_now', 'social_delete', 'social_settings', 'social_settings_edit'], array_map(static fn ($tool): string => $tool->name, $tools));
+        $this->assertSame([false, false, true, true, false, true, true, false, true, false, false, true, true, true, true, false, true], array_map(static fn ($tool): bool => $tool->writes, $tools));
+        $this->assertSame([false, false, false, false, false, false, true, false, false, false, false, false, false, false, true, false, false], array_map(static fn ($tool): bool => $tool->destroys, $tools));
     }
 
     // The posts planned in the days asked, in their order, each network with its status
@@ -118,7 +124,7 @@ class SocialMcpProviderTest extends TestCase
     // A network taking videos alone is refused, a draft written here having no media
     public function testCreateRefusesANetworkOfVideosAlone(): void
     {
-        $this->expectExceptionMessage('Videos only: video.');
+        $this->expectExceptionMessageIsOrContains('Videos only: video.');
         $this->provider()->create('text-1', networks: ['video']);
     }
 
@@ -136,7 +142,7 @@ class SocialMcpProviderTest extends TestCase
         $repository->method('findTakenAt')->willReturn(['2026-11-22 09:00' => 'item-2']);
 
         $this->expectException(ToolCallException::class);
-        $this->expectExceptionMessage('The moment 2026-11-22 09:00 is already held by "item-2"');
+        $this->expectExceptionMessageIsOrContains('The moment 2026-11-22 09:00 is already held by "item-2"');
         $this->provider($repository)->create('text-1', '2026-11-22 09:00');
     }
 
@@ -221,6 +227,8 @@ class SocialMcpProviderTest extends TestCase
 
         $seriesTools = new SocialSeriesTools($this->createStub(SocialSeriesRepository::class), $this->createStub(SocialPostRepository::class), $this->createStub(SocialSlotRepository::class), $this->createStub(SocialSeriesProlonger::class), $access, $clock);
 
-        return new SocialMcpProvider($repository ?? $this->createStub(SocialPostRepository::class), $publisher, new SocialPlanner(), $entityManager, $access, $slotTools, $seriesTools, $clock);
+        $adminTools = new SocialAdminTools(new McpGuard($security, $config, $this->createStub(ValidatorInterface::class)), $repository ?? $this->createStub(SocialPostRepository::class), $publisher, $this->createStub(SocialMediaChecker::class), $this->createStub(BlockRepository::class), $this->createStub(FormFactoryInterface::class), $entityManager, $this->createStub(TranslatorInterface::class));
+
+        return new SocialMcpProvider($repository ?? $this->createStub(SocialPostRepository::class), $publisher, new SocialPlanner(), $entityManager, $access, $slotTools, $seriesTools, $clock, $adminTools);
     }
 }

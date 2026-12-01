@@ -69,7 +69,7 @@ class TikTokClientTest extends TestCase
     // A refusal of the code says TikTok's words, nothing being written
     public function testARefusedCodeSaysWhy(): void
     {
-        $this->expectExceptionMessage('TikTok refused the connection: Authorization code is expired.');
+        $this->expectExceptionMessageIsOrContains('TikTok refused the connection: Authorization code is expired.');
 
         $this->client([new MockResponse('{"error": "invalid_grant", "error_description": "Authorization code is expired."}', ['http_code' => 400])])->connect('code', 'https://example.org/social/tiktok/callback');
     }
@@ -179,7 +179,7 @@ class TikTokClientTest extends TestCase
         $lockFactory->method('createLock')->willReturn($lock);
         $config = ['social-tiktok-refresh-token' => 'rft.token'];
 
-        $this->expectExceptionMessage('TikTok refused the connection: invalid_grant');
+        $this->expectExceptionMessageIsOrContains('TikTok refused the connection: invalid_grant');
 
         new TikTokClient($this->httpClient([new MockResponse('{"error": "invalid_grant"}', ['http_code' => 400])]), $this->configService($config), $this->configValueWriter(), $lockFactory)->refresh();
     }
@@ -241,7 +241,7 @@ class TikTokClientTest extends TestCase
     // A refusal TikTok answers with a 200 is a refusal all the same, its code first, what says what to do
     public function testARefusalAnsweredWithA200Throws(): void
     {
-        $this->expectExceptionMessage('TikTok refused /v2/post/publish/creator_info/query/: spam_risk_too_many_posts - The user has posted too much.');
+        $this->expectExceptionMessageIsOrContains('TikTok refused /v2/post/publish/creator_info/query/: spam_risk_too_many_posts - The user has posted too much.');
 
         $this->client([new MockResponse('{"data": {}, "error": {"code": "spam_risk_too_many_posts", "message": "The user has posted too much."}}')])->creatorInfo();
     }

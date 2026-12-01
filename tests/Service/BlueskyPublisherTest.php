@@ -313,7 +313,7 @@ class BlueskyPublisherTest extends TestCase
     // A post not out yet fails the target rather than reposting another one
     public function testARepostOfAPostNotOutYetThrows(): void
     {
-        $this->expectExceptionMessage('No post of other.bsky.social carries https://example.org/a yet.');
+        $this->expectExceptionMessageIsOrContains('No post of other.bsky.social carries https://example.org/a yet.');
 
         $this->createPublisher()->repost('other.bsky.social', 'https://example.org/a');
     }

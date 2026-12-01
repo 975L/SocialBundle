@@ -277,7 +277,7 @@ class BlueskyOAuthClientTest extends TestCase
     // The callback's issuer has to be the server the request was pushed to
     public function testAnotherIssuerIsRefused(): void
     {
-        $this->expectExceptionMessage('another authorization server');
+        $this->expectExceptionMessageIsOrContains('another authorization server');
 
         $this->createClient()->finishAuthorization($this->pending(), 'code-1', 'https://evil.example');
     }
@@ -286,7 +286,7 @@ class BlueskyOAuthClientTest extends TestCase
     public function testAnAccountWhoseServerTrustsAnotherIssuerIsRefused(): void
     {
         $this->pdsAuthorizationServer = 'https://other.example';
-        $this->expectExceptionMessage('does not trust');
+        $this->expectExceptionMessageIsOrContains('does not trust');
 
         $this->createClient()->finishAuthorization($this->pending(), 'code-1', 'https://bsky.social');
     }
@@ -314,7 +314,7 @@ class BlueskyOAuthClientTest extends TestCase
     {
         $this->config[BlueskyOAuthClient::SESSION_SLUG] = (string) json_encode([...$this->pending(), 'did' => 'did:plc:abc', 'pds' => 'https://pds.example', 'accessToken' => 'old', 'refreshToken' => 'refresh-old', 'expiresAt' => time() - 10]);
 
-        $this->expectExceptionMessage('The Bluesky tokens are only renewed in production.');
+        $this->expectExceptionMessageIsOrContains('The Bluesky tokens are only renewed in production.');
 
         try {
             $this->createClient('dev')->call('com.atproto.repo.createRecord', ['json' => ['repo' => 'did:plc:abc']]);
@@ -358,7 +358,7 @@ class BlueskyOAuthClientTest extends TestCase
     // A handle is a domain name: anything else could make another address of it, and is refused before any request
     public function testAHandleThatIsNoDomainNameIsRefused(): void
     {
-        $this->expectExceptionMessage('is no domain name');
+        $this->expectExceptionMessageIsOrContains('is no domain name');
 
         try {
             $this->createClient()->startAuthorization('web.example/x@127.0.0.1', 'state-1');
@@ -371,7 +371,7 @@ class BlueskyOAuthClientTest extends TestCase
     public function testADidWebOnAnAddressIsRefused(): void
     {
         $this->sub = 'did:web:127.0.0.1';
-        $this->expectExceptionMessage('of no known kind');
+        $this->expectExceptionMessageIsOrContains('of no known kind');
 
         $this->createClient()->finishAuthorization($this->pending(), 'code-1', 'https://bsky.social');
     }
@@ -381,7 +381,7 @@ class BlueskyOAuthClientTest extends TestCase
     {
         $this->sub = 'did:web:web.example';
         $this->webServiceEndpoint = 'http://pds.example';
-        $this->expectExceptionMessage('is not served over https');
+        $this->expectExceptionMessageIsOrContains('is not served over https');
 
         $this->createClient()->finishAuthorization($this->pending(), 'code-1', 'https://bsky.social');
     }
@@ -403,7 +403,7 @@ class BlueskyOAuthClientTest extends TestCase
     public function testAnAuthorizationServerOutsideHttpsIsRefused(): void
     {
         $this->pdsAuthorizationServer = 'http://bsky.social';
-        $this->expectExceptionMessage('is not served over https');
+        $this->expectExceptionMessageIsOrContains('is not served over https');
 
         $this->createClient()->finishAuthorization($this->pending(), 'code-1', 'https://bsky.social');
     }
@@ -412,7 +412,7 @@ class BlueskyOAuthClientTest extends TestCase
     public function testAnEndpointOutsideHttpsIsRefused(): void
     {
         $this->parEndpoint = 'http://bsky.social/oauth/par';
-        $this->expectExceptionMessage('is not served over https');
+        $this->expectExceptionMessageIsOrContains('is not served over https');
 
         $this->createClient()->startAuthorization(null, 'state-1');
     }
@@ -421,7 +421,7 @@ class BlueskyOAuthClientTest extends TestCase
     public function testAnEndpointThatIsNoStringIsRefused(): void
     {
         $this->parEndpoint = ['https://bsky.social/oauth/par'];
-        $this->expectExceptionMessage('is not served over https');
+        $this->expectExceptionMessageIsOrContains('is not served over https');
 
         $this->createClient()->startAuthorization(null, 'state-1');
     }

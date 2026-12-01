@@ -1,5 +1,15 @@
 [
     {
+        "date": "2026-11-30",
+        "description": [
+            {
+                "en": "Social networks: an AI agent connected to the site with an administrator's token now approves, sends at once and deletes posts, and writes the links to the site's accounts and its share buttons. An editor's token still writes drafts only.",
+                "fr": "Réseaux sociaux : un agent IA connecté au site avec le jeton d'un administrateur approuve, envoie tout de suite et supprime désormais les publications, et écrit les liens vers les comptes du site et ses boutons de partage. Le jeton d'un éditeur n'écrit toujours que des brouillons.",
+                "es": "Redes sociales: un agente de IA conectado al sitio con el token de un administrador aprueba, envía al instante y elimina ahora las publicaciones, y escribe los enlaces a las cuentas del sitio y sus botones de compartir. El token de un editor sigue escribiendo solo borradores."
+            }
+        ]
+    },
+    {
         "date": "2026-11-23",
         "description": [
             {

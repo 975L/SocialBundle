@@ -184,7 +184,7 @@ class SocialStoryComposerTest extends TestCase
     public function testATitleFontOutOfGoogleFontsRefusesTheStory(): void
     {
         $this->expectException(\RuntimeException::class);
-        $this->expectExceptionMessage('"Title Font"');
+        $this->expectExceptionMessageIsOrContains('"Title Font"');
 
         $this->composer(titleFont: null)->compose($this->picture(1600, 1103), 'Item title', self::BACKGROUND);
     }

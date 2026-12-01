@@ -123,7 +123,7 @@ class SocialSeriesToolsTest extends TestCase
         $prolonger = $this->createMock(SocialSeriesProlonger::class);
         $prolonger->expects($this->never())->method('until');
 
-        $this->expectExceptionMessage('imported from a file');
+        $this->expectExceptionMessageIsOrContains('imported from a file');
         $this->tools($seriesRepository, prolonger: $prolonger)->prolong(5, '2026-12-14');
     }
 
@@ -133,7 +133,7 @@ class SocialSeriesToolsTest extends TestCase
         $seriesRepository = $this->createStub(SocialSeriesRepository::class);
         $seriesRepository->method('find')->willReturn($this->series(4));
 
-        $this->expectExceptionMessage('no post left');
+        $this->expectExceptionMessageIsOrContains('no post left');
         $this->tools($seriesRepository)->prolong(4, '2026-12-14');
     }
 
@@ -146,7 +146,7 @@ class SocialSeriesToolsTest extends TestCase
         $prolonger = $this->createMock(SocialSeriesProlonger::class);
         $prolonger->expects($this->never())->method('until');
 
-        $this->expectExceptionMessage('has ended');
+        $this->expectExceptionMessageIsOrContains('has ended');
         $this->tools($seriesRepository, prolonger: $prolonger)->prolong(4, '2026-12-14');
     }
 
@@ -174,7 +174,7 @@ class SocialSeriesToolsTest extends TestCase
     #[DataProvider('byId')]
     public function testAnUnknownSeriesIsRefused(string $tool): void
     {
-        $this->expectExceptionMessage('No series 9.');
+        $this->expectExceptionMessageIsOrContains('No series 9.');
         $this->call($this->tools(), $tool, 9);
     }
 
@@ -182,7 +182,7 @@ class SocialSeriesToolsTest extends TestCase
     #[DataProvider('allTools')]
     public function testAnAccountNoEditorIsRefused(string $tool): void
     {
-        $this->expectExceptionMessage('may not work on the social posts');
+        $this->expectExceptionMessageIsOrContains('may not work on the social posts');
         $this->call($this->tools(granted: false), $tool, 4);
     }
 

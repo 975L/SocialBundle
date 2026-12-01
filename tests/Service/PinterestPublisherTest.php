@@ -78,7 +78,7 @@ class PinterestPublisherTest extends TestCase
     // No picture, no pin: said rather than sent to fail
     public function testAContentWithoutPictureIsRefused(): void
     {
-        $this->expectExceptionMessage('Pinterest only takes pins with an image, and this content has none.');
+        $this->expectExceptionMessageIsOrContains('Pinterest only takes pins with an image, and this content has none.');
 
         $this->publisher(null)->publish('Titre', new SocialContent('1', 'Titre', 'https://example.org'));
     }
@@ -125,7 +125,7 @@ class PinterestPublisherTest extends TestCase
         $client = $this->createMock(PinterestClient::class);
         $client->expects($this->never())->method('uploadVideo');
 
-        $this->expectExceptionMessage('Pinterest only takes pins with an image');
+        $this->expectExceptionMessageIsOrContains('Pinterest only takes pins with an image');
         $this->publisher(client: $client)->publish('Titre', new SocialContent('1', 'Titre', 'https://example.org'), [$this->video()]);
     }
 

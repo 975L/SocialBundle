@@ -102,21 +102,21 @@ class SocialPageReaderTest extends TestCase
             $this->fail('The request reached the network.');
         });
 
-        $this->expectExceptionMessage('cannot be the link of a post');
+        $this->expectExceptionMessageIsOrContains('cannot be the link of a post');
 
         new SocialPageReader($client)->read('https://93.184.216.34/a b');
     }
 
     public function testAPageWithNoTitleIsRefused(): void
     {
-        $this->expectExceptionMessage('carries no title');
+        $this->expectExceptionMessageIsOrContains('carries no title');
 
         $this->read('<html><head></head></html>');
     }
 
     public function testAPageThatDoesNotAnswerIsRefused(): void
     {
-        $this->expectExceptionMessage('answered 404');
+        $this->expectExceptionMessageIsOrContains('answered 404');
 
         $this->read('', 404);
     }

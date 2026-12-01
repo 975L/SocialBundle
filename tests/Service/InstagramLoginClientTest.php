@@ -84,7 +84,7 @@ class InstagramLoginClientTest extends TestCase
     // A refusal says Instagram's own reason, its message standing at a place of its own on the token host
     public function testARefusedConnectionSaysInstagramsReason(): void
     {
-        $this->expectExceptionMessage('Meta refused /oauth/access_token: Invalid redirect_uri');
+        $this->expectExceptionMessageIsOrContains('Meta refused /oauth/access_token: Invalid redirect_uri');
 
         $this->client([new MockResponse('{"error_type": "OAuthException", "code": 400, "error_message": "Invalid redirect_uri"}', ['http_code' => 400])])->connect('code', 'https://example.org/callback');
     }
@@ -93,7 +93,7 @@ class InstagramLoginClientTest extends TestCase
     public function testAnErrorPageIsARefusal(): void
     {
         $this->expectException(\RuntimeException::class);
-        $this->expectExceptionMessage('Meta refused /access_token: 502');
+        $this->expectExceptionMessageIsOrContains('Meta refused /access_token: 502');
 
         $this->client([new MockResponse('{"access_token": "short"}'), new MockResponse('<html></html>', ['http_code' => 502])])->connect('code', 'https://example.org/callback');
     }
@@ -101,7 +101,7 @@ class InstagramLoginClientTest extends TestCase
     // An account answered without its id could not post: refused rather than stored half
     public function testAnAccountWithoutItsIdIsRefused(): void
     {
-        $this->expectExceptionMessage('Instagram did not answer the account.');
+        $this->expectExceptionMessageIsOrContains('Instagram did not answer the account.');
 
         $this->client([new MockResponse('{"access_token": "short"}'), new MockResponse('{"access_token": "long"}'), new MockResponse('{"username": "catalog"}')])->connect('code', 'https://example.org/callback');
     }
@@ -121,7 +121,7 @@ class InstagramLoginClientTest extends TestCase
 
     public function testARefreshWithoutATokenAsksNothing(): void
     {
-        $this->expectExceptionMessage('No Instagram account is connected.');
+        $this->expectExceptionMessageIsOrContains('No Instagram account is connected.');
 
         $this->client(config: ['social-instagram-access-token' => ''])->refresh();
     }

@@ -67,7 +67,7 @@ class PinterestClientTest extends TestCase
     // A refusal says Pinterest's own reason, nothing written
     public function testARefusedConnectionSaysPinterestsReason(): void
     {
-        $this->expectExceptionMessage('Pinterest refused the connection: Invalid code');
+        $this->expectExceptionMessageIsOrContains('Pinterest refused the connection: Invalid code');
 
         $this->client([new MockResponse('{"message": "Invalid code"}', ['http_code' => 400])])->connect('code', 'https://example.org/social/pinterest/callback');
     }
@@ -88,7 +88,7 @@ class PinterestClientTest extends TestCase
     // Outside production the single-use refresh token is never spent: production's connection would end with it
     public function testNoRefreshOutsideProduction(): void
     {
-        $this->expectExceptionMessage('The Pinterest tokens are only renewed in production.');
+        $this->expectExceptionMessageIsOrContains('The Pinterest tokens are only renewed in production.');
 
         try {
             $this->client(environment: 'dev')->refresh();
@@ -111,7 +111,7 @@ class PinterestClientTest extends TestCase
     public function testAnUnreadableAnswerIsARefusal(): void
     {
         $this->expectException(\RuntimeException::class);
-        $this->expectExceptionMessage('Pinterest refused the connection: 502');
+        $this->expectExceptionMessageIsOrContains('Pinterest refused the connection: 502');
 
         $this->client([new MockResponse('<html>Bad Gateway</html>', ['http_code' => 502, 'response_headers' => ['content-type' => 'text/html']])])->refresh();
     }
@@ -128,7 +128,7 @@ class PinterestClientTest extends TestCase
     // An account Pinterest does not name is not connected
     public function testAConnectionWithoutAnAccountNameIsRefused(): void
     {
-        $this->expectExceptionMessage('Pinterest did not answer the account name.');
+        $this->expectExceptionMessageIsOrContains('Pinterest did not answer the account name.');
 
         $this->client([new MockResponse('{"access_token": "pina-new", "refresh_token": "pinr-new"}'), new MockResponse('{}')])->connect('code', 'https://example.org/social/pinterest/callback');
     }
@@ -169,7 +169,7 @@ class PinterestClientTest extends TestCase
         $this->assertSame('https://api.pinterest.com/v5/pins', $this->calls[0]['url']);
         $this->assertSame(['board_id' => '42', 'title' => 'Titre'], json_decode((string) $this->calls[0]['body'], true));
 
-        $this->expectExceptionMessage('Pinterest refused /v5/pins: Board not found');
+        $this->expectExceptionMessageIsOrContains('Pinterest refused /v5/pins: Board not found');
         $this->client([new MockResponse('{"message": "Board not found"}', ['http_code' => 404])])->createPin(['title' => 'Titre']);
     }
 
@@ -246,7 +246,7 @@ class PinterestClientTest extends TestCase
         ]);
 
         try {
-            $this->expectExceptionMessage('Pinterest could not process the video.');
+            $this->expectExceptionMessageIsOrContains('Pinterest could not process the video.');
             $client->uploadVideo($path);
         } finally {
             unlink($path);
@@ -264,7 +264,7 @@ class PinterestClientTest extends TestCase
         ]);
 
         try {
-            $this->expectExceptionMessage('Pinterest is still processing the video');
+            $this->expectExceptionMessageIsOrContains('Pinterest is still processing the video');
             $client->uploadVideo($path);
         } finally {
             unlink($path);

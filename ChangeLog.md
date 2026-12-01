@@ -1,5 +1,13 @@
 # Changelog
 
+## v2.45.0
+
+Posts approved, sent and deleted by an admin's agent, social settings
+
+- Added `social_approve`, `social_publish_now`, `social_delete`, `social_settings` and `social_settings_edit` for administrators (`Mcp\SocialAdminTools`) (30/11/2026)
+- Requires `c975l/core-bundle` ^1.107 for `McpGuard` (30/11/2026)
+- Tests use `expectExceptionMessageIsOrContains()`, `expectExceptionMessage()` being deprecated in PHPUnit 13 (01/12/2026)
+
 ## v2.44.3
 
 Failed publish run logs its reason

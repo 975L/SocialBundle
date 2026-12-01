@@ -40,6 +40,7 @@ class SocialMcpProvider implements McpToolProviderInterface
         private readonly SocialSlotTools $slotTools,
         private readonly SocialSeriesTools $seriesTools,
         private readonly ClockInterface $clock,
+        private readonly SocialAdminTools $adminTools,
     ) {
     }
 
@@ -50,7 +51,7 @@ class SocialMcpProvider implements McpToolProviderInterface
 
     public function getMcpInstructions(): string
     {
-        return 'Social posts are planned on the calendar of the site, one text per network. A post written by an agent is a draft: nothing goes out until a human approves it from the back office, and only a draft is corrected. The template week holds the slots the series are prolonged on and the imports name: read it before choosing a moment, two posts never share a minute. A series prolonged by an agent only gains drafts; approving, deleting and its texts stay a human\'s, on the back office.';
+        return 'Social posts are planned on the calendar of the site, one text per network. A post written by an agent is a draft: nothing goes out until an administrator approves it (social_approve) or sends it at once (social_publish_now), and only a draft is corrected; deleting one is an administrator\'s too. The template week holds the slots the series are prolonged on and the imports name: read it before choosing a moment, two posts never share a minute. A series prolonged by an agent only gains drafts. The links to the site\'s own accounts and its share buttons are read by social_settings and written by an administrator. Connecting a network stays on the back office.';
     }
 
     public function getMcpTools(): iterable
@@ -61,6 +62,7 @@ class SocialMcpProvider implements McpToolProviderInterface
         yield new McpTool('social_edit', 'Correct a post', 'Changes the text of a draft written with a text of its own, every network\'s text written from it again; an approved post is left to the back office.', $this->edit(...), true);
         yield from $this->slotTools->getMcpTools();
         yield from $this->seriesTools->getMcpTools();
+        yield from $this->adminTools->getMcpTools();
     }
 
     // The posts planned between the two days, the last one included, in their order
