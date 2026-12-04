@@ -10,10 +10,8 @@
 
 namespace c975L\SocialBundle\Tests\Mcp;
 
-use c975L\ConfigBundle\Service\ConfigServiceInterface;
 use c975L\SocialBundle\Entity\SocialSeries;
 use c975L\SocialBundle\Entity\SocialSlot;
-use c975L\SocialBundle\Mcp\SocialMcpAccess;
 use c975L\SocialBundle\Mcp\SocialSlotTools;
 use c975L\SocialBundle\Repository\SocialSeriesRepository;
 use c975L\SocialBundle\Repository\SocialSlotRepository;
@@ -25,14 +23,13 @@ use Doctrine\ORM\EntityManagerInterface;
 use Mcp\Server\Exception\ToolCallException;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
-use Symfony\Bundle\SecurityBundle\Security;
 use Symfony\Component\Clock\MockClock;
-use Symfony\Component\Validator\ConstraintViolation;
-use Symfony\Component\Validator\ConstraintViolationList;
 use Symfony\Component\Validator\Validator\ValidatorInterface;
 
 class SocialSlotToolsTest extends TestCase
 {
+    use McpToolsTestTrait;
+
     // The week read by day then time, each slot with the one it meets at the same minute and its next moments
     public function testList(): void
     {
@@ -65,6 +62,19 @@ class SocialSlotToolsTest extends TestCase
         $this->assertSame(['item-1', null, 31, 'item-1', 'catalog'], [$saved['label'], $saved['weekday'], $saved['month_day'], $saved['key'], $saved['series']['title']]);
     }
 
+    // The instructions are written when given and kept on a rewrite that leaves them out, an empty text clearing them
+    public function testSaveKeepsTheInstructionsWhenNotGiven(): void
+    {
+        $existing = $this->slot(1, 5, '21:00')->setInstructions('item-2');
+        $slots = $this->createStub(SocialSlotRepository::class);
+        $slots->method('find')->willReturn($existing);
+        $tools = $this->tools($slots);
+
+        $this->assertSame('item-2', $tools->save('item-1', SocialSlot::WEEK, '21:00', 5, slot: 1)['instructions']);
+        $this->assertSame('item-3', $tools->save('item-1', SocialSlot::WEEK, '21:00', 5, slot: 1, instructions: 'item-3')['instructions']);
+        $this->assertNull($tools->save('item-1', SocialSlot::WEEK, '21:00', 5, slot: 1, instructions: '')['instructions']);
+    }
+
     // A series imported from a file is refused: its moments are its file's
     public function testSaveRefusesAnImportedSeries(): void
     {
@@ -78,8 +88,7 @@ class SocialSlotToolsTest extends TestCase
     // What the entity's constraints refuse is named and nothing is written
     public function testSaveRefusesWhatTheConstraintsRefuse(): void
     {
-        $validator = $this->createStub(ValidatorInterface::class);
-        $validator->method('validate')->willReturn(new ConstraintViolationList([new ConstraintViolation('label.social_slot_missing', null, [], null, 'weekday', null)]));
+        $validator = $this->validator('label.social_slot_missing', 'weekday');
         $entityManager = $this->createMock(EntityManagerInterface::class);
         $entityManager->expects($this->never())->method('flush');
 
@@ -92,14 +101,9 @@ class SocialSlotToolsTest extends TestCase
     {
         $slots = $this->createStub(SocialSlotRepository::class);
         $slots->method('find')->willReturn($this->slot(1, 5, '21:00'));
-        $validator = $this->createStub(ValidatorInterface::class);
-        $validator->method('validate')->willReturn(new ConstraintViolationList([new ConstraintViolation('label.social_slot_missing', null, [], null, 'rank', null)]));
-        $entityManager = $this->createMock(EntityManagerInterface::class);
-        $entityManager->expects($this->once())->method('refresh');
-        $entityManager->expects($this->never())->method('flush');
 
         $this->expectException(ToolCallException::class);
-        $this->tools($slots, entityManager: $entityManager, validator: $validator)->save('item-1', SocialSlot::MONTH_RANK, '09:00', 5, slot: 1);
+        $this->tools($slots, entityManager: $this->refreshingEntityManager(), validator: $this->validator('label.social_slot_missing', 'rank'))->save('item-1', SocialSlot::MONTH_RANK, '09:00', 5, slot: 1);
     }
 
     // A series' drafts laid again on its slots, how many moved given back
@@ -186,15 +190,6 @@ class SocialSlotToolsTest extends TestCase
     // The tools on stubs, the account an editor unless said otherwise
     private function tools(?SocialSlotRepository $slots = null, ?SocialSeriesRepository $series = null, ?EntityManagerInterface $entityManager = null, ?ValidatorInterface $validator = null, bool $granted = true, ?SocialSlotRelayer $relayer = null, ?SocialSlotPlan $plan = null): SocialSlotTools
     {
-        $config = $this->createStub(ConfigServiceInterface::class);
-        $config->method('get')->willReturn('ROLE_EDITOR');
-        $security = $this->createStub(Security::class);
-        $security->method('isGranted')->willReturn($granted);
-        if (null === $validator) {
-            $validator = $this->createStub(ValidatorInterface::class);
-            $validator->method('validate')->willReturn(new ConstraintViolationList());
-        }
-
-        return new SocialSlotTools($slots ?? $this->createStub(SocialSlotRepository::class), $series ?? $this->createStub(SocialSeriesRepository::class), new SocialSlotCalendar(), $relayer ?? $this->createStub(SocialSlotRelayer::class), $entityManager ?? $this->createStub(EntityManagerInterface::class), $validator, new SocialMcpAccess($config, $security), new MockClock('2026-11-21 10:00'), $plan ?? $this->createStub(SocialSlotPlan::class));
+        return new SocialSlotTools($slots ?? $this->createStub(SocialSlotRepository::class), $series ?? $this->createStub(SocialSeriesRepository::class), new SocialSlotCalendar(), $relayer ?? $this->createStub(SocialSlotRelayer::class), $entityManager ?? $this->createStub(EntityManagerInterface::class), $validator ?? $this->validator(), $this->access($granted), new MockClock('2026-11-21 10:00'), $plan ?? $this->createStub(SocialSlotPlan::class));
     }
 }

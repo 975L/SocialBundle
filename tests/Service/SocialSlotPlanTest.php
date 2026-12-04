@@ -10,10 +10,12 @@
 
 namespace c975L\SocialBundle\Tests\Service;
 
+use c975L\SocialBundle\Entity\SocialHighlight;
 use c975L\SocialBundle\Entity\SocialPost;
 use c975L\SocialBundle\Entity\SocialPostTarget;
 use c975L\SocialBundle\Entity\SocialSeries;
 use c975L\SocialBundle\Entity\SocialSlot;
+use c975L\SocialBundle\Repository\SocialHighlightRepository;
 use c975L\SocialBundle\Repository\SocialPostRepository;
 use c975L\SocialBundle\Repository\SocialSlotRepository;
 use c975L\SocialBundle\Service\SocialMediaChecker;
@@ -54,13 +56,14 @@ class SocialSlotPlanTest extends TestCase
      * @param list<SocialPost>                                                    $posts
      * @param array<string, list<TranslatableMessage>>                            $problems
      * @param list<array{source: string, scope: ?string, content: SocialContent}> $free
+     * @param list<array{day: \DateTimeImmutable, highlight: SocialHighlight}>    $highlights
      */
-    private function plan(array $slots, array $posts, array $problems = [], array $free = [], bool $countable = true): SocialSlotPlan
+    private function plan(array $slots, array $posts, array $problems = [], array $free = [], bool $countable = true, array $highlights = []): SocialSlotPlan
     {
         $slotRepository = $this->createStub(SocialSlotRepository::class);
         $slotRepository->method('findOrdered')->willReturn($slots);
         $postRepository = $this->createStub(SocialPostRepository::class);
-        $postRepository->method('findPlannedBetween')->willReturn($posts);
+        $postRepository->method('findPlannedBetween')->willReturnCallback(static fn (\DateTimeImmutable $start, \DateTimeImmutable $end): array => array_values(array_filter($posts, static fn (SocialPost $post): bool => $post->getPlannedAt() >= $start && $post->getPlannedAt() < $end)));
         $checker = $this->createStub(SocialMediaChecker::class);
         $checker->method('check')->willReturn($problems);
         $publisher = $this->createStub(SocialPublisher::class);
@@ -69,7 +72,10 @@ class SocialSlotPlanTest extends TestCase
         $translator = $this->createStub(TranslatorInterface::class);
         $translator->method('trans')->willReturnArgument(0);
 
-        return new SocialSlotPlan($slotRepository, $postRepository, new SocialSlotCalendar(), $checker, $publisher, $translator, new MockClock('2026-11-30 12:00'));
+        $highlightRepository = $this->createStub(SocialHighlightRepository::class);
+        $highlightRepository->method('findBetween')->willReturn($highlights);
+
+        return new SocialSlotPlan($slotRepository, $postRepository, new SocialSlotCalendar(), $checker, $publisher, $translator, new MockClock('2026-11-30 12:00'), $highlightRepository);
     }
 
     // Each moment of the slots comes with its post or left empty, a post off the slots among them, with the posts of its day
@@ -127,5 +133,31 @@ class SocialSlotPlanTest extends TestCase
 
         $this->assertSame([], $plan['series']);
         $this->assertCount(3, $plan['moments']);
+    }
+
+    // A highlight comes with the posts of its day, flagged when it has none, and a moment's slot with its instructions
+    public function testAHighlightWithoutAPostIsFlagged(): void
+    {
+        $monday = new SocialSlot()->setLabel('item-1')->setWeekday(1)->setTime('18:00')->setInstructions('item-3');
+        $covered = new SocialHighlight()->setTitle('item-1')->setDay(new \DateTimeImmutable('2026-12-03'));
+        $missed = new SocialHighlight()->setTitle('item-2')->setDay(new \DateTimeImmutable('2026-12-05'))->setInstructions('item-4');
+        $highlights = [['day' => new \DateTimeImmutable('2026-12-03'), 'highlight' => $covered], ['day' => new \DateTimeImmutable('2026-12-05'), 'highlight' => $missed]];
+
+        $plan = $this->plan([$monday], [$this->post(1, '2026-12-03 09:00')], highlights: $highlights)->read(new \DateTimeImmutable('2026-12-07'));
+
+        $this->assertSame([['2026-12-03', 1, false], ['2026-12-05', 0, true]], array_map(static fn (array $row): array => [$row['day'], $row['posts'], $row['withoutPost']], $plan['highlights']));
+        $this->assertSame('item-4', $plan['highlights'][1]['instructions']);
+        $this->assertSame('item-3', $plan['moments'][0]['slot']['instructions']);
+    }
+
+    // A post gone out this morning counts for a highlight of today, without being a moment to come
+    public function testAPostOfThisMorningCountsForTodaysHighlight(): void
+    {
+        $today = new SocialHighlight()->setTitle('item-1')->setDay(new \DateTimeImmutable('2026-11-30'));
+
+        $plan = $this->plan([], [$this->post(1, '2026-11-30 09:00')], highlights: [['day' => new \DateTimeImmutable('2026-11-30'), 'highlight' => $today]])->read(new \DateTimeImmutable('2026-12-01'));
+
+        $this->assertSame([], $plan['moments']);
+        $this->assertSame([1, false], [$plan['highlights'][0]['posts'], $plan['highlights'][0]['withoutPost']]);
     }
 }

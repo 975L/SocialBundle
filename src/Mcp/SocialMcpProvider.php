@@ -22,7 +22,7 @@ use Doctrine\ORM\EntityManagerInterface;
 use Mcp\Server\Exception\ToolCallException;
 use Psr\Clock\ClockInterface;
 
-// The posts of the social calendar on the site's MCP endpoint, for an account that edits them on the back office: listed, read, a draft written and its text corrected, approving and sending left to a human - the template week's tools joined from SocialSlotTools, the series' from SocialSeriesTools
+// The posts of the social calendar on the site's MCP endpoint, for an account that edits them on the back office: listed, read, a draft written and its text corrected, approving and sending left to a human - the template week's tools joined from SocialSlotTools, the highlights' from SocialHighlightTools, the series' from SocialSeriesTools
 class SocialMcpProvider implements McpToolProviderInterface
 {
     // Days a list covers at most
@@ -41,6 +41,7 @@ class SocialMcpProvider implements McpToolProviderInterface
         private readonly SocialSeriesTools $seriesTools,
         private readonly ClockInterface $clock,
         private readonly SocialAdminTools $adminTools,
+        private readonly SocialHighlightTools $highlightTools,
     ) {
     }
 
@@ -51,7 +52,7 @@ class SocialMcpProvider implements McpToolProviderInterface
 
     public function getMcpInstructions(): string
     {
-        return 'Social posts are planned on the calendar of the site, one text per network. A post written by an agent is a draft: nothing goes out until an administrator approves it (social_approve) or sends it at once (social_publish_now), and only a draft is corrected; deleting one is an administrator\'s too. The template week holds the slots the series are prolonged on and the imports name: read it before choosing a moment, two posts never share a minute. A series prolonged by an agent only gains drafts. The links to the site\'s own accounts and its share buttons are read by social_settings and written by an administrator. Connecting a network stays on the back office.';
+        return 'Social posts are planned on the calendar of the site, one text per network. A post written by an agent is a draft: nothing goes out until an administrator approves it (social_approve) or sends it at once (social_publish_now), and only a draft is corrected; deleting one is an administrator\'s too. The communication plan is the template week, whose slots the series are prolonged on and the imports name, each with its instructions, and the highlights of the year: read it before choosing a moment or writing a post, two posts never share a minute. A series prolonged by an agent only gains drafts. The links to the site\'s own accounts and its share buttons are read by social_settings and written by an administrator. Connecting a network stays on the back office.';
     }
 
     public function getMcpTools(): iterable
@@ -61,6 +62,7 @@ class SocialMcpProvider implements McpToolProviderInterface
         yield new McpTool('social_create', 'Write a draft post', 'Writes a post as a draft at a moment to come, its text cut to each network; it is neither approved nor sent.', $this->create(...), true);
         yield new McpTool('social_edit', 'Correct a post', 'Changes the text of a draft written with a text of its own, every network\'s text written from it again; an approved post is left to the back office.', $this->edit(...), true);
         yield from $this->slotTools->getMcpTools();
+        yield from $this->highlightTools->getMcpTools();
         yield from $this->seriesTools->getMcpTools();
         yield from $this->adminTools->getMcpTools();
     }

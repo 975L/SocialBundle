@@ -107,6 +107,18 @@ class MetaGraphClientTest extends TestCase
         }
     }
 
+    // On another host the token goes in a header, unless the exchange wants it as a parameter, then sent as given and no header
+    public function testRequestAtSendsTheTokenAsAParameterOnlyWhenAsked(): void
+    {
+        $this->client()->requestAt('https://example.org', 'GET', '/me', ['access_token' => 'item-1']);
+        $this->assertStringNotContainsString('item-1', $this->urls[0]);
+        $this->assertContains('authorization: bearer item-1', $this->headers);
+
+        $this->client()->requestAt('https://example.org', 'GET', '/refresh_access_token', ['access_token' => 'item-1'], true);
+        $this->assertStringContainsString('access_token=item-1', $this->urls[1]);
+        $this->assertSame([], array_filter($this->headers, static fn (string $header): bool => str_starts_with($header, 'authorization')));
+    }
+
     public function testThePageTokenIsNullBeforeTheConnection(): void
     {
         $this->assertNull($this->client()->pageToken());

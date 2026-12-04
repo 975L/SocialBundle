@@ -11,9 +11,12 @@
 namespace c975L\SocialBundle\Controller\Management;
 
 use c975L\ConfigBundle\Service\ConfigServiceInterface;
+use c975L\SocialBundle\Entity\SocialHighlight;
 use c975L\SocialBundle\Entity\SocialSeries;
 use c975L\SocialBundle\Entity\SocialSlot;
+use c975L\SocialBundle\Form\SocialHighlightType;
 use c975L\SocialBundle\Form\SocialSlotType;
+use c975L\SocialBundle\Repository\SocialHighlightRepository;
 use c975L\SocialBundle\Repository\SocialSeriesRepository;
 use c975L\SocialBundle\Repository\SocialSlotRepository;
 use c975L\SocialBundle\Service\SocialSlotCalendar;
@@ -21,11 +24,12 @@ use c975L\SocialBundle\Service\SocialSlotRelayer;
 use Doctrine\ORM\EntityManagerInterface;
 use EasyCorp\Bundle\EasyAdminBundle\Attribute\AdminRoute;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
+use Symfony\Component\Form\FormInterface;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\Response;
 use Symfony\Component\Translation\TranslatableMessage;
 
-// The template week of the site: its slots laid by day and time, those meeting another one at the same minute flagged, one edited or added beside them; a series' drafts laid again on its slots once one moved
+// The communication plan of the site: its template week, the slots laid by day and time with their instructions, those meeting another one at the same minute flagged, its highlights of the year and its tone, a slot or a highlight edited or added beside them; a series' drafts laid again on its slots once one moved
 class SocialSlotsController extends AbstractController
 {
     // The dashboard prefixes the AdminRoute name with its own route name (see SocialConnectionsController::ROUTE)
@@ -34,6 +38,8 @@ class SocialSlotsController extends AbstractController
     private const string DELETE_ROUTE = 'management_social_slots_delete';
 
     private const string RELAY_ROUTE = 'management_social_slots_relay';
+
+    private const string HIGHLIGHT_DELETE_ROUTE = 'management_social_slots_highlight_delete';
 
     private const string CSRF_TOKEN = 'social_slots';
 
@@ -44,42 +50,44 @@ class SocialSlotsController extends AbstractController
         private readonly SocialSlotCalendar $slotCalendar,
         private readonly SocialSlotRelayer $relayer,
         private readonly EntityManagerInterface $entityManager,
+        private readonly SocialHighlightRepository $highlightRepository,
     ) {
     }
 
-    // The week, and the form of the slot asked for - a new one by default - saved then shown on the week
+    // The plan, and the form of the slot or the highlight asked for - a new slot by default - saved then shown on the plan
     #[AdminRoute(path: '/social-slots', name: 'social_slots', options: ['methods' => ['GET', 'POST']])]
     public function index(Request $request): Response
     {
         $this->denyAccessUnlessGranted($this->configService->get('site-role-editor'));
 
-        $slot = $request->query->has('slot') ? $this->slotRepository->find($request->query->getInt('slot')) : new SocialSlot();
-        if (!$slot instanceof SocialSlot) {
-            throw $this->createNotFoundException();
-        }
-        $form = $this->createForm(SocialSlotType::class, $slot);
+        $edited = $request->query->has('highlight') ? $this->highlight($request->query->getInt('highlight')) : $this->slot($request->query->getInt('slot'));
+        $form = $this->createForm($edited instanceof SocialHighlight ? SocialHighlightType::class : SocialSlotType::class, $edited);
         $form->handleRequest($request);
         if ($form->isSubmitted() && $form->isValid()) {
-            $this->entityManager->persist($slot);
+            $this->entityManager->persist($edited);
             $this->entityManager->flush();
-            $this->addFlash('success', new TranslatableMessage('flash.social_slot_saved', [], 'social'));
+            $this->addFlash('success', new TranslatableMessage($edited instanceof SocialHighlight ? 'flash.social_highlight_saved' : 'flash.social_slot_saved', [], 'social'));
 
             return $this->redirectToRoute(self::ROUTE);
         }
 
-        $slots = $this->slotRepository->findOrdered();
+        return $this->render('@c975LSocial/management/social_slots.html.twig', $this->planValues($form, $edited), new Response(null, $form->isSubmitted() ? Response::HTTP_UNPROCESSABLE_ENTITY : Response::HTTP_OK));
+    }
 
-        return $this->render('@c975LSocial/management/social_slots.html.twig', [
-            'form' => $form,
-            'slot' => $slot,
-            'days' => array_map(static fn (int $day): array => array_values(array_filter($slots, static fn (SocialSlot $item): bool => SocialSlot::MONTH_DAY !== $item->getPace() && $day === $item->getWeekday())), range(1, 7)),
-            'month_days' => array_values(array_filter($slots, static fn (SocialSlot $item): bool => SocialSlot::MONTH_DAY === $item->getPace())),
-            'clashes' => $this->slotCalendar->clashes($slots, new \DateTimeImmutable('today')),
-            'series' => $this->seriesRows($slots),
-            'token' => self::CSRF_TOKEN,
-            'delete_url' => $this->generateUrl(self::DELETE_ROUTE),
-            'relay_url' => $this->generateUrl(self::RELAY_ROUTE),
-        ], new Response(null, $form->isSubmitted() ? Response::HTTP_UNPROCESSABLE_ENTITY : Response::HTTP_OK));
+    // A highlight taken off the plan
+    #[AdminRoute(path: '/social-slots/highlight-delete', name: 'social_slots_highlight_delete', options: ['methods' => ['POST']])]
+    public function deleteHighlight(Request $request): Response
+    {
+        $this->denyAccessUnlessGranted($this->configService->get('site-role-editor'));
+
+        $highlight = $this->highlightRepository->find($request->request->getInt('id'));
+        if ($highlight instanceof SocialHighlight && $this->isCsrfTokenValid(self::CSRF_TOKEN, $request->request->getString('token'))) {
+            $this->entityManager->remove($highlight);
+            $this->entityManager->flush();
+            $this->addFlash('success', new TranslatableMessage('flash.social_highlight_deleted', [], 'social'));
+        }
+
+        return $this->redirectToRoute(self::ROUTE);
     }
 
     // A slot taken off the week, the series it served then prolonged at the time of its last post again when it has no other
@@ -110,6 +118,51 @@ class SocialSlotsController extends AbstractController
         }
 
         return $this->redirectToRoute(self::ROUTE);
+    }
+
+    // The slot asked for, a new one for none
+    private function slot(int $id): SocialSlot
+    {
+        $slot = 0 === $id ? new SocialSlot() : $this->slotRepository->find($id);
+        if (!$slot instanceof SocialSlot) {
+            throw $this->createNotFoundException();
+        }
+
+        return $slot;
+    }
+
+    // The highlight asked for, a new one for none
+    private function highlight(int $id): SocialHighlight
+    {
+        $highlight = 0 === $id ? new SocialHighlight() : $this->highlightRepository->find($id);
+        if (!$highlight instanceof SocialHighlight) {
+            throw $this->createNotFoundException();
+        }
+
+        return $highlight;
+    }
+
+    // What the plan shows: the week by day, the slots on a date of the month, the clashes, the series on the slots, the highlights and the tone, with the form beside them
+    /** @return array<string, mixed> */
+    private function planValues(FormInterface $form, SocialSlot | SocialHighlight $edited): array
+    {
+        $slots = $this->slotRepository->findOrdered();
+
+        return [
+            'form' => $form,
+            'slot' => $edited instanceof SocialSlot ? $edited : new SocialSlot(),
+            'highlight' => $edited instanceof SocialHighlight ? $edited : null,
+            'days' => array_map(static fn (int $day): array => array_values(array_filter($slots, static fn (SocialSlot $item): bool => SocialSlot::MONTH_DAY !== $item->getPace() && $day === $item->getWeekday())), range(1, 7)),
+            'month_days' => array_values(array_filter($slots, static fn (SocialSlot $item): bool => SocialSlot::MONTH_DAY === $item->getPace())),
+            'clashes' => $this->slotCalendar->clashes($slots, new \DateTimeImmutable('today')),
+            'series' => $this->seriesRows($slots),
+            'highlights' => $this->highlightRepository->findOrdered(),
+            'tone' => trim((string) $this->configService->get('social-ai-guidelines')),
+            'token' => self::CSRF_TOKEN,
+            'delete_url' => $this->generateUrl(self::DELETE_ROUTE),
+            'relay_url' => $this->generateUrl(self::RELAY_ROUTE),
+            'highlight_delete_url' => $this->generateUrl(self::HIGHLIGHT_DELETE_ROUTE),
+        ];
     }
 
     // Each series prolonged on the slots, with how many of its drafts to come stand off them

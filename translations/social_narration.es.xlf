@@ -314,13 +314,21 @@
                 <source>narration.guided_step_social_share_buttons_shape</source>
                 <target>Debajo, elija la forma: botón ancho, cuadrado o redondo. Es el espacio que ocuparán los botones bajo sus páginas.</target>
             </trans-unit>
+            <trans-unit id="fAFRZzS">
+                <source>narration.guided_step_social_slots_highlights</source>
+                <target>Este botón añade un momento clave: una fecha que cuenta, con lo que hay que publicar ese día.</target>
+            </trans-unit>
+            <trans-unit id="GBJ27lM">
+                <source>narration.guided_step_social_slots_instructions</source>
+                <target>Escriba aquí la consigna de la franja: lo que sale en ella, de dónde viene el contenido y cómo se hace.</target>
+            </trans-unit>
             <trans-unit id="59ENoYI">
                 <source>narration.guided_step_social_slots_new</source>
                 <target>Añada una franja con este formulario: un nombre, una frecuencia y una hora al cuarto de hora.</target>
             </trans-unit>
             <trans-unit id="jIHvtgJ">
                 <source>narration.guided_step_social_slots_open</source>
-                <target>Esta es la semana tipo: cada franja bajo su día, a su hora. Una franja en rojo cae en el mismo minuto que otra.</target>
+                <target>Este es el plan de comunicación y su semana tipo: cada franja bajo su día, a su hora. Una franja en rojo cae en el mismo minuto que otra.</target>
             </trans-unit>
             <trans-unit id="r4pzr7Z">
                 <source>narration.guided_step_social_slots_relay</source>
@@ -384,7 +392,7 @@
             </trans-unit>
             <trans-unit id="KVOuEdp">
                 <source>narration.social_slots</source>
-                <target>«Semana tipo» coloca las franjas de publicación del sitio en una semana. Ligue una serie a sus franjas: sus prolongaciones caen en ellas, y una franja movida recoloca sus borradores con un clic.</target>
+                <target>«Plan de comunicación» coloca las franjas de publicación del sitio en una semana, cada una con su consigna, y luego sus momentos clave y su tono. Ligue una serie a sus franjas: sus prolongaciones caen en ellas, y una franja movida recoloca sus borradores con un clic.</target>
             </trans-unit>
         </body>
     </file>

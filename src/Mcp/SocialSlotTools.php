@@ -27,6 +27,8 @@ use Symfony\Component\Validator\Validator\ValidatorInterface;
 // The template week on the site's MCP endpoint, as on its screen (see SocialSlotsController): read with the slots each one meets, a slot written or taken off, a series' drafts laid again on its slots
 class SocialSlotTools
 {
+    use ValidatesToolEntityTrait;
+
     // Moments to come given for each slot read
     public const int NEXT = 3;
 
@@ -47,10 +49,10 @@ class SocialSlotTools
     /** @return iterable<McpTool> */
     public function getMcpTools(): iterable
     {
-        yield new McpTool('social_slots', 'Template week', 'The slots of the template week: day, time, pace, the key an import names, the series prolonged on it, the slots it meets at the same minute and its next moments.', $this->list(...));
-        yield new McpTool('social_slot_save', 'Write a slot', 'Adds a slot to the template week, or rewrites one given its id, every field as given; a series prolonged on it takes its next moments from it.', $this->save(...), true);
+        yield new McpTool('social_slots', 'Template week', 'The slots of the template week: day, time, pace, the key an import names, the series prolonged on it, its instructions (what goes out on it, where its content comes from, how it is made), the slots it meets at the same minute and its next moments.', $this->list(...));
+        yield new McpTool('social_slot_save', 'Write a slot', 'Adds a slot to the template week, or rewrites one given its id, every field as given but its instructions, kept when not given; a series prolonged on it takes its next moments from it.', $this->save(...), true);
         yield new McpTool('social_slot_delete', 'Take a slot off', 'Takes a slot off the template week; its posts stay where they are.', $this->delete(...), true, true);
-        yield new McpTool('social_plan', 'Plan of the coming days', 'Every moment of the template week up to a day, each with its post (state, networks, what a network would refuse in its medias) or left empty, the posts off the slots, how many go out each day, and for each series drawing from the contents the slots it still has to fill against the contents left.', $this->plan(...));
+        yield new McpTool('social_plan', 'Plan of the coming days', 'Every moment of the template week up to a day, each with its post (state, networks, what a network would refuse in its medias) or left empty, the posts off the slots, how many go out each day, for each series drawing from the contents the slots it still has to fill against the contents left, and the highlights of the period, flagged when their day has no post.', $this->plan(...));
         yield new McpTool('social_slot_relay', 'Lay a series again', 'Moves the drafts to come of a series onto the free moments of its slots, in their order; approved posts and those gone out stay where they are.', $this->relay(...), true);
     }
 
@@ -91,20 +93,21 @@ class SocialSlotTools
 
     // A slot added, or the one given rewritten with every field as given, refused as the screen's form would refuse it
     /**
-     * @param string  $label    name of the slot
-     * @param string  $pace     week, fortnight (one week in two from starts_on), month_rank (rank-th weekday of the month) or month_day (that date every month)
-     * @param string  $time     HH:MM on a quarter of an hour, in the site's time
-     * @param ?int    $weekday  1 Monday to 7 Sunday, unused by month_day
-     * @param ?int    $rank     1 to 4, or -1 for the last, for month_rank
-     * @param ?int    $monthDay 1 to 31 for month_day, the last day of a month too short for it
-     * @param ?string $startsOn YYYY-MM-DD, a day of the first week of a fortnight
-     * @param ?string $key      key an imported draft names the slot by, lowercase letters, digits and hyphens
-     * @param ?int    $series   id of the series prolonged on the slot, none imported from a file
-     * @param ?int    $slot     id of the slot to rewrite, a new one when empty
+     * @param string  $label        name of the slot
+     * @param string  $pace         week, fortnight (one week in two from starts_on), month_rank (rank-th weekday of the month) or month_day (that date every month)
+     * @param string  $time         HH:MM on a quarter of an hour, in the site's time
+     * @param ?int    $weekday      1 Monday to 7 Sunday, unused by month_day
+     * @param ?int    $rank         1 to 4, or -1 for the last, for month_rank
+     * @param ?int    $monthDay     1 to 31 for month_day, the last day of a month too short for it
+     * @param ?string $startsOn     YYYY-MM-DD, a day of the first week of a fortnight
+     * @param ?string $key          key an imported draft names the slot by, lowercase letters, digits and hyphens
+     * @param ?int    $series       id of the series prolonged on the slot, none imported from a file
+     * @param ?int    $slot         id of the slot to rewrite, a new one when empty
+     * @param ?string $instructions what goes out on the slot, where its content comes from and how it is made, kept when not given, an empty text clearing it
      *
      * @return array<string, mixed>
      */
-    public function save(string $label, string $pace, string $time, ?int $weekday = null, ?int $rank = null, ?int $monthDay = null, ?string $startsOn = null, ?string $key = null, ?int $series = null, ?int $slot = null): array
+    public function save(string $label, string $pace, string $time, ?int $weekday = null, ?int $rank = null, ?int $monthDay = null, ?string $startsOn = null, ?string $key = null, ?int $series = null, ?int $slot = null, ?string $instructions = null): array
     {
         $this->access->guard();
         $found = null === $slot ? new SocialSlot() : $this->found($slot);
@@ -121,6 +124,9 @@ class SocialSlotTools
             ->setStartsOn($start)
             ->setSlotKey($key)
             ->setSeries($served);
+        if (null !== $instructions) {
+            $found->setInstructions($instructions);
+        }
         $this->validate($found, null !== $slot);
         $this->entityManager->persist($found);
         $this->entityManager->flush();
@@ -181,24 +187,6 @@ class SocialSlotTools
         return $series;
     }
 
-    // The slot checked by the constraints of its entity as the screen's form runs them, every violation named, a refused rewrite taken back off the managed row
-    private function validate(SocialSlot $slot, bool $managed): void
-    {
-        $violations = $this->validator->validate($slot);
-        if (0 === \count($violations)) {
-            return;
-        }
-        if ($managed) {
-            $this->entityManager->refresh($slot);
-        }
-        $messages = [];
-        foreach ($violations as $violation) {
-            $messages[] = $violation->getPropertyPath() . ': ' . $violation->getMessage();
-        }
-
-        throw new ToolCallException(implode(' ', $messages));
-    }
-
     // A slot as the tools give it
     /** @return array<string, mixed> */
     private function summary(SocialSlot $slot): array
@@ -214,6 +202,7 @@ class SocialSlotTools
             'starts_on' => $slot->getStartsOn()?->format('Y-m-d'),
             'key' => $slot->getSlotKey(),
             'series' => null === $slot->getSeries() ? null : ['id' => $slot->getSeries()->getId(), 'title' => $slot->getSeries()->getTitle()],
+            'instructions' => $slot->getInstructions(),
         ];
     }
 }

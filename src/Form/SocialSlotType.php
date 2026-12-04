@@ -20,13 +20,14 @@ use Symfony\Component\Form\AbstractType;
 use Symfony\Component\Form\Extension\Core\Type\ChoiceType;
 use Symfony\Component\Form\Extension\Core\Type\DateType;
 use Symfony\Component\Form\Extension\Core\Type\IntegerType;
+use Symfony\Component\Form\Extension\Core\Type\TextareaType;
 use Symfony\Component\Form\Extension\Core\Type\TextType;
 use Symfony\Component\Form\FormBuilderInterface;
 use Symfony\Component\OptionsResolver\OptionsResolver;
 
 use function Symfony\Component\Translation\t;
 
-// A slot of the template week (see SocialSlot): its name, its pace and what the pace needs, the quarter of an hour it goes out at, the key an import names it by and the series prolonged on it
+// A slot of the template week (see SocialSlot): its name, its pace and what the pace needs, the quarter of an hour it goes out at, the key an import names it by, the series prolonged on it and its instructions
 class SocialSlotType extends AbstractType
 {
     public function buildForm(FormBuilderInterface $builder, array $options): void
@@ -91,6 +92,12 @@ class SocialSlotType extends AbstractType
                     ->setParameter('import', SocialSeriesGenerator::MODE_IMPORT)
                     ->orderBy('s.title', 'ASC'),
                 'help' => t('help.social_slot_series', [], 'social'),
+            ])
+            ->add('instructions', TextareaType::class, [
+                'label' => t('label.social_slot_instructions', [], 'social'),
+                'required' => false,
+                'attr' => ['rows' => 4, 'maxlength' => 5000],
+                'help' => t('help.social_slot_instructions', [], 'social'),
             ])
         ;
     }

@@ -13,12 +13,13 @@ namespace c975L\SocialBundle\Service;
 use c975L\SocialBundle\Entity\SocialPost;
 use c975L\SocialBundle\Entity\SocialSeries;
 use c975L\SocialBundle\Entity\SocialSlot;
+use c975L\SocialBundle\Repository\SocialHighlightRepository;
 use c975L\SocialBundle\Repository\SocialPostRepository;
 use c975L\SocialBundle\Repository\SocialSlotRepository;
 use Psr\Clock\ClockInterface;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// The plan of the coming days up to a day, read before the month's drafts are approved: every moment of the template week with the post holding it or left empty, the posts off the slots as well, how many go out each day, what a network would refuse in each post, and for each series drawing from the contents on the slots how many slots it still has to fill against the contents left
+// The plan of the coming days up to a day, read before the month's drafts are approved: every moment of the template week with the post holding it or left empty, the posts off the slots as well, how many go out each day, what a network would refuse in each post, for each series drawing from the contents on the slots how many slots it still has to fill against the contents left, and the highlights of the period, flagged when their day has no post
 class SocialSlotPlan
 {
     // The most moments of the slots read, a busy week over three months
@@ -35,20 +36,27 @@ class SocialSlotPlan
         private readonly SocialPublisher $socialPublisher,
         private readonly TranslatorInterface $translator,
         private readonly ClockInterface $clock,
+        private readonly SocialHighlightRepository $highlightRepository,
     ) {
     }
 
-    // The moments from now to the end of $until in their order, then the series on the slots drawing from the contents
-    /** @return array{until: string, moments: list<array<string, mixed>>, series: list<array<string, mixed>>} */
+    // The moments from now to the end of $until in their order, then the series on the slots drawing from the contents, then the highlights of the period
+    /** @return array{until: string, moments: list<array<string, mixed>>, series: list<array<string, mixed>>, highlights: list<array<string, mixed>>} */
     public function read(\DateTimeImmutable $until): array
     {
         $now = $this->clock->now();
         $end = $until->setTime(23, 59, 59);
         $slots = $this->slotRepository->findOrdered();
 
+        // The posts of today gone out already count for their day, a highlight of this morning included, but are no moment to come
         $posts = [];
-        foreach ($this->postRepository->findPlannedBetween($now, $end->modify('+1 second')) as $post) {
-            $posts[$post->getPlannedAt()->format('Y-m-d H:i')] = $post;
+        $perDay = [];
+        foreach ($this->postRepository->findPlannedBetween($now->setTime(0, 0), $end->modify('+1 second')) as $post) {
+            $key = $post->getPlannedAt()->format('Y-m-d H:i');
+            $perDay[substr($key, 0, 10)] = ($perDay[substr($key, 0, 10)] ?? 0) + 1;
+            if ($post->getPlannedAt() >= $now) {
+                $posts[$key] = $post;
+            }
         }
 
         // Every moment of the slots, then the posts off them, each with the slot it falls on
@@ -61,7 +69,6 @@ class SocialSlotPlan
         }
         ksort($moments);
 
-        $perDay = array_count_values(array_map(static fn (string $key): string => substr($key, 0, 10), array_keys($posts)));
         $rows = [];
         $empty = [];
         foreach ($moments as $key => $slot) {
@@ -72,7 +79,7 @@ class SocialSlotPlan
             $rows[] = $this->row($key, $slot, $post, $perDay[substr($key, 0, 10)] ?? 0);
         }
 
-        return ['until' => $end->format('Y-m-d'), 'moments' => $rows, 'series' => $this->series($slots, $empty)];
+        return ['until' => $end->format('Y-m-d'), 'moments' => $rows, 'series' => $this->series($slots, $empty), 'highlights' => $this->highlights($now, $end, $perDay)];
     }
 
     // One moment: its slot, its series, its post or none, and how many posts go out that day
@@ -83,7 +90,7 @@ class SocialSlotPlan
 
         return [
             'at' => $key,
-            'slot' => null === $slot ? null : ['id' => $slot->getId(), 'label' => $slot->getLabel(), 'key' => $slot->getSlotKey()],
+            'slot' => null === $slot ? null : ['id' => $slot->getId(), 'label' => $slot->getLabel(), 'key' => $slot->getSlotKey(), 'instructions' => $slot->getInstructions()],
             'series' => null === $series ? null : ['id' => $series->getId(), 'title' => $series->getTitle(), 'mode' => $series->getMode()],
             'post' => null === $post ? null : $this->post($post),
             'dayCount' => $dayCount,
@@ -133,5 +140,27 @@ class SocialSlotPlan
 
             return ['id' => $series->getId(), 'title' => $series->getTitle(), 'toFill' => $toFill, 'free' => $free, 'runsOut' => null !== $free && $free < $toFill];
         }, $found));
+    }
+
+    // The highlights falling from today to $end, each with its instructions and how many posts go out on its day, one without any flagged
+    /**
+     * @param array<string, int> $perDay
+     *
+     * @return list<array<string, mixed>>
+     */
+    private function highlights(\DateTimeImmutable $now, \DateTimeImmutable $end, array $perDay): array
+    {
+        return array_map(static function (array $row) use ($perDay): array {
+            $posts = $perDay[$row['day']->format('Y-m-d')] ?? 0;
+
+            return [
+                'id' => $row['highlight']->getId(),
+                'day' => $row['day']->format('Y-m-d'),
+                'title' => $row['highlight']->getTitle(),
+                'instructions' => $row['highlight']->getInstructions(),
+                'posts' => $posts,
+                'withoutPost' => 0 === $posts,
+            ];
+        }, $this->highlightRepository->findBetween($now, $end));
     }
 }

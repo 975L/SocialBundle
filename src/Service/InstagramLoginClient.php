@@ -107,11 +107,12 @@ class InstagramLoginClient
         ]);
         // The documentation shows it wrapped in "data", some answers giving it bare
         $short = \is_array($short['data'][0] ?? null) ? $short['data'][0] : $short;
+        // Posted, its token and the app's secret in the body rather than in the address Symfony logs
         $values = $this->token($this->metaGraphClient->requestAt(self::HOST, 'POST', '/access_token', [
             'grant_type' => 'ig_exchange_token',
             'client_secret' => $this->config('social-instagram-app-secret'),
             'access_token' => (string) ($short['access_token'] ?? ''),
-        ]));
+        ], true));
 
         $account = $this->request('GET', '/me', ['fields' => 'user_id,username', 'access_token' => $values['social-instagram-access-token']]);
         if (!isset($account['user_id'], $account['username'])) {
@@ -121,14 +122,14 @@ class InstagramLoginClient
         return $values + ['social-instagram-user-id' => (string) $account['user_id'], 'social-instagram-username' => (string) $account['username']];
     }
 
-    // Trades the token for a new one and stores it at once
+    // Trades the token for a new one and stores it at once, Instagram reading it in the query only
     public function refresh(): void
     {
         if ('' === $this->accessToken()) {
             throw new \RuntimeException('No Instagram account is connected.');
         }
 
-        $this->configValueWriter->write($this->token($this->metaGraphClient->requestAt(self::HOST, 'GET', '/refresh_access_token', ['grant_type' => 'ig_refresh_token', 'access_token' => $this->accessToken()])));
+        $this->configValueWriter->write($this->token($this->metaGraphClient->requestAt(self::HOST, 'GET', '/refresh_access_token', ['grant_type' => 'ig_refresh_token', 'access_token' => $this->accessToken()], true)));
     }
 
     // One call, the same as MetaGraphClient::request() on Instagram's own host

@@ -11,14 +11,15 @@
 namespace c975L\SocialBundle\Tests\Mcp;
 
 use c975L\ConfigBundle\Mcp\McpGuard;
-use c975L\ConfigBundle\Service\ConfigServiceInterface;
 use c975L\SocialBundle\Entity\SocialPost;
 use c975L\SocialBundle\Entity\SocialPostTarget;
 use c975L\SocialBundle\Mcp\SocialAdminTools;
+use c975L\SocialBundle\Mcp\SocialHighlightTools;
 use c975L\SocialBundle\Mcp\SocialMcpAccess;
 use c975L\SocialBundle\Mcp\SocialMcpProvider;
 use c975L\SocialBundle\Mcp\SocialSeriesTools;
 use c975L\SocialBundle\Mcp\SocialSlotTools;
+use c975L\SocialBundle\Repository\SocialHighlightRepository;
 use c975L\SocialBundle\Repository\SocialPostRepository;
 use c975L\SocialBundle\Repository\SocialSeriesRepository;
 use c975L\SocialBundle\Repository\SocialSlotRepository;
@@ -33,7 +34,6 @@ use c975L\UiBundle\Repository\BlockRepository;
 use Doctrine\ORM\EntityManagerInterface;
 use Mcp\Server\Exception\ToolCallException;
 use PHPUnit\Framework\TestCase;
-use Symfony\Bundle\SecurityBundle\Security;
 use Symfony\Component\Clock\MockClock;
 use Symfony\Component\Form\FormFactoryInterface;
 use Symfony\Component\Validator\Validator\ValidatorInterface;
@@ -41,15 +41,17 @@ use Symfony\Contracts\Translation\TranslatorInterface;
 
 class SocialMcpProviderTest extends TestCase
 {
+    use McpToolsTestTrait;
+
     // The tools named under the "social" key, the writing ones flagged
     public function testTools(): void
     {
         $tools = iterator_to_array($this->provider()->getMcpTools(), false);
 
         $this->assertSame('social', $this->provider()->getMcpKey());
-        $this->assertSame(['social_list', 'social_get', 'social_create', 'social_edit', 'social_slots', 'social_slot_save', 'social_slot_delete', 'social_plan', 'social_slot_relay', 'social_series', 'social_series_get', 'social_series_prolong', 'social_approve', 'social_publish_now', 'social_delete', 'social_settings', 'social_settings_edit'], array_map(static fn ($tool): string => $tool->name, $tools));
-        $this->assertSame([false, false, true, true, false, true, true, false, true, false, false, true, true, true, true, false, true], array_map(static fn ($tool): bool => $tool->writes, $tools));
-        $this->assertSame([false, false, false, false, false, false, true, false, false, false, false, false, false, false, true, false, false], array_map(static fn ($tool): bool => $tool->destroys, $tools));
+        $this->assertSame(['social_list', 'social_get', 'social_create', 'social_edit', 'social_slots', 'social_slot_save', 'social_slot_delete', 'social_plan', 'social_slot_relay', 'social_highlights', 'social_highlight_save', 'social_highlight_delete', 'social_series', 'social_series_get', 'social_series_prolong', 'social_approve', 'social_publish_now', 'social_delete', 'social_settings', 'social_settings_edit'], array_map(static fn ($tool): string => $tool->name, $tools));
+        $this->assertSame([false, false, true, true, false, true, true, false, true, false, true, true, false, false, true, true, true, true, false, true], array_map(static fn ($tool): bool => $tool->writes, $tools));
+        $this->assertSame([false, false, false, false, false, false, true, false, false, false, false, true, false, false, false, false, false, true, false, false], array_map(static fn ($tool): bool => $tool->destroys, $tools));
     }
 
     // The posts planned in the days asked, in their order, each network with its status
@@ -215,10 +217,8 @@ class SocialMcpProviderTest extends TestCase
             $publisher->method('getConnectedNetworkNames')->willReturn(['catalog', 'video']);
             $publisher->method('getNetworkNamesWithoutVideo')->willReturn(['catalog']);
         }
-        $config = $this->createStub(ConfigServiceInterface::class);
-        $config->method('get')->willReturn('ROLE_EDITOR');
-        $security = $this->createStub(Security::class);
-        $security->method('isGranted')->willReturn($granted);
+        $config = $this->editorConfig();
+        $security = $this->security($granted);
 
         $access = new SocialMcpAccess($config, $security);
         $clock = new MockClock('2026-11-21 10:00');
@@ -229,6 +229,8 @@ class SocialMcpProviderTest extends TestCase
 
         $adminTools = new SocialAdminTools(new McpGuard($security, $config, $this->createStub(ValidatorInterface::class)), $repository ?? $this->createStub(SocialPostRepository::class), $publisher, $this->createStub(SocialMediaChecker::class), $this->createStub(BlockRepository::class), $this->createStub(FormFactoryInterface::class), $entityManager, $this->createStub(TranslatorInterface::class));
 
-        return new SocialMcpProvider($repository ?? $this->createStub(SocialPostRepository::class), $publisher, new SocialPlanner(), $entityManager, $access, $slotTools, $seriesTools, $clock, $adminTools);
+        $highlightTools = new SocialHighlightTools($this->createStub(SocialHighlightRepository::class), $entityManager, $this->createStub(ValidatorInterface::class), $access);
+
+        return new SocialMcpProvider($repository ?? $this->createStub(SocialPostRepository::class), $publisher, new SocialPlanner(), $entityManager, $access, $slotTools, $seriesTools, $clock, $adminTools, $highlightTools);
     }
 }

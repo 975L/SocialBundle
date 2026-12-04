@@ -1,5 +1,17 @@
 # Changelog
 
+## v2.46.0
+
+Communication plan with instructions and highlights, Instagram token
+
+- Rector and PHPStan pinned in require-dev to the versions checked on every c975L bundle, Rector no longer installed by the CI (04/12/2026)
+- Added the instructions of a slot, on its form, its cell of the week and `social_slot_save` [Needs db update] (04/12/2026)
+- Added `SocialHighlight`, the highlights of the year, on the plan screen and through `social_highlights`, `social_highlight_save` and `social_highlight_delete` [Needs db update] (04/12/2026)
+- The "Template week" screen becomes the "Communication plan", showing the highlights and the tone (04/12/2026)
+- `c975l:social:plan` and `social_plan` give the highlights of the period, flagging those without a post, and each slot's instructions (04/12/2026)
+- OpenSSF Scorecard run weekly, its badge in the README (04/12/2026)
+- Instagram Login's token exchange posts the token in its body and the renewal sends it as a parameter, Instagram refusing it in a header (04/12/2026)
+
 ## v2.45.2
 
 CI actions bumped, Dependabot grouped in one pull request

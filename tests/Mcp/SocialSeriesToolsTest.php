@@ -10,12 +10,10 @@
 
 namespace c975L\SocialBundle\Tests\Mcp;
 
-use c975L\ConfigBundle\Service\ConfigServiceInterface;
 use c975L\SocialBundle\Entity\SocialPost;
 use c975L\SocialBundle\Entity\SocialPostTarget;
 use c975L\SocialBundle\Entity\SocialSeries;
 use c975L\SocialBundle\Entity\SocialSlot;
-use c975L\SocialBundle\Mcp\SocialMcpAccess;
 use c975L\SocialBundle\Mcp\SocialSeriesTools;
 use c975L\SocialBundle\Repository\SocialPostRepository;
 use c975L\SocialBundle\Repository\SocialSeriesRepository;
@@ -31,11 +29,12 @@ use Doctrine\ORM\EntityManagerInterface;
 use Mcp\Server\Exception\ToolCallException;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
-use Symfony\Bundle\SecurityBundle\Security;
 use Symfony\Component\Clock\MockClock;
 
 class SocialSeriesToolsTest extends TestCase
 {
+    use McpToolsTestTrait;
+
     // The series listed with their pace, their counts by series and the slots they are prolonged on, an imported one among them
     public function testList(): void
     {
@@ -222,11 +221,6 @@ class SocialSeriesToolsTest extends TestCase
     // The tools on stubs, the account an editor unless said otherwise
     private function tools(?SocialSeriesRepository $series = null, ?SocialPostRepository $posts = null, ?SocialSlotRepository $slots = null, ?SocialSeriesProlonger $prolonger = null, bool $granted = true): SocialSeriesTools
     {
-        $config = $this->createStub(ConfigServiceInterface::class);
-        $config->method('get')->willReturn('ROLE_EDITOR');
-        $security = $this->createStub(Security::class);
-        $security->method('isGranted')->willReturn($granted);
-
-        return new SocialSeriesTools($series ?? $this->createStub(SocialSeriesRepository::class), $posts ?? $this->createStub(SocialPostRepository::class), $slots ?? $this->createStub(SocialSlotRepository::class), $prolonger ?? $this->createStub(SocialSeriesProlonger::class), new SocialMcpAccess($config, $security), new MockClock('2026-11-21 10:00'));
+        return new SocialSeriesTools($series ?? $this->createStub(SocialSeriesRepository::class), $posts ?? $this->createStub(SocialPostRepository::class), $slots ?? $this->createStub(SocialSlotRepository::class), $prolonger ?? $this->createStub(SocialSeriesProlonger::class), $this->access($granted), new MockClock('2026-11-21 10:00'));
     }
 }

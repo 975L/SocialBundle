@@ -66,4 +66,13 @@ class SocialSlotTest extends TestCase
         $this->assertSame('item-1', (string) $slot->setSlotKey(' item-1 '));
         $this->assertSame('item-1', $slot->getSlotKey());
     }
+
+    // The instructions are kept trimmed, a blank text clearing them
+    public function testInstructionsAreTrimmedAndBlankClears(): void
+    {
+        $slot = new SocialSlot()->setInstructions("  item-1\n");
+        $this->assertSame('item-1', $slot->getInstructions());
+
+        $this->assertNull($slot->setInstructions('   ')->getInstructions());
+    }
 }

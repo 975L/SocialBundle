@@ -314,13 +314,21 @@
                 <source>narration.guided_step_social_share_buttons_shape</source>
                 <target>Below, pick the shape: wide, square or round button. That is the room the buttons will take under your pages.</target>
             </trans-unit>
+            <trans-unit id="fAFRZzS">
+                <source>narration.guided_step_social_slots_highlights</source>
+                <target>This button adds a highlight: a date that matters, with what to post that day.</target>
+            </trans-unit>
+            <trans-unit id="GBJ27lM">
+                <source>narration.guided_step_social_slots_instructions</source>
+                <target>Write the slot's instructions here: what goes out on it, where its content comes from and how it is made.</target>
+            </trans-unit>
             <trans-unit id="59ENoYI">
                 <source>narration.guided_step_social_slots_new</source>
                 <target>Add a slot with this form: a name, a frequency and a time on the quarter hour.</target>
             </trans-unit>
             <trans-unit id="jIHvtgJ">
                 <source>narration.guided_step_social_slots_open</source>
-                <target>Here is the template week: each slot under its day, at its time. A slot in red falls on the same minute as another.</target>
+                <target>Here is the communication plan and its template week: each slot under its day, at its time. A slot in red falls on the same minute as another.</target>
             </trans-unit>
             <trans-unit id="r4pzr7Z">
                 <source>narration.guided_step_social_slots_relay</source>
@@ -384,7 +392,7 @@
             </trans-unit>
             <trans-unit id="KVOuEdp">
                 <source>narration.social_slots</source>
-                <target>"Template week" lays the site's publishing slots on a week. Tie a series to its slots: its prolongations fall on them, and a moved slot puts its drafts back in one click.</target>
+                <target>"Communication plan" lays the site's publishing slots on a week, each with its instructions, then its highlights and its tone. Tie a series to its slots: its prolongations fall on them, and a moved slot puts its drafts back in one click.</target>
             </trans-unit>
         </body>
     </file>

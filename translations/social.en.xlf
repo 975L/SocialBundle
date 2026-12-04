@@ -88,7 +88,7 @@
             </trans-unit>
             <trans-unit id="vXJnSyN">
                 <source>description.guided_project_social_slots</source>
-                <target>Lay the site's slots on a week, tie the series to them and move their drafts back when a slot changes.</target>
+                <target>Lay the site's slots on a week with their instructions, tie the series to them, note the highlights of the year and lay the drafts again when a slot moves.</target>
             </trans-unit>
             <trans-unit id="ot1_rRx">
                 <source>description.guided_project_social_tiktok_connect</source>
@@ -366,6 +366,14 @@
                 <source>description.guided_step_social_share_buttons_shape</source>
                 <target>Wide, square or round button: that is the room the buttons take under your pages.</target>
             </trans-unit>
+            <trans-unit id="w9By57C">
+                <source>description.guided_step_social_slots_highlights</source>
+                <target>A highlight is a date that matters, once or every year, with what to post: the plan of the coming days flags it as long as it has no post.</target>
+            </trans-unit>
+            <trans-unit id="H2E3UgN">
+                <source>description.guided_step_social_slots_instructions</source>
+                <target>The instructions say what goes out on the slot, where its content comes from and how it is made: they are read again before the month is programmed.</target>
+            </trans-unit>
             <trans-unit id="Yaw_48M">
                 <source>description.guided_step_social_slots_new</source>
                 <target>Give it a name, a frequency (every week, every other week, once a month by rank or on a set date) and a time on the quarter hour.</target>
@@ -622,6 +630,14 @@
                 <source>flash.social_content_unchanged</source>
                 <target>No other free content: the post keeps its own.</target>
             </trans-unit>
+            <trans-unit id="j31Wjl1">
+                <source>flash.social_highlight_deleted</source>
+                <target>Highlight deleted.</target>
+            </trans-unit>
+            <trans-unit id="dGPaQBa">
+                <source>flash.social_highlight_saved</source>
+                <target>Highlight saved.</target>
+            </trans-unit>
             <trans-unit id="IAy1Rxc">
                 <source>flash.social_media_picked</source>
                 <target>%count% media(s) added.</target>
@@ -738,6 +754,10 @@
                 <source>help.social_calendar_plan</source>
                 <target>Pick the date and time (to the quarter of an hour), then click Reschedule.</target>
             </trans-unit>
+            <trans-unit id="g2.GYCB">
+                <source>help.social_highlight_instructions</source>
+                <target>What to post that day, on which networks and from which content.</target>
+            </trans-unit>
             <trans-unit id="DK6lXje">
                 <source>help.social_media_network</source>
                 <target>Kept for this network, it replaces the medias of every network there; the other networks do not get it.</target>
@@ -797,6 +817,10 @@
             <trans-unit id="4h1xjIz">
                 <source>help.social_series_text</source>
                 <target>Each post's text or, with the AI, what they are about: the AI writes a different take for each, at the length of the shortest network ticked. Not needed for the site's contents.</target>
+            </trans-unit>
+            <trans-unit id="ID5.WEL">
+                <source>help.social_slot_instructions</source>
+                <target>What goes out on this slot, where its content comes from and how it is made.</target>
             </trans-unit>
             <trans-unit id="pg.lFOS">
                 <source>help.social_slot_key</source>
@@ -1080,7 +1104,7 @@
             </trans-unit>
             <trans-unit id="FWLJ19H">
                 <source>label.guided_project_social_slots</source>
-                <target>Set the template week of the posts</target>
+                <target>Keep the communication plan</target>
             </trans-unit>
             <trans-unit id="K_sxbNO">
                 <source>label.guided_project_social_tiktok_connect</source>
@@ -1402,13 +1426,21 @@
                 <source>label.guided_step_social_share_buttons_shape</source>
                 <target>Pick the shape</target>
             </trans-unit>
+            <trans-unit id="xWe8GeB">
+                <source>label.guided_step_social_slots_highlights</source>
+                <target>Add a highlight</target>
+            </trans-unit>
+            <trans-unit id="EFL00Z1">
+                <source>label.guided_step_social_slots_instructions</source>
+                <target>Write the instructions</target>
+            </trans-unit>
             <trans-unit id="gQpCmqi">
                 <source>label.guided_step_social_slots_new</source>
                 <target>Add a slot</target>
             </trans-unit>
             <trans-unit id="hf7HiQU">
                 <source>label.guided_step_social_slots_open</source>
-                <target>Open the template week</target>
+                <target>Open the communication plan</target>
             </trans-unit>
             <trans-unit id="FgWbhhH">
                 <source>label.guided_step_social_slots_relay</source>
@@ -1534,6 +1566,10 @@
                 <source>label.info_social_content_change</source>
                 <target>"%title%": draw another content at random in the same group, or choose one among those neither reserved nor published. The former one is freed.</target>
             </trans-unit>
+            <trans-unit id="UuyJ_zq">
+                <source>label.info_social_highlights</source>
+                <target>The dates that matter to the site, once or every year: the plan of the coming days flags those without a post.</target>
+            </trans-unit>
             <trans-unit id="lvU0n1T">
                 <source>label.info_social_linkedin_page</source>
                 <target>This LinkedIn account administers several Pages: pick the one the site posts on.</target>
@@ -1580,7 +1616,7 @@
             </trans-unit>
             <trans-unit id="TwS1CzI">
                 <source>label.info_social_slots</source>
-                <target>The site's publishing slots laid on a week: a series tied to a slot is prolonged on it, and an imported draft naming a slot by its key takes its time. Two posts never go out at the same minute.</target>
+                <target>The site's communication plan: its publishing slots laid on a week, each with its instructions, its highlights of the year and its tone. A series tied to a slot is prolonged on it, and an imported draft naming a slot by its key takes its time. Two posts never go out at the same minute.</target>
             </trans-unit>
             <trans-unit id="WjZtbyj">
                 <source>label.info_tiktok_connect</source>
@@ -1974,6 +2010,38 @@
                 <source>label.social_drafts_due</source>
                 <target>%count% post(s) with a network still in draft within 24 hours</target>
             </trans-unit>
+            <trans-unit id="Uh22XWf">
+                <source>label.social_highlight_day</source>
+                <target>Day</target>
+            </trans-unit>
+            <trans-unit id="M0PKvaS">
+                <source>label.social_highlight_edit</source>
+                <target>Edit the highlight</target>
+            </trans-unit>
+            <trans-unit id="BFfb7um">
+                <source>label.social_highlight_instructions</source>
+                <target>Instructions</target>
+            </trans-unit>
+            <trans-unit id="eLPze79">
+                <source>label.social_highlight_new</source>
+                <target>Add a highlight</target>
+            </trans-unit>
+            <trans-unit id="YrmUdSx">
+                <source>label.social_highlight_title</source>
+                <target>Title</target>
+            </trans-unit>
+            <trans-unit id="MgRvbn5">
+                <source>label.social_highlight_yearly</source>
+                <target>Every year</target>
+            </trans-unit>
+            <trans-unit id="wuRGyoM">
+                <source>label.social_highlights</source>
+                <target>Highlights</target>
+            </trans-unit>
+            <trans-unit id="Mo2pr83">
+                <source>label.social_highlights_none</source>
+                <target>No highlight yet.</target>
+            </trans-unit>
             <trans-unit id="hqYGPbp">
                 <source>label.social_linkedin_page</source>
                 <target>Pick the LinkedIn Page</target>
@@ -2101,6 +2169,14 @@
             <trans-unit id="iLpaHNv">
                 <source>label.social_pinterest_board_pick</source>
                 <target>Pick this board</target>
+            </trans-unit>
+            <trans-unit id="z6GkQvQ">
+                <source>label.social_plan_tone</source>
+                <target>Tone</target>
+            </trans-unit>
+            <trans-unit id="yn8Otuj">
+                <source>label.social_plan_tone_none</source>
+                <target>No tone set: it is set in the site's configuration (social-ai-guidelines).</target>
             </trans-unit>
             <trans-unit id="tiqhi.Y">
                 <source>label.social_post</source>
@@ -2442,6 +2518,10 @@
                 <source>label.social_slot_edit</source>
                 <target>Edit the slot</target>
             </trans-unit>
+            <trans-unit id="EM5JfCR">
+                <source>label.social_slot_instructions</source>
+                <target>Instructions</target>
+            </trans-unit>
             <trans-unit id="EgHh_wY">
                 <source>label.social_slot_key</source>
                 <target>Key for imports</target>
@@ -2528,7 +2608,7 @@
             </trans-unit>
             <trans-unit id="y57XJtU">
                 <source>label.social_slots</source>
-                <target>Template week</target>
+                <target>Communication plan</target>
             </trans-unit>
             <trans-unit id="GD6uz0h">
                 <source>label.social_slots_none</source>

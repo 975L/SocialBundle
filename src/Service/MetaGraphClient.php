@@ -88,17 +88,19 @@ class MetaGraphClient
         return $this->requestAt(self::GRAPH, $method, $path, $parameters);
     }
 
-    // The same call on another of Meta's hosts, Instagram Login's (see InstagramLoginClient)
+    // The same call on another of Meta's hosts, Instagram Login's (see InstagramLoginClient), whose token exchanges read the token as a parameter only
     /**
      * @param array<string, string> $parameters
      *
      * @return array<string, mixed>
      */
-    public function requestAt(string $host, string $method, string $path, array $parameters): array
+    public function requestAt(string $host, string $method, string $path, array $parameters, bool $tokenAsParameter = false): array
     {
-        // The token goes in a header, never in the address Symfony logs; a transport error names the path alone, its message ending in emails, logs and screens
-        $token = $parameters['access_token'] ?? null;
-        unset($parameters['access_token']);
+        // The token goes in a header, never in the address Symfony logs, but where an exchange wants it; a transport error names the path alone, its message ending in emails, logs and screens
+        $token = $tokenAsParameter ? null : $parameters['access_token'] ?? null;
+        if (!$tokenAsParameter) {
+            unset($parameters['access_token']);
+        }
         try {
             $response = $this->httpClient->request($method, $host . $path, [
                 'GET' === $method ? 'query' : 'body' => $parameters,

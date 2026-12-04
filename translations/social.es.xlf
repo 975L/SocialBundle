@@ -88,7 +88,7 @@
             </trans-unit>
             <trans-unit id="vXJnSyN">
                 <source>description.guided_project_social_slots</source>
-                <target>Colocar las franjas del sitio en una semana, ligarles las series y recolocar sus borradores cuando una franja cambia.</target>
+                <target>Colocar las franjas del sitio en una semana con su consigna, ligar las series, anotar los momentos clave del año y recolocar los borradores cuando una franja se mueve.</target>
             </trans-unit>
             <trans-unit id="ot1_rRx">
                 <source>description.guided_project_social_tiktok_connect</source>
@@ -366,6 +366,14 @@
                 <source>description.guided_step_social_share_buttons_shape</source>
                 <target>Botón ancho, cuadrado o redondo: es el espacio que ocupan los botones bajo sus páginas.</target>
             </trans-unit>
+            <trans-unit id="w9By57C">
+                <source>description.guided_step_social_slots_highlights</source>
+                <target>Un momento clave es una fecha que cuenta, una vez o cada año, con lo que hay que publicar: el plan de los próximos días lo señala mientras no tenga publicación.</target>
+            </trans-unit>
+            <trans-unit id="H2E3UgN">
+                <source>description.guided_step_social_slots_instructions</source>
+                <target>La consigna dice lo que sale en la franja, de dónde viene el contenido y cómo se hace: se relee antes de programar el mes.</target>
+            </trans-unit>
             <trans-unit id="Yaw_48M">
                 <source>description.guided_step_social_slots_new</source>
                 <target>Dele un nombre, una frecuencia (cada semana, una de cada dos, una vez al mes por orden o en fecha fija) y una hora al cuarto de hora.</target>
@@ -622,6 +630,14 @@
                 <source>flash.social_content_unchanged</source>
                 <target>Ningún otro contenido libre: la publicación conserva el suyo.</target>
             </trans-unit>
+            <trans-unit id="j31Wjl1">
+                <source>flash.social_highlight_deleted</source>
+                <target>Momento clave eliminado.</target>
+            </trans-unit>
+            <trans-unit id="dGPaQBa">
+                <source>flash.social_highlight_saved</source>
+                <target>Momento clave guardado.</target>
+            </trans-unit>
             <trans-unit id="IAy1Rxc">
                 <source>flash.social_media_picked</source>
                 <target>%count% medio(s) añadido(s).</target>
@@ -738,6 +754,10 @@
                 <source>help.social_calendar_plan</source>
                 <target>Elija la fecha y la hora (al cuarto de hora) y luego haga clic en Reprogramar.</target>
             </trans-unit>
+            <trans-unit id="g2.GYCB">
+                <source>help.social_highlight_instructions</source>
+                <target>Qué publicar ese día, en qué redes y a partir de qué contenido.</target>
+            </trans-unit>
             <trans-unit id="DK6lXje">
                 <source>help.social_media_network</source>
                 <target>Reservado a esta red, sustituye allí los medios de todas las redes; las demás redes no lo reciben.</target>
@@ -797,6 +817,10 @@
             <trans-unit id="4h1xjIz">
                 <source>help.social_series_text</source>
                 <target>El texto de cada publicación o, con la IA, de qué tratan: la IA escribe una versión distinta para cada una, a la longitud de la red marcada más corta. Innecesario para los contenidos del sitio.</target>
+            </trans-unit>
+            <trans-unit id="ID5.WEL">
+                <source>help.social_slot_instructions</source>
+                <target>Lo que sale en esta franja, de dónde viene el contenido y cómo se hace.</target>
             </trans-unit>
             <trans-unit id="pg.lFOS">
                 <source>help.social_slot_key</source>
@@ -1080,7 +1104,7 @@
             </trans-unit>
             <trans-unit id="FWLJ19H">
                 <source>label.guided_project_social_slots</source>
-                <target>Fijar la semana tipo de las publicaciones</target>
+                <target>Llevar el plan de comunicación</target>
             </trans-unit>
             <trans-unit id="K_sxbNO">
                 <source>label.guided_project_social_tiktok_connect</source>
@@ -1402,13 +1426,21 @@
                 <source>label.guided_step_social_share_buttons_shape</source>
                 <target>Elegir la forma</target>
             </trans-unit>
+            <trans-unit id="xWe8GeB">
+                <source>label.guided_step_social_slots_highlights</source>
+                <target>Añadir un momento clave</target>
+            </trans-unit>
+            <trans-unit id="EFL00Z1">
+                <source>label.guided_step_social_slots_instructions</source>
+                <target>Escribir la consigna</target>
+            </trans-unit>
             <trans-unit id="gQpCmqi">
                 <source>label.guided_step_social_slots_new</source>
                 <target>Añadir una franja</target>
             </trans-unit>
             <trans-unit id="hf7HiQU">
                 <source>label.guided_step_social_slots_open</source>
-                <target>Abrir la semana tipo</target>
+                <target>Abrir el plan de comunicación</target>
             </trans-unit>
             <trans-unit id="FgWbhhH">
                 <source>label.guided_step_social_slots_relay</source>
@@ -1534,6 +1566,10 @@
                 <source>label.info_social_content_change</source>
                 <target>«%title%»: sacar otro contenido al azar en la misma categoría, o elegir uno entre los que no están reservados ni publicados. El anterior queda libre.</target>
             </trans-unit>
+            <trans-unit id="UuyJ_zq">
+                <source>label.info_social_highlights</source>
+                <target>Las fechas que cuentan para el sitio, una vez o cada año: el plan de los próximos días señala las que no tienen publicación.</target>
+            </trans-unit>
             <trans-unit id="lvU0n1T">
                 <source>label.info_social_linkedin_page</source>
                 <target>Esta cuenta de LinkedIn administra varias Páginas: elija aquella en la que publica el sitio.</target>
@@ -1580,7 +1616,7 @@
             </trans-unit>
             <trans-unit id="TwS1CzI">
                 <source>label.info_social_slots</source>
-                <target>Las franjas de publicación del sitio en una semana: una serie ligada a una franja se prolonga en ella, y un borrador importado que nombra una franja por su clave toma su hora. Dos publicaciones nunca salen en el mismo minuto.</target>
+                <target>El plan de comunicación del sitio: sus franjas de publicación en una semana, cada una con su consigna, sus momentos clave del año y su tono. Una serie ligada a una franja se prolonga en ella, y un borrador importado que nombra una franja por su clave toma su hora. Dos publicaciones nunca salen en el mismo minuto.</target>
             </trans-unit>
             <trans-unit id="WjZtbyj">
                 <source>label.info_tiktok_connect</source>
@@ -1974,6 +2010,38 @@
                 <source>label.social_drafts_due</source>
                 <target>%count% publicación(es) con una red aún en borrador en 24 h</target>
             </trans-unit>
+            <trans-unit id="Uh22XWf">
+                <source>label.social_highlight_day</source>
+                <target>Día</target>
+            </trans-unit>
+            <trans-unit id="M0PKvaS">
+                <source>label.social_highlight_edit</source>
+                <target>Modificar el momento clave</target>
+            </trans-unit>
+            <trans-unit id="BFfb7um">
+                <source>label.social_highlight_instructions</source>
+                <target>Consigna</target>
+            </trans-unit>
+            <trans-unit id="eLPze79">
+                <source>label.social_highlight_new</source>
+                <target>Añadir un momento clave</target>
+            </trans-unit>
+            <trans-unit id="YrmUdSx">
+                <source>label.social_highlight_title</source>
+                <target>Título</target>
+            </trans-unit>
+            <trans-unit id="MgRvbn5">
+                <source>label.social_highlight_yearly</source>
+                <target>Cada año</target>
+            </trans-unit>
+            <trans-unit id="wuRGyoM">
+                <source>label.social_highlights</source>
+                <target>Momentos clave</target>
+            </trans-unit>
+            <trans-unit id="Mo2pr83">
+                <source>label.social_highlights_none</source>
+                <target>Ningún momento clave por ahora.</target>
+            </trans-unit>
             <trans-unit id="hqYGPbp">
                 <source>label.social_linkedin_page</source>
                 <target>Elegir la Página de LinkedIn</target>
@@ -2101,6 +2169,14 @@
             <trans-unit id="iLpaHNv">
                 <source>label.social_pinterest_board_pick</source>
                 <target>Elegir este tablero</target>
+            </trans-unit>
+            <trans-unit id="z6GkQvQ">
+                <source>label.social_plan_tone</source>
+                <target>Tono</target>
+            </trans-unit>
+            <trans-unit id="yn8Otuj">
+                <source>label.social_plan_tone_none</source>
+                <target>Ningún tono definido: se ajusta en la configuración del sitio (social-ai-guidelines).</target>
             </trans-unit>
             <trans-unit id="tiqhi.Y">
                 <source>label.social_post</source>
@@ -2442,6 +2518,10 @@
                 <source>label.social_slot_edit</source>
                 <target>Editar la franja</target>
             </trans-unit>
+            <trans-unit id="EM5JfCR">
+                <source>label.social_slot_instructions</source>
+                <target>Consigna</target>
+            </trans-unit>
             <trans-unit id="EgHh_wY">
                 <source>label.social_slot_key</source>
                 <target>Clave para las importaciones</target>
@@ -2528,7 +2608,7 @@
             </trans-unit>
             <trans-unit id="y57XJtU">
                 <source>label.social_slots</source>
-                <target>Semana tipo</target>
+                <target>Plan de comunicación</target>
             </trans-unit>
             <trans-unit id="GD6uz0h">
                 <source>label.social_slots_none</source>

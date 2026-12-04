@@ -18,7 +18,7 @@ use Symfony\Component\Console\Tester\CommandTester;
 
 class PlanCommandTest extends TestCase
 {
-    // A plan of one moment left empty and one post with a problem, a series running out
+    // A plan of one moment left empty and one post with a problem, a series running out, a highlight without a post
     private const array PLAN = [
         'until' => '2026-12-07',
         'moments' => [
@@ -26,6 +26,7 @@ class PlanCommandTest extends TestCase
             ['at' => '2026-12-02 18:00', 'slot' => null, 'series' => null, 'post' => ['id' => 3, 'title' => 'item-2', 'state' => 'draft', 'networks' => ['bluesky'], 'problems' => ['instagram: no picture']], 'dayCount' => 1],
         ],
         'series' => [['id' => 4, 'title' => 'catalog', 'toFill' => 2, 'free' => 1, 'runsOut' => true]],
+        'highlights' => [['id' => 5, 'day' => '2026-12-05', 'title' => 'item-3', 'instructions' => null, 'posts' => 0, 'withoutPost' => true]],
     ];
 
     private function tester(): CommandTester
@@ -45,7 +46,7 @@ class PlanCommandTest extends TestCase
         $this->assertSame(self::PLAN, json_decode($tester->getDisplay(), true));
     }
 
-    // As a table, an empty moment said, a problem shown and a series running out warned
+    // As a table, an empty moment said, a problem shown, a series running out and a highlight without a post warned
     public function testThePlanAsATable(): void
     {
         $tester = $this->tester();
@@ -55,6 +56,7 @@ class PlanCommandTest extends TestCase
         $this->assertStringContainsString('(empty)', $display);
         $this->assertStringContainsString('instagram: no picture', $display);
         $this->assertStringContainsString('catalog: 2 slot(s) to fill, 1 content(s) free', $display);
+        $this->assertStringContainsString('2026-12-05 item-3: 0 post(s) that day', $display);
     }
 
     // A day written otherwise is refused

@@ -21,7 +21,7 @@ use Symfony\Component\Console\Style\SymfonyStyle;
 // The plan of the coming days up to a date (SocialSlotPlan): each moment of the template week with its post or left empty, the posts off the slots, how many go out each day and what a network would refuse, then the series drawing from the contents and whether they run out - read only, for the monthly check before the drafts are approved
 #[AsCommand(
     name: 'c975l:social:plan',
-    description: 'Shows the coming moments of the template week up to a date, each with its post or left empty',
+    description: 'Shows the coming moments of the template week up to a date, each with its post or left empty, and the highlights left without a post',
 )]
 class PlanCommand extends Command
 {
@@ -67,6 +67,10 @@ class PlanCommand extends Command
         foreach ($plan['series'] as $series) {
             $line = sprintf('%s: %d slot(s) to fill, %d content(s) free', $series['title'], $series['toFill'], $series['free']);
             $series['runsOut'] ? $io->warning($line) : $io->writeln($line);
+        }
+        foreach ($plan['highlights'] as $highlight) {
+            $line = sprintf('%s %s: %d post(s) that day', $highlight['day'], $highlight['title'], $highlight['posts']);
+            $highlight['withoutPost'] ? $io->warning($line) : $io->writeln($line);
         }
 
         return Command::SUCCESS;

@@ -61,9 +61,11 @@ class InstagramLoginClientTest extends TestCase
         $this->assertSame('https://api.instagram.com/oauth/access_token', $this->calls[0]['url']);
         $this->assertStringContainsString('grant_type=authorization_code', (string) $this->calls[0]['body']);
         $this->assertStringContainsString('client_secret=secret', (string) $this->calls[0]['body']);
-        $this->assertSame(['POST', 'https://graph.instagram.com/access_token'], [$this->calls[1]['method'], $this->calls[1]['url']]);
+        $this->assertSame('POST', $this->calls[1]['method']);
+        $this->assertSame('https://graph.instagram.com/access_token', $this->calls[1]['url']);
         $this->assertStringContainsString('grant_type=ig_exchange_token', (string) $this->calls[1]['body']);
-        $this->assertContains('Authorization: Bearer short', $this->calls[1]['headers']);
+        $this->assertStringContainsString('client_secret=secret', (string) $this->calls[1]['body']);
+        $this->assertStringContainsString('access_token=short', (string) $this->calls[1]['body']);
         $this->assertStringStartsWith(InstagramLoginClient::GRAPH . '/me?', $this->calls[2]['url']);
         $this->assertStringNotContainsString('access_token', $this->calls[2]['url']);
         $this->assertContains('Authorization: Bearer long', $this->calls[2]['headers']);
@@ -78,7 +80,7 @@ class InstagramLoginClientTest extends TestCase
             new MockResponse('{"user_id": "77", "username": "catalog"}'),
         ])->connect('code', 'https://example.org/callback');
 
-        $this->assertContains('Authorization: Bearer short', $this->calls[1]['headers']);
+        $this->assertStringContainsString('access_token=short', (string) $this->calls[1]['body']);
     }
 
     // A refusal says Instagram's own reason, its message standing at a place of its own on the token host
@@ -106,15 +108,15 @@ class InstagramLoginClientTest extends TestCase
         $this->client([new MockResponse('{"access_token": "short"}'), new MockResponse('{"access_token": "long"}'), new MockResponse('{"username": "catalog"}')])->connect('code', 'https://example.org/callback');
     }
 
-    // The renewal trades the token for a new one, stored at once with its end
+    // The renewal trades the token, sent in the query as Instagram asks, for a new one stored at once with its end
     public function testTheRefreshStoresTheNewToken(): void
     {
         $this->client([new MockResponse('{"access_token": "renewed", "expires_in": 5184000}')])->refresh();
 
         $this->assertStringStartsWith('https://graph.instagram.com/refresh_access_token?', $this->calls[0]['url']);
         $this->assertStringContainsString('grant_type=ig_refresh_token', $this->calls[0]['url']);
-        $this->assertStringNotContainsString('ig-token', $this->calls[0]['url']);
-        $this->assertContains('Authorization: Bearer ig-token', $this->calls[0]['headers']);
+        $this->assertStringContainsString('access_token=ig-token', $this->calls[0]['url']);
+        $this->assertNotContains('Authorization: Bearer ig-token', $this->calls[0]['headers']);
         $this->assertSame('renewed', $this->written[0]['social-instagram-access-token']);
         $this->assertEqualsWithDelta(new \DateTimeImmutable('+60 days')->getTimestamp(), new \DateTimeImmutable((string) $this->written[0]['social-instagram-token-expires-at'])->getTimestamp(), 5);
     }

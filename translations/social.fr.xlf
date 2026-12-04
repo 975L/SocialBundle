@@ -88,7 +88,7 @@
             </trans-unit>
             <trans-unit id="vXJnSyN">
                 <source>description.guided_project_social_slots</source>
-                <target>Poser les créneaux du site sur une semaine, y relier les séries et recaler leurs brouillons quand un créneau bouge.</target>
+                <target>Poser les créneaux du site sur une semaine avec leur consigne, y relier les séries, noter les temps forts de l'année et recaler les brouillons quand un créneau bouge.</target>
             </trans-unit>
             <trans-unit id="ot1_rRx">
                 <source>description.guided_project_social_tiktok_connect</source>
@@ -366,6 +366,14 @@
                 <source>description.guided_step_social_share_buttons_shape</source>
                 <target>Bouton large, carré ou rond : c'est la place que les boutons prennent sous vos pages.</target>
             </trans-unit>
+            <trans-unit id="w9By57C">
+                <source>description.guided_step_social_slots_highlights</source>
+                <target>Un temps fort est une date qui compte, une fois ou chaque année, avec ce qu'il faut publier : le plan des jours à venir le signale tant qu'il n'a pas de post.</target>
+            </trans-unit>
+            <trans-unit id="H2E3UgN">
+                <source>description.guided_step_social_slots_instructions</source>
+                <target>La consigne dit ce qui part sur le créneau, d'où vient le contenu et comment il est fait : c'est elle qu'on relit avant de programmer le mois.</target>
+            </trans-unit>
             <trans-unit id="Yaw_48M">
                 <source>description.guided_step_social_slots_new</source>
                 <target>Donnez-lui un nom, une fréquence (chaque semaine, une semaine sur deux, une fois par mois au rang ou à date fixe) et une heure au quart d'heure.</target>
@@ -622,6 +630,14 @@
                 <source>flash.social_content_unchanged</source>
                 <target>Aucun autre contenu libre : la publication garde le sien.</target>
             </trans-unit>
+            <trans-unit id="j31Wjl1">
+                <source>flash.social_highlight_deleted</source>
+                <target>Temps fort supprimé.</target>
+            </trans-unit>
+            <trans-unit id="dGPaQBa">
+                <source>flash.social_highlight_saved</source>
+                <target>Temps fort enregistré.</target>
+            </trans-unit>
             <trans-unit id="IAy1Rxc">
                 <source>flash.social_media_picked</source>
                 <target>%count% média(s) ajouté(s).</target>
@@ -738,6 +754,10 @@
                 <source>help.social_calendar_plan</source>
                 <target>Choisissez la date et l'heure (au quart d'heure), puis cliquez sur Replanifier.</target>
             </trans-unit>
+            <trans-unit id="g2.GYCB">
+                <source>help.social_highlight_instructions</source>
+                <target>Ce qu'il faut publier ce jour-là, sur quels réseaux et à partir de quel contenu.</target>
+            </trans-unit>
             <trans-unit id="DK6lXje">
                 <source>help.social_media_network</source>
                 <target>Réservé à ce réseau, il y remplace les médias de tous les réseaux ; les autres réseaux ne le reçoivent pas.</target>
@@ -797,6 +817,10 @@
             <trans-unit id="4h1xjIz">
                 <source>help.social_series_text</source>
                 <target>Le texte de chaque publication, ou, avec l'IA, ce dont elles parlent : l'IA en écrit une version différente pour chacune, à la longueur du réseau coché le plus court. Inutile pour les contenus du site.</target>
+            </trans-unit>
+            <trans-unit id="ID5.WEL">
+                <source>help.social_slot_instructions</source>
+                <target>Ce qui part sur ce créneau, d'où vient le contenu et comment il est fait.</target>
             </trans-unit>
             <trans-unit id="pg.lFOS">
                 <source>help.social_slot_key</source>
@@ -1080,7 +1104,7 @@
             </trans-unit>
             <trans-unit id="FWLJ19H">
                 <source>label.guided_project_social_slots</source>
-                <target>Fixer la semaine type des publications</target>
+                <target>Tenir le plan de communication</target>
             </trans-unit>
             <trans-unit id="K_sxbNO">
                 <source>label.guided_project_social_tiktok_connect</source>
@@ -1402,13 +1426,21 @@
                 <source>label.guided_step_social_share_buttons_shape</source>
                 <target>Choisir la forme</target>
             </trans-unit>
+            <trans-unit id="xWe8GeB">
+                <source>label.guided_step_social_slots_highlights</source>
+                <target>Ajouter un temps fort</target>
+            </trans-unit>
+            <trans-unit id="EFL00Z1">
+                <source>label.guided_step_social_slots_instructions</source>
+                <target>Écrire la consigne</target>
+            </trans-unit>
             <trans-unit id="gQpCmqi">
                 <source>label.guided_step_social_slots_new</source>
                 <target>Ajouter un créneau</target>
             </trans-unit>
             <trans-unit id="hf7HiQU">
                 <source>label.guided_step_social_slots_open</source>
-                <target>Ouvrir la semaine type</target>
+                <target>Ouvrir le plan de communication</target>
             </trans-unit>
             <trans-unit id="FgWbhhH">
                 <source>label.guided_step_social_slots_relay</source>
@@ -1534,6 +1566,10 @@
                 <source>label.info_social_content_change</source>
                 <target>« %title% » : tirer un autre contenu au hasard dans la même catégorie, ou en choisir un parmi ceux qui ne sont ni réservés ni publiés. L'ancien est libéré.</target>
             </trans-unit>
+            <trans-unit id="UuyJ_zq">
+                <source>label.info_social_highlights</source>
+                <target>Les dates qui comptent pour le site, une fois ou chaque année : le plan des jours à venir signale celles qui n'ont pas de post.</target>
+            </trans-unit>
             <trans-unit id="lvU0n1T">
                 <source>label.info_social_linkedin_page</source>
                 <target>Ce compte LinkedIn administre plusieurs Pages : choisissez celle sur laquelle le site publie.</target>
@@ -1580,7 +1616,7 @@
             </trans-unit>
             <trans-unit id="TwS1CzI">
                 <source>label.info_social_slots</source>
-                <target>Les créneaux de publication du site posés sur une semaine : une série reliée à un créneau est prolongée dessus, et un brouillon importé qui nomme un créneau par sa clé prend son heure. Deux posts ne partent jamais à la même minute.</target>
+                <target>Le plan de communication du site : ses créneaux de publication posés sur une semaine, chacun avec sa consigne, ses temps forts de l'année et son ton. Une série reliée à un créneau est prolongée dessus, et un brouillon importé qui nomme un créneau par sa clé prend son heure. Deux posts ne partent jamais à la même minute.</target>
             </trans-unit>
             <trans-unit id="WjZtbyj">
                 <source>label.info_tiktok_connect</source>
@@ -1974,6 +2010,38 @@
                 <source>label.social_drafts_due</source>
                 <target>%count% post(s) avec un réseau encore en brouillon dans les 24 h</target>
             </trans-unit>
+            <trans-unit id="Uh22XWf">
+                <source>label.social_highlight_day</source>
+                <target>Jour</target>
+            </trans-unit>
+            <trans-unit id="M0PKvaS">
+                <source>label.social_highlight_edit</source>
+                <target>Modifier le temps fort</target>
+            </trans-unit>
+            <trans-unit id="BFfb7um">
+                <source>label.social_highlight_instructions</source>
+                <target>Consigne</target>
+            </trans-unit>
+            <trans-unit id="eLPze79">
+                <source>label.social_highlight_new</source>
+                <target>Ajouter un temps fort</target>
+            </trans-unit>
+            <trans-unit id="YrmUdSx">
+                <source>label.social_highlight_title</source>
+                <target>Titre</target>
+            </trans-unit>
+            <trans-unit id="MgRvbn5">
+                <source>label.social_highlight_yearly</source>
+                <target>Chaque année</target>
+            </trans-unit>
+            <trans-unit id="wuRGyoM">
+                <source>label.social_highlights</source>
+                <target>Temps forts</target>
+            </trans-unit>
+            <trans-unit id="Mo2pr83">
+                <source>label.social_highlights_none</source>
+                <target>Aucun temps fort pour l'instant.</target>
+            </trans-unit>
             <trans-unit id="hqYGPbp">
                 <source>label.social_linkedin_page</source>
                 <target>Choisir la Page LinkedIn</target>
@@ -2101,6 +2169,14 @@
             <trans-unit id="iLpaHNv">
                 <source>label.social_pinterest_board_pick</source>
                 <target>Choisir ce tableau</target>
+            </trans-unit>
+            <trans-unit id="z6GkQvQ">
+                <source>label.social_plan_tone</source>
+                <target>Ton</target>
+            </trans-unit>
+            <trans-unit id="yn8Otuj">
+                <source>label.social_plan_tone_none</source>
+                <target>Aucun ton défini : il se règle dans la configuration du site (social-ai-guidelines).</target>
             </trans-unit>
             <trans-unit id="tiqhi.Y">
                 <source>label.social_post</source>
@@ -2442,6 +2518,10 @@
                 <source>label.social_slot_edit</source>
                 <target>Modifier le créneau</target>
             </trans-unit>
+            <trans-unit id="EM5JfCR">
+                <source>label.social_slot_instructions</source>
+                <target>Consigne</target>
+            </trans-unit>
             <trans-unit id="EgHh_wY">
                 <source>label.social_slot_key</source>
                 <target>Clé pour les imports</target>
@@ -2528,7 +2608,7 @@
             </trans-unit>
             <trans-unit id="y57XJtU">
                 <source>label.social_slots</source>
-                <target>Semaine type</target>
+                <target>Plan de communication</target>
             </trans-unit>
             <trans-unit id="GD6uz0h">
                 <source>label.social_slots_none</source>

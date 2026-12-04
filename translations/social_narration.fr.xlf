@@ -314,13 +314,21 @@
                 <source>narration.guided_step_social_share_buttons_shape</source>
                 <target>En dessous, choisissez la forme : bouton large, carré ou rond. C'est la place que les boutons prendront sous vos pages.</target>
             </trans-unit>
+            <trans-unit id="fAFRZzS">
+                <source>narration.guided_step_social_slots_highlights</source>
+                <target>Ce bouton ajoute un temps fort : une date qui compte, avec ce qu'il faut publier ce jour-là.</target>
+            </trans-unit>
+            <trans-unit id="GBJ27lM">
+                <source>narration.guided_step_social_slots_instructions</source>
+                <target>Écrivez ici la consigne du créneau : ce qui y part, d'où vient le contenu et comment il est fait.</target>
+            </trans-unit>
             <trans-unit id="59ENoYI">
                 <source>narration.guided_step_social_slots_new</source>
                 <target>Ajoutez un créneau avec ce formulaire : un nom, une fréquence et une heure au quart d'heure.</target>
             </trans-unit>
             <trans-unit id="jIHvtgJ">
                 <source>narration.guided_step_social_slots_open</source>
-                <target>Voici la semaine type : chaque créneau sous son jour, à son heure. Un créneau en rouge tombe à la même minute qu'un autre.</target>
+                <target>Voici le plan de communication et sa semaine type : chaque créneau sous son jour, à son heure. Un créneau en rouge tombe à la même minute qu'un autre.</target>
             </trans-unit>
             <trans-unit id="r4pzr7Z">
                 <source>narration.guided_step_social_slots_relay</source>
@@ -384,7 +392,7 @@
             </trans-unit>
             <trans-unit id="KVOuEdp">
                 <source>narration.social_slots</source>
-                <target>« Semaine type » pose les créneaux de publication du site sur une semaine. Reliez une série à ses créneaux : ses prolongations tombent dessus, et un créneau déplacé recale ses brouillons d'un clic.</target>
+                <target>« Plan de communication » pose les créneaux de publication du site sur une semaine, chacun avec sa consigne, puis ses temps forts et son ton. Reliez une série à ses créneaux : ses prolongations tombent dessus, et un créneau déplacé recale ses brouillons d'un clic.</target>
             </trans-unit>
         </body>
     </file>

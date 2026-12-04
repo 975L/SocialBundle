@@ -23,6 +23,8 @@ use Symfony\Component\Validator\Context\ExecutionContextInterface;
 #[UniqueEntity(fields: ['slotKey'], ignoreNull: true)]
 class SocialSlot implements \Stringable
 {
+    use InstructionsTrait;
+
     public const string WEEK = 'week';
 
     // One week in two, counted from the week of its start

@@ -10,13 +10,14 @@
 
 namespace c975L\SocialBundle\Tests\Templates;
 
+use c975L\SocialBundle\Entity\SocialHighlight;
 use c975L\SocialBundle\Entity\SocialSeries;
 use c975L\SocialBundle\Entity\SocialSlot;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\Form\Extension\Core\Type\TextType;
 use Symfony\Component\Form\Forms;
 
-// The template week rendered for real: each slot under its day with its pace, its series and its key, a clash flagged, the series off its slots offered to be laid again
+// The communication plan rendered for real: each slot under its day with its pace, its series, its key and its instructions, a clash flagged, the series off its slots offered to be laid again, the highlights and the tone
 class SocialSlotsTemplateTest extends TestCase
 {
     // A slot of the week, its id given
@@ -32,7 +33,7 @@ class SocialSlotsTemplateTest extends TestCase
     {
         $series = new SocialSeries('catalog', 1, 'days', 1, [], 'text', 'Text', [], ['bluesky']);
         new \ReflectionProperty(SocialSeries::class, 'id')->setValue($series, 4);
-        $monday = $this->slot(1, 'item-1', 1, '20:30')->setSeries($series);
+        $monday = $this->slot(1, 'item-1', 1, '20:30')->setSeries($series)->setInstructions('item-instructions');
         $other = $this->slot(2, 'item-2', 1, '20:30')->setSlotKey('teaser-week');
         $rank = $this->slot(3, 'item-3', 5, '09:00')->setPace(SocialSlot::MONTH_RANK)->setRank(SocialSlot::LAST);
         $date = $this->slot(4, 'item-4', 1, '18:00')->setPace(SocialSlot::MONTH_DAY)->setMonthDay(12)->setWeekday(null);
@@ -48,9 +49,18 @@ class SocialSlotsTemplateTest extends TestCase
             'token' => 'social_slots',
             'delete_url' => '/delete',
             'relay_url' => '/relay',
+            'highlight' => null,
+            'highlights' => [$this->highlight()],
+            'tone' => 'item-tone',
+            'highlight_delete_url' => '/highlight-delete',
         ]);
 
         $this->assertStringContainsString('20:30 · item-1', $html);
+        $this->assertStringContainsString('item-instructions', $html);
+        $this->assertStringContainsString('24/12 · item-5', $html);
+        $this->assertStringContainsString('item-tone', $html);
+        $this->assertStringContainsString('social-highlight-new', $html);
+        $this->assertStringContainsString('social-slot-form', $html);
         $this->assertStringContainsString('label.social_slot_clash', $html);
         $this->assertStringContainsString('teaser-week', $html);
         $this->assertStringContainsString('label.social_slot_rank_last', $html);
@@ -58,5 +68,42 @@ class SocialSlotsTemplateTest extends TestCase
         $this->assertStringContainsString('label.social_slots_relay', $html);
         $this->assertStringContainsString('name="series" value="4"', $html);
         $this->assertStringContainsString('name="id" value="1"', $html);
+    }
+
+    // A highlight edited shows its own form and its delete button instead of the slot's
+    public function testAHighlightEditedShowsItsForm(): void
+    {
+        $form = Forms::createFormFactory()->createNamedBuilder('social_highlight')->add('title', TextType::class)->getForm();
+        $highlight = $this->highlight();
+
+        $html = TemplateTestKernel::twig()->render('@c975LSocial/management/social_slots.html.twig', [
+            'form' => $form->createView(),
+            'slot' => new SocialSlot(),
+            'days' => [[], [], [], [], [], [], []],
+            'month_days' => [],
+            'clashes' => [],
+            'series' => [],
+            'token' => 'social_slots',
+            'delete_url' => '/delete',
+            'relay_url' => '/relay',
+            'highlight' => $highlight,
+            'highlights' => [$highlight],
+            'tone' => '',
+            'highlight_delete_url' => '/highlight-delete',
+        ]);
+
+        $this->assertStringContainsString('social-highlight-form', $html);
+        $this->assertStringNotContainsString('social-slot-form', $html);
+        $this->assertStringContainsString('action="/highlight-delete"', $html);
+        $this->assertStringContainsString('label.social_plan_tone_none', $html);
+    }
+
+    // A yearly highlight, its id given
+    private function highlight(): SocialHighlight
+    {
+        $highlight = new SocialHighlight()->setTitle('item-5')->setDay(new \DateTimeImmutable('2026-12-24'))->setYearly(true);
+        new \ReflectionProperty(SocialHighlight::class, 'id')->setValue($highlight, 7);
+
+        return $highlight;
     }
 }

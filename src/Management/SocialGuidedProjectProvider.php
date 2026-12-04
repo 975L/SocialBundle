@@ -693,7 +693,7 @@ class SocialGuidedProjectProvider implements GuidedProjectProviderInterface
         ];
     }
 
-    // The template week: its slots laid, a series tied to them, and its drafts laid again once a slot moved
+    // The communication plan: its slots laid, a series tied to them, their instructions, the highlights of the year, and a series' drafts laid again once a slot moved
     private function slotsProject(): array
     {
         return [
@@ -722,6 +722,18 @@ class SocialGuidedProjectProvider implements GuidedProjectProviderInterface
                     'description' => 'description.guided_step_social_slots_series',
                     'narration' => 'narration.guided_step_social_slots_series',
                     'highlight' => '#social_slot_series',
+                ],
+                [
+                    'label' => 'label.guided_step_social_slots_instructions',
+                    'description' => 'description.guided_step_social_slots_instructions',
+                    'narration' => 'narration.guided_step_social_slots_instructions',
+                    'highlight' => '#social_slot_instructions',
+                ],
+                [
+                    'label' => 'label.guided_step_social_slots_highlights',
+                    'description' => 'description.guided_step_social_slots_highlights',
+                    'narration' => 'narration.guided_step_social_slots_highlights',
+                    'highlight' => '.social-highlight-new',
                 ],
                 [
                     // No highlight: the button only shows once a series' drafts stand off its slots
