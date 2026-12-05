@@ -195,13 +195,34 @@ class SocialPostRepository extends ServiceEntityRepository
         return array_values(array_map(intval(...), $ids));
     }
 
-    // A series' posts still to come, in the order every screen shows them - the same moment ordered by id
+    // The posts of every series, or of none, planned after $after and before $before, every target and media loaded - the medias being checked before each approval -, in their order: what the drafts' page lists and approves
+    /** @return list<SocialPost> */
+    public function findComingBefore(\DateTimeImmutable $after, \DateTimeImmutable $before): array
+    {
+        $builder = $this->createQueryBuilder('p')
+            ->addSelect('t', 'm')
+            ->leftJoin('p.targets', 't')
+            ->leftJoin('p.medias', 'm')
+            ->andWhere('p.plannedAt < :before')
+            ->setParameter('before', $before);
+
+        /* @var list<SocialPost> */
+        return $this->coming($builder, $after)->getQuery()->getResult();
+    }
+
+    // A series' posts still to come, in the order every screen shows them
     private function comingInSeries(QueryBuilder $builder, SocialSeries $series, \DateTimeImmutable $after): QueryBuilder
     {
-        return $builder
+        return $this->coming($builder, $after)
             ->andWhere('p.series = :series')
+            ->setParameter('series', $series);
+    }
+
+    // The posts planned after the moment, in the order every screen shows them - the same moment ordered by id
+    private function coming(QueryBuilder $builder, \DateTimeImmutable $after): QueryBuilder
+    {
+        return $builder
             ->andWhere('p.plannedAt > :after')
-            ->setParameter('series', $series)
             ->setParameter('after', $after)
             ->orderBy('p.plannedAt', \SortDirection::Ascending)
             ->addOrderBy('p.id', \SortDirection::Ascending);

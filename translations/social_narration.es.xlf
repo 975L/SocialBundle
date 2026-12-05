@@ -14,6 +14,10 @@
                 <source>narration.guided_step_social_bluesky_outdated</source>
                 <target>Y si un día la ficha «Bluesky» indica permisos caducados, un correo se lo recuerda, o el sitio debe volver a compartir publicaciones, ya que ese permiso solo se pide en una nueva conexión, simplemente vuelva a conectar con «Reconectar».</target>
             </trans-unit>
+            <trans-unit id="d1zkKea">
+                <source>narration.guided_step_social_calendar_drafts</source>
+                <target>Haga clic en «Borradores por validar»: todos los próximos posts, todas las series juntas, aparecen día por día. Desmarque los que quiera dejar como borrador y valide la selección, o todo de una vez.</target>
+            </trans-unit>
             <trans-unit id="ba1QolF">
                 <source>narration.guided_step_social_calendar_feed</source>
                 <target>Para ver sus publicaciones en su propia agenda, despliegue «Suscribirse desde una agenda», cree la dirección y péguela en Outlook, Evolution o Google Calendar. Manténgala secreta: renovarla anula la anterior. Y si varios sitios publican en las mismas cuentas, pegue sus direcciones en uno solo de ellos: lo verá todo en el mismo lugar.</target>
@@ -377,6 +381,10 @@
             <trans-unit id="Yn0vUBO">
                 <source>narration.social_connections</source>
                 <target>«Conexiones» reúne las redes a las que se conecta el sitio, cada una en su ficha: conectada o no, y el botón que la conecta.</target>
+            </trans-unit>
+            <trans-unit id="aRrHUNj">
+                <source>narration.social_drafts_review</source>
+                <target>«Borradores por validar» muestra todos los próximos posts hasta un día, todas las series juntas, día por día. Valide la selección, o todo de una vez.</target>
             </trans-unit>
             <trans-unit id="hCyh7lI">
                 <source>narration.social_links</source>

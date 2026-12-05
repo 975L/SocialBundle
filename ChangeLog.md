@@ -1,5 +1,18 @@
 # Changelog
 
+## v2.47.0
+
+Drafts to approve: every coming post, every series mixed, in one go
+
+- Added the "Drafts to approve" page, every post to come until a day (the 5th of next month by default), every series mixed and those off series, grouped by day, through `social_calendar_drafts` (04/12/2026)
+- Added "Approve all" and "Approve the selection" on that page, any draft of the period whatever its series, through `social_calendar_drafts_approve` (04/12/2026)
+- Added the page to the sidebar, the calendar's header and the calendar's guided project (04/12/2026)
+- Added `SocialPostRepository::findComingBefore()` (04/12/2026)
+- A post's screen and the panel opened from the drafts' page come back to it (04/12/2026)
+- The cards and the panel's overlays of the series' page moved to `_social_calendar_review.html.twig` and `_social_calendar_overlays.html.twig`, shared with the drafts' page and the calendar (04/12/2026)
+- Rector 2.9.3 and PHPStan 2.4.0, the queries ordered through `SortDirection` (04/12/2026)
+- A social link typed without its scheme gets `http://` (04/12/2026)
+
 ## v2.46.0
 
 Communication plan with instructions and highlights, Instagram token

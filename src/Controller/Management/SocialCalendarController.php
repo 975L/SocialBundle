@@ -73,6 +73,10 @@ class SocialCalendarController extends AbstractController
 
     private const string SERIES_DELETE_ROUTE = 'management_social_calendar_series_delete';
 
+    public const string DRAFTS_ROUTE = 'management_social_calendar_drafts';
+
+    private const string DRAFTS_APPROVE_ROUTE = 'management_social_calendar_drafts_approve';
+
     // A drag plans a post that goes out under the site's name: checked against a token, like "Publish"
     private const string CSRF_TOKEN = 'social_calendar';
 
@@ -98,6 +102,12 @@ class SocialCalendarController extends AbstractController
 
     // The series' page, which a post's screens opened from it come back to as well
     public const string SERIES = 'series';
+
+    // The drafts' page, every series mixed, which a post's screens opened from it come back to as well
+    public const string DRAFTS = 'drafts';
+
+    // The pages laying the coming posts side by side, whose panel answers come back to them
+    private const array REVIEWS = [self::SERIES, self::DRAFTS];
 
     // How many quarters of an hour a card covers on the grid (a quarter being 1.25rem, a card 38px)
     private const int CARD_HEIGHT = 2;
@@ -170,16 +180,6 @@ class SocialCalendarController extends AbstractController
             'connected' => $connected,
             'previous' => $previous->format('Y-m-d'),
             'next' => $next->format('Y-m-d'),
-            'move_url' => $this->generateUrl(self::MOVE_ROUTE),
-            // The panel's own addresses carry the view, which the post's screens it links to come back to
-            'panel_url' => $this->generateUrl(self::PANEL_ROUTE, ['view' => $view]),
-            'medias_url' => $this->generateUrl(self::MEDIAS_ROUTE, ['view' => $view]),
-            'upload_url' => $this->generateUrl(self::UPLOAD_ROUTE, ['view' => $view]),
-            'texts_url' => $this->generateUrl(self::TEXTS_ROUTE, ['view' => $view]),
-            'networks_url' => $this->generateUrl(self::NETWORKS_ROUTE, ['view' => $view]),
-            'duplicate_url' => $this->generateUrl(self::DUPLICATE_ROUTE, ['view' => $view]),
-            'delete_url' => $this->generateUrl(self::DELETE_ROUTE),
-            'retry_url' => $this->generateUrl(self::RETRY_ROUTE, ['view' => $view]),
             // The post whose panel opens with the page, a copy just made
             'open_id' => $request->query->getInt('post'),
             // A double click on a coming moment writes a post there, the screen of a new post opening on it
@@ -191,7 +191,28 @@ class SocialCalendarController extends AbstractController
             'feed_token_url' => $this->generateUrl(self::FEED_TOKEN_ROUTE),
             // The other sites whose feed could not be read this time (see SocialSharedCalendar)
             'shared_errors' => $this->sharedCalendar->getErrors(),
-        ]);
+        ] + $this->panelUrls(['view' => $view]));
+    }
+
+    // The addresses the social-calendar controller is handed (see _social_calendar_values.html.twig): the move, and the panel's own, carrying $query - the view, which the post's screens it links to come back to
+    /**
+     * @param array<string, string> $query
+     *
+     * @return array<string, string>
+     */
+    private function panelUrls(array $query): array
+    {
+        return [
+            'move_url' => $this->generateUrl(self::MOVE_ROUTE),
+            'panel_url' => $this->generateUrl(self::PANEL_ROUTE, $query),
+            'medias_url' => $this->generateUrl(self::MEDIAS_ROUTE, $query),
+            'upload_url' => $this->generateUrl(self::UPLOAD_ROUTE, $query),
+            'texts_url' => $this->generateUrl(self::TEXTS_ROUTE, $query),
+            'networks_url' => $this->generateUrl(self::NETWORKS_ROUTE, $query),
+            'duplicate_url' => $this->generateUrl(self::DUPLICATE_ROUTE, $query),
+            'delete_url' => $this->generateUrl(self::DELETE_ROUTE),
+            'retry_url' => $this->generateUrl(self::RETRY_ROUTE, $query),
+        ];
     }
 
     // Creates the feed's secret address, or replaces it - the former one then answering nothing, for whoever it was given to
@@ -238,15 +259,7 @@ class SocialCalendarController extends AbstractController
             throw $this->createNotFoundException();
         }
 
-        $cards = array_map(fn (SocialPost $post): array => $this->card($post, self::SERIES) + [
-            // The video played at its size, a picture of the post being UiBundle's lightbox
-            'video_url' => $post->getVideoUrl(),
-            // The text read on the card, a few lines of it: the post's own, else its first network's, else its title
-            'excerpt' => $post->getText() ?? ($post->getTargets()->first() ?: null)?->getText() ?: $post->getTitle(),
-            // Every network the post goes to, pending or not, the toggles ticking them
-            'ticked' => $post->getNetworks(),
-            'editable' => !$post->hasGoneOut(),
-        ], $this->postRepository->findComingBySeries($series, $now));
+        $cards = array_map(fn (SocialPost $post): array => $this->reviewCard($post, self::SERIES), $this->postRepository->findComingBySeries($series, $now));
         $states = array_count_values(array_column($cards, 'state'));
 
         // Its last moment read from the list above; its last post, coming or gone, is the one "Prolong" is asked from (see SocialPostCrudController::prolongSeries())
@@ -254,6 +267,7 @@ class SocialCalendarController extends AbstractController
         $last = $this->postRepository->findOneBy(['series' => $series], ['plannedAt' => 'DESC']);
         $connected = $this->publisher->getConnectedNetworkNames();
 
+        // The calendar's panel, a card's picture or title opening it, its links coming back here
         return $this->render('@c975LSocial/management/social_calendar_series.html.twig', [
             'series' => $series,
             'posts' => $cards,
@@ -265,16 +279,6 @@ class SocialCalendarController extends AbstractController
             'ended' => array_values(array_filter($ended, static fn (array $row): bool => $row['series'] !== $series)),
             'connected' => $connected,
             'offered_networks' => $this->offeredNetworks($connected),
-            'move_url' => $this->generateUrl(self::MOVE_ROUTE),
-            'networks_url' => $this->generateUrl(self::NETWORKS_ROUTE, ['view' => self::SERIES]),
-            // The calendar's panel, a card's picture or title opening it, its links coming back here
-            'panel_url' => $this->generateUrl(self::PANEL_ROUTE, ['view' => self::SERIES]),
-            'medias_url' => $this->generateUrl(self::MEDIAS_ROUTE, ['view' => self::SERIES]),
-            'upload_url' => $this->generateUrl(self::UPLOAD_ROUTE, ['view' => self::SERIES]),
-            'texts_url' => $this->generateUrl(self::TEXTS_ROUTE, ['view' => self::SERIES]),
-            'retry_url' => $this->generateUrl(self::RETRY_ROUTE, ['view' => self::SERIES]),
-            'duplicate_url' => $this->generateUrl(self::DUPLICATE_ROUTE, ['view' => self::SERIES]),
-            'delete_url' => $this->generateUrl(self::DELETE_ROUTE),
             // A copy just made or the draft to approve next, its panel opening with the page
             'open_id' => $request->query->getInt('post'),
             // The drafts a review set aside (?aside=12,15), left unchecked so that "Approve the selection" leaves them drafts
@@ -282,7 +286,93 @@ class SocialCalendarController extends AbstractController
             'token' => self::CSRF_TOKEN,
             'prolong_url' => null === $last ? null : $this->postUrl($last, 'prolongSeries', self::SERIES),
             'delete_series_url' => $this->generateUrl(self::SERIES_DELETE_ROUTE, ['id' => $series->getId()]),
-        ]);
+        ] + $this->panelUrls(['view' => self::SERIES]));
+    }
+
+    // What a post shows on the pages laying the coming posts side by side, on top of its calendar's card, its screen coming back to $view
+    /** @return array<string, mixed> */
+    private function reviewCard(SocialPost $post, string $view): array
+    {
+        return $this->card($post, $view) + [
+            // The video played at its size, a picture of the post being UiBundle's lightbox
+            'video_url' => $post->getVideoUrl(),
+            // The text read on the card, a few lines of it: the post's own, else its first network's, else its title
+            'excerpt' => $post->getText() ?? ($post->getTargets()->first() ?: null)?->getText() ?: $post->getTitle(),
+            // Every network the post goes to, pending or not, the toggles ticking them
+            'ticked' => $post->getNetworks(),
+            'editable' => !$post->hasGoneOut(),
+        ];
+    }
+
+    // Every post still to go out until the end of the day asked for - the 5th of next month when none is -, whatever its series or none, side by side and grouped by day, to be read and approved in one go: the drafts first of all, the approved ones shown too. The calendar's panel, a card's networks and its approval work as on a series' page
+    #[AdminRoute(path: '/social-calendar/drafts', name: 'social_calendar_drafts')]
+    public function drafts(Request $request): Response
+    {
+        $this->denyAccessUnlessGranted($this->configService->get('site-role-editor'));
+
+        $until = $this->until($request);
+        $locale = $request->getLocale();
+        $cards = array_map(fn (SocialPost $post): array => $this->reviewCard($post, self::DRAFTS) + [
+            // The day heading the cards it starts, and the series the post comes from, none for a post off series
+            'day' => $this->format($post->getPlannedAt(), 'EEEE d MMMM', $locale),
+            'series' => $post->getSeries()?->getTitle(),
+        ], $this->comingUntil($until));
+        $states = array_count_values(array_column($cards, 'state'));
+        $connected = $this->publisher->getConnectedNetworkNames();
+        $query = ['view' => self::DRAFTS, 'until' => $until->format('Y-m-d')];
+
+        return $this->render('@c975LSocial/management/social_calendar_drafts.html.twig', [
+            'posts' => $cards,
+            'approved' => $states['approved'] ?? 0,
+            'to_approve' => \count($cards) - ($states['approved'] ?? 0),
+            'from' => new \DateTimeImmutable(),
+            'until' => $until,
+            'connected' => $connected,
+            'offered_networks' => $this->offeredNetworks($connected),
+            'open_id' => $request->query->getInt('post'),
+            'token' => self::CSRF_TOKEN,
+            // "Approve all" and "Approve the selection", bound to the period shown
+            'approve_url' => $this->generateUrl(self::DRAFTS_APPROVE_ROUTE, ['until' => $query['until']]),
+        ] + $this->panelUrls($query));
+    }
+
+    // The drafts of the period approved, every series mixed: all of them, or those checked among them - an id no longer one (approved meanwhile, gone by, out of the period) said rather than dropped, a selection never empty
+    #[AdminRoute(path: '/social-calendar/drafts/approve', name: 'social_calendar_drafts_approve', options: ['methods' => ['POST']])]
+    public function approveListed(Request $request): Response
+    {
+        $refused = $this->refusedPost($request);
+        if ($refused instanceof Response) {
+            return $refused;
+        }
+
+        $drafts = array_values(array_filter($this->comingUntil($this->until($request)), static fn (SocialPost $post): bool => 'draft' === $post->getState()));
+        if ($request->request->getBoolean('all')) {
+            return $this->approveDrafts($drafts);
+        }
+
+        $ids = array_map(intval(...), $request->request->all('posts'));
+        if ([] === $ids) {
+            return new Response(null, Response::HTTP_BAD_REQUEST);
+        }
+        $picked = array_values(array_filter($drafts, static fn (SocialPost $draft): bool => \in_array($draft->getId(), $ids, true)));
+
+        return $this->approveDrafts($picked, \count(array_unique($ids)) - \count($picked));
+    }
+
+    // The posts still to go out from now until the end of the day given, a post gone out everywhere left out
+    /** @return list<SocialPost> */
+    private function comingUntil(\DateTimeImmutable $until): array
+    {
+        return array_values(array_filter($this->postRepository->findComingBefore(new \DateTimeImmutable(), $until->modify('+1 day')), static fn (SocialPost $post): bool => !$post->isPublished()));
+    }
+
+    // The last day the drafts' page lists, the 5th of next month for anything else than a day
+    private function until(Request $request): \DateTimeImmutable
+    {
+        $until = $request->query->getString('until');
+        $day = 1 === preg_match('/^\d{4}-\d{2}-\d{2}$/', $until) ? \DateTimeImmutable::createFromFormat('!Y-m-d', $until) : false;
+
+        return false === $day ? new \DateTimeImmutable('first day of next month midnight')->modify('+4 days') : $day;
     }
 
     // A series deleted once confirmed: its posts not gone out cancelled, those gone out kept outside any series - the confirmation counting both first
@@ -493,6 +583,9 @@ class SocialCalendarController extends AbstractController
         if (self::SERIES === $this->panelView($request) && null !== $series) {
             return new Response($this->generateUrl(self::SERIES_ROUTE, ['id' => $series->getId(), 'post' => $copy->getId()]));
         }
+        if (self::DRAFTS === $this->panelView($request)) {
+            return new Response($this->generateUrl(self::DRAFTS_ROUTE, ['until' => $this->until($request)->format('Y-m-d'), 'post' => $copy->getId()]));
+        }
 
         return new Response($this->generateUrl(self::ROUTE, ['view' => $this->view($request), 'date' => $copy->getPlannedAt()->format('Y-m-d'), 'post' => $copy->getId()]));
     }
@@ -535,13 +628,20 @@ class SocialCalendarController extends AbstractController
         return $this->renderPanel($post, $this->panelView($request));
     }
 
-    // The post a panel's action is sent for, once the editor's role and the panel's token checked - the refusal answered instead, a post not found or, $editable, gone out on a network being one
-    private function postedPost(Request $request, bool $editable = false): SocialPost | Response
+    // The editor's role and the panel's token checked for an action sent from the calendar or a review page, the refusal answered when the token is not the page's
+    private function refusedPost(Request $request): ?Response
     {
         $this->denyAccessUnlessGranted($this->configService->get('site-role-editor'));
 
-        if (!$this->isCsrfTokenValid(self::CSRF_TOKEN, $request->headers->get('X-CSRF-Token'))) {
-            return new Response(null, Response::HTTP_FORBIDDEN);
+        return $this->isCsrfTokenValid(self::CSRF_TOKEN, $request->headers->get('X-CSRF-Token')) ? null : new Response(null, Response::HTTP_FORBIDDEN);
+    }
+
+    // The post a panel's action is sent for, once the editor's role and the panel's token checked - the refusal answered instead, a post not found or, $editable, gone out on a network being one
+    private function postedPost(Request $request, bool $editable = false): SocialPost | Response
+    {
+        $refused = $this->refusedPost($request);
+        if ($refused instanceof Response) {
+            return $refused;
         }
 
         $post = $this->postRepository->find($request->request->getInt('post'));
@@ -716,10 +816,12 @@ class SocialCalendarController extends AbstractController
         return \in_array($view, self::VIEWS, true) ? $view : self::WEEK;
     }
 
-    // The screen a panel's links come back to: the series' page when it opened the panel, a view of the calendar otherwise
+    // The screen a panel's links come back to: the series' or the drafts' page when it opened the panel, a view of the calendar otherwise
     private function panelView(Request $request): string
     {
-        return self::SERIES === $request->query->getString('view') ? self::SERIES : $this->view($request);
+        $view = $request->query->getString('view');
+
+        return \in_array($view, self::REVIEWS, true) ? $view : $this->view($request);
     }
 
     // The day asked for, today for anything else

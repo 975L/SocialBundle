@@ -386,6 +386,34 @@ class SocialCalendarBehaviourTest extends JsCase
         $this->assertTrue($sent['held'], 'The button was not held while the selection was approved.');
     }
 
+    // On the drafts' page, the drafts checked go to the page's own approval whatever their series, and "Approve all" sends every draft of the period once confirmed - nothing when it is not
+    public function testTheDraftsPageApprovesTheSelectionOrEverythingOnceConfirmed(): void
+    {
+        $sent = $this->calendar(
+            'const calendar = document.querySelector("[data-controller=social-calendar]");
+             calendar.setAttribute("data-social-calendar-approve-url-value", "/drafts/approve?until=2027-01-05");
+             calendar.insertAdjacentHTML("beforeend", \'<input type="checkbox" checked value="7" data-social-calendar-target="pick"><input type="checkbox" value="8" data-social-calendar-target="pick"><input type="checkbox" checked value="9" data-social-calendar-target="pick"><button data-name="listed" data-action="social-calendar#approveListed">OK</button><button data-name="all" data-all="1" data-confirm="Tout ?" data-action="social-calendar#approveListed">All</button>\');
+             await frame(); await frame();
+             item("listed").click(); await frame(); await frame();
+             const picked = window.__sent;
+             window.__answer = false;
+             item("all").click(); await frame(); await frame();
+             const declined = window.__saves;
+             window.__answer = true;
+             item("all").click(); await frame(); await frame();
+
+             return { picked, declined, all: window.__sent, saves: window.__saves, said: window.__said, held: item("all").disabled };'
+        );
+
+        $this->assertSame('/drafts/approve?until=2027-01-05', $sent['picked']['url'], 'The selection was not approved through the drafts\' own approval.');
+        $this->assertSame('posts%5B%5D=7&posts%5B%5D=9', $sent['picked']['body'], 'What was sent is not the drafts left checked.');
+        $this->assertSame(1, $sent['declined'], '"Approve all" sent something without being confirmed.');
+        $this->assertSame('all=1', $sent['all']['body'], '"Approve all" did not ask for every draft of the period.');
+        $this->assertSame(2, $sent['saves']);
+        $this->assertSame(['Tout ?', 'Tout ?'], $sent['said'], '"Approve all" was not confirmed first.');
+        $this->assertTrue($sent['held'], 'The button was not held while every draft was approved.');
+    }
+
     // On a series' page, a post approved from its panel names the next draft to open once reloaded, the approved ones in between skipped - not when taken back to a draft, nor approved from its card, nor on the calendar
     public function testAPostApprovedOnTheSeriesPageOpensTheNextDraft(): void
     {

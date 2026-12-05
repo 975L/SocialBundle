@@ -216,6 +216,7 @@ class SocialPostCrudControllerTest extends TestCase
         $this->assertSame('/list', $this->deletePost($post, '', true)->getTargetUrl());
         $this->assertSame('/' . SocialCalendarController::ROUTE . '?date=' . $date . '&view=' . SocialCalendarController::VIEWS[0], $this->deletePost($post, '?' . SocialCalendarController::FROM . '=' . SocialCalendarController::VIEWS[0], true)->getTargetUrl());
         $this->assertSame('/' . SocialCalendarController::SERIES_ROUTE . '?id=3', $this->deletePost($this->post()->setSeries($series), '?' . SocialCalendarController::FROM . '=' . SocialCalendarController::SERIES, true)->getTargetUrl());
+        $this->assertSame('/' . SocialCalendarController::DRAFTS_ROUTE . '?', $this->deletePost($this->post()->setSeries($series), '?' . SocialCalendarController::FROM . '=' . SocialCalendarController::DRAFTS, true)->getTargetUrl());
     }
 
     // A post being sent is not deleted, the screen saying why

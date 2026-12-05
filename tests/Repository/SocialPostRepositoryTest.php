@@ -104,6 +104,21 @@ class SocialPostRepositoryTest extends TestCase
         $this->assertSame(['1' => 2, '2' => 2], $this->targetCounts($this->repository->findPlannedBetween(new \DateTimeImmutable(), new \DateTimeImmutable('+3 days'))));
     }
 
+    // The drafts' page: every post after the moment and before the bound, series or not, in their order with its targets - one gone by or past the bound left out
+    public function testTheComingPostsAreReadBeforeTheBoundInTheirOrder(): void
+    {
+        $this->post('1', null, '+2 days');
+        $this->post('2', static fn (SocialPostTarget $target) => $target->approve(), '+1 day');
+        $this->post('3', null, '-1 hour');
+        $this->post('4', null, '+5 days');
+        $this->entityManager->clear();
+
+        $posts = $this->repository->findComingBefore(new \DateTimeImmutable(), new \DateTimeImmutable('+3 days'));
+
+        $this->assertSame(['2' => 2, '1' => 2], $this->targetCounts($posts));
+        $this->assertSame(['2', '1'], array_map(static fn (SocialPost $post): string => $post->getSourceId(), $posts));
+    }
+
     // The dashboard's drafts: a post with a network still in draft, the others approved or not, within the window and in their order - one approved everywhere left out
     public function testTheDraftsPlannedAreReadWithinTheirWindowInTheirOrder(): void
     {

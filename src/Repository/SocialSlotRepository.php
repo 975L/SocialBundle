@@ -31,9 +31,9 @@ class SocialSlotRepository extends ServiceEntityRepository
     {
         /* @var list<SocialSlot> */
         return $this->createQueryBuilder('s')
-            ->orderBy('s.weekday', 'ASC')
-            ->addOrderBy('s.time', 'ASC')
-            ->addOrderBy('s.id', 'ASC')
+            ->orderBy('s.weekday', \SortDirection::Ascending)
+            ->addOrderBy('s.time', \SortDirection::Ascending)
+            ->addOrderBy('s.id', \SortDirection::Ascending)
             ->getQuery()
             ->getResult();
     }

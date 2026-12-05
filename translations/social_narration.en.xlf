@@ -14,6 +14,10 @@
                 <source>narration.guided_step_social_bluesky_outdated</source>
                 <target>And if one day the "Bluesky" tile flags outdated permissions, an email reminds you of it, or the site has to repost, that permission being asked only at a new connection, simply connect again with "Reconnect".</target>
             </trans-unit>
+            <trans-unit id="d1zkKea">
+                <source>narration.guided_step_social_calendar_drafts</source>
+                <target>Click "Drafts to approve": every coming post, every series mixed, shows day by day. Untick the ones to keep as drafts, then approve the selection, or everything at once.</target>
+            </trans-unit>
             <trans-unit id="ba1QolF">
                 <source>narration.guided_step_social_calendar_feed</source>
                 <target>To see your posts in your own calendar, unfold "Subscribe from a calendar", create the address and paste it into Outlook, Evolution or Google Calendar. Keep it secret: renewing it cuts the former one. And if several sites post on the same accounts, paste their addresses into one of them: you will see everything in one place.</target>
@@ -377,6 +381,10 @@
             <trans-unit id="Yn0vUBO">
                 <source>narration.social_connections</source>
                 <target>"Connections" gathers the networks the site connects to, each on its tile: connected or not, and the button that connects it.</target>
+            </trans-unit>
+            <trans-unit id="aRrHUNj">
+                <source>narration.social_drafts_review</source>
+                <target>"Drafts to approve" shows every coming post up to a day, every series mixed, day by day. Approve the selection, or everything at once.</target>
             </trans-unit>
             <trans-unit id="hCyh7lI">
                 <source>narration.social_links</source>

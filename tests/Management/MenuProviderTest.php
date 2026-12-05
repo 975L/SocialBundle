@@ -62,12 +62,14 @@ class MenuProviderTest extends TestCase
         $this->assertSame(SocialPostCrudController::class, $menus['social_posts']['controller']);
     }
 
-    // One entry for every network, the connections screen drawing a tile for each, the calendar and the series' page - screens, no entity behind any
+    // One entry for every network, the connections screen drawing a tile for each, the calendar, the series' page and the drafts' page - screens, no entity behind any
     public function testGetLinksOffersTheCalendarAndTheConnectionsScreen(): void
     {
         $links = $this->createProvider()->getLinks();
 
-        $this->assertSame(['social_calendar', 'social_series', 'social_slots', 'social_connections'], array_keys($links));
+        $this->assertSame(['social_calendar', 'social_series', 'social_drafts', 'social_slots', 'social_connections'], array_keys($links));
+        $this->assertSame(SocialCalendarController::DRAFTS_ROUTE, $links['social_drafts']['name']);
+        $this->assertSame('ROLE_EDITOR', $links['social_drafts']['role']);
         $this->assertSame(SocialSlotsController::ROUTE, $links['social_slots']['name']);
         $this->assertSame(SocialCalendarController::SERIES_ROUTE, $links['social_series']['name']);
         $this->assertSame('ROLE_EDITOR', $links['social_series']['role']);

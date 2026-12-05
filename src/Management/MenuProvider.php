@@ -73,7 +73,7 @@ class MenuProvider implements MenuProviderInterface
         ];
     }
 
-    // The networks the site connects to, gathered on one screen of tiles rather than one link each; the calendar, the series' page and the template week, screens of their own rather than lists of entities
+    // The networks the site connects to, gathered on one screen of tiles rather than one link each; the calendar, the series' page, the drafts' page and the template week, screens of their own rather than lists of entities
     public function getLinks(): array
     {
         return [
@@ -94,6 +94,15 @@ class MenuProvider implements MenuProviderInterface
                 'icon' => 'fas fa-layer-group',
                 'role' => $this->configService->get('site-role-editor'),
                 'description' => 'label.info_social_series_review',
+            ],
+            'social_drafts' => [
+                'name' => SocialCalendarController::DRAFTS_ROUTE,
+                'label' => 'label.social_drafts_review_menu',
+                'narration' => 'narration.social_drafts_review',
+                'translation_domain' => 'social',
+                'icon' => 'fas fa-list-check',
+                'role' => $this->configService->get('site-role-editor'),
+                'description' => 'label.info_social_drafts_review',
             ],
             'social_slots' => [
                 'name' => SocialSlotsController::ROUTE,

@@ -118,6 +118,16 @@ class SocialLinkEntryTypeTest extends TypeTestCase
         );
     }
 
+    // An address typed without its scheme is stored with one, Symfony 8 no longer adding it by default
+    public function testUrlTypedWithoutItsSchemeGetsHttp(): void
+    {
+        $form = $this->factory->create(SocialLinkEntryType::class);
+
+        $form->submit(['network' => 'facebook', 'url' => 'facebook.com/catalog']);
+
+        $this->assertSame('http://facebook.com/catalog', $form->getData()['url']);
+    }
+
     public function testConfigureOptionsHasNoDataClassNoLabelAndSocialTranslationDomain(): void
     {
         $form = $this->factory->create(SocialLinkEntryType::class);

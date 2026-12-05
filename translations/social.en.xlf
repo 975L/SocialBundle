@@ -110,6 +110,10 @@
                 <source>description.guided_step_social_bluesky_outdated</source>
                 <target>If the "Bluesky" tile flags outdated permissions (an email reminds of it too), or if the site has to repost, that permission being asked only at a new connection, go through the connection step again with "Reconnect".</target>
             </trans-unit>
+            <trans-unit id="L8sqUEj">
+                <source>description.guided_step_social_calendar_drafts</source>
+                <target>"Drafts to approve" lists every coming post up to the 5th of next month, every series mixed, day by day: read them, then approve the selection or all at once.</target>
+            </trans-unit>
             <trans-unit id="6i891bK">
                 <source>description.guided_step_social_calendar_feed</source>
                 <target>Unfold "Subscribe from a calendar" and create the secret address: pasted into Outlook, Evolution or Google Calendar, it shows the planned posts there. Renewing it cuts the former one. Several sites posting on the same accounts? Paste their addresses into "Calendar: shared sites" of one of them: its calendar and feed then show everything.</target>
@@ -1126,6 +1130,10 @@
                 <source>label.guided_step_social_bluesky_outdated</source>
                 <target>Reconnect when needed</target>
             </trans-unit>
+            <trans-unit id="lfXvHb6">
+                <source>label.guided_step_social_calendar_drafts</source>
+                <target>Approve everything at once</target>
+            </trans-unit>
             <trans-unit id="TL21sYA">
                 <source>label.guided_step_social_calendar_feed</source>
                 <target>Subscribe from a calendar</target>
@@ -1565,6 +1573,10 @@
             <trans-unit id="CJ1xpE7">
                 <source>label.info_social_content_change</source>
                 <target>"%title%": draw another content at random in the same group, or choose one among those neither reserved nor published. The former one is freed.</target>
+            </trans-unit>
+            <trans-unit id="Rj7wVTQ">
+                <source>label.info_social_drafts_review</source>
+                <target>Every coming post up to the chosen day, every series mixed, day by day: each one read, its networks ticked, then approved alone, with the selection or all together.</target>
             </trans-unit>
             <trans-unit id="UuyJ_zq">
                 <source>label.info_social_highlights</source>
@@ -2009,6 +2021,38 @@
             <trans-unit id="CPMj.aO">
                 <source>label.social_drafts_due</source>
                 <target>%count% post(s) with a network still in draft within 24 hours</target>
+            </trans-unit>
+            <trans-unit id="yjMBwsH">
+                <source>label.social_drafts_review</source>
+                <target>Drafts to approve</target>
+            </trans-unit>
+            <trans-unit id="0fwXRbF">
+                <source>label.social_drafts_review_approve_all</source>
+                <target>Approve all (%count%)</target>
+            </trans-unit>
+            <trans-unit id="FJUYCpZ">
+                <source>label.social_drafts_review_approve_all_confirm</source>
+                <target>Approve the %count% draft(s) of the period, each at its own moment?</target>
+            </trans-unit>
+            <trans-unit id="DM20_Gv">
+                <source>label.social_drafts_review_empty</source>
+                <target>No post to come in this period.</target>
+            </trans-unit>
+            <trans-unit id="U0MrjEY">
+                <source>label.social_drafts_review_menu</source>
+                <target>Drafts to approve</target>
+            </trans-unit>
+            <trans-unit id="4x1kfEJ">
+                <source>label.social_drafts_review_period</source>
+                <target>From %from% to %until%: %to_approve% to approve, %approved% approved</target>
+            </trans-unit>
+            <trans-unit id="XGCvNAR">
+                <source>label.social_drafts_review_until</source>
+                <target>Until</target>
+            </trans-unit>
+            <trans-unit id="FVl8DfW">
+                <source>label.social_drafts_review_until_submit</source>
+                <target>Show</target>
             </trans-unit>
             <trans-unit id="Uh22XWf">
                 <source>label.social_highlight_day</source>

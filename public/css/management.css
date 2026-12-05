@@ -619,8 +619,23 @@
   gap: 0.75rem;
 }
 
+/* The drafts' page: a day heading the cards it starts, across the whole grid, so the cards stay siblings from one day to the next */
+.social-series-review-day {
+  grid-column: 1/-1;
+  margin: 0.5rem 0 0;
+  font-size: 1rem;
+}
+
+/* The series a card of the drafts' page comes from, on one line */
+.social-series-review-series {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
 /* The radio checked hides the cards it does not show - and the selection with the approved alone, nothing there to approve - no script needed */
 .social-series-review:has(#social-series-filter-todo:checked) .social-series-review-card.is-approved,
+.social-series-review:has(#social-series-filter-todo:checked) .social-series-review-day.is-approved,
 .social-series-review:has(#social-series-filter-done:checked) .social-series-review-card:not(.is-approved),
 .social-series-review:has(#social-series-filter-done:checked) .social-series-review-selection {
   display: none;

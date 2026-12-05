@@ -48,6 +48,8 @@
             <div class="d-flex flex-wrap gap-2">
                 <twig:ea:Button htmlElement="a" href="{{ new_url }}" color="primary" icon="fa fa-plus" class="social-calendar-new">{{ 'label.social_calendar_new'|trans({}, 'social') }}</twig:ea:Button>
                 <twig:ea:Button htmlElement="a" href="{{ series_url }}" icon="fa fa-layer-group" class="social-calendar-series">{{ 'label.social_series_generate'|trans({}, 'social') }}</twig:ea:Button>
+                {# Every coming post, every series mixed, read and approved in one go #}
+                <twig:ea:Button htmlElement="a" href="{{ path('management_social_calendar_drafts') }}" icon="fa fa-list-check" class="social-calendar-drafts">{{ 'label.social_drafts_review_menu'|trans({}, 'social') }}</twig:ea:Button>
                 <div class="btn-group">
                     <twig:ea:Button htmlElement="a" href="{{ path('management_social_calendar', {view: 'day', date: day_date}) }}" color="{{ view == 'day' ? 'primary' : 'default' }}">{{ 'label.social_calendar_day'|trans({}, 'social') }}</twig:ea:Button>
                     <twig:ea:Button htmlElement="a" href="{{ path('management_social_calendar', {view: 'week', date: date}) }}" color="{{ view == 'week' ? 'primary' : 'default' }}">{{ 'label.social_calendar_week'|trans({}, 'social') }}</twig:ea:Button>
@@ -142,13 +144,7 @@
                     </div>
         {% endif %}
 
-        {# Filled by social-calendar.js with the panel of the card clicked (see _social_calendar_panel.html.twig) #}
-        <aside class="social-calendar-panel" data-social-calendar-target="panel" hidden></aside>
-
-        {# The modals saying a refusal and asking before a removal, in place of the browser's boxes #}
-        {{ include('@c975LSocial/management/_social_calendar_dialogs.html.twig') }}
-
-        {# A video of the panel at its own size, filled by social-calendar.js - its pictures open in UiBundle's lightbox #}
-        <dialog class="social-calendar-zoom" data-social-calendar-target="zoom" data-action="click->social-calendar#closeZoom close->social-calendar#clearZoom"></dialog>
+        {# The panel, the modals and the video's zoom #}
+        {{ include('@c975LSocial/management/_social_calendar_overlays.html.twig') }}
     </div>
 {% endblock %}

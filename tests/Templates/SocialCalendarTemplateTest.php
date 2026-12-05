@@ -642,4 +642,73 @@ class SocialCalendarTemplateTest extends TestCase
         $this->assertStringContainsString('data-action="social-calendar#approvePicked"', $html);
         $this->assertStringNotContainsString('social-calendar#pickAll', $this->series([$this->seriesCard(2, 'approved'), $this->seriesCard(3, 'failed')]));
     }
+
+    // Every coming post, every series mixed, as the drafts' page renders them
+    /** @param list<array<string, mixed>> $posts */
+    private function drafts(array $posts): string
+    {
+        return $this->twig()->render('@c975LSocial/management/social_calendar_drafts.html.twig', [
+            'posts' => $posts,
+            'approved' => \count(array_filter($posts, static fn (array $post): bool => 'approved' === $post['state'])),
+            'to_approve' => \count(array_filter($posts, static fn (array $post): bool => 'approved' !== $post['state'])),
+            'from' => new \DateTimeImmutable('2026-12-04 10:00'),
+            'until' => new \DateTimeImmutable('2027-01-05'),
+            'connected' => ['bluesky'],
+            'offered_networks' => ['bluesky'],
+            'open_id' => 0,
+            'token' => 'social_calendar',
+            'approve_url' => '/drafts/approve?until=2027-01-05',
+            'move_url' => '/move',
+            'networks_url' => '/networks',
+            'panel_url' => '/panel',
+            'medias_url' => '/medias',
+            'upload_url' => '/upload',
+            'texts_url' => '/texts',
+            'retry_url' => '/retry',
+            'duplicate_url' => '/duplicate',
+            'delete_url' => '/delete',
+        ]);
+    }
+
+    // A card of the drafts' page: a series' card with its day and its series, none for a post off series
+    /** @return array<string, mixed> */
+    private function draftCard(int $id, string $state, string $day, ?string $series): array
+    {
+        return ['day' => $day, 'series' => $series] + $this->seriesCard($id, $state);
+    }
+
+    // The cards in one grid, a day heading those it starts, each naming its series; the selection and "Approve all" going through the drafts' own approval, the period changed by a date field
+    public function testTheDraftsPageGroupsTheCardsByDayAndApprovesThemAll(): void
+    {
+        $html = $this->drafts([$this->draftCard(1, 'draft', 'lundi 7 décembre', 'item-1'), $this->draftCard(2, 'approved', 'lundi 7 décembre', null), $this->draftCard(3, 'draft', 'mardi 8 décembre', 'item-2')]);
+
+        $this->assertSame(1, substr_count($html, 'class="social-series-review-grid"'));
+        $this->assertSame(2, substr_count($html, '<h2 class="social-series-review-day">'));
+        $this->assertStringContainsString('<h2 class="social-series-review-day is-approved">', $this->drafts([$this->draftCard(1, 'approved', 'lundi 7 décembre', null), $this->draftCard(2, 'draft', 'mardi 8 décembre', null)]));
+        $this->assertStringContainsString('Lundi 7 décembre', $html);
+        $this->assertSame(2, substr_count($html, 'class="social-series-review-series'));
+        $this->assertSame(3, substr_count($html, 'class="social-series-review-card'));
+        $this->assertStringContainsString('data-social-calendar-approve-url-value="/drafts/approve?until=2027-01-05"', $html);
+        $this->assertSame(2, substr_count($html, 'data-action="social-calendar#approveListed"'));
+        $this->assertStringNotContainsString('social-calendar#approvePicked', $html);
+        $this->assertMatchesRegularExpression('/data-all="1" data-confirm="label.social_drafts_review_approve_all_confirm"/', $html);
+        $this->assertMatchesRegularExpression('/name="until"[^>]*value="2027-01-05" min="2026-12-04"/', $html);
+        $this->assertStringContainsString('label.social_drafts_review_period', $html);
+        $this->assertStringContainsString('data-social-calendar-target="panel"', $html);
+    }
+
+    // Nothing to come in the period says so, with no selection to approve
+    public function testTheDraftsPageSaysWhenNothingIsToCome(): void
+    {
+        $html = $this->drafts([]);
+
+        $this->assertStringContainsString('label.social_drafts_review_empty', $html);
+        $this->assertStringNotContainsString('approveListed', $html);
+    }
+
+    // The calendar leads to the drafts' page, every series mixed
+    public function testTheCalendarLeadsToTheDraftsPage(): void
+    {
+        $this->assertStringContainsString('social-calendar-drafts" role="button" href="/management_social_calendar_drafts"', $this->render('week'));
+    }
 }

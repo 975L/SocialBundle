@@ -3,6 +3,16 @@
         "date": "2026-12-04",
         "description": [
             {
+                "en": "Social networks: \"Drafts to approve\" (menu, or the calendar's button) lays every coming post side by side, every series mixed and those off series, day by day, up to the 5th of next month or the day you choose. Read them, tick their networks, open their panel, then approve them one by one, the selection, or everything at once.",
+                "fr": "Réseaux sociaux : « Brouillons à valider » (menu, ou bouton du calendrier) montre tous les posts à venir côte à côte, toutes séries confondues et hors série, jour par jour, jusqu'au 5 du mois prochain ou au jour choisi. Relisez-les, cochez leurs réseaux, ouvrez leur panneau, puis validez-les un à un, la sélection, ou tout d'un coup.",
+                "es": "Redes sociales: «Borradores por validar» (menú, o botón del calendario) muestra todos los próximos posts uno al lado del otro, todas las series juntas y los que no tienen serie, día por día, hasta el día 5 del mes que viene o el día elegido. Reléalos, marque sus redes, abra su panel y valídelos uno a uno, la selección, o todo de una vez."
+            }
+        ]
+    },
+    {
+        "date": "2026-12-04",
+        "description": [
+            {
                 "en": "Social networks: the \"Template week\" screen becomes the \"Communication plan\". Each slot gets its instructions (what goes out on it, where its content comes from, how it is made), the highlights of the year are noted with what to post that day, and the tone the AI writes in is shown. The plan of the coming days flags a highlight left without a post. An AI agent reads and writes all of it.",
                 "fr": "Réseaux sociaux : l'écran « Semaine type » devient le « Plan de communication ». Chaque créneau reçoit sa consigne (ce qui y part, d'où vient le contenu, comment il est fait), les temps forts de l'année s'y notent avec ce qu'il faut publier ce jour-là, et le ton dans lequel l'IA écrit y est rappelé. La programmation des jours à venir signale un temps fort resté sans publication. Un agent IA lit et écrit tout cela.",
                 "es": "Redes sociales: la pantalla «Semana tipo» pasa a ser el «Plan de comunicación». Cada franja recibe su consigna (lo que sale en ella, de dónde viene el contenido, cómo se hace), los momentos clave del año se anotan con lo que hay que publicar ese día, y se recuerda el tono en que escribe la IA. La programación de los próximos días señala un momento clave sin publicación. Un agente de IA lee y escribe todo ello."

@@ -90,7 +90,7 @@ class SocialSlotType extends AbstractType
                 'query_builder' => static fn (EntityRepository $repository): QueryBuilder => $repository->createQueryBuilder('s')
                     ->where('s.mode <> :import')
                     ->setParameter('import', SocialSeriesGenerator::MODE_IMPORT)
-                    ->orderBy('s.title', 'ASC'),
+                    ->orderBy('s.title', \SortDirection::Ascending),
                 'help' => t('help.social_slot_series', [], 'social'),
             ])
             ->add('instructions', TextareaType::class, [

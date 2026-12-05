@@ -39,6 +39,8 @@ use Symfony\Component\HttpFoundation\Session\Session;
 use Symfony\Component\HttpFoundation\Session\Storage\MockArraySessionStorage;
 use Symfony\Component\HttpKernel\Exception\NotFoundHttpException;
 use Symfony\Component\Routing\Generator\UrlGeneratorInterface;
+use Symfony\Component\Security\Core\Authorization\AuthorizationCheckerInterface;
+use Symfony\Component\Security\Core\Exception\AccessDeniedException;
 use Symfony\Component\Security\Csrf\CsrfToken;
 use Symfony\Component\Security\Csrf\CsrfTokenManagerInterface;
 use Symfony\Component\Translation\TranslatableMessage;
@@ -126,6 +128,16 @@ class SocialCalendarControllerTest extends TestCase
     // The minutes another post holds, with its title
     /** @var array<string, string> */
     private array $held = [];
+
+    // What the repository answers as the posts coming before a bound, every series mixed, and the bounds it was asked for
+    /** @var list<SocialPost> */
+    private array $comingPosts = [];
+
+    /** @var list<\DateTimeImmutable> */
+    private array $comingBounds = [];
+
+    // Whether the editor's role is granted
+    private bool $granted = true;
 
     protected function setUp(): void
     {
@@ -254,6 +266,11 @@ class SocialCalendarControllerTest extends TestCase
         $postRepository->method('findComingBySeries')->willReturnCallback(fn (): array => $this->seriesPosts);
         $postRepository->method('findComingIdsBySeries')->willReturnCallback(fn (): array => $this->seriesIds);
         $postRepository->method('findTakenAt')->willReturnCallback(fn (): array => $this->held);
+        $postRepository->method('findComingBefore')->willReturnCallback(function (\DateTimeImmutable $after, \DateTimeImmutable $before): array {
+            $this->comingBounds = [$after, $before];
+
+            return $this->comingPosts;
+        });
 
         // The series of the post, known by the id 3
         $seriesRepository = $this->createStub(SocialSeriesRepository::class);
@@ -326,7 +343,9 @@ class SocialCalendarControllerTest extends TestCase
         // A route answered by its name, a redirection needing an address that is not empty
         $router = $this->createStub(UrlGeneratorInterface::class);
         $router->method('generate')->willReturnCallback(static fn (string $name): string => '/' . $name);
-        $controller->setContainer($this->serviceContainer(['request_stack' => new RequestStack([$request]), 'security.csrf.token_manager' => $csrf, 'twig' => $twig, 'router' => $router]));
+        $authorizationChecker = $this->createStub(AuthorizationCheckerInterface::class);
+        $authorizationChecker->method('isGranted')->willReturnCallback(fn (): bool => $this->granted);
+        $controller->setContainer($this->serviceContainer(['request_stack' => new RequestStack([$request]), 'security.csrf.token_manager' => $csrf, 'twig' => $twig, 'router' => $router, 'security.authorization_checker' => $authorizationChecker]));
 
         return $controller;
     }
@@ -962,6 +981,15 @@ class SocialCalendarControllerTest extends TestCase
         $this->assertSame('/' . SocialCalendarController::SERIES_ROUTE, $duplicate());
     }
 
+    // Asked from the drafts' page, the copy's panel opens back there, whatever its series
+    public function testADuplicateAskedFromTheDraftsPageComesBackToIt(): void
+    {
+        $request = Request::create('/?view=drafts&until=2027-01-10', 'POST', ['post' => '42']);
+        $request->headers->set('X-CSRF-Token', 'valid');
+
+        $this->assertSame('/' . SocialCalendarController::DRAFTS_ROUTE, $this->createController($request)->duplicate($request)->getContent());
+    }
+
     private function retry(string $token = 'valid'): Response
     {
         $request = Request::create('/', 'POST', ['post' => '42', 'network' => 'bluesky']);
@@ -1247,5 +1275,137 @@ class SocialCalendarControllerTest extends TestCase
         $this->assertSame(Response::HTTP_UNPROCESSABLE_ENTITY, $response->getStatusCode());
         $this->assertSame('label.social_series_review_skipped', $response->getContent());
         $this->assertSame('approved', $this->post->getState());
+    }
+
+    // Three coming posts, each from another series or from none, $this->post the first - ids 42, 43 and 44 - and one gone out everywhere, left out
+    /** @return array{0: SocialPost, 1: SocialPost} */
+    private function comingPosts(): array
+    {
+        $this->post->setSeries(new SocialSeries('item-1', 3, 'daily', 1, [], 'text', 'Text', [], ['bluesky']));
+        $other = new SocialPost('gallery_media', '43', 'Other', 'https://example.org/43', null, $this->plannedAt->modify('+1 day'));
+        $other->setSeries(new SocialSeries('item-2', 3, 'daily', 1, [], 'text', 'Text', [], ['bluesky']));
+        new SocialPostTarget($other, 'bluesky', 'Text');
+        $offSeries = new SocialPost('gallery_media', '44', 'Off series', 'https://example.org/44', null, $this->plannedAt->modify('+2 days'));
+        new SocialPostTarget($offSeries, 'bluesky', 'Text');
+        $published = new SocialPost('gallery_media', '45', 'Published', 'https://example.org/45', null, $this->plannedAt->modify('+3 days'));
+        new SocialPostTarget($published, 'bluesky', 'Text')->markPublished('remote-id');
+        foreach ([[$this->post, 42], [$other, 43], [$offSeries, 44], [$published, 45]] as [$post, $id]) {
+            new \ReflectionProperty(SocialPost::class, 'id')->setValue($post, $id);
+        }
+        $this->comingPosts = [$this->post, $other, $offSeries, $published];
+
+        return [$other, $offSeries];
+    }
+
+    private function drafts(string $query = ''): Response
+    {
+        $request = Request::create('/' . $query);
+
+        return $this->createController($request)->drafts($request);
+    }
+
+    // Every coming post, each series and none mixed, in their order with their day and their series - one gone out everywhere left out - counted by their approval
+    public function testTheDraftsPageListsEverySeriesAndThePostsOffSeries(): void
+    {
+        [$other] = $this->comingPosts();
+        $other->approve();
+
+        $this->drafts();
+
+        $this->assertSame([42, 43, 44], array_column($this->rendered['posts'], 'id'));
+        $this->assertSame(['item-1', 'item-2', null], array_column($this->rendered['posts'], 'series'));
+        $this->assertSame(1, $this->rendered['approved']);
+        $this->assertSame(2, $this->rendered['to_approve']);
+        $this->assertNotSame($this->rendered['posts'][0]['day'], $this->rendered['posts'][1]['day']);
+        $this->assertSame('Text', $this->rendered['posts'][2]['excerpt']);
+        $this->assertSame('/management_social_calendar_drafts_approve', $this->rendered['approve_url']);
+        $this->assertSame('/management_social_calendar_post', $this->rendered['panel_url']);
+    }
+
+    // The posts are read until the end of the day asked for, the 5th of next month when none is, or one that is no day
+    public function testTheDraftsPageIsBoundToTheEndOfTheDayAsked(): void
+    {
+        $this->drafts('?until=2027-01-10');
+        $this->assertSame('2027-01-11 00:00:00', $this->comingBounds[1]->format('Y-m-d H:i:s'));
+        $this->assertSame('2027-01-10', $this->rendered['until']->format('Y-m-d'));
+
+        $fifth = new \DateTimeImmutable('first day of next month midnight')->modify('+4 days');
+        foreach (['', '?until=tomorrow'] as $query) {
+            $this->drafts($query);
+            $this->assertEquals($fifth->modify('+1 day'), $this->comingBounds[1]);
+            $this->assertEquals($fifth, $this->rendered['until']);
+        }
+    }
+
+    // "Approve all" or a selection, sent with $token for the period ending on 10/01/2027
+    /** @param array<string, mixed> $parameters */
+    private function approveListed(array $parameters, string $token = 'valid'): Response
+    {
+        $request = Request::create('/?until=2027-01-10', 'POST', $parameters);
+        $request->headers->set('X-CSRF-Token', $token);
+
+        return $this->createController($request)->approveListed($request);
+    }
+
+    // "Approve all" approves every draft of the period, every series mixed and those off series, one already approved left as it is
+    public function testAllTheDraftsOfThePeriodAreApproved(): void
+    {
+        [$other, $offSeries] = $this->comingPosts();
+        $other->approve();
+
+        $this->assertSame(Response::HTTP_NO_CONTENT, $this->approveListed(['all' => '1'])->getStatusCode());
+        $this->assertSame('approved', $this->post->getState());
+        $this->assertSame('approved', $other->getState());
+        $this->assertSame('approved', $offSeries->getState());
+        $this->assertSame('2027-01-11', $this->comingBounds[1]->format('Y-m-d'));
+        $this->assertSame(1, $this->flushes);
+    }
+
+    // The drafts checked are approved whatever their series, one no longer a draft said rather than dropped, one left unchecked staying a draft
+    public function testTheSelectionApprovesItsDraftsAndSaysAPostNoLongerOne(): void
+    {
+        [$other, $offSeries] = $this->comingPosts();
+        $other->approve();
+
+        $response = $this->approveListed(['posts' => ['42', '43']]);
+
+        $this->assertSame(Response::HTTP_UNPROCESSABLE_ENTITY, $response->getStatusCode());
+        $this->assertSame('label.social_series_review_skipped', $response->getContent());
+        $this->assertSame('approved', $this->post->getState());
+        $this->assertSame('draft', $offSeries->getState());
+    }
+
+    // An empty selection is refused rather than read as every draft, and a forged request approves nothing
+    public function testAnEmptySelectionOrAForgedRequestApprovesNothing(): void
+    {
+        $this->comingPosts();
+
+        $this->assertSame(Response::HTTP_BAD_REQUEST, $this->approveListed([])->getStatusCode());
+        $this->assertSame(Response::HTTP_FORBIDDEN, $this->approveListed(['all' => '1'], 'forged')->getStatusCode());
+        $this->assertSame('draft', $this->post->getState());
+    }
+
+    // Without the editor's role, the drafts' page is refused
+    public function testTheDraftsPageIsRefusedWithoutTheRole(): void
+    {
+        $this->granted = false;
+
+        $this->expectException(AccessDeniedException::class);
+
+        $this->drafts();
+    }
+
+    // Without the editor's role, nothing is approved
+    public function testTheDraftsAreNotApprovedWithoutTheRole(): void
+    {
+        $this->comingPosts();
+        $this->granted = false;
+
+        try {
+            $this->approveListed(['all' => '1']);
+            $this->fail('The drafts were approved without the role.');
+        } catch (AccessDeniedException) {
+            $this->assertSame('draft', $this->post->getState());
+        }
     }
 }

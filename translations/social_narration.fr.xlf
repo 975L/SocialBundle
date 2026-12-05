@@ -14,6 +14,10 @@
                 <source>narration.guided_step_social_bluesky_outdated</source>
                 <target>Et si un jour la tuile « Bluesky » signale des autorisations périmées, qu'un e-mail vous le rappelle, ou que le site doit repartager des posts, cette autorisation n'étant demandée qu'à une nouvelle connexion, recommencez simplement la connexion avec « Reconnecter ».</target>
             </trans-unit>
+            <trans-unit id="d1zkKea">
+                <source>narration.guided_step_social_calendar_drafts</source>
+                <target>Cliquez sur « Brouillons à valider » : tous les posts à venir, toutes séries confondues, s'affichent jour par jour. Décochez ceux à garder en brouillon, puis validez la sélection, ou tout d'un coup.</target>
+            </trans-unit>
             <trans-unit id="ba1QolF">
                 <source>narration.guided_step_social_calendar_feed</source>
                 <target>Pour retrouver vos publications dans votre propre agenda, dépliez « S'abonner depuis un agenda », créez l'adresse et collez-la dans Outlook, Evolution ou Google Agenda. Gardez-la secrète : la renouveler coupe l'ancienne. Et si plusieurs sites publient sur les mêmes comptes, collez leurs adresses dans un seul d'entre eux : vous verrez tout au même endroit.</target>
@@ -377,6 +381,10 @@
             <trans-unit id="Yn0vUBO">
                 <source>narration.social_connections</source>
                 <target>« Connexions » rassemble les réseaux auxquels le site se connecte, chacun sur sa tuile : connecté ou non, et le bouton qui le connecte.</target>
+            </trans-unit>
+            <trans-unit id="aRrHUNj">
+                <source>narration.social_drafts_review</source>
+                <target>« Brouillons à valider » montre tous les posts à venir jusqu'à un jour, toutes séries confondues, jour par jour. Validez la sélection, ou tout d'un coup.</target>
             </trans-unit>
             <trans-unit id="hCyh7lI">
                 <source>narration.social_links</source>

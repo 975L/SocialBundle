@@ -110,6 +110,10 @@
                 <source>description.guided_step_social_bluesky_outdated</source>
                 <target>Si la ficha "Bluesky" indica permisos caducados (un correo lo recuerda también), o si el sitio debe volver a compartir publicaciones, ya que ese permiso solo se pide en una nueva conexión, repetir el paso de conexión con "Reconectar".</target>
             </trans-unit>
+            <trans-unit id="L8sqUEj">
+                <source>description.guided_step_social_calendar_drafts</source>
+                <target>«Borradores por validar» lista todos los próximos posts hasta el día 5 del mes que viene, todas las series juntas, día por día: reléalos y valide la selección o todo de una vez.</target>
+            </trans-unit>
             <trans-unit id="6i891bK">
                 <source>description.guided_step_social_calendar_feed</source>
                 <target>Despliegue «Suscribirse desde una agenda» y cree la dirección secreta: pegada en Outlook, Evolution o Google Calendar, muestra allí las publicaciones previstas. Renovarla anula la anterior. ¿Varios sitios publican en las mismas cuentas? Pegue sus direcciones en «Calendario: sitios compartidos» de uno de ellos: su calendario y su flujo lo muestran entonces todo.</target>
@@ -1126,6 +1130,10 @@
                 <source>label.guided_step_social_bluesky_outdated</source>
                 <target>Reconectar si hace falta</target>
             </trans-unit>
+            <trans-unit id="lfXvHb6">
+                <source>label.guided_step_social_calendar_drafts</source>
+                <target>Validar todo de una vez</target>
+            </trans-unit>
             <trans-unit id="TL21sYA">
                 <source>label.guided_step_social_calendar_feed</source>
                 <target>Suscribirse desde una agenda</target>
@@ -1565,6 +1573,10 @@
             <trans-unit id="CJ1xpE7">
                 <source>label.info_social_content_change</source>
                 <target>«%title%»: sacar otro contenido al azar en la misma categoría, o elegir uno entre los que no están reservados ni publicados. El anterior queda libre.</target>
+            </trans-unit>
+            <trans-unit id="Rj7wVTQ">
+                <source>label.info_social_drafts_review</source>
+                <target>Todos los próximos posts hasta el día elegido, todas las series juntas, día por día: cada uno releído, sus redes marcadas y luego validado solo, con la selección o todos juntos.</target>
             </trans-unit>
             <trans-unit id="UuyJ_zq">
                 <source>label.info_social_highlights</source>
@@ -2009,6 +2021,38 @@
             <trans-unit id="CPMj.aO">
                 <source>label.social_drafts_due</source>
                 <target>%count% publicación(es) con una red aún en borrador en 24 h</target>
+            </trans-unit>
+            <trans-unit id="yjMBwsH">
+                <source>label.social_drafts_review</source>
+                <target>Borradores por validar</target>
+            </trans-unit>
+            <trans-unit id="0fwXRbF">
+                <source>label.social_drafts_review_approve_all</source>
+                <target>Validar todo (%count%)</target>
+            </trans-unit>
+            <trans-unit id="FJUYCpZ">
+                <source>label.social_drafts_review_approve_all_confirm</source>
+                <target>¿Validar los %count% borrador(es) del periodo, cada uno en su momento?</target>
+            </trans-unit>
+            <trans-unit id="DM20_Gv">
+                <source>label.social_drafts_review_empty</source>
+                <target>Ningún post próximo en este periodo.</target>
+            </trans-unit>
+            <trans-unit id="U0MrjEY">
+                <source>label.social_drafts_review_menu</source>
+                <target>Borradores por validar</target>
+            </trans-unit>
+            <trans-unit id="4x1kfEJ">
+                <source>label.social_drafts_review_period</source>
+                <target>Del %from% al %until%: %to_approve% por validar, %approved% validado(s)</target>
+            </trans-unit>
+            <trans-unit id="XGCvNAR">
+                <source>label.social_drafts_review_until</source>
+                <target>Hasta el</target>
+            </trans-unit>
+            <trans-unit id="FVl8DfW">
+                <source>label.social_drafts_review_until_submit</source>
+                <target>Mostrar</target>
             </trans-unit>
             <trans-unit id="Uh22XWf">
                 <source>label.social_highlight_day</source>

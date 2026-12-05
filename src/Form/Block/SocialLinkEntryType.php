@@ -47,6 +47,7 @@ class SocialLinkEntryType extends AbstractType
             ->add('url', UrlType::class, [
                 'label' => 'label.url',
                 'constraints' => [new SafeUrl()],
+                'default_protocol' => 'http',
             ])
             // Written by the drag handle, never typed (see UiBundle's ea-sortable.js) - read back and dropped on submit by SocialLinksType (see UiBundle's PositionSorter), the array order being what is stored
             ->add('position', HiddenType::class, [

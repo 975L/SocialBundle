@@ -153,11 +153,14 @@ class SocialPostCrudController extends AbstractCrudController
         return $this->backTo($post, $from);
     }
 
-    // The series' page or the calendar's day a post's screen was opened from
+    // The series' page, the drafts' page - on its period by default - or the calendar's day a post's screen was opened from
     private function backTo(SocialPost $post, string $from): RedirectResponse
     {
         if (SocialCalendarController::SERIES === $from && null !== $post->getSeries()) {
             return $this->redirectToRoute(SocialCalendarController::SERIES_ROUTE, ['id' => $post->getSeries()->getId()]);
+        }
+        if (SocialCalendarController::DRAFTS === $from) {
+            return $this->redirectToRoute(SocialCalendarController::DRAFTS_ROUTE);
         }
 
         return $this->redirectToRoute(SocialCalendarController::ROUTE, ['date' => $post->getPlannedAt()->format('Y-m-d'), 'view' => $from]);
@@ -875,12 +878,12 @@ class SocialPostCrudController extends AbstractCrudController
         return (null === $from ? $url : $url->set(SocialCalendarController::FROM, $from))->generateUrl();
     }
 
-    // The calendar's view the screen was opened from, or the series' page, null when it was neither
+    // The calendar's view the screen was opened from, or the series' or the drafts' page, null when it was none of them
     private function from(Request $request): ?string
     {
         $from = $request->query->getString(SocialCalendarController::FROM);
 
-        return \in_array($from, [...SocialCalendarController::VIEWS, SocialCalendarController::SERIES], true) ? $from : null;
+        return \in_array($from, [...SocialCalendarController::VIEWS, SocialCalendarController::SERIES, SocialCalendarController::DRAFTS], true) ? $from : null;
     }
 
     private function indexUrl(): string

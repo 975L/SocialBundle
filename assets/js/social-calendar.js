@@ -12,7 +12,7 @@ import { addSortGesture } from "@c975l/ui-bundle/pointer-sort.js";
 // The publications calendar (see management/social_calendar.html.twig): a card dragged onto a quarter of an hour of the week is planned at that moment, onto a day of the month at its own time that day, its approval untouched; a coming moment double-clicked writes a new post there. The gesture is UiBundle's (pointer-sort.js), this controller owning only where a card lands, saved on the spot then the page reloaded, the server computing where every other post falls
 export default class extends Controller {
     static targets = ["item", "zone", "panel", "planAt", "group", "media", "thumbnail", "badges", "drop", "zoom", "pick", "pickAll", "notice", "question"];
-    static values = { url: String, token: String, panelUrl: String, mediasUrl: String, uploadUrl: String, textsUrl: String, networksUrl: String, duplicateUrl: String, deleteUrl: String, retryUrl: String, openId: Number, newUrl: String, failedLabel: String, openFailedLabel: String, textsFailedLabel: String, retryFailedLabel: String };
+    static values = { url: String, token: String, panelUrl: String, mediasUrl: String, uploadUrl: String, textsUrl: String, networksUrl: String, duplicateUrl: String, deleteUrl: String, retryUrl: String, approveUrl: String, openId: Number, newUrl: String, failedLabel: String, openFailedLabel: String, textsFailedLabel: String, retryFailedLabel: String };
 
     // A copy just made, or the next draft after an approval from a series' panel, opens its panel with the page - said when it is gone meanwhile - its id then taken off the address so a reload does not open it again
     connect() {
@@ -330,6 +330,28 @@ export default class extends Controller {
         event.currentTarget.disabled = true;
 
         this.send(this.urlValue, body);
+    }
+
+    // The drafts' page: the drafts checked approved together whatever their series, or every draft of the period once confirmed - nothing sent when none is checked
+    approveListed(event) {
+        const button = event.currentTarget;
+        const body = new URLSearchParams();
+        if (undefined === button.dataset.all) {
+            const picked = this.pickTargets.filter((pick) => pick.checked).map((pick) => pick.value);
+            if (0 === picked.length) return;
+
+            for (const id of picked) body.append("posts[]", id);
+        } else {
+            body.set("all", "1");
+        }
+
+        const confirmed = undefined === button.dataset.confirm ? Promise.resolve(true) : this.ask(button.dataset.confirm);
+        confirmed.then((yes) => {
+            if (!yes) return;
+
+            button.disabled = true;
+            this.send(this.approveUrlValue, body);
+        });
     }
 
     // The post written again the day after, the screen answered by the server then opened with the copy's panel

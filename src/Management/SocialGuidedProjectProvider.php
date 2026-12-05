@@ -689,6 +689,13 @@ class SocialGuidedProjectProvider implements GuidedProjectProviderInterface
                     'narration' => 'narration.guided_step_social_calendar_feed',
                     'highlight' => '.social-calendar-feed',
                 ],
+                [
+                    // Last, its link leaving the calendar: every coming post, every series mixed, read and approved in one go up to a day
+                    'label' => 'label.guided_step_social_calendar_drafts',
+                    'description' => 'description.guided_step_social_calendar_drafts',
+                    'narration' => 'narration.guided_step_social_calendar_drafts',
+                    'highlight' => '.social-calendar-drafts',
+                ],
             ],
         ];
     }

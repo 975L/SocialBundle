@@ -1,0 +1,39 @@
+{% extends '@EasyAdmin/page/content.html.twig' %}
+
+{# Every post still to go out until a day, every series mixed, side by side and grouped by day (see SocialCalendarController::drafts()): approved one by one, together when checked, or all at once, their networks ticked and their panel opened as on a series' page #}
+{% block main %}
+
+    {# Out of EasyAdmin's prose, which would space and size its pictures as an article's #}
+    <div class="social-series-review social-drafts-review" data-ea-not-prose data-controller="social-calendar"
+        data-action="keydown.esc@window->social-calendar#closePanel"
+        {{ include('@c975LSocial/management/_social_calendar_values.html.twig') }}
+        data-social-calendar-approve-url-value="{{ approve_url }}">
+
+        <div class="d-flex flex-wrap align-items-end justify-content-between gap-2 mb-3">
+            <div>
+                <a href="{{ path('management_social_calendar') }}" class="small">{{ 'label.social_calendar'|trans({}, 'social') }}</a>
+                <h1 class="mb-0">{{ 'label.social_drafts_review'|trans({}, 'social') }}</h1>
+                <p class="small text-muted mb-0">{{ 'label.info_social_drafts_review'|trans({}, 'social') }}</p>
+                <p class="small mb-0">{{ 'label.social_drafts_review_period'|trans({'%from%': from|date('d/m/Y'), '%until%': until|date('d/m/Y'), '%to_approve%': to_approve, '%approved%': approved}, 'social') }}</p>
+            </div>
+
+            {# Another last day, the page read again up to it #}
+            <form method="get" action="{{ path('management_social_calendar_drafts') }}" class="social-drafts-review-until d-flex align-items-end gap-2">
+                <div>
+                    <label for="social-drafts-until" class="form-label small mb-0">{{ 'label.social_drafts_review_until'|trans({}, 'social') }}</label>
+                    <input type="date" id="social-drafts-until" name="until" class="form-control form-control-sm" value="{{ until|date('Y-m-d') }}" min="{{ from|date('Y-m-d') }}" required>
+                </div>
+                <twig:ea:Button type="submit" size="sm" icon="fa fa-rotate">{{ 'label.social_drafts_review_until_submit'|trans({}, 'social') }}</twig:ea:Button>
+            </form>
+        </div>
+
+        {% if posts is empty %}
+            <p class="text-muted">{{ 'label.social_drafts_review_empty'|trans({}, 'social') }}</p>
+        {% else %}
+            {{ include('@c975LSocial/management/_social_calendar_review.html.twig') }}
+        {% endif %}
+
+        {# The panel, the modals and the video's zoom #}
+        {{ include('@c975LSocial/management/_social_calendar_overlays.html.twig') }}
+    </div>
+{% endblock %}
