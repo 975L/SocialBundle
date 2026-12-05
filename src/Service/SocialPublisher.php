@@ -474,11 +474,11 @@ class SocialPublisher
         return $this->switchContent($post, $this->askSource($source, $this->excludedIds($source), null === $scope ? [] : [$scope], $post->getPlannedAt()));
     }
 
-    // The content chosen for the post, only among those still free, its texts written again from it - an id typed by hand, or taken meanwhile, changing nothing
+    // The content chosen for the post, only among those still free or the one it holds, read again for a picture or a title changed since, its texts written again from it - an id typed by hand, or taken meanwhile, changing nothing
     public function changeContent(SocialPost $post, string $sourceId): bool
     {
         $source = $this->browsableSourceOf($post);
-        if (null === $source || \in_array($sourceId, $this->excludedIds($source), true)) {
+        if (null === $source || ($sourceId !== $post->getSourceId() && \in_array($sourceId, $this->excludedIds($source), true))) {
             return false;
         }
 

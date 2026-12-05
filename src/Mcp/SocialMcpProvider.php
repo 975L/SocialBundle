@@ -61,7 +61,7 @@ class SocialMcpProvider implements McpToolProviderInterface
         yield new McpTool('social_get', 'Social post', 'A post: its text, link, moment, series, and for each network its text, first comment, status, publication moment and refusal.', $this->get(...));
         yield new McpTool('social_create', 'Write a draft post', 'Writes a post as a draft at a moment to come, its text cut to each network; it is neither approved nor sent.', $this->create(...), true);
         yield new McpTool('social_edit', 'Correct a post', 'Changes the text of a draft written with a text of its own, every network\'s text written from it again; an approved post is left to the back office.', $this->edit(...), true);
-        yield new McpTool('social_change_content', 'Change the content of a post', 'Ties a draft to another content of its source, as the "Change the content" screen does: the one named among those still free, else one drawn again in its group, its picture and the texts it did not write itself taken from it; an approved post is left to the back office.', $this->changeContent(...), true);
+        yield new McpTool('social_change_content', 'Change the content of a post', 'Ties a draft to another content of its source, as the "Change the content" screen does: the one named among those still free, else one drawn again in its group, its picture and the texts it did not write itself taken from it; the content it already holds, named, is read again, to take a picture or a title changed since; an approved post is left to the back office.', $this->changeContent(...), true);
         yield from $this->slotTools->getMcpTools();
         yield from $this->highlightTools->getMcpTools();
         yield from $this->seriesTools->getMcpTools();
@@ -174,7 +174,7 @@ class SocialMcpProvider implements McpToolProviderInterface
         return ['id' => $found->getId(), 'state' => $found->getState()];
     }
 
-    // A draft moved to another content of its source as its "Change the content" screen does: the one named among those still free, else one drawn again in its group - a post approved, written on its screen, read from a page or gone out refused, as is a content taken or none left
+    // A draft moved to another content of its source as its "Change the content" screen does: the one named among those still free or the one it holds read again, else one drawn again in its group - a post approved, written on its screen, read from a page or gone out refused, as is a content taken or none left
     /**
      * @param int     $post    id of the post
      * @param ?string $content content chosen, "<source type>:<id>" as c975l:social:contents lists it or its id alone, none to draw one

@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.48.3
+
+A draft reads again the content it holds
+
+- `SocialPublisher::changeContent()` and `social_change_content` reading again the content a draft holds, to take a picture or a title changed since (05/12/2026)
+
 ## v2.48.2
 
 A post without picture flagged by the plan

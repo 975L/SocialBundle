@@ -944,6 +944,16 @@ class SocialPublisherTest extends TestCase
         $this->assertSame('Mine', $post->getTargets()->first()->getText());
     }
 
+    // The content a post already holds, taken by no other, is read again: a picture given to it since comes with it
+    public function testTheHeldContentIsReadAgain(): void
+    {
+        $publisher = $this->createPublisher([$this->createBrowsableSource()], [$this->createNetwork('bluesky')]);
+        $post = new SocialPost('gallery_media', '7', 'Photo 7', 'https://example.org/7', null, new \DateTimeImmutable('+1 day'));
+
+        $this->assertTrue($publisher->changeContent($post, '7'));
+        $this->assertSame(['7', 'https://example.org/7.jpg'], [$post->getSourceId(), $post->getImageUrl()]);
+    }
+
     // Chosen, only a content still free is taken; the choices are those still free in the group asked
     public function testAChosenContentMustStillBeFree(): void
     {
