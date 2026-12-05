@@ -180,7 +180,7 @@
             </trans-unit>
             <trans-unit id="vcZmc00">
                 <source>narration.guided_step_social_posts_approve</source>
-                <target>De vuelta en la lista, el icono de calendario marcado, «Validar», confía la publicación a su fecha prevista: saldrá sola, en lugar de enviarse enseguida.</target>
+                <target>De vuelta en el calendario, vuelva a abrir la publicación: «Validar», en su panel, la confía a su fecha prevista: saldrá sola, en lugar de enviarse enseguida.</target>
             </trans-unit>
             <trans-unit id="l7IZ8AF">
                 <source>narration.guided_step_social_posts_change_content</source>
@@ -192,7 +192,7 @@
             </trans-unit>
             <trans-unit id="4cJ._fk">
                 <source>narration.guided_step_social_posts_edit</source>
-                <target>El botón del lápiz abre la publicación: un texto por red, cada uno con la longitud que acepta esa red, bajo las fotos o el vídeo que saldrán con ella. Corrija lo que haga falta.</target>
+                <target>Haga clic en una publicación y luego en «Pantalla completa»: un texto por red, cada uno con la longitud que acepta esa red, bajo las fotos o el vídeo que saldrán con ella. Corrija lo que haga falta.</target>
             </trans-unit>
             <trans-unit id="HRyz2B3">
                 <source>narration.guided_step_social_posts_medias</source>
@@ -204,7 +204,7 @@
             </trans-unit>
             <trans-unit id="EhIZhRa">
                 <source>narration.guided_step_social_posts_open</source>
-                <target>El panel le lleva a la pantalla de publicaciones. Cada una tiene su fecha y hora; las que están en borrador esperan aquí su revisión y luego su validación.</target>
+                <target>El panel le lleva al calendario. Cada publicación tiene allí su fecha y hora; los borradores, en rojo, esperan su relectura y luego su validación.</target>
             </trans-unit>
             <trans-unit id="RyKdiUj">
                 <source>narration.guided_step_social_posts_planned_at</source>
@@ -216,7 +216,7 @@
             </trans-unit>
             <trans-unit id="nuTQi3q">
                 <source>narration.guided_step_social_posts_publish</source>
-                <target>De vuelta en la lista, el botón con forma de avión de papel envía la publicación a cada red que aún no la ha recibido. Una red que la rechaza conserva su mensaje, y un nuevo clic vuelve a intentarlo.</target>
+                <target>«Publicar», en el panel de la publicación, la envía enseguida a cada red que aún no la ha recibido. Una red que la rechaza conserva su mensaje, y un nuevo clic lo vuelve a intentar.</target>
             </trans-unit>
             <trans-unit id="v7cw4FF">
                 <source>narration.guided_step_social_posts_reshare</source>
@@ -276,7 +276,7 @@
             </trans-unit>
             <trans-unit id="1wbZKB1">
                 <source>narration.guided_step_social_series_review</source>
-                <target>Abra «Series» en el menú, o haga clic en «Ver la serie» en el panel de una de sus publicaciones: todas sus publicaciones próximas se muestran una al lado de otra. Valídelas una a una, marque o desmarque una red en su distintivo, reproduzca un vídeo con un clic. Una publicación sin imagen lo indica.</target>
+                <target>Haga clic en «Series» arriba del calendario, o en «Ver la serie» en el panel de una de sus publicaciones: todas sus publicaciones próximas se muestran una al lado de otra. Valídelas una a una, marque o desmarque una red en su distintivo, reproduzca un vídeo con un clic. Una publicación sin imagen lo indica.</target>
             </trans-unit>
             <trans-unit id="F.zSd24">
                 <source>narration.guided_step_social_series_text</source>
@@ -320,7 +320,7 @@
             </trans-unit>
             <trans-unit id="fAFRZzS">
                 <source>narration.guided_step_social_slots_highlights</source>
-                <target>Este botón añade un momento clave: una fecha que cuenta, con lo que hay que publicar ese día.</target>
+                <target>Despliegue «Momentos clave» y luego «Añadir un momento clave»: una fecha que cuenta, con lo que hay que publicar ese día.</target>
             </trans-unit>
             <trans-unit id="GBJ27lM">
                 <source>narration.guided_step_social_slots_instructions</source>
@@ -328,7 +328,7 @@
             </trans-unit>
             <trans-unit id="59ENoYI">
                 <source>narration.guided_step_social_slots_new</source>
-                <target>Añada una franja con este formulario: un nombre, una frecuencia y una hora al cuarto de hora.</target>
+                <target>Haga clic en «Nueva franja»: un nombre, una frecuencia y una hora al cuarto de hora.</target>
             </trans-unit>
             <trans-unit id="jIHvtgJ">
                 <source>narration.guided_step_social_slots_open</source>
@@ -376,31 +376,19 @@
             </trans-unit>
             <trans-unit id="dugZDEg">
                 <source>narration.social_calendar</source>
-                <target>«Calendario» muestra el calendario de sus publicaciones: las enviadas, y todas las próximas en su fecha. Arrastre una a otra hora para moverla.</target>
+                <target>«Calendario» muestra el calendario de sus publicaciones: las enviadas, y todas las próximas en su fecha. Arrastre una a otra hora para moverla; las series y los borradores por validar se abren desde sus botones.</target>
             </trans-unit>
             <trans-unit id="Yn0vUBO">
                 <source>narration.social_connections</source>
                 <target>«Conexiones» reúne las redes a las que se conecta el sitio, cada una en su ficha: conectada o no, y el botón que la conecta.</target>
             </trans-unit>
-            <trans-unit id="aRrHUNj">
-                <source>narration.social_drafts_review</source>
-                <target>«Borradores por validar» muestra todos los próximos posts hasta un día, todas las series juntas, día por día. Valide la selección, o todo de una vez.</target>
-            </trans-unit>
             <trans-unit id="hCyh7lI">
                 <source>narration.social_links</source>
                 <target>«Redes sociales» tiene la lista de sus redes, una sola para todo el sitio, mostrada allí donde se coloque el bloque de enlaces sociales.</target>
             </trans-unit>
-            <trans-unit id="m6sfKEB">
-                <source>narration.social_posts</source>
-                <target>«Publicaciones» reúne sus publicaciones, escritas aquí o preparadas: revisa cada texto y luego valida o publica.</target>
-            </trans-unit>
-            <trans-unit id="9pWPQRy">
-                <source>narration.social_series_review</source>
-                <target>«Series» muestra los próximos posts de una serie uno al lado del otro. Desmarque los que quiera dejar como borrador y valide todos los demás con un clic.</target>
-            </trans-unit>
             <trans-unit id="KVOuEdp">
                 <source>narration.social_slots</source>
-                <target>«Plan de comunicación» coloca las franjas de publicación del sitio en una semana, cada una con su consigna, y luego sus momentos clave y su tono. Ligue una serie a sus franjas: sus prolongaciones caen en ellas, y una franja movida recoloca sus borradores con un clic.</target>
+                <target>«Plan de comunicación» coloca las franjas de publicación del sitio en una semana, un clic abre cada una con su consigna; sus momentos clave y su tono están plegados debajo. Ligue una serie a sus franjas: sus prolongaciones caen en ellas, y una franja movida recoloca sus borradores con un clic.</target>
             </trans-unit>
         </body>
     </file>

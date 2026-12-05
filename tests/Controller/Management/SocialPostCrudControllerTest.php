@@ -18,12 +18,10 @@ use c975L\SocialBundle\Entity\SocialPost;
 use c975L\SocialBundle\Entity\SocialPostTarget;
 use c975L\SocialBundle\Entity\SocialSeries;
 use c975L\SocialBundle\Enum\SocialPostStatus;
-use c975L\SocialBundle\Repository\SocialPostRepository;
 use c975L\SocialBundle\Repository\SocialSeriesRepository;
 use c975L\SocialBundle\Service\SocialMediaChecker;
 use c975L\SocialBundle\Service\SocialMediaPicker;
 use c975L\SocialBundle\Service\SocialPlanner;
-use c975L\SocialBundle\Service\SocialPostApprover;
 use c975L\SocialBundle\Service\SocialPublisher;
 use c975L\SocialBundle\Service\SocialSeriesGenerator;
 use c975L\SocialBundle\Tests\Controller\ControllerTestTrait;
@@ -37,7 +35,6 @@ use EasyCorp\Bundle\EasyAdminBundle\Config\Crud;
 use EasyCorp\Bundle\EasyAdminBundle\Context\AdminContext;
 use EasyCorp\Bundle\EasyAdminBundle\Context\CrudContext;
 use EasyCorp\Bundle\EasyAdminBundle\Context\RequestContext;
-use EasyCorp\Bundle\EasyAdminBundle\Dto\BatchActionDto;
 use EasyCorp\Bundle\EasyAdminBundle\Dto\CrudDto;
 use EasyCorp\Bundle\EasyAdminBundle\Dto\EntityDto;
 use EasyCorp\Bundle\EasyAdminBundle\Router\AdminUrlGeneratorInterface;
@@ -112,9 +109,7 @@ class SocialPostCrudControllerTest extends TestCase
             $this->createStub(SocialMediaChecker::class),
             $seriesGenerator ?? $this->createStub(SocialSeriesGenerator::class),
             $seriesRepository ?? $this->createStub(SocialSeriesRepository::class),
-            $this->createStub(SocialPostRepository::class),
             $this->createStub(SocialMediaPicker::class),
-            $this->createStub(SocialPostApprover::class),
             new SiteLocales(['fr'], 'fr'),
         );
     }
@@ -133,30 +128,19 @@ class SocialPostCrudControllerTest extends TestCase
     {
         $permissions = $this->configureActions()->getAsDto(null)->getActionPermissions();
 
-        foreach ([Action::INDEX, Action::EDIT, Action::DELETE, 'publishPost', 'approvePost', 'unapprovePost', 'prepareUrlPost', 'generateSeries', 'approveSelection', 'pickMedia'] as $action) {
+        foreach ([Action::NEW, Action::EDIT, Action::DELETE, 'publishPost', 'prepareUrlPost', 'generateSeries', 'pickMedia', 'changeContent', 'prolongSeries'] as $action) {
             $this->assertSame('ROLE_EDITOR', $permissions[$action], $action);
         }
     }
 
-    // On the post's page a link would send the text as saved, not as just corrected: "Publish" is offered on the list only
-    public function testPublishIsOfferedOnTheListOnly(): void
+    // The posts have no list, the calendar being where they are found, approved and sent: nothing leads back to one
+    public function testThePostsHaveNoList(): void
     {
-        $actions = $this->configureActions();
+        $actions = $this->configureActions()->getAsDto(null);
 
-        $this->assertNotNull($actions->getAsDto(Crud::PAGE_INDEX)->getAction(Crud::PAGE_INDEX, 'publishPost'));
-        $this->assertNull($actions->getAsDto(Crud::PAGE_EDIT)->getAction(Crud::PAGE_EDIT, 'publishPost'));
-    }
-
-    // Every row action of the list is an icon, its name carried by the title
-    public function testRowActionsOfTheListAreIconOnly(): void
-    {
-        $index = $this->configureActions()->getAsDto(Crud::PAGE_INDEX);
-
-        foreach ([Action::EDIT, Action::DELETE, 'approvePost', 'unapprovePost', 'publishPost'] as $name) {
-            $action = $index->getAction(Crud::PAGE_INDEX, $name);
-            $this->assertFalse($action->getLabel(), $name);
-            $this->assertArrayHasKey('title', $action->getHtmlAttributes(), $name);
-        }
+        $this->assertContains(Action::INDEX, $actions->getDisabledActions());
+        $this->assertArrayNotHasKey(Action::INDEX, $actions->getActionPermissions());
+        $this->assertNull($this->controller()->configureCrud(Crud::new())->getAsDto()->getSearchFields());
     }
 
     // A post's page offers to delete it until it goes out, kept then as the record of what was sent
@@ -205,7 +189,7 @@ class SocialPostCrudControllerTest extends TestCase
         return $controller->delete($context);
     }
 
-    // A post deleted from its screen goes back to where it was opened from, the list otherwise
+    // A post deleted from its screen goes back to where it was opened from, the calendar's week otherwise
     public function testAPostDeletedGoesBackToWhereItWasOpenedFrom(): void
     {
         $series = $this->series();
@@ -213,10 +197,24 @@ class SocialPostCrudControllerTest extends TestCase
         $post = $this->post();
         $date = $post->getPlannedAt()->format('Y-m-d');
 
-        $this->assertSame('/list', $this->deletePost($post, '', true)->getTargetUrl());
+        $this->assertSame('/' . SocialCalendarController::ROUTE . '?date=' . $date . '&view=' . SocialCalendarController::WEEK, $this->deletePost($post, '', true)->getTargetUrl());
         $this->assertSame('/' . SocialCalendarController::ROUTE . '?date=' . $date . '&view=' . SocialCalendarController::VIEWS[0], $this->deletePost($post, '?' . SocialCalendarController::FROM . '=' . SocialCalendarController::VIEWS[0], true)->getTargetUrl());
         $this->assertSame('/' . SocialCalendarController::SERIES_ROUTE . '?id=3', $this->deletePost($this->post()->setSeries($series), '?' . SocialCalendarController::FROM . '=' . SocialCalendarController::SERIES, true)->getTargetUrl());
         $this->assertSame('/' . SocialCalendarController::DRAFTS_ROUTE . '?', $this->deletePost($this->post()->setSeries($series), '?' . SocialCalendarController::FROM . '=' . SocialCalendarController::DRAFTS, true)->getTargetUrl());
+    }
+
+    // "Publish" sends the post, then goes back to where it was sent from - the calendar's week when it says nothing -, and a forged link sends nothing
+    public function testPublishingGoesBackToTheCalendar(): void
+    {
+        $post = $this->post();
+        $date = $post->getPlannedAt()->format('Y-m-d');
+        $publisher = $this->createMock(SocialPublisher::class);
+        $publisher->expects($this->exactly(2))->method('publish')->willReturn([]);
+        $controller = $this->controller(socialPublisher: $publisher);
+
+        $this->assertSame('/' . SocialCalendarController::ROUTE . '?date=' . $date . '&view=' . SocialCalendarController::WEEK, $this->call($controller, 'publishPost', $post, Request::create('/', 'GET', ['token' => 'valid']))->getTargetUrl());
+        $this->assertSame('/' . SocialCalendarController::ROUTE . '?date=' . $date . '&view=' . SocialCalendarController::DAY, $this->call($controller, 'publishPost', $post, Request::create('/', 'GET', ['token' => 'valid', SocialCalendarController::FROM => SocialCalendarController::DAY]))->getTargetUrl());
+        $this->assertSame('/' . SocialCalendarController::ROUTE . '?', $this->call($controller, 'publishPost', $post, Request::create('/', 'GET', ['token' => 'forged']))->getTargetUrl());
     }
 
     // A post being sent is not deleted, the screen saying why
@@ -243,43 +241,6 @@ class SocialPostCrudControllerTest extends TestCase
         $actions = $this->configureActions();
 
         $this->assertNotNull($actions->getAsDto(Crud::PAGE_EDIT)->getAction(Crud::PAGE_EDIT, 'pickMedia'));
-        $this->assertNull($actions->getAsDto(Crud::PAGE_INDEX)->getAction(Crud::PAGE_INDEX, 'pickMedia'));
-    }
-
-    // A page's address prepares a draft from the list, the hourly run and its batch being gone
-    public function testPostsArePreparedFromAnAddress(): void
-    {
-        $actions = $this->configureActions();
-
-        $this->assertNotNull($actions->getAsDto(Crud::PAGE_INDEX)->getAction(Crud::PAGE_INDEX, 'prepareUrlPost'));
-        $this->assertNull($actions->getAsDto(Crud::PAGE_INDEX)->getAction(Crud::PAGE_INDEX, 'prepareNextPost'));
-        $this->assertNull($actions->getAsDto(Crud::PAGE_INDEX)->getAction(Crud::PAGE_INDEX, 'prepareDrafts'));
-    }
-
-    // Approving is a gesture of the list, next to "Publish", the post's page saving the planned moment with its texts
-    public function testApprovingIsOfferedOnTheList(): void
-    {
-        $actions = $this->configureActions()->getAsDto(Crud::PAGE_INDEX);
-
-        $this->assertNotNull($actions->getAction(Crud::PAGE_INDEX, 'approvePost'));
-        $this->assertNotNull($actions->getAction(Crud::PAGE_INDEX, 'unapprovePost'));
-    }
-
-    // A selection sent without EasyAdmin's batch token, from another site, approves nothing
-    public function testApprovingASelectionDemandsItsToken(): void
-    {
-        $csrfTokenManager = $this->createMock(CsrfTokenManagerInterface::class);
-        $csrfTokenManager->expects($this->once())->method('isTokenValid')
-            ->with(new CsrfToken('ea-batch-action-approveSelection-' . SocialPost::class, 'forged'))
-            ->willReturn(false);
-
-        $entityManager = $this->createMock(EntityManagerInterface::class);
-        $entityManager->expects($this->never())->method('find');
-        $entityManager->expects($this->never())->method('flush');
-        $controller = $this->controller($entityManager);
-        $controller->setContainer($this->serviceContainer(['security.csrf.token_manager' => $csrfTokenManager]));
-
-        $controller->approveSelection(new BatchActionDto('approveSelection', [1, 2], SocialPost::class, 'forged'));
     }
 
     // Same seam as the calendar's tests: AbstractController resolves security, the csrf check, the flashes, Twig and the router through its container, the post coming from EasyAdmin's context
@@ -465,6 +426,20 @@ class SocialPostCrudControllerTest extends TestCase
         $response = new \ReflectionMethod(SocialPostCrudController::class, 'getRedirectResponseAfterSave')->invoke($controller, $context, Action::EDIT);
 
         $this->assertSame('/' . SocialCalendarController::SERIES_ROUTE . '?id=3', $response->getTargetUrl());
+    }
+
+    // A post saved from no page of the calendar goes back to the calendar's week, the list being out of the sidebar
+    public function testAPostSavedFromNowhereGoesBackToTheCalendarsWeek(): void
+    {
+        $post = $this->post();
+        $request = Request::create('/', 'POST');
+        $controller = $this->controller();
+        $this->wire($controller, $request);
+        $context = AdminContext::forTesting(RequestContext::forTesting($request), CrudContext::forTesting(entityDto: new EntityDto(SocialPost::class, new ClassMetadata(SocialPost::class), null, $post)));
+
+        $response = new \ReflectionMethod(SocialPostCrudController::class, 'getRedirectResponseAfterSave')->invoke($controller, $context, Action::EDIT);
+
+        $this->assertSame('/' . SocialCalendarController::ROUTE . '?date=' . $post->getPlannedAt()->format('Y-m-d') . '&view=' . SocialCalendarController::WEEK, $response->getTargetUrl());
     }
 
     // The confirmation's way back keeps the page the post was opened from

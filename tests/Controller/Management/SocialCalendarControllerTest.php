@@ -12,6 +12,7 @@ namespace c975L\SocialBundle\Tests\Controller\Management;
 
 use c975L\ConfigBundle\Service\ConfigServiceInterface;
 use c975L\SocialBundle\Controller\Management\SocialCalendarController;
+use c975L\SocialBundle\Controller\Management\SocialPostCrudController;
 use c975L\SocialBundle\Entity\SocialMedia;
 use c975L\SocialBundle\Entity\SocialPost;
 use c975L\SocialBundle\Entity\SocialPostTarget;
@@ -163,6 +164,7 @@ class SocialCalendarControllerTest extends TestCase
             $this->createStub(SocialSeriesRepository::class),
             $this->sharedCalendar(),
             $this->createStub(SocialSeriesDeleter::class),
+            $this->createStub(CsrfTokenManagerInterface::class),
         );
     }
 
@@ -314,13 +316,43 @@ class SocialCalendarControllerTest extends TestCase
         $translator = $this->createStub(TranslatorInterface::class);
         $translator->method('trans')->willReturnCallback(static fn (string $id, array $parameters = []): string => 'label.social_calendar_text_refused' === $id ? strtr('%network% : %reason%', $parameters) : $id);
 
+        $csrf = $this->createStub(CsrfTokenManagerInterface::class);
+        $csrf->method('isTokenValid')->willReturnCallback(static fn (CsrfToken $csrfToken): bool => 'valid' === $csrfToken->getValue());
+        $csrf->method('getToken')->willReturnCallback(static fn (string $id): CsrfToken => new CsrfToken($id, 'token-' . $id));
+
+        // The url generated is the action, followed by the parameters set since the last unsetAll()
+        $adminUrlGenerator = $this->createStub(AdminUrlGeneratorInterface::class);
+        $action = '';
+        $query = [];
+        $adminUrlGenerator->method('unsetAll')->willReturnCallback(static function () use (&$action, &$query, $adminUrlGenerator): AdminUrlGeneratorInterface {
+            $action = '';
+            $query = [];
+
+            return $adminUrlGenerator;
+        });
+        $adminUrlGenerator->method('setController')->willReturnSelf();
+        $adminUrlGenerator->method('setEntityId')->willReturnSelf();
+        $adminUrlGenerator->method('setAction')->willReturnCallback(static function (string $name) use (&$action, $adminUrlGenerator): AdminUrlGeneratorInterface {
+            $action = $name;
+
+            return $adminUrlGenerator;
+        });
+        $adminUrlGenerator->method('set')->willReturnCallback(static function (string $name, mixed $value) use (&$query, $adminUrlGenerator): AdminUrlGeneratorInterface {
+            $query[$name] = $value;
+
+            return $adminUrlGenerator;
+        });
+        $adminUrlGenerator->method('generateUrl')->willReturnCallback(static function () use (&$action, &$query): string {
+            return '/admin/' . $action . '?' . http_build_query($query);
+        });
+
         $controller = new SocialCalendarController(
             $configService,
             new SocialPlanner(),
             $publisher,
             $postRepository,
             $entityManager,
-            $this->createStub(AdminUrlGeneratorInterface::class),
+            $adminUrlGenerator,
             $this->mediaChecker ?? $this->createStub(SocialMediaChecker::class),
             $translator,
             $this->createStub(SocialMediaPicker::class),
@@ -329,10 +361,9 @@ class SocialCalendarControllerTest extends TestCase
             $seriesRepository,
             $this->sharedCalendar(),
             $this->seriesDeleter(),
+            $csrf,
         );
 
-        $csrf = $this->createStub(CsrfTokenManagerInterface::class);
-        $csrf->method('isTokenValid')->willReturnCallback(static fn (CsrfToken $csrfToken): bool => 'valid' === $csrfToken->getValue());
         // The panel answered is what the template was handed, kept to be read
         $twig = $this->createStub(Environment::class);
         $twig->method('render')->willReturnCallback(function (string $view, array $parameters): string {
@@ -700,6 +731,20 @@ class SocialCalendarControllerTest extends TestCase
         $this->seriesIds = [42, 43];
         $this->createController($request)->panel($request);
         $this->assertNull($this->rendered['siblings']['previous']);
+    }
+
+    // "Publish" is offered in the panel while a network has not taken the post yet, gone once every one has
+    public function testThePanelOffersToPublishAPostNotGoneOutEverywhere(): void
+    {
+        new \ReflectionProperty(SocialPost::class, 'id')->setValue($this->post, 42);
+        $request = Request::create('/', 'GET', ['id' => '42']);
+
+        $this->createController($request)->panel($request);
+        $this->assertSame('/admin/publishPost?' . SocialCalendarController::FROM . '=' . SocialCalendarController::WEEK . '&token=token-' . SocialPostCrudController::PUBLISH_CSRF_TOKEN, $this->rendered['publish_url']);
+
+        $this->post->getTargets()->first()->markPublished('at://item-1');
+        $this->createController($request)->panel($request);
+        $this->assertNull($this->rendered['publish_url']);
     }
 
     // The move plans a post that goes out under the site's name: no token, nothing changes

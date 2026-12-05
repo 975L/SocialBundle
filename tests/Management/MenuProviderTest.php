@@ -15,7 +15,6 @@ use c975L\SocialBundle\Controller\Management\ShareButtonsSettingsCrudController;
 use c975L\SocialBundle\Controller\Management\SocialCalendarController;
 use c975L\SocialBundle\Controller\Management\SocialConnectionsController;
 use c975L\SocialBundle\Controller\Management\SocialLinksCrudController;
-use c975L\SocialBundle\Controller\Management\SocialPostCrudController;
 use c975L\SocialBundle\Controller\Management\SocialSlotsController;
 use c975L\SocialBundle\Management\MenuProvider;
 use PHPUnit\Framework\TestCase;
@@ -56,23 +55,18 @@ class MenuProviderTest extends TestCase
     {
         $menus = $this->createProvider()->getMenus();
 
-        $this->assertSame(['social_links', 'share_buttons_settings', 'social_posts'], array_keys($menus));
+        $this->assertSame(['social_links', 'share_buttons_settings'], array_keys($menus));
         $this->assertSame(SocialLinksCrudController::class, $menus['social_links']['controller']);
         $this->assertSame(ShareButtonsSettingsCrudController::class, $menus['share_buttons_settings']['controller']);
-        $this->assertSame(SocialPostCrudController::class, $menus['social_posts']['controller']);
     }
 
-    // One entry for every network, the connections screen drawing a tile for each, the calendar, the series' page and the drafts' page - screens, no entity behind any
+    // One entry for every network, the connections screen drawing a tile for each, and the calendar - the posts, the series and the drafts reached from it -, screens with no entity behind any
     public function testGetLinksOffersTheCalendarAndTheConnectionsScreen(): void
     {
         $links = $this->createProvider()->getLinks();
 
-        $this->assertSame(['social_calendar', 'social_series', 'social_drafts', 'social_slots', 'social_connections'], array_keys($links));
-        $this->assertSame(SocialCalendarController::DRAFTS_ROUTE, $links['social_drafts']['name']);
-        $this->assertSame('ROLE_EDITOR', $links['social_drafts']['role']);
+        $this->assertSame(['social_calendar', 'social_slots', 'social_connections'], array_keys($links));
         $this->assertSame(SocialSlotsController::ROUTE, $links['social_slots']['name']);
-        $this->assertSame(SocialCalendarController::SERIES_ROUTE, $links['social_series']['name']);
-        $this->assertSame('ROLE_EDITOR', $links['social_series']['role']);
         $this->assertSame(SocialCalendarController::ROUTE, $links['social_calendar']['name']);
         $this->assertSame('ROLE_EDITOR', $links['social_calendar']['role']);
         $this->assertSame(SocialConnectionsController::ROUTE, $links['social_connections']['name']);

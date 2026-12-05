@@ -1,5 +1,8 @@
 {% extends '@EasyAdmin/page/content.html.twig' %}
 
+{# EasyAdmin's form theme for the editor's layout, labels above their fields, a page of its own not getting the dashboard's #}
+{% form_theme form with ['@EasyAdmin/crud/form_theme.html.twig'] %}
+
 {# What a slot's pace says beside its time: one week in two from its first week, a rank of the month, a date of the month #}
 {% macro pace(slot) %}
     {%- if slot.pace == 'fortnight' -%}
@@ -20,136 +23,126 @@
     </form>
 {% endmacro %}
 
-{# A slot on the week: its time, its name, its pace when it is not every week, the series or the key it serves, its instructions, flagged when another slot falls on the same minute #}
+{# A slot on the week, one short line: its time and its name, its pace when it is not every week, flagged when another slot falls on the same minute; the rest is read in the editor #}
 {% macro item(slot, clashes, editing) %}
     {% set others = clashes[slot.id] ?? [] %}
-    <a href="{{ path('management_social_slots', {slot: slot.id}) }}" class="d-block border rounded p-2 mb-2 text-decoration-none{{ others is not empty ? ' border-danger' : '' }}{{ editing ? ' bg-primary-subtle' : '' }}">
-        <strong class="d-block">{{ slot.time }} · {{ slot.label }}</strong>
-        {% set pace = _self.pace(slot) %}
+    {% set pace = _self.pace(slot) %}
+    <a href="{{ path('management_social_slots', {slot: slot.id}) }}#social-plan-editor" class="social-plan-slot{{ others is not empty ? ' is-clash' : '' }}{{ editing ? ' is-active' : '' }}"{% if others is not empty %} title="{{ 'label.social_slot_clash'|trans({'%slots%': others|map(o => o.label)|join(', ')}, 'social') }}"{% endif %}>
+        <strong>{{ slot.time }}</strong> {{ slot.label }}
+        {% if slot.series %}<i class="fa fa-layer-group text-body-secondary" title="{{ slot.series.title }}"></i>{% endif %}
+        {% if others is not empty %}<i class="fa fa-triangle-exclamation text-danger"></i>{% endif %}
         {% if pace|trim %}<small class="d-block text-body-secondary">{{ pace }}</small>{% endif %}
-        {% if slot.series %}<small class="d-block text-body-secondary"><i class="fa fa-layer-group"></i> {{ slot.series.title }}</small>{% endif %}
-        {% if slot.slotKey %}<small class="d-block text-body-secondary"><i class="fa fa-key"></i> {{ slot.slotKey }}</small>{% endif %}
-        {% if slot.instructions %}<small class="d-block text-body mt-1 social-slot-instructions">{{ slot.instructions|nl2br }}</small>{% endif %}
-        {% if others is not empty %}<small class="d-block text-danger"><i class="fa fa-triangle-exclamation"></i> {{ 'label.social_slot_clash'|trans({'%slots%': others|map(o => o.label)|join(', ')}, 'social') }}</small>{% endif %}
     </a>
 {% endmacro %}
 
-{# The communication plan (see SocialSlotsController): the slots by day and time with their instructions, the highlights of the year and the tone, a click opening a slot or a highlight in the form beside them #}
+{# The communication plan (see SocialSlotsController): a compact week, a click opening a slot in the editor below it, the series, the highlights and the tone folded under it #}
 {% block main %}
-    <h1>{{ 'label.social_slots'|trans({}, 'social') }}</h1>
-    <p class="text-body-secondary">{{ 'label.info_social_slots'|trans({}, 'social') }}</p>
+    <div class="d-flex flex-wrap align-items-center justify-content-between gap-2">
+        <h1 class="mb-0">{{ 'label.social_slots'|trans({}, 'social') }}</h1>
+        <twig:ea:Button htmlElement="a" href="{{ path('management_social_slots', {slot: 0}) }}#social-plan-editor" color="primary" icon="fa fa-plus" class="social-slot-new">{{ 'label.social_slot_new'|trans({}, 'social') }}</twig:ea:Button>
+    </div>
+    <p class="text-body-secondary mt-2">{{ 'label.info_social_slots'|trans({}, 'social') }}</p>
 
-    <div class="row g-4">
-        <div class="col-12 col-xl-8">
-            <div class="table-responsive">
-                <table class="table table-borderless align-top">
-                    <thead>
-                        <tr>{% for day in 1..7 %}<th scope="col" class="text-center">{{ ('label.social_series_weekday_' ~ day)|trans({}, 'social') }}</th>{% endfor %}</tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            {% for slots in days %}
-                                <td class="align-top">
-                                    {% for item in slots %}{{ _self.item(item, clashes, item.id == slot.id) }}{% endfor %}
-                                </td>
-                            {% endfor %}
-                        </tr>
-                    </tbody>
-                </table>
+    <div class="social-plan-week">
+        {% for slots in days %}
+            <div class="social-plan-day">
+                <h2 class="social-plan-day-name">{{ ('label.social_series_weekday_' ~ loop.index)|trans({}, 'social') }}</h2>
+                {% for item in slots %}{{ _self.item(item, clashes, item.id == slot.id) }}{% endfor %}
             </div>
+        {% endfor %}
+    </div>
 
-            {% if month_days is not empty %}
-                <h2 class="h5">{{ 'label.social_slot_pace_month_day'|trans({}, 'social') }}</h2>
-                <div class="d-flex flex-wrap gap-2">
-                    {% for item in month_days %}<div>{{ _self.item(item, clashes, item.id == slot.id) }}</div>{% endfor %}
-                </div>
-            {% endif %}
-
-            {% if days|filter(d => d is not empty) is empty and month_days is empty %}
-                <p>{{ 'label.social_slots_none'|trans({}, 'social') }}</p>
-            {% endif %}
-
-            {# The series prolonged on the slots, their drafts laid again on them once a slot moved #}
-            {% if series is not empty %}
-                <h2 class="h5 mt-4">{{ 'label.social_slots_series'|trans({}, 'social') }}</h2>
-                <ul class="list-unstyled">
-                    {% for row in series %}
-                        <li class="d-flex flex-wrap align-items-center gap-2 mb-2">
-                            <span>{{ row.series.title }}</span>
-                            {% if row.off > 0 %}
-                                <span class="badge text-bg-warning">{{ 'label.social_slots_off'|trans({'%count%': row.off}, 'social') }}</span>
-                                <form method="post" action="{{ relay_url }}">
-                                    <input type="hidden" name="token" value="{{ csrf_token(token) }}">
-                                    <input type="hidden" name="series" value="{{ row.series.id }}">
-                                    <twig:ea:Button icon="fa fa-arrows-rotate" size="sm" class="social-slots-relay">{{ 'label.social_slots_relay'|trans({}, 'social') }}</twig:ea:Button>
-                                </form>
-                            {% else %}
-                                <span class="badge text-bg-success">{{ 'label.social_slots_on'|trans({}, 'social') }}</span>
-                            {% endif %}
-                        </li>
-                    {% endfor %}
-                </ul>
-            {% endif %}
-
-            {# The highlights of the year, by date, a click opening one in the form #}
-            <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mt-4">
-                <h2 class="h5 mb-0">{{ 'label.social_highlights'|trans({}, 'social') }}</h2>
-                <twig:ea:Button htmlElement="a" href="{{ path('management_social_slots', {highlight: 0}) }}" size="sm" icon="fa fa-plus" class="social-highlight-new">{{ 'label.social_highlight_new'|trans({}, 'social') }}</twig:ea:Button>
-            </div>
-            <p class="small text-body-secondary">{{ 'label.info_social_highlights'|trans({}, 'social') }}</p>
-            {% if highlights is empty %}
-                <p>{{ 'label.social_highlights_none'|trans({}, 'social') }}</p>
-            {% else %}
-                <ul class="list-unstyled">
-                    {% for item in highlights %}
-                        <li class="mb-2">
-                            <a href="{{ path('management_social_slots', {highlight: item.id}) }}" class="d-block border rounded p-2 text-decoration-none{{ highlight and highlight.id == item.id ? ' bg-primary-subtle' : '' }}">
-                                <strong>{{ item.day|date(item.yearly ? 'd/m' : 'd/m/Y') }} · {{ item.title }}</strong>
-                                {% if item.yearly %}<small class="text-body-secondary"> · {{ 'label.social_highlight_yearly'|trans({}, 'social') }}</small>{% endif %}
-                                {% if item.instructions %}<small class="d-block text-body mt-1">{{ item.instructions|nl2br }}</small>{% endif %}
-                            </a>
-                        </li>
-                    {% endfor %}
-                </ul>
-            {% endif %}
-
-            {# The site's tone, the one its AI writes the posts in, edited in the site's configuration #}
-            <h2 class="h5 mt-4">{{ 'label.social_plan_tone'|trans({}, 'social') }}</h2>
-            {% if tone %}
-                <p class="social-plan-tone">{{ tone|nl2br }}</p>
-            {% else %}
-                <p class="text-body-secondary">{{ 'label.social_plan_tone_none'|trans({}, 'social') }}</p>
-            {% endif %}
+    {% if month_days is not empty %}
+        <h2 class="h6 mt-3">{{ 'label.social_slot_pace_month_day'|trans({}, 'social') }}</h2>
+        <div class="d-flex flex-wrap gap-2">
+            {% for item in month_days %}{{ _self.item(item, clashes, item.id == slot.id) }}{% endfor %}
         </div>
+    {% endif %}
 
-        <div class="col-12 col-xl-4">
+    {% if days|filter(d => d is not empty) is empty and month_days is empty %}
+        <p class="mt-3">{{ 'label.social_slots_none'|trans({}, 'social') }}</p>
+    {% endif %}
+
+    {# The slot or the highlight asked for, full width under the week #}
+    {% if editing %}
+        <section id="social-plan-editor" class="social-plan-editor">
             {% if highlight %}
                 <h2 class="h5">{{ (highlight.id ? 'label.social_highlight_edit' : 'label.social_highlight_new')|trans({}, 'social') }}</h2>
                 {{ form_start(form, {attr: {class: 'social-highlight-form'}}) }}
-                    {{ form_widget(form) }}
+                    {{ form_widget(form, {attr: {class: 'social-plan-fields'}}) }}
                     <div class="d-flex flex-wrap gap-2">
                         <twig:ea:Button color="primary" icon="fa fa-check">{{ 'action.save'|trans({}, 'EasyAdminBundle') }}</twig:ea:Button>
-                        <twig:ea:Button htmlElement="a" href="{{ path('management_social_slots') }}" variant="link">{{ 'label.social_slot_new'|trans({}, 'social') }}</twig:ea:Button>
+                        <twig:ea:Button htmlElement="a" href="{{ path('management_social_slots') }}" variant="link">{{ 'action.cancel'|trans({}, 'EasyAdminBundle') }}</twig:ea:Button>
                     </div>
                 {{ form_end(form) }}
-
-                {% if highlight.id %}
-                    {{ _self.delete_form(highlight_delete_url, token, highlight.id) }}
-                {% endif %}
+                {% if highlight.id %}{{ _self.delete_form(highlight_delete_url, token, highlight.id) }}{% endif %}
             {% else %}
                 <h2 class="h5">{{ (slot.id ? 'label.social_slot_edit' : 'label.social_slot_new')|trans({}, 'social') }}</h2>
                 {{ form_start(form, {attr: {class: 'social-slot-form'}}) }}
-                    {{ form_widget(form) }}
+                    {{ form_widget(form, {attr: {class: 'social-plan-fields'}}) }}
                     <div class="d-flex flex-wrap gap-2">
                         <twig:ea:Button color="primary" icon="fa fa-check">{{ 'action.save'|trans({}, 'EasyAdminBundle') }}</twig:ea:Button>
-                        {% if slot.id %}<twig:ea:Button htmlElement="a" href="{{ path('management_social_slots') }}" variant="link">{{ 'label.social_slot_new'|trans({}, 'social') }}</twig:ea:Button>{% endif %}
+                        <twig:ea:Button htmlElement="a" href="{{ path('management_social_slots') }}" variant="link">{{ 'action.cancel'|trans({}, 'EasyAdminBundle') }}</twig:ea:Button>
                     </div>
                 {{ form_end(form) }}
-
-                {% if slot.id %}
-                    {{ _self.delete_form(delete_url, token, slot.id) }}
-                {% endif %}
+                {% if slot.id %}{{ _self.delete_form(delete_url, token, slot.id) }}{% endif %}
             {% endif %}
-        </div>
-    </div>
+        </section>
+    {% endif %}
+
+    {# The series prolonged on the slots, open when some of their drafts stand off them, to lay them again #}
+    {% if series is not empty %}
+        {% set off = series|filter(row => row.off > 0) is not empty %}
+        <details class="social-plan-section"{{ off ? ' open' : '' }}>
+            <summary>{{ 'label.social_slots_series'|trans({}, 'social') }}{% if off %} <i class="fa fa-triangle-exclamation text-warning"></i>{% endif %}</summary>
+            <ul class="list-unstyled mt-2">
+                {% for row in series %}
+                    <li class="d-flex flex-wrap align-items-center gap-2 mb-2">
+                        <span>{{ row.series.title }}</span>
+                        {% if row.off > 0 %}
+                            <span class="badge text-bg-warning">{{ 'label.social_slots_off'|trans({'%count%': row.off}, 'social') }}</span>
+                            <form method="post" action="{{ relay_url }}">
+                                <input type="hidden" name="token" value="{{ csrf_token(token) }}">
+                                <input type="hidden" name="series" value="{{ row.series.id }}">
+                                <twig:ea:Button icon="fa fa-arrows-rotate" size="sm" class="social-slots-relay">{{ 'label.social_slots_relay'|trans({}, 'social') }}</twig:ea:Button>
+                            </form>
+                        {% else %}
+                            <span class="badge text-bg-success">{{ 'label.social_slots_on'|trans({}, 'social') }}</span>
+                        {% endif %}
+                    </li>
+                {% endfor %}
+            </ul>
+        </details>
+    {% endif %}
+
+    {# The highlights of the year, one line each by date, a click opening one in the editor #}
+    <details class="social-plan-section social-plan-highlights"{{ highlight ? ' open' : '' }}>
+        <summary>{{ 'label.social_highlights'|trans({}, 'social') }}</summary>
+        <p class="small text-body-secondary mt-2">{{ 'label.info_social_highlights'|trans({}, 'social') }}</p>
+        <twig:ea:Button htmlElement="a" href="{{ path('management_social_slots', {highlight: 0}) }}#social-plan-editor" size="sm" icon="fa fa-plus" class="social-highlight-new mb-2">{{ 'label.social_highlight_new'|trans({}, 'social') }}</twig:ea:Button>
+        {% if highlights is empty %}
+            <p>{{ 'label.social_highlights_none'|trans({}, 'social') }}</p>
+        {% else %}
+            <ul class="list-unstyled">
+                {% for item in highlights %}
+                    <li>
+                        <a href="{{ path('management_social_slots', {highlight: item.id}) }}#social-plan-editor" class="social-plan-slot{{ highlight and highlight.id == item.id ? ' is-active' : '' }}">
+                            <strong>{{ item.day|date(item.yearly ? 'd/m' : 'd/m/Y') }}</strong> {{ item.title }}
+                            {% if item.yearly %}<small class="text-body-secondary"> · {{ 'label.social_highlight_yearly'|trans({}, 'social') }}</small>{% endif %}
+                        </a>
+                    </li>
+                {% endfor %}
+            </ul>
+        {% endif %}
+    </details>
+
+    {# The site's tone, the one its AI writes the posts in, edited in the site's configuration #}
+    <details class="social-plan-section">
+        <summary>{{ 'label.social_plan_tone'|trans({}, 'social') }}</summary>
+        {% if tone %}
+            <p class="social-plan-tone mt-2">{{ tone|nl2br }}</p>
+        {% else %}
+            <p class="text-body-secondary mt-2">{{ 'label.social_plan_tone_none'|trans({}, 'social') }}</p>
+        {% endif %}
+    </details>
 {% endblock main %}

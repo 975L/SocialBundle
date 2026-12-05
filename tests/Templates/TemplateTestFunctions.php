@@ -26,6 +26,7 @@ final class TemplateTestFunctions extends AbstractExtension
             new TwigFunction('asset', static fn (string $path): string => '/' . ltrim($path, '/')),
             new TwigFunction('asset_exists', static fn (string $path): bool => true),
             new TwigFunction('social_link_icon', static fn (string $network): ?string => 'linkedin' === $network ? null : 'bundles/c975lsocial/icons/' . $network . '.svg'),
+            new TwigFunction('social_link_label', static fn (string $network): string => ucfirst($network)),
         ];
     }
 

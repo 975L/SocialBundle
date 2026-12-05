@@ -1,0 +1,26 @@
+{# The links of the list's row, one per line: the network's glyph and name as the real render writes them (see blocks/SocialLinks.html.twig), then its address #}
+{% set links = entity.instance.data.links ?? [] %}
+{% if links is empty %}
+    <span class="text-muted">{{ 'label.social_links_none'|trans({}, 'social') }}</span>
+{% else %}
+    <ul class="list-unstyled mb-0">
+        {% for link in links %}
+            {% set network = link.network|default('') %}
+            {% set url = link.url|default('') %}
+            {% set label = network is not empty ? social_link_label(network) : link.customLabel|default(url) %}
+            {% set icon = network is not empty ? social_link_icon(network) : link.customIcon|default(null) %}
+            <li class="d-flex align-items-center gap-2 py-1">
+                {% if icon is not empty %}
+                    <twig:c975LUi:Image:Icon src="{{ icon }}" width="20" height="20" />
+                {% endif %}
+                <strong>{{ label }}</strong>
+                {# A link only for a web address, what was typed being shown as it is otherwise #}
+                {% if url matches '{^https?://}i' %}
+                    <a href="{{ url }}" target="_blank" rel="noopener" class="small text-muted text-break">{{ url }}</a>
+                {% else %}
+                    <span class="small text-muted text-break">{{ url }}</span>
+                {% endif %}
+            </li>
+        {% endfor %}
+    </ul>
+{% endif %}

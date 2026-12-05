@@ -414,7 +414,7 @@ class SocialCalendarBehaviourTest extends JsCase
         $this->assertTrue($sent['held'], 'The button was not held while every draft was approved.');
     }
 
-    // On a series' page, a post approved from its panel names the next draft to open once reloaded, the approved ones in between skipped - not when taken back to a draft, nor approved from its card, nor on the calendar
+    // On a series' page, a post approved from its panel names the next draft to open once reloaded, across the days, the approved ones in between skipped - not when taken back to a draft, nor approved from its card, nor on the calendar
     public function testAPostApprovedOnTheSeriesPageOpensTheNextDraft(): void
     {
         $next = $this->calendar(
@@ -425,7 +425,7 @@ class SocialCalendarBehaviourTest extends JsCase
              };
              await panel();
              item("approve").click(); await frame(); await frame();
-             root.querySelector("[data-controller=social-calendar]").insertAdjacentHTML("afterbegin", \'<div class="social-series-review-grid"><article class="social-series-review-card is-draft"><a data-panel-id="7"></a><button data-name="card-approve" data-action="social-calendar#place" data-post-id="7" data-to="approve"></button></article><article class="social-series-review-card is-approved"><a data-panel-id="8"></a></article><article class="social-series-review-card is-draft"><a data-panel-id="9"></a></article></div>\');
+             root.querySelector("[data-controller=social-calendar]").insertAdjacentHTML("afterbegin", \'<div class="social-series-review-grid"><div class="social-series-review-day-group"><article class="social-series-review-card is-draft"><a data-panel-id="7"></a><button data-name="card-approve" data-action="social-calendar#place" data-post-id="7" data-to="approve"></button></article><article class="social-series-review-card is-approved"><a data-panel-id="8"></a></article></div><div class="social-series-review-day-group"><article class="social-series-review-card is-draft"><a data-panel-id="9"></a></article></div></div>\');
              await frame();
              await panel();
              item("unapprove").click(); await frame(); await frame();

@@ -64,7 +64,7 @@ class SocialDraftImporterTest extends TestCase
         $publisher->method('supportsReshare')->willReturnCallback(static fn (string $network): bool => 'linkedin' === $network);
         $publisher->method('supportsRepost')->willReturnCallback(static fn (string $network): bool => 'bluesky' === $network);
         $publisher->method('supportsStory')->willReturnCallback(static fn (string $network): bool => 'bluesky' === $network);
-        $publisher->method('findContent')->willReturnCallback(static fn (string $type, string $id): ?SocialContent => 'book' === $type && \in_array($id, ['12', '13'], true) ? new SocialContent($id, 'Le Cerf-volant', 'https://example.org/histoire/cerf-volant', imageUrl: 'https://example.org/cover.jpg') : null);
+        $publisher->method('findContentOf')->willReturnCallback(static fn (string $source): ?SocialContent => \in_array($source, ['book:12', 'book:13'], true) ? new SocialContent(substr($source, 5), 'Le Cerf-volant', 'https://example.org/histoire/cerf-volant', imageUrl: 'https://example.org/cover.jpg') : null);
         $publisher->method('isHeldOutside')->willReturnCallback(static fn (string $type, string $id, ?SocialSeries $own): bool => null === $own && \in_array($type . ':' . $id, $held, true));
         $publisher->method('createManual')->willReturnCallback(static function (\DateTimeImmutable $at): SocialPost {
             $post = new SocialPost(SocialPost::SOURCE_MANUAL, 'id', '', '', null, $at);

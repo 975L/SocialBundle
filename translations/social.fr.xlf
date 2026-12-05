@@ -272,7 +272,7 @@
             </trans-unit>
             <trans-unit id="2_2asy8">
                 <source>description.guided_step_social_posts_approve</source>
-                <target>Ce bouton en forme de calendrier coché valide la publication : elle partira d'elle-même à sa date prévue, au lieu d'être envoyée tout de suite. Cochez plusieurs brouillons pour les valider ensemble avec « Valider la sélection ». Un brouillon vous est rappelé par e-mail chaque matin, dès deux jours avant et jusqu'à sa validation.</target>
+                <target>De retour sur le calendrier, rouvrez la publication : « Valider », dans son panneau, la confie à sa date prévue : elle partira d'elle-même, au lieu d'être envoyée tout de suite. « Brouillons à valider » en valide plusieurs ensemble. Un brouillon vous est rappelé par e-mail chaque matin, dès deux jours avant et jusqu'à sa validation.</target>
             </trans-unit>
             <trans-unit id="cJ_J6x4">
                 <source>description.guided_step_social_posts_change_content</source>
@@ -280,11 +280,11 @@
             </trans-unit>
             <trans-unit id="hq1t6co">
                 <source>description.guided_step_social_posts_edit</source>
-                <target>Le bouton crayon ouvre la publication : un texte par réseau, chacun limité à la longueur que ce réseau accepte, sous les photos ou la vidéo qui partiront avec.</target>
+                <target>Cliquez sur une publication, puis sur « Écran complet » dans son panneau : un texte par réseau, chacun limité à la longueur que ce réseau accepte, sous les photos ou la vidéo qui partiront avec.</target>
             </trans-unit>
             <trans-unit id="xXIWC.O">
                 <source>description.guided_step_social_posts_open</source>
-                <target>Chaque publication a sa date et son heure. Celles en brouillon attendent ici votre relecture, puis votre validation.</target>
+                <target>Chaque publication a sa place sur le calendrier, à sa date et son heure. Celles en brouillon, en rouge, attendent votre relecture, puis votre validation.</target>
             </trans-unit>
             <trans-unit id="hc6ecvb">
                 <source>description.guided_step_social_posts_prepare</source>
@@ -292,7 +292,7 @@
             </trans-unit>
             <trans-unit id="SvQRq5R">
                 <source>description.guided_step_social_posts_publish</source>
-                <target>De retour sur la liste, le bouton en forme d'avion en papier envoie la publication sur chaque réseau qui ne l'a pas encore reçue. Un réseau qui refuse garde son message d'erreur, et « Publier » le retente.</target>
+                <target>« Publier », dans le panneau de la publication, l'envoie tout de suite sur chaque réseau qui ne l'a pas encore reçue. Un réseau qui refuse garde son message d'erreur, et « Publier » le retente.</target>
             </trans-unit>
             <trans-unit id="QWFdKJe">
                 <source>description.guided_step_social_posts_series</source>
@@ -324,7 +324,7 @@
             </trans-unit>
             <trans-unit id="9.bO7zc">
                 <source>description.guided_step_social_series_open</source>
-                <target>L'écran de série, que « Générer une série » ouvre aussi depuis les publications et le calendrier : combien de brouillons, à partir de quand, sur quels réseaux.</target>
+                <target>L'écran de série, que « Générer une série » ouvre aussi depuis le calendrier : combien de brouillons, à partir de quand, sur quels réseaux.</target>
             </trans-unit>
             <trans-unit id="bP6r1Lp">
                 <source>description.guided_step_social_series_open_panel</source>
@@ -336,7 +336,7 @@
             </trans-unit>
             <trans-unit id="1LrVmDy">
                 <source>description.guided_step_social_series_review</source>
-                <target>Le menu « Séries », ou « Voir la série » dans le panneau d'un de ses posts, montre tous ses posts à venir côte à côte : validez-les un à un, cochez ou décochez un réseau sur son badge, lisez une vidéo d'un clic. Un post sans image le signale. Les filtres séparent ceux à valider de ceux validés.</target>
+                <target>« Séries », en haut du calendrier, ou « Voir la série » dans le panneau d'un de ses posts, montre tous ses posts à venir côte à côte : validez-les un à un, cochez ou décochez un réseau sur son badge, lisez une vidéo d'un clic. Un post sans image le signale. Les filtres séparent ceux à valider de ceux validés.</target>
             </trans-unit>
             <trans-unit id="i3T88kV">
                 <source>description.guided_step_social_share_buttons_anchor</source>
@@ -372,7 +372,7 @@
             </trans-unit>
             <trans-unit id="w9By57C">
                 <source>description.guided_step_social_slots_highlights</source>
-                <target>Un temps fort est une date qui compte, une fois ou chaque année, avec ce qu'il faut publier : le plan des jours à venir le signale tant qu'il n'a pas de post.</target>
+                <target>Dépliez « Temps forts », puis cliquez sur « Ajouter un temps fort ». Un temps fort est une date qui compte, une fois ou chaque année, avec ce qu'il faut publier : le plan des jours à venir le signale tant qu'il n'a pas de post.</target>
             </trans-unit>
             <trans-unit id="H2E3UgN">
                 <source>description.guided_step_social_slots_instructions</source>
@@ -380,7 +380,7 @@
             </trans-unit>
             <trans-unit id="Yaw_48M">
                 <source>description.guided_step_social_slots_new</source>
-                <target>Donnez-lui un nom, une fréquence (chaque semaine, une semaine sur deux, une fois par mois au rang ou à date fixe) et une heure au quart d'heure.</target>
+                <target>Cliquez sur « Nouveau créneau », puis donnez-lui un nom, une fréquence (chaque semaine, une semaine sur deux, une fois par mois au rang ou à date fixe) et une heure au quart d'heure.</target>
             </trans-unit>
             <trans-unit id="sJEZ3fW">
                 <source>description.guided_step_social_slots_open</source>
@@ -646,10 +646,6 @@
                 <source>flash.social_media_picked</source>
                 <target>%count% média(s) ajouté(s).</target>
             </trans-unit>
-            <trans-unit id="i2TxptH">
-                <source>flash.social_post_approved</source>
-                <target>« %title% » est validée : elle partira à sa date prévue.</target>
-            </trans-unit>
             <trans-unit id="87Pcbcr">
                 <source>flash.social_post_draft</source>
                 <target>Préparée pour %network%, en attente de votre relecture.</target>
@@ -673,14 +669,6 @@
             <trans-unit id="CfxlZSK">
                 <source>flash.social_post_publishing</source>
                 <target>Cette publication est déjà en cours d'envoi : attendez qu'elle se termine.</target>
-            </trans-unit>
-            <trans-unit id="52E_8Ux">
-                <source>flash.social_post_unapproved</source>
-                <target>« %title% » est remise en brouillon et attend de nouveau votre relecture.</target>
-            </trans-unit>
-            <trans-unit id="TbRULOl">
-                <source>flash.social_posts_approved</source>
-                <target>%count% publication(s) validée(s) : elles partiront à leur date.</target>
             </trans-unit>
             <trans-unit id="1ZZu95h">
                 <source>flash.social_series_delete_sending</source>
@@ -1320,7 +1308,7 @@
             </trans-unit>
             <trans-unit id="WTphy6s">
                 <source>label.guided_step_social_posts_open</source>
-                <target>Ouvrir les publications</target>
+                <target>Ouvrir le calendrier</target>
             </trans-unit>
             <trans-unit id="P0gG9kM">
                 <source>label.guided_step_social_posts_planned_at</source>
@@ -1564,11 +1552,11 @@
             </trans-unit>
             <trans-unit id="k1q7HYe">
                 <source>label.info_social_calendar</source>
-                <target>Le calendrier des publications : ce qui est parti, et chaque publication à venir à sa date et heure. Cliquez sur une publication pour l'ouvrir.</target>
+                <target>Le calendrier des publications : ce qui est parti, et chaque publication à venir à sa date et heure. Cliquez sur une publication pour l'ouvrir, la valider ou la publier tout de suite ; les boutons du haut en créent une, la préparent depuis une adresse, génèrent une série, ouvrent les séries ou les brouillons à valider.</target>
             </trans-unit>
             <trans-unit id="G03WcyU">
                 <source>label.info_social_connections</source>
-                <target>Les réseaux auxquels le site se connecte. Une fois connectés, ils reçoivent les publications préparées dans l'écran « Publications », sans autre réglage à activer. Google donne accès aux avis de votre fiche d'établissement.</target>
+                <target>Les réseaux auxquels le site se connecte. Une fois connectés, ils reçoivent les publications préparées sur le « Calendrier », sans autre réglage à activer. Google donne accès aux avis de votre fiche d'établissement.</target>
             </trans-unit>
             <trans-unit id="CJ1xpE7">
                 <source>label.info_social_content_change</source>
@@ -1606,13 +1594,9 @@
                 <source>label.info_social_post_prepare_url</source>
                 <target>L'adresse d'une page, de ce site ou d'un autre : son titre, son résumé et son image de partage deviennent une publication, à relire avant de publier.</target>
             </trans-unit>
-            <trans-unit id="ehHeI2l">
-                <source>label.info_social_posts</source>
-                <target>Les publications préparées pour vos réseaux, un texte par réseau, chacune à sa date. Celles en brouillon attendent votre relecture : corrigez les textes, enregistrez, puis cliquez sur l'icône de calendrier coché (« Valider ») pour qu'elle parte à sa date, ou sur l'avion en papier (« Publier ») pour l'envoyer tout de suite. Supprimer une publication (icône corbeille) l'annule.</target>
-            </trans-unit>
             <trans-unit id="68T_uBv">
                 <source>label.info_social_series</source>
-                <target>Prépare d'un coup une série de brouillons, à intervalle régulier. Ils apparaissent en rouge sur le calendrier : relisez-les, corrigez-les, puis validez-les un par un ou ensemble depuis la liste. Une fois la série partie, générez-en une nouvelle.</target>
+                <target>Prépare d'un coup une série de brouillons, à intervalle régulier. Ils apparaissent en rouge sur le calendrier : relisez-les, corrigez-les, puis validez-les un par un ou ensemble depuis la page de la série. Une fois la série partie, générez-en une nouvelle.</target>
             </trans-unit>
             <trans-unit id="eC05Jip">
                 <source>label.info_social_series_delete</source>
@@ -1628,7 +1612,7 @@
             </trans-unit>
             <trans-unit id="TwS1CzI">
                 <source>label.info_social_slots</source>
-                <target>Le plan de communication du site : ses créneaux de publication posés sur une semaine, chacun avec sa consigne, ses temps forts de l'année et son ton. Une série reliée à un créneau est prolongée dessus, et un brouillon importé qui nomme un créneau par sa clé prend son heure. Deux posts ne partent jamais à la même minute.</target>
+                <target>Les créneaux de publication de la semaine. Cliquez sur un créneau pour l'ouvrir.</target>
             </trans-unit>
             <trans-unit id="WjZtbyj">
                 <source>label.info_tiktok_connect</source>
@@ -2102,6 +2086,10 @@
                 <source>label.social_links</source>
                 <target>Réseaux sociaux</target>
             </trans-unit>
+            <trans-unit id="WW4VPUW">
+                <source>label.social_links_none</source>
+                <target>Aucun lien pour l'instant</target>
+            </trans-unit>
             <trans-unit id="w1pJ779">
                 <source>label.social_media_alt</source>
                 <target>Description (texte alternatif)</target>
@@ -2229,10 +2217,6 @@
             <trans-unit id="cCYS3xz">
                 <source>label.social_post_approve</source>
                 <target>Valider</target>
-            </trans-unit>
-            <trans-unit id="qx31nDf">
-                <source>label.social_post_approve_selection</source>
-                <target>Valider la sélection</target>
             </trans-unit>
             <trans-unit id="1K_xpba">
                 <source>label.social_post_comment</source>

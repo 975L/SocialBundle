@@ -1441,6 +1441,8 @@ class SocialPublisherTest extends TestCase
         $this->assertSame(['book'], array_column($publisher->freeContents(['book'], 10), 'source'));
         $this->assertSame('Fresh', $publisher->findContent('book', '12')?->title);
         $this->assertNull($publisher->findContent('page', '1'));
+        $this->assertSame('Fresh', $publisher->findContentOf('book:12')?->title);
+        $this->assertNull($publisher->findContentOf('book'));
     }
 
     // The contents still free among a series' sources: a group picked asked of its source, which keeps its own contents, a whole source all of them

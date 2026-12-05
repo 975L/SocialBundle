@@ -15,10 +15,12 @@ use EasyCorp\Bundle\EasyAdminBundle\Twig\Component\Alert;
 use EasyCorp\Bundle\EasyAdminBundle\Twig\Component\Badge;
 use EasyCorp\Bundle\EasyAdminBundle\Twig\Component\Button;
 use EasyCorp\Bundle\EasyAdminBundle\Twig\Component\Icon;
+use EasyCorp\Bundle\EasyAdminBundle\Twig\EasyAdminTwigExtension;
 use Symfony\Bundle\FrameworkBundle\FrameworkBundle;
 use Symfony\Bundle\FrameworkBundle\Kernel\MicroKernelTrait;
 use Symfony\Bundle\TwigBundle\TwigBundle;
 use Symfony\Component\DependencyInjection\Loader\Configurator\ContainerConfigurator;
+use Symfony\Component\DependencyInjection\ServiceLocator;
 use Symfony\Component\HttpKernel\Kernel;
 use Symfony\UX\TwigComponent\TwigComponentBundle;
 use Twig\Environment;
@@ -96,5 +98,9 @@ class TemplateTestKernel extends Kernel
         // The layout the pages extend reduced to its block, ahead of EasyAdmin's own templates
         $services->set('test.twig.layout_loader', ArrayLoader::class)->args([['@EasyAdmin/page/content.html.twig' => '{%% block main %%}{%% endblock %%}']])->tag('twig.loader', ['priority' => 10]);
         $services->set('test.twig.functions', TemplateTestFunctions::class)->tag('twig.extension');
+
+        // EasyAdmin's own Twig extension, which its form theme reads, its admin context absent
+        $services->set('test.ea.locator', ServiceLocator::class)->args([[]]);
+        $services->set(EasyAdminTwigExtension::class)->args([service('test.ea.locator'), service('test.admin_context_provider'), service('translator')])->tag('twig.extension');
     }
 }

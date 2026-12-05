@@ -117,17 +117,6 @@ class SocialPostRepository extends ServiceEntityRepository
             ->getResult();
     }
 
-    // How many posts are planned before the moment: the list, in planned order, opens on the page that follows them
-    public function countPlannedBefore(\DateTimeImmutable $moment): int
-    {
-        return (int) $this->createQueryBuilder('p')
-            ->select('COUNT(p.id)')
-            ->where('p.plannedAt < :moment')
-            ->setParameter('moment', $moment)
-            ->getQuery()
-            ->getSingleScalarResult();
-    }
-
     // The minutes among $moments a post already holds, whatever its networks, with that post's title - the posts of $exceptIds, the ones being moved, left out: two posts never go out at the same minute on a site, one post going to several networks instead
     /**
      * @param list<\DateTimeImmutable> $moments

@@ -16,7 +16,7 @@
                 <twig:ea:Button htmlElement="a" href="{{ sibling.edit_url }}" size="sm" icon="fa fa-chevron-{{ direction == 'previous' ? 'left' : 'right' }}" data-action="social-calendar#open" data-panel-id="{{ sibling.id }}" title="{{ ('label.social_calendar_panel_' ~ direction)|trans({}, 'social') }}" aria-label="{{ ('label.social_calendar_panel_' ~ direction)|trans({}, 'social') }}" />
             {% endif %}
         {% endfor %}
-        <twig:ea:Button htmlElement="a" href="{{ post.edit_url }}" size="sm" icon="fa fa-up-right-from-square">{{ 'label.social_calendar_edit_texts'|trans({}, 'social') }}</twig:ea:Button>
+        <twig:ea:Button htmlElement="a" href="{{ post.edit_url }}" size="sm" icon="fa fa-up-right-from-square" class="social-calendar-edit">{{ 'label.social_calendar_edit_texts'|trans({}, 'social') }}</twig:ea:Button>
         <twig:ea:Button type="button" size="sm" data-action="social-calendar#closePanel">{{ 'label.social_calendar_close'|trans({}, 'social') }}</twig:ea:Button>
     </div>
 </div>
@@ -47,6 +47,10 @@
     {% set own_draft = state == 'draft' and post.planned_at > date() ? 1 : 0 %}
     {% if series_drafts > own_draft %}
         <twig:ea:Button type="button" color="success" size="sm" icon="fa fa-layer-group" data-action="social-calendar#place" data-post-id="{{ post.id }}" data-to="approve-series">{{ 'label.social_calendar_approve_series'|trans({'%count%': series_drafts}, 'social') }}</twig:ea:Button>
+    {% endif %}
+    {# Sent at once on the networks it has not gone out on yet, rather than at its moment #}
+    {% if publish_url %}
+        <twig:ea:Button htmlElement="a" href="{{ publish_url }}" size="sm" icon="fa fa-paper-plane" class="social-calendar-publish">{{ 'label.social_post_publish'|trans({}, 'social') }}</twig:ea:Button>
     {% endif %}
     {% if series_url %}
         <twig:ea:Button htmlElement="a" href="{{ series_url }}" size="sm" icon="fa fa-table-cells">{{ 'label.social_calendar_series_view'|trans({}, 'social') }}</twig:ea:Button>

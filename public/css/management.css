@@ -619,11 +619,29 @@
   gap: 0.75rem;
 }
 
-/* The drafts' page: a day heading the cards it starts, across the whole grid, so the cards stay siblings from one day to the next */
-.social-series-review-day {
-  grid-column: 1/-1;
-  margin: 0.5rem 0 0;
-  font-size: 1rem;
+/* The drafts' page in one row wrapping, each day its label standing upright before its cards, going to the next line with them */
+.social-drafts-review .social-series-review-grid {
+  display: flex;
+  flex-wrap: wrap;
+}
+.social-drafts-review .social-series-review-grid .social-series-review-day-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  min-width: 0;
+}
+.social-drafts-review .social-series-review-grid .social-series-review-card {
+  flex: 0 0 160px;
+}
+.social-drafts-review .social-series-review-grid .social-series-review-day {
+  margin: 0;
+  padding: 0.5rem 0.25rem;
+  border-left: 2px solid var(--bs-primary, #0d6efd);
+  font-size: 0.9rem;
+  white-space: nowrap;
+  text-align: end;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
 }
 
 /* The series a card of the drafts' page comes from, on one line */
@@ -635,7 +653,7 @@
 
 /* The radio checked hides the cards it does not show - and the selection with the approved alone, nothing there to approve - no script needed */
 .social-series-review:has(#social-series-filter-todo:checked) .social-series-review-card.is-approved,
-.social-series-review:has(#social-series-filter-todo:checked) .social-series-review-day.is-approved,
+.social-series-review:has(#social-series-filter-todo:checked) .social-series-review-day-group:has(> .social-series-review-day.is-approved),
 .social-series-review:has(#social-series-filter-done:checked) .social-series-review-card:not(.is-approved),
 .social-series-review:has(#social-series-filter-done:checked) .social-series-review-selection {
   display: none;
@@ -878,6 +896,85 @@ img + .social-series-review-no-image {
 
 .social-calendar-dialog-message {
   white-space: pre-line;
+}
+
+.social-plan-week {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+@media (min-width: 992px) {
+  .social-plan-week {
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+  }
+}
+
+.social-plan-day {
+  padding: 0.5rem;
+  background: var(--bs-tertiary-bg, #f5f5f5);
+  border-radius: 4px;
+  min-width: 0;
+}
+
+.social-plan-day-name {
+  margin-bottom: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-align: center;
+  text-transform: capitalize;
+}
+
+.social-plan-slot {
+  display: block;
+  margin-bottom: 0.25rem;
+  padding: 0.25rem 0.5rem;
+  overflow: hidden;
+  color: var(--bs-body-color);
+  text-decoration: none;
+  text-overflow: ellipsis;
+  background: var(--bs-body-bg, #fff);
+  border: 1px solid var(--bs-border-color, #dee2e6);
+  border-radius: 4px;
+}
+.social-plan-slot:hover {
+  border-color: var(--bs-primary, #0d6efd);
+}
+.social-plan-slot.is-clash {
+  border-color: var(--bs-danger, #dc3545);
+}
+.social-plan-slot.is-active {
+  background: var(--bs-primary-bg-subtle, #cfe2ff);
+}
+
+.social-plan-editor {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  border: 1px solid var(--bs-border-color, #dee2e6);
+  border-radius: 4px;
+  scroll-margin-top: 1rem;
+}
+
+.social-plan-fields {
+  display: grid;
+  grid-template-columns: 1fr;
+  column-gap: 1rem;
+}
+@media (min-width: 768px) {
+  .social-plan-fields {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.social-plan-fields > :has(textarea) {
+  grid-column: 1/-1;
+}
+
+.social-plan-section {
+  margin-top: 1.5rem;
+}
+.social-plan-section > summary {
+  font-weight: 600;
+  cursor: pointer;
 }
 
 /*# sourceMappingURL=management.css.map */

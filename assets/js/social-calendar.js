@@ -137,9 +137,12 @@ export default class extends Controller {
         this.send(this.urlValue, new URLSearchParams({ post: button.dataset.postId, to: button.dataset.to }), next);
     }
 
-    // The first draft after the post's card in a series' grid, the approved ones in between skipped - none on the calendar, which has no such grid
+    // The first draft after the post's card in a series' grid, across the days of the drafts' page, the approved ones in between skipped - none on the calendar, which has no such grid
     nextDraft(id) {
-        return this.element.querySelector(`.social-series-review-card:has([data-panel-id="${id}"]) ~ .social-series-review-card.is-draft [data-panel-id]`)?.dataset.panelId ?? null;
+        const cards = [...this.element.querySelectorAll(".social-series-review-card")];
+        const index = cards.findIndex((card) => card.querySelector(`[data-panel-id="${id}"]`));
+
+        return -1 === index ? null : cards.slice(index + 1).find((card) => card.classList.contains("is-draft"))?.querySelector("[data-panel-id]")?.dataset.panelId ?? null;
     }
 
     // Armed per media of the panel as it is read: dragged among the others, it takes the place of the one under the pointer - before it from its left half, after it from its right - the order saved once let go, and put back as it stood when the gesture is cancelled

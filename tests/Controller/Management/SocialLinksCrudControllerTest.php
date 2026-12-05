@@ -180,30 +180,18 @@ class SocialLinksCrudControllerTest extends TestCase
         $this->assertNotNull($actions->getAsDto(Crud::PAGE_EDIT)->getAction(Crud::PAGE_EDIT, 'cancel'));
     }
 
-    public function testConfigureFieldsIndexColumnsJoinLabelsAndUrlsFromLinksData(): void
+    // One column listing the links, rendered by its own template rather than joined into a line of text
+    public function testConfigureFieldsIndexListsTheLinksThroughItsTemplate(): void
     {
         $controller = $this->createController(null);
         $this->setContextEntity($controller, null);
-        $entity = new Block()->setData(['links' => [
-            ['label' => 'Facebook', 'url' => 'https://facebook.com/975l', 'icon' => 'facebook'],
-            ['label' => 'Bluesky', 'url' => 'https://bsky.app/975l', 'icon' => 'bluesky'],
-        ]]);
 
-        $fields = iterator_to_array($controller->configureFields('index'));
-        $dtosByProperty = [];
-        foreach ($fields as $field) {
-            $dto = $field->getAsDto();
-            $dtosByProperty[$dto->getProperty()] = $dto;
-        }
+        $fields = array_filter(iterator_to_array($controller->configureFields('index')), static fn ($field): bool => \in_array(Crud::PAGE_INDEX, $field->getAsDto()->getDisplayedOn()->all(), true));
+        $dtos = array_map(static fn ($field) => $field->getAsDto(), array_values($fields));
 
-        $this->assertSame(
-            'Facebook, Bluesky',
-            ($dtosByProperty['socialLinksLabels']->getFormatValueCallable())(null, $entity)
-        );
-        $this->assertSame(
-            'https://facebook.com/975l, https://bsky.app/975l',
-            ($dtosByProperty['socialLinksUrls']->getFormatValueCallable())(null, $entity)
-        );
+        $this->assertSame(['socialLinksList'], array_map(static fn ($dto): string => $dto->getProperty(), $dtos));
+        $this->assertSame('@c975LSocial/management/social_links_field.html.twig', $dtos[0]->getTemplatePath());
+        $this->assertFalse($dtos[0]->isSortable());
     }
 
     // HiddenField, not Field/TextField: "data" is a Doctrine JSON column, a plain Field would get silently rebuilt into an ArrayField that crashes against SocialLinksType's options (see the class-level comment on the controller)

@@ -17,7 +17,6 @@ use c975L\SocialBundle\Entity\SocialSeries;
 use c975L\SocialBundle\Repository\SocialPostRepository;
 use c975L\SocialBundle\Repository\SocialSeriesRepository;
 use c975L\SocialBundle\Repository\SocialSlotRepository;
-use c975L\UiBundle\Model\SocialContent;
 use Doctrine\ORM\EntityManagerInterface;
 use Symfony\Component\HttpFoundation\File\File;
 
@@ -285,7 +284,7 @@ class SocialDraftImporter
         if ([] === $draft['networks'] || [] !== array_diff($draft['networks'], $connected)) {
             $errors[] = sprintf('%s: "networks" must list connected networks among %s.', $name, implode(', ', $connected));
         }
-        if (null !== $draft['source'] && null === $this->content($draft['source'])) {
+        if (null !== $draft['source'] && null === $this->socialPublisher->findContentOf($draft['source'])) {
             $errors[] = sprintf('%s: the source "%s" is no content of this site, written "<source type>:<id>" (see c975l:social:contents).', $name, $draft['source']);
         } elseif (null !== $draft['source']) {
             [$type, $id] = explode(':', $draft['source'], 2);
@@ -463,7 +462,7 @@ class SocialDraftImporter
     /** @param array{at: \DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, texts: array<string, string>, medias: array<string, list<string>>} $draft */
     private function writeSource(SocialPost $post, array $draft): void
     {
-        $content = null === $draft['source'] ? null : $this->content($draft['source']);
+        $content = null === $draft['source'] ? null : $this->socialPublisher->findContentOf($draft['source']);
         if (null !== $content) {
             $post->takeSource(explode(':', (string) $draft['source'], 2)[0], $content);
         } elseif (!$post->isManual()) {
@@ -663,14 +662,6 @@ class SocialDraftImporter
         }
 
         return hash('sha256', (string) json_encode($draft));
-    }
-
-    // The content a draft says it was written from, "<source type>:<id>" - null for one this site does not have
-    private function content(string $source): ?SocialContent
-    {
-        [$type, $id] = explode(':', $source, 2) + [1 => ''];
-
-        return '' === $id ? null : $this->socialPublisher->findContent($type, $id);
     }
 
     // The picture copied then stored as a series' media is, the post referencing it - kept for $network alone when one is given

@@ -272,7 +272,7 @@
             </trans-unit>
             <trans-unit id="2_2asy8">
                 <source>description.guided_step_social_posts_approve</source>
-                <target>This checked-calendar button approves the post: it goes out on its own at its planned date, instead of being sent at once. Tick several drafts to approve them together with "Approve the selection". You are reminded by email each morning, from two days ahead until approved, of a draft still waiting.</target>
+                <target>Back on the calendar, open the post again: "Approve", in its panel, hands it over to its planned moment: it will go out on its own, rather than being sent at once. "Drafts to approve" approves several together. A draft is recalled to you by email every morning, from two days before until it is approved.</target>
             </trans-unit>
             <trans-unit id="cJ_J6x4">
                 <source>description.guided_step_social_posts_change_content</source>
@@ -280,11 +280,11 @@
             </trans-unit>
             <trans-unit id="hq1t6co">
                 <source>description.guided_step_social_posts_edit</source>
-                <target>The pencil button opens the post: one text per network, each limited to the length that network accepts, under the photos or the video going out with it.</target>
+                <target>Click a post, then "Full screen" in its panel: one text per network, each limited to the length that network accepts, under the photos or the video going out with it.</target>
             </trans-unit>
             <trans-unit id="xXIWC.O">
                 <source>description.guided_step_social_posts_open</source>
-                <target>Every post has its date and time. Those in draft wait here for your reading, then your approval.</target>
+                <target>Every post has its place on the calendar, at its date and time. The drafts, in red, wait for your review, then your approval.</target>
             </trans-unit>
             <trans-unit id="hc6ecvb">
                 <source>description.guided_step_social_posts_prepare</source>
@@ -292,7 +292,7 @@
             </trans-unit>
             <trans-unit id="SvQRq5R">
                 <source>description.guided_step_social_posts_publish</source>
-                <target>Back on the list, the paper-plane button sends the post to every network that has not taken it yet. A network refusing keeps its error message, and "Publish" tries it again.</target>
+                <target>"Publish", in the post's panel, sends it at once on every network that has not received it yet. A network that refuses keeps its error message, and "Publish" tries it again.</target>
             </trans-unit>
             <trans-unit id="QWFdKJe">
                 <source>description.guided_step_social_posts_series</source>
@@ -324,7 +324,7 @@
             </trans-unit>
             <trans-unit id="9.bO7zc">
                 <source>description.guided_step_social_series_open</source>
-                <target>The series screen, which "Generate a series" also opens from the posts and the calendar: how many drafts, from when, on which networks.</target>
+                <target>The series screen, which "Generate a series" also opens from the calendar: how many drafts, from when, on which networks.</target>
             </trans-unit>
             <trans-unit id="bP6r1Lp">
                 <source>description.guided_step_social_series_open_panel</source>
@@ -336,7 +336,7 @@
             </trans-unit>
             <trans-unit id="1LrVmDy">
                 <source>description.guided_step_social_series_review</source>
-                <target>The "Series" menu, or "View the series" in the panel of one of its posts, shows all its coming posts side by side: approve them one by one, tick or untick a network on its badge, play a video with a click. A post without a picture says so. The filters set apart those to approve from those approved.</target>
+                <target>"Series", at the top of the calendar, or "View the series" in the panel of one of its posts, shows all its coming posts side by side: approve them one by one, tick or untick a network on its badge, play a video with a click. A post without a picture says so. The filters set apart those to approve from those approved.</target>
             </trans-unit>
             <trans-unit id="i3T88kV">
                 <source>description.guided_step_social_share_buttons_anchor</source>
@@ -372,7 +372,7 @@
             </trans-unit>
             <trans-unit id="w9By57C">
                 <source>description.guided_step_social_slots_highlights</source>
-                <target>A highlight is a date that matters, once or every year, with what to post: the plan of the coming days flags it as long as it has no post.</target>
+                <target>Unfold "Highlights", then click "Add a highlight". A highlight is a date that matters, once or every year, with what to post: the plan of the coming days flags it as long as it has no post.</target>
             </trans-unit>
             <trans-unit id="H2E3UgN">
                 <source>description.guided_step_social_slots_instructions</source>
@@ -380,7 +380,7 @@
             </trans-unit>
             <trans-unit id="Yaw_48M">
                 <source>description.guided_step_social_slots_new</source>
-                <target>Give it a name, a frequency (every week, every other week, once a month by rank or on a set date) and a time on the quarter hour.</target>
+                <target>Click "New slot", then give it a name, a frequency (every week, every other week, once a month by rank or on a set date) and a time on the quarter hour.</target>
             </trans-unit>
             <trans-unit id="sJEZ3fW">
                 <source>description.guided_step_social_slots_open</source>
@@ -646,10 +646,6 @@
                 <source>flash.social_media_picked</source>
                 <target>%count% media(s) added.</target>
             </trans-unit>
-            <trans-unit id="i2TxptH">
-                <source>flash.social_post_approved</source>
-                <target>"%title%" is approved: it will go out at its planned date.</target>
-            </trans-unit>
             <trans-unit id="87Pcbcr">
                 <source>flash.social_post_draft</source>
                 <target>Prepared for %network%, waiting for your review.</target>
@@ -673,14 +669,6 @@
             <trans-unit id="CfxlZSK">
                 <source>flash.social_post_publishing</source>
                 <target>This post is already being sent: wait for it to finish.</target>
-            </trans-unit>
-            <trans-unit id="52E_8Ux">
-                <source>flash.social_post_unapproved</source>
-                <target>"%title%" is back to a draft and waits for your reading again.</target>
-            </trans-unit>
-            <trans-unit id="TbRULOl">
-                <source>flash.social_posts_approved</source>
-                <target>%count% post(s) approved: they will go out at their date.</target>
             </trans-unit>
             <trans-unit id="1ZZu95h">
                 <source>flash.social_series_delete_sending</source>
@@ -1320,7 +1308,7 @@
             </trans-unit>
             <trans-unit id="WTphy6s">
                 <source>label.guided_step_social_posts_open</source>
-                <target>Open the posts</target>
+                <target>Open the calendar</target>
             </trans-unit>
             <trans-unit id="P0gG9kM">
                 <source>label.guided_step_social_posts_planned_at</source>
@@ -1564,11 +1552,11 @@
             </trans-unit>
             <trans-unit id="k1q7HYe">
                 <source>label.info_social_calendar</source>
-                <target>The posts calendar: what went out, and every coming post at its date and time. Click a post to open it.</target>
+                <target>The posts calendar: what went out, and every coming post at its date and time. Click a post to open it, approve it or publish it at once; the buttons at the top create one, prepare one from an address, generate a series, open the series or the drafts to approve.</target>
             </trans-unit>
             <trans-unit id="G03WcyU">
                 <source>label.info_social_connections</source>
-                <target>The networks the site connects to. Once connected, they receive the posts prepared on the "Posts" screen, nothing else to turn on. Google gives access to the reviews of your Business Profile.</target>
+                <target>The networks the site connects to. Once connected, they receive the posts prepared on the "Calendar", nothing else to turn on. Google gives access to the reviews of your Business Profile.</target>
             </trans-unit>
             <trans-unit id="CJ1xpE7">
                 <source>label.info_social_content_change</source>
@@ -1606,13 +1594,9 @@
                 <source>label.info_social_post_prepare_url</source>
                 <target>The address of a page, of this site or another one: its title, summary and sharing image become a post, to review before publishing.</target>
             </trans-unit>
-            <trans-unit id="ehHeI2l">
-                <source>label.info_social_posts</source>
-                <target>The posts prepared for your networks, one text per network, each at its date. Those in draft wait for your reading: correct the texts, save, then click the checked-calendar icon ("Approve") for it to go out at its date, or the paper plane ("Publish") to send it at once. Deleting a post (bin icon) cancels it.</target>
-            </trans-unit>
             <trans-unit id="68T_uBv">
                 <source>label.info_social_series</source>
-                <target>Prepares a series of drafts at once, at a steady pace. They show in red on the calendar: read them, correct them, then approve them one by one or together from the list. Once the series has gone out, generate a new one.</target>
+                <target>Prepares a series of drafts at once, at a steady pace. They show in red on the calendar: read them, correct them, then approve them one by one or together from the series' page. Once the series has gone out, generate a new one.</target>
             </trans-unit>
             <trans-unit id="eC05Jip">
                 <source>label.info_social_series_delete</source>
@@ -1628,7 +1612,7 @@
             </trans-unit>
             <trans-unit id="TwS1CzI">
                 <source>label.info_social_slots</source>
-                <target>The site's communication plan: its publishing slots laid on a week, each with its instructions, its highlights of the year and its tone. A series tied to a slot is prolonged on it, and an imported draft naming a slot by its key takes its time. Two posts never go out at the same minute.</target>
+                <target>The week's publishing slots. Click a slot to open it.</target>
             </trans-unit>
             <trans-unit id="WjZtbyj">
                 <source>label.info_tiktok_connect</source>
@@ -2102,6 +2086,10 @@
                 <source>label.social_links</source>
                 <target>Social links</target>
             </trans-unit>
+            <trans-unit id="WW4VPUW">
+                <source>label.social_links_none</source>
+                <target>No link yet</target>
+            </trans-unit>
             <trans-unit id="w1pJ779">
                 <source>label.social_media_alt</source>
                 <target>Description (alternative text)</target>
@@ -2229,10 +2217,6 @@
             <trans-unit id="cCYS3xz">
                 <source>label.social_post_approve</source>
                 <target>Approve</target>
-            </trans-unit>
-            <trans-unit id="qx31nDf">
-                <source>label.social_post_approve_selection</source>
-                <target>Approve the selection</target>
             </trans-unit>
             <trans-unit id="1K_xpba">
                 <source>label.social_post_comment</source>

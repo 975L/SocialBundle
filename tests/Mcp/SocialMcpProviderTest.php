@@ -30,6 +30,7 @@ use c975L\SocialBundle\Service\SocialSeriesProlonger;
 use c975L\SocialBundle\Service\SocialSlotCalendar;
 use c975L\SocialBundle\Service\SocialSlotPlan;
 use c975L\SocialBundle\Service\SocialSlotRelayer;
+use c975L\UiBundle\Model\SocialContent;
 use c975L\UiBundle\Repository\BlockRepository;
 use Doctrine\ORM\EntityManagerInterface;
 use Mcp\Server\Exception\ToolCallException;
@@ -88,6 +89,44 @@ class SocialMcpProviderTest extends TestCase
 
         $this->expectException(ToolCallException::class);
         $this->provider()->create('text-1', '2026-11-20 09:00');
+    }
+
+    // A draft written from a content holds it, its link the content's, a content held elsewhere or unknown refused
+    public function testCreateHoldsItsSource(): void
+    {
+        $publisher = $this->sourcePublisher(false);
+        $persisted = [];
+        $entityManager = $this->createStub(EntityManagerInterface::class);
+        $entityManager->method('persist')->willReturnCallback(static function (object $entity) use (&$persisted): void {
+            $persisted[] = $entity;
+        });
+
+        $this->provider(entityManager: $entityManager, publisher: $publisher)->create('text-1', '2026-11-22 09:00', null, [], 'page:12');
+
+        $this->assertSame(['page', '12', 'https://example.com/item-1', null], [$persisted[0]->getSourceType(), $persisted[0]->getSourceId(), $persisted[0]->getUrl(), $persisted[0]->getImageUrl()]);
+        $this->assertSame('text-1', $persisted[0]->getText());
+
+        $this->expectException(ToolCallException::class);
+        $this->provider(publisher: $this->sourcePublisher(true))->create('text-1', '2026-11-22 09:00', null, [], 'page:12');
+    }
+
+    // A source no content of the site answers is refused
+    public function testCreateRefusesAnUnknownSource(): void
+    {
+        $this->expectException(ToolCallException::class);
+        $this->provider()->create('text-1', '2026-11-22 09:00', null, [], 'page');
+    }
+
+    // A draft corrected takes the content it is written from, keeping its own text
+    public function testEditHoldsASource(): void
+    {
+        $post = $this->post('item-1', '2026-11-22 09:00');
+        $repository = $this->createStub(SocialPostRepository::class);
+        $repository->method('find')->willReturn($post);
+
+        $this->provider($repository, publisher: $this->sourcePublisher(false))->edit(1, 'text-2', 'page:12');
+
+        $this->assertSame(['page', '12', 'text-2', 'https://example.com/item-1'], [$post->getSourceType(), $post->getSourceId(), $post->getText(), $post->getUrl()]);
     }
 
     // A post read with its text and each network's version
@@ -206,6 +245,19 @@ class SocialMcpProviderTest extends TestCase
         new SocialPostTarget($post, 'catalog', $title);
 
         return $post;
+    }
+
+    // A publisher finding the content "page:12", held elsewhere or not
+    private function sourcePublisher(bool $held): SocialPublisher
+    {
+        $publisher = $this->createStub(SocialPublisher::class);
+        $publisher->method('createManual')->willReturnCallback(fn (\DateTimeImmutable $at): SocialPost => $this->post('', $at->format('Y-m-d H:i')));
+        $publisher->method('getConnectedNetworkNames')->willReturn(['catalog']);
+        $publisher->method('getNetworkNamesWithoutVideo')->willReturn(['catalog']);
+        $publisher->method('findContentOf')->willReturn(new SocialContent('12', 'item-1', 'https://example.com/item-1', imageUrl: 'https://example.com/item-1.jpg'));
+        $publisher->method('isHeldOutside')->willReturn($held);
+
+        return $publisher;
     }
 
     // The provider for an account editing the calendar or not, "catalog" the only network connected

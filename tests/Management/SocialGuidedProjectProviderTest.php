@@ -146,12 +146,12 @@ class SocialGuidedProjectProviderTest extends TestCase
 
         // The connection parcours needing keys and the reviews one open on another bundle's screen: the keys are configs, and the reviews are UiBundle's entity whatever platform brought them in
         $this->assertSame(
-            ['SocialLinksCrudController', 'ShareButtonsSettingsCrudController', 'ConfigCrudController', 'ReviewCrudController', 'SocialPostCrudController', 'ConfigCrudController', 'SocialPostCrudController', 'ConfigCrudController', 'ConfigCrudController', 'ConfigCrudController', 'ConfigCrudController', 'ConfigCrudController', 'ConfigCrudController'],
+            ['SocialLinksCrudController', 'ShareButtonsSettingsCrudController', 'ConfigCrudController', 'ReviewCrudController', 'SocialPostCrudController', 'ConfigCrudController', 'ConfigCrudController', 'ConfigCrudController', 'ConfigCrudController', 'ConfigCrudController', 'ConfigCrudController', 'ConfigCrudController'],
             array_map(static fn (string $fqcn): string => basename(str_replace('\\', '/', $fqcn)), $controllers)
         );
 
-        // Bluesky, with no key to paste, opens on the connections, and the calendar and the template week are screens of their own: routes, not CRUD indexes
-        $this->assertSame(['management_social_connections', 'management_social_calendar', 'management_social_slots'], $routes);
+        // The posts handled from the calendar, Bluesky with no key to paste opening on the connections, and the calendar and the template week, screens of their own: routes, not CRUD indexes
+        $this->assertSame(['management_social_calendar', 'management_social_connections', 'management_social_calendar', 'management_social_slots'], $routes);
     }
 
     // EasyAdmin renders the form's save button as action-saveAndReturn, .action-save matching nothing and leaving the step highlighting an empty selection
@@ -230,5 +230,37 @@ class SocialGuidedProjectProviderTest extends TestCase
             [null, '.action-edit', 'tr[data-id] td[data-column="displayed"]', null],
             array_map(static fn (array $step): ?string => $step['highlight'] ?? null, $steps),
         );
+    }
+
+    // The posts walked from the calendar, the list being out of the sidebar: its buttons, then the panel's link to the post's screen, its approval and its sending
+    public function testThePostsProjectWalksTheCalendar(): void
+    {
+        $steps = [];
+        foreach ($this->createProvider()->getGuidedProjects() as $project) {
+            if ('social-posts' === $project['slug']) {
+                $steps = array_column($project['steps'], 'highlight');
+            }
+        }
+
+        foreach (['.social-calendar-series', '.social-calendar-prepare', '.social-calendar-edit', '[data-action="social-calendar#place"][data-to="approve"]', '.social-calendar-publish'] as $highlight) {
+            $this->assertContains($highlight, $steps);
+        }
+        foreach (['.action-generateSeries', '.action-prepareUrlPost', '.action-approvePost', '.action-publishPost'] as $highlight) {
+            $this->assertNotContains($highlight, $steps);
+        }
+    }
+
+    // The plan's highlights folded under the week, their step points at the summary that unfolds them rather than at a button hidden inside
+    public function testTheSlotsProjectPointsAtTheFoldedHighlights(): void
+    {
+        $steps = [];
+        foreach ($this->createProvider()->getGuidedProjects() as $project) {
+            if ('social-slots' === $project['slug']) {
+                $steps = array_column($project['steps'], 'highlight');
+            }
+        }
+
+        $this->assertContains('.social-plan-highlights > summary', $steps);
+        $this->assertNotContains('.social-highlight-new', $steps);
     }
 }

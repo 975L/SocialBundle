@@ -114,10 +114,11 @@ class SocialMcpProvider implements McpToolProviderInterface
      * @param ?string      $at       moment it would go out once approved, YYYY-MM-DD HH:MM in the site's time, the next quarter of an hour by default
      * @param ?string      $url      address the post links to
      * @param list<string> $networks networks it goes to, among the connected ones taking a post without a video, those ticked by default when empty
+     * @param ?string      $source   content it is written from, "<source type>:<id>" as c975l:social:contents lists it, held by the post so that nothing else posts it again; its link the content's when none is given
      *
      * @return array{id: ?int, planned: string, networks: list<string>}
      */
-    public function create(string $text, ?string $at = null, ?string $url = null, array $networks = []): array
+    public function create(string $text, ?string $at = null, ?string $url = null, array $networks = [], ?string $source = null): array
     {
         $this->access->guard();
         if ('' === trim($text)) {
@@ -132,6 +133,7 @@ class SocialMcpProvider implements McpToolProviderInterface
         }
         $post = $this->publisher->createManual($moment)->setUrl($this->url($url));
         $post->setText($text);
+        $this->holdSource($post, $source, $url);
         if ([] !== $networks) {
             $post->setNetworks($this->networks($networks));
         }
@@ -147,12 +149,13 @@ class SocialMcpProvider implements McpToolProviderInterface
 
     // A draft's own text changed, every network's text written from it again - a post approved, refused, gone out anywhere or written from a content left to the back office
     /**
-     * @param int    $post id of the post
-     * @param string $text new text of the post, cut to each network
+     * @param int     $post   id of the post
+     * @param string  $text   new text of the post, cut to each network
+     * @param ?string $source content it is written from, "<source type>:<id>" as c975l:social:contents lists it, held by the post from now on, its link becoming the content's
      *
      * @return array{id: ?int, state: string}
      */
-    public function edit(int $post, string $text): array
+    public function edit(int $post, string $text, ?string $source = null): array
     {
         $found = $this->found($post);
         if (!$found->hasOwnText() || 'draft' !== $found->getState() || $found->hasGoneOut()) {
@@ -163,10 +166,36 @@ class SocialMcpProvider implements McpToolProviderInterface
         }
 
         $found->setText($text);
+        $this->holdSource($found, $source);
         $this->writeTargets($found);
         $this->entityManager->flush();
 
         return ['id' => $found->getId(), 'state' => $found->getState()];
+    }
+
+    // The content a post is written from held by it, as an imported draft's "source" is: refused when it is no content of the site or a post to come already holds it, its link the one given else the content's, its picture none but its own
+    private function holdSource(SocialPost $post, ?string $source, ?string $url = null): void
+    {
+        $source = trim((string) $source);
+        if ('' === $source) {
+            return;
+        }
+
+        $content = $this->publisher->findContentOf($source);
+        if (null === $content) {
+            throw new ToolCallException(sprintf('The source "%s" is no content of this site, written "<source type>:<id>" (see c975l:social:contents).', $source));
+        }
+        $type = explode(':', $source, 2)[0];
+        if ($post->getSourceType() === $type && $post->getSourceId() === $content->sourceId) {
+            return;
+        }
+        if ($this->publisher->isHeldOutside($type, $content->sourceId, null)) {
+            throw new ToolCallException(sprintf('The source "%s" is already held by a post to come.', $source));
+        }
+
+        $post->takeSource($type, $content);
+        $post->setUrl('' === trim((string) $url) ? $content->url : $this->url($url));
+        $post->dropImageUrl();
     }
 
     // A post by its id

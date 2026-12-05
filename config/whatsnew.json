@@ -1,5 +1,25 @@
 [
     {
+        "date": "2026-12-05",
+        "description": [
+            {
+                "en": "Social networks: everything about posts now starts from the \"Calendar\": its buttons write a post, prepare one \"From an address\", generate a series and open the \"Series\" and the \"Drafts to approve\", and a post's panel offers \"Publish\" to send it at once. \"Series\" and \"Drafts to approve\" have left the menu, and the \"Posts\" list is gone.",
+                "fr": "Réseaux sociaux : tout ce qui touche aux publications part désormais du « Calendrier » : ses boutons écrivent une publication, la préparent « Depuis une adresse », génèrent une série et ouvrent les « Séries » et les « Brouillons à valider », et le panneau d'une publication propose « Publier » pour l'envoyer tout de suite. « Séries » et « Brouillons à valider » quittent le menu, et la liste « Publications » disparaît.",
+                "es": "Redes sociales: todo lo relativo a las publicaciones parte ahora del «Calendario»: sus botones escriben una publicación, la preparan «Desde una dirección», generan una serie y abren las «Series» y los «Borradores por validar», y el panel de una publicación ofrece «Publicar» para enviarla enseguida. «Series» y «Borradores por validar» salen del menú, y la lista «Publicaciones» desaparece."
+            },
+            {
+                "en": "Social networks: the \"Social networks\" list shows one link per line, with its icon, its name and its address.",
+                "fr": "Réseaux sociaux : la liste « Réseaux sociaux » montre un lien par ligne, avec son icône, son nom et son adresse.",
+                "es": "Redes sociales: la lista «Redes sociales» muestra un enlace por línea, con su icono, su nombre y su dirección."
+            },
+            {
+                "en": "Social networks: the \"Communication plan\" is easier to read: one line per slot on the week, a click (or \"New slot\") opens it below the week, and the series, highlights and tone are folded.",
+                "fr": "Réseaux sociaux : le « Plan de communication » se lit d'un coup d'œil : une ligne par créneau sur la semaine, un clic (ou « Nouveau créneau ») l'ouvre sous la semaine, et les séries, temps forts et ton sont repliés.",
+                "es": "Redes sociales: el «Plan de comunicación» se lee de un vistazo: una línea por franja en la semana, un clic (o «Nueva franja») la abre debajo de la semana, y las series, momentos clave y tono quedan plegados."
+            }
+        ]
+    },
+    {
         "date": "2026-12-04",
         "description": [
             {

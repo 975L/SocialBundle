@@ -37,6 +37,7 @@ use Symfony\Component\HttpFoundation\File\UploadedFile;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\Response;
 use Symfony\Component\Routing\Generator\UrlGeneratorInterface;
+use Symfony\Component\Security\Csrf\CsrfTokenManagerInterface;
 use Symfony\Component\Translation\TranslatableMessage;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
@@ -132,6 +133,7 @@ class SocialCalendarController extends AbstractController
         private readonly SocialSeriesRepository $seriesRepository,
         private readonly SocialSharedCalendar $sharedCalendar,
         private readonly SocialSeriesDeleter $seriesDeleter,
+        private readonly CsrfTokenManagerInterface $csrfTokenManager,
     ) {
     }
 
@@ -185,6 +187,8 @@ class SocialCalendarController extends AbstractController
             // A double click on a coming moment writes a post there, the screen of a new post opening on it
             'new_url' => $this->adminUrlGenerator->unsetAll()->setController(SocialPostCrudController::class)->setAction(Action::NEW)->set(self::FROM, $view)->generateUrl(),
             'series_url' => $this->adminUrlGenerator->unsetAll()->setController(SocialPostCrudController::class)->setAction('generateSeries')->generateUrl(),
+            // A draft prepared from any page's address, the list's action brought here with the list out of the sidebar
+            'prepare_url' => $this->adminUrlGenerator->unsetAll()->setController(SocialPostCrudController::class)->setAction('prepareUrlPost')->generateUrl(),
             'connections_route' => SocialConnectionsController::ROUTE,
             'token' => self::CSRF_TOKEN,
             'feed_url' => $this->feedUrl(),
@@ -243,7 +247,7 @@ class SocialCalendarController extends AbstractController
     {
         $this->denyAccessUnlessGranted($this->configService->get('site-role-editor'));
 
-        // The menu's entry names no series: the one still running that ends first opens, else the one ended last, the calendar when there is none - an id named but unknown staying a 404
+        // The calendar's "Series" button names no series: the one still running that ends first opens, else the one ended last, the calendar when there is none - an id named but unknown staying a 404
         $now = new \DateTimeImmutable();
         $all = $this->seriesRepository->findWithLastPlannedAt();
         $running = array_values(array_filter($all, static fn (array $row): bool => $row['lastPlannedAt'] >= $now));
@@ -682,6 +686,8 @@ class SocialCalendarController extends AbstractController
             'accepted_types' => implode(',', SocialMedia::ACCEPTED_TYPES),
             'pick_media_url' => $this->mediaPicker->hasLibraries() ? $this->postUrl($post, 'pickMedia', $view) : null,
             'change_content_url' => null === $this->publisher->browsableSourceOf($post) ? null : $this->postUrl($post, 'changeContent', $view),
+            // Sent at once on the networks it has not gone out on yet, carrying the token "Publish" checks
+            'publish_url' => $post->getTargets()->exists(static fn (int $key, SocialPostTarget $target): bool => $target->isPending()) ? $this->postUrl($post, 'publishPost', $view, ['token' => $this->csrfTokenManager->getToken(SocialPostCrudController::PUBLISH_CSRF_TOKEN)->getValue()]) : null,
         ]);
     }
 
@@ -1031,16 +1037,21 @@ class SocialCalendarController extends AbstractController
         ];
     }
 
-    // A screen of the post: its own, or one of its actions', coming back to the calendar's $view
-    private function postUrl(SocialPost | int $post, string $action, string $view): string
+    // A screen of the post: its own, or one of its actions', coming back to the calendar's $view, with $query on top
+    /** @param array<string, string> $query */
+    private function postUrl(SocialPost | int $post, string $action, string $view, array $query = []): string
     {
-        return $this->adminUrlGenerator
+        $url = $this->adminUrlGenerator
             ->unsetAll()
             ->setController(SocialPostCrudController::class)
             ->setAction($action)
             ->setEntityId($post instanceof SocialPost ? $post->getId() : $post)
-            ->set(self::FROM, $view)
-            ->generateUrl();
+            ->set(self::FROM, $view);
+        foreach ($query as $name => $value) {
+            $url = $url->set($name, $value);
+        }
+
+        return $url->generateUrl();
     }
 
     // The posts of its series coming just before and just after, their panel a click away - none for a post outside a series, or gone by

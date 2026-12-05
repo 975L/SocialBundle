@@ -29,7 +29,7 @@ use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\Response;
 use Symfony\Component\Translation\TranslatableMessage;
 
-// The communication plan of the site: its template week, the slots laid by day and time with their instructions, those meeting another one at the same minute flagged, its highlights of the year and its tone, a slot or a highlight edited or added beside them; a series' drafts laid again on its slots once one moved
+// The communication plan of the site: its template week, the slots laid by day and time, those meeting another one at the same minute flagged, its highlights of the year and its tone, a slot or a highlight edited or added below them; a series' drafts laid again on its slots once one moved
 class SocialSlotsController extends AbstractController
 {
     // The dashboard prefixes the AdminRoute name with its own route name (see SocialConnectionsController::ROUTE)
@@ -71,7 +71,10 @@ class SocialSlotsController extends AbstractController
             return $this->redirectToRoute(self::ROUTE);
         }
 
-        return $this->render('@c975LSocial/management/social_slots.html.twig', $this->planValues($form, $edited), new Response(null, $form->isSubmitted() ? Response::HTTP_UNPROCESSABLE_ENTITY : Response::HTTP_OK));
+        // The editor shows below the week only once a slot or a highlight is asked for, or a form came back invalid
+        $editing = $request->query->has('slot') || $request->query->has('highlight') || $form->isSubmitted();
+
+        return $this->render('@c975LSocial/management/social_slots.html.twig', ['editing' => $editing] + $this->planValues($form, $edited), new Response(null, $form->isSubmitted() ? Response::HTTP_UNPROCESSABLE_ENTITY : Response::HTTP_OK));
     }
 
     // A highlight taken off the plan
@@ -142,7 +145,7 @@ class SocialSlotsController extends AbstractController
         return $highlight;
     }
 
-    // What the plan shows: the week by day, the slots on a date of the month, the clashes, the series on the slots, the highlights and the tone, with the form beside them
+    // What the plan shows: the week by day, the slots on a date of the month, the clashes, the series on the slots, the highlights and the tone, with the form below them
     /** @return array<string, mixed> */
     private function planValues(FormInterface $form, SocialSlot | SocialHighlight $edited): array
     {

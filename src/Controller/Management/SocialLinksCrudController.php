@@ -141,19 +141,16 @@ class SocialLinksCrudController extends AbstractCrudController
         ];
     }
 
-    // The two virtual index columns, summarising the links a Block holds
+    // The one virtual index column listing the links a Block holds, a network per line
     private function indexFields(): array
     {
         return [
-            // "data" (the Block's JSON column) holds data.links, an array of {label, url, icon} - summarized here as two virtual index columns, since there's no single scalar label/url to show. Their property names are made up (not "data"): giving a real, Doctrine-mapped property to a generic Field makes EasyAdmin silently rebuild it into an ArrayField (same reason HiddenField is used below for the form), which drops formatValue() entirely and renders the raw, unformatted array. A fake property name keeps it "virtual", skipping that rebuild; setValue('') then prevents EasyAdmin from trying (and failing) to read that fake property straight off the entity.
-            Field::new('socialLinksLabels', t('label.label', [], 'social'))
+            // "data" (the Block's JSON column) holds data.links, an array of {network, url, customLabel, customIcon} - listed by its own template. The property name is made up (not "data"): giving a real, Doctrine-mapped property to a generic Field makes EasyAdmin silently rebuild it into an ArrayField (same reason HiddenField is used below for the form), which ignores the template. A fake property name keeps it "virtual"; setValue('') then prevents EasyAdmin from trying (and failing) to read that fake property straight off the entity.
+            Field::new('socialLinksList', t('label.social_links', [], 'social'))
                 ->onlyOnIndex()
                 ->setValue('')
-                ->formatValue(static fn (mixed $value, Block $entity): string => implode(', ', array_column($entity->getData()['links'] ?? [], 'label'))),
-            Field::new('socialLinksUrls', t('label.url', [], 'social'))
-                ->onlyOnIndex()
-                ->setValue('')
-                ->formatValue(static fn (mixed $value, Block $entity): string => implode(', ', array_column($entity->getData()['links'] ?? [], 'url'))),
+                ->setSortable(false)
+                ->setTemplatePath('@c975LSocial/management/social_links_field.html.twig'),
         ];
     }
 

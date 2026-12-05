@@ -180,7 +180,7 @@
             </trans-unit>
             <trans-unit id="vcZmc00">
                 <source>narration.guided_step_social_posts_approve</source>
-                <target>Back on the list, the checked-calendar icon, "Approve", hands the post over to its planned date: it goes out on its own, instead of being sent at once.</target>
+                <target>Back on the calendar, open the post again: "Approve", in its panel, hands it over to its planned moment: it will go out on its own, rather than being sent at once.</target>
             </trans-unit>
             <trans-unit id="l7IZ8AF">
                 <source>narration.guided_step_social_posts_change_content</source>
@@ -192,7 +192,7 @@
             </trans-unit>
             <trans-unit id="4cJ._fk">
                 <source>narration.guided_step_social_posts_edit</source>
-                <target>The pencil button opens the post: one text per network, each at the length that network accepts, under the photos or the video going out with it. Correct what needs to be.</target>
+                <target>Click a post, then "Full screen": one text per network, each at the length that network accepts, under the photos or the video going out with it. Correct what needs to be.</target>
             </trans-unit>
             <trans-unit id="HRyz2B3">
                 <source>narration.guided_step_social_posts_medias</source>
@@ -204,7 +204,7 @@
             </trans-unit>
             <trans-unit id="EhIZhRa">
                 <source>narration.guided_step_social_posts_open</source>
-                <target>The panel takes you to the posts screen. Each has its date and time; those in draft wait here for your reading, then your approval.</target>
+                <target>The panel takes you to the calendar. Every post has its date and time there; the drafts, in red, wait for your review, then your approval.</target>
             </trans-unit>
             <trans-unit id="RyKdiUj">
                 <source>narration.guided_step_social_posts_planned_at</source>
@@ -216,7 +216,7 @@
             </trans-unit>
             <trans-unit id="nuTQi3q">
                 <source>narration.guided_step_social_posts_publish</source>
-                <target>Back on the list, the paper-plane button sends the post to every network that has not taken it yet. A network refusing keeps its message, and another click tries it again.</target>
+                <target>"Publish", in the post's panel, sends it at once on every network that has not received it yet. A network that refuses keeps its message, and another click tries it again.</target>
             </trans-unit>
             <trans-unit id="v7cw4FF">
                 <source>narration.guided_step_social_posts_reshare</source>
@@ -276,7 +276,7 @@
             </trans-unit>
             <trans-unit id="1wbZKB1">
                 <source>narration.guided_step_social_series_review</source>
-                <target>Open "Series" in the menu, or click "View the series" in the panel of one of its posts: all its coming posts show side by side. Approve them one by one, tick or untick a network on its badge, play a video with a click. A post without a picture says so.</target>
+                <target>Click "Series" at the top of the calendar, or "View the series" in the panel of one of its posts: all its coming posts show side by side. Approve them one by one, tick or untick a network on its badge, play a video with a click. A post without a picture says so.</target>
             </trans-unit>
             <trans-unit id="F.zSd24">
                 <source>narration.guided_step_social_series_text</source>
@@ -320,7 +320,7 @@
             </trans-unit>
             <trans-unit id="fAFRZzS">
                 <source>narration.guided_step_social_slots_highlights</source>
-                <target>This button adds a highlight: a date that matters, with what to post that day.</target>
+                <target>Unfold "Highlights", then "Add a highlight": a date that matters, with what to post that day.</target>
             </trans-unit>
             <trans-unit id="GBJ27lM">
                 <source>narration.guided_step_social_slots_instructions</source>
@@ -328,7 +328,7 @@
             </trans-unit>
             <trans-unit id="59ENoYI">
                 <source>narration.guided_step_social_slots_new</source>
-                <target>Add a slot with this form: a name, a frequency and a time on the quarter hour.</target>
+                <target>Click "New slot": a name, a frequency and a time on the quarter hour.</target>
             </trans-unit>
             <trans-unit id="jIHvtgJ">
                 <source>narration.guided_step_social_slots_open</source>
@@ -376,31 +376,19 @@
             </trans-unit>
             <trans-unit id="dugZDEg">
                 <source>narration.social_calendar</source>
-                <target>"Calendar" shows the calendar of your posts: those gone out, and every coming one at its date. Drag one onto another time to move it.</target>
+                <target>"Calendar" shows the calendar of your posts: those gone out, and every coming one at its date. Drag one onto another time to move it; the series and the drafts to approve open from its buttons.</target>
             </trans-unit>
             <trans-unit id="Yn0vUBO">
                 <source>narration.social_connections</source>
                 <target>"Connections" gathers the networks the site connects to, each on its tile: connected or not, and the button that connects it.</target>
             </trans-unit>
-            <trans-unit id="aRrHUNj">
-                <source>narration.social_drafts_review</source>
-                <target>"Drafts to approve" shows every coming post up to a day, every series mixed, day by day. Approve the selection, or everything at once.</target>
-            </trans-unit>
             <trans-unit id="hCyh7lI">
                 <source>narration.social_links</source>
                 <target>"Social networks" holds the list of your networks, one for the whole site, rendered wherever the social links block is put.</target>
             </trans-unit>
-            <trans-unit id="m6sfKEB">
-                <source>narration.social_posts</source>
-                <target>"Posts" gathers your posts, written here or prepared: you read each text, then you approve or publish.</target>
-            </trans-unit>
-            <trans-unit id="9pWPQRy">
-                <source>narration.social_series_review</source>
-                <target>"Series" shows a series' coming posts side by side. Untick the ones to keep as drafts, then approve all the others in one click.</target>
-            </trans-unit>
             <trans-unit id="KVOuEdp">
                 <source>narration.social_slots</source>
-                <target>"Communication plan" lays the site's publishing slots on a week, each with its instructions, then its highlights and its tone. Tie a series to its slots: its prolongations fall on them, and a moved slot puts its drafts back in one click.</target>
+                <target>"Communication plan" lays the site's publishing slots on a week, a click opening one with its instructions; its highlights and its tone are folded below. Tie a series to its slots: its prolongations fall on them, and a moved slot puts its drafts back in one click.</target>
             </trans-unit>
         </body>
     </file>

@@ -16,7 +16,6 @@ use c975L\SocialBundle\Controller\Management\ShareButtonsSettingsCrudController;
 use c975L\SocialBundle\Controller\Management\SocialCalendarController;
 use c975L\SocialBundle\Controller\Management\SocialConnectionsController;
 use c975L\SocialBundle\Controller\Management\SocialLinksCrudController;
-use c975L\SocialBundle\Controller\Management\SocialPostCrudController;
 use c975L\SocialBundle\Controller\Management\SocialSlotsController;
 
 class MenuProvider implements MenuProviderInterface
@@ -60,20 +59,10 @@ class MenuProvider implements MenuProviderInterface
                 // The bar ShareButtonsSettingsCrudController states on its own rows
                 'role' => $this->configService->get('site-role-editor'),
             ],
-            'social_posts' => [
-                'controller' => SocialPostCrudController::class,
-                'label' => 'label.social_posts',
-                'narration' => 'narration.social_posts',
-                'translation_domain' => 'social',
-                'icon' => 'fas fa-paper-plane',
-                'description' => 'label.info_social_posts',
-                // The bar SocialPostCrudController states on its own rows
-                'role' => $this->configService->get('site-role-editor'),
-            ],
         ];
     }
 
-    // The networks the site connects to, gathered on one screen of tiles rather than one link each; the calendar, the series' page, the drafts' page and the template week, screens of their own rather than lists of entities
+    // The networks the site connects to, gathered on one screen of tiles rather than one link each; the calendar - the posts, the series and the drafts reached from it - and the template week, screens of their own rather than lists of entities
     public function getLinks(): array
     {
         return [
@@ -85,24 +74,6 @@ class MenuProvider implements MenuProviderInterface
                 'icon' => 'fas fa-calendar-days',
                 'role' => $this->configService->get('site-role-editor'),
                 'description' => 'label.info_social_calendar',
-            ],
-            'social_series' => [
-                'name' => SocialCalendarController::SERIES_ROUTE,
-                'label' => 'label.social_series_review_menu',
-                'narration' => 'narration.social_series_review',
-                'translation_domain' => 'social',
-                'icon' => 'fas fa-layer-group',
-                'role' => $this->configService->get('site-role-editor'),
-                'description' => 'label.info_social_series_review',
-            ],
-            'social_drafts' => [
-                'name' => SocialCalendarController::DRAFTS_ROUTE,
-                'label' => 'label.social_drafts_review_menu',
-                'narration' => 'narration.social_drafts_review',
-                'translation_domain' => 'social',
-                'icon' => 'fas fa-list-check',
-                'role' => $this->configService->get('site-role-editor'),
-                'description' => 'label.info_social_drafts_review',
             ],
             'social_slots' => [
                 'name' => SocialSlotsController::ROUTE,

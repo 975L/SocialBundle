@@ -1,5 +1,23 @@
 # Changelog
 
+## v2.48.0
+
+Posts handled from the calendar alone, a post holds its source
+
+- Rector and PHPStan no longer pinned, the CI installing Rector in its latest release again (05/12/2026)
+- `social_create` and `social_edit` take a `source`, the content the post is written from, held by it so that it no longer reads as free (05/12/2026)
+- Added `SocialPublisher::findContentOf()`, a content named `<source type>:<id>`, shared by the drafts' import and the agent's tools (05/12/2026)
+- The drafts' page laid in rows, each day's label upright before its cards, wrapping with them (05/12/2026)
+- The communication plan simplified: one line per slot on the week, its editor opened below it by a click or "New slot", the series, highlights and tone folded (05/12/2026)
+- "Posts", "Series" and "Drafts to approve" leave the sidebar, the calendar being where posts are handled (05/12/2026)
+- Added "From an address" and "Series" to the calendar's buttons, and "Publish" to its panel (05/12/2026)
+- Removed the posts' list and its actions (approve, take back, publish, approve the selection), the post's screen and its actions coming back to the calendar [BC-Break] (05/12/2026)
+- The notice saying no network is connected moves to the calendar (05/12/2026)
+- Removed `SocialPostRepository::countPlannedBefore()` [BC-Break] (05/12/2026)
+- The posts' guided project walks the calendar and its panel (05/12/2026)
+- The plan's guided project points at the folded highlights, its texts saying to unfold them (05/12/2026)
+- The social links' list shows one link per line with its icon, name and address, a custom link's label no longer shown empty (05/12/2026)
+
 ## v2.47.0
 
 Drafts to approve: every coming post, every series mixed, in one go

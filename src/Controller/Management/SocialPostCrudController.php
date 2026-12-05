@@ -10,7 +10,6 @@
 
 namespace c975L\SocialBundle\Controller\Management;
 
-use c975L\ConfigBundle\Management\EasyAdminActionHelper;
 use c975L\ConfigBundle\Service\ConfigServiceInterface;
 use c975L\ConfigBundle\Service\SiteLocales;
 use c975L\SocialBundle\Entity\SocialPost;
@@ -20,12 +19,10 @@ use c975L\SocialBundle\Enum\SocialPostStatus;
 use c975L\SocialBundle\Form\SocialMediaType;
 use c975L\SocialBundle\Form\SocialPostTargetType;
 use c975L\SocialBundle\Form\SocialSeriesType;
-use c975L\SocialBundle\Repository\SocialPostRepository;
 use c975L\SocialBundle\Repository\SocialSeriesRepository;
 use c975L\SocialBundle\Service\SocialMediaChecker;
 use c975L\SocialBundle\Service\SocialMediaPicker;
 use c975L\SocialBundle\Service\SocialPlanner;
-use c975L\SocialBundle\Service\SocialPostApprover;
 use c975L\SocialBundle\Service\SocialPublisher;
 use c975L\SocialBundle\Service\SocialSeriesGenerator;
 use c975L\SocialBundle\Validator\FreeMinute;
@@ -38,7 +35,6 @@ use EasyCorp\Bundle\EasyAdminBundle\Config\Crud;
 use EasyCorp\Bundle\EasyAdminBundle\Config\KeyValueStore;
 use EasyCorp\Bundle\EasyAdminBundle\Context\AdminContext;
 use EasyCorp\Bundle\EasyAdminBundle\Controller\AbstractCrudController;
-use EasyCorp\Bundle\EasyAdminBundle\Dto\BatchActionDto;
 use EasyCorp\Bundle\EasyAdminBundle\Field\ChoiceField;
 use EasyCorp\Bundle\EasyAdminBundle\Field\CollectionField;
 use EasyCorp\Bundle\EasyAdminBundle\Field\DateTimeField;
@@ -65,7 +61,7 @@ use function Symfony\Component\Translation\t;
 class SocialPostCrudController extends AbstractCrudController
 {
     // The one token "Publish" and the two ways of preparing a post are checked against
-    private const string PUBLISH_CSRF_TOKEN = 'social_post_publish';
+    public const string PUBLISH_CSRF_TOKEN = 'social_post_publish';
 
     // The time a post written for a day of the calendar's month opens on
     private const int DEFAULT_HOUR = 9;
@@ -81,9 +77,7 @@ class SocialPostCrudController extends AbstractCrudController
         private readonly SocialMediaChecker $mediaChecker,
         private readonly SocialSeriesGenerator $seriesGenerator,
         private readonly SocialSeriesRepository $seriesRepository,
-        private readonly SocialPostRepository $postRepository,
         private readonly SocialMediaPicker $mediaPicker,
-        private readonly SocialPostApprover $approver,
         private readonly SiteLocales $siteLocales,
     ) {
     }
@@ -93,15 +87,6 @@ class SocialPostCrudController extends AbstractCrudController
         return SocialPost::class;
     }
 
-    // Tells the index whether a network is connected, its notice walking to the connections screen otherwise
-    #[\Override]
-    public function configureResponseParameters(KeyValueStore $responseParameters): KeyValueStore
-    {
-        $responseParameters->set('has_connected_network', $this->socialPublisher->hasConnectedNetwork());
-
-        return $responseParameters;
-    }
-
     #[\Override]
     public function configureCrud(Crud $crud): Crud
     {
@@ -109,48 +94,22 @@ class SocialPostCrudController extends AbstractCrudController
             ->setEntityLabelInSingular(t('label.social_post', [], 'social'))
             ->setEntityLabelInPlural(t('label.social_posts', [], 'social'))
             ->setEntityPermission($this->configService->get('site-role-editor'))
-            // In the order they go out, whatever series they belong to - the list opening on today's page (see index())
-            ->setDefaultSort(['plannedAt' => 'ASC', 'id' => 'ASC'])
-            ->showEntityActionsInlined()
-            // Carries the screen's own explanatory text, the very key the sidebar entry reuses as its onboarding description (see MenuProvider)
-            ->overrideTemplate('crud/index', '@c975LSocial/management/social_post_crud_index.html.twig')
+            // No list to search: the posts are found on the calendar
+            ->setSearchFields(null)
         ;
     }
 
-    // Opens on the page holding today's posts, the ones gone by on the pages before - a page, a sort, a search or a filter asked for being kept as asked
-    #[\Override]
-    public function index(AdminContext $context): KeyValueStore | Response
-    {
-        $this->denyAccessUnlessGranted($this->configService->get('site-role-editor'));
-
-        $query = $context->getRequest()->query;
-        foreach (['page', 'sort', 'query', 'filters'] as $asked) {
-            if ($query->has($asked)) {
-                return parent::index($context);
-            }
-        }
-
-        // The page of the last post gone by, never one past the list's end when every post has
-        $page = intdiv(max(0, $this->postRepository->countPlannedBefore(new \DateTimeImmutable('today')) - 1), $context->getCrud()->getPaginator()->getPageSize()) + 1;
-        if (1 === $page) {
-            return parent::index($context);
-        }
-
-        return $this->redirect($this->adminUrlGenerator->set('page', $page)->generateUrl());
-    }
-
-    // A post opened from the calendar goes back to it once saved, in the view it was opened from, on the period it is now planned in - or to its series' page, opened from there
+    // A post saved goes back to the calendar, in the view it was opened from (the week otherwise), on the period it is now planned in - or to its series' page, opened from there
     #[\Override]
     protected function getRedirectResponseAfterSave(AdminContext $context, string $action): RedirectResponse
     {
         $post = $context->getEntity()->getInstance();
-        $from = $this->from($context->getRequest());
         $button = $context->getRequest()->request->all()['ea']['newForm']['btn'] ?? null;
-        if (!$post instanceof SocialPost || null === $from || \in_array($button, [Action::SAVE_AND_CONTINUE, Action::SAVE_AND_ADD_ANOTHER], true)) {
+        if (!$post instanceof SocialPost || \in_array($button, [Action::SAVE_AND_CONTINUE, Action::SAVE_AND_ADD_ANOTHER], true)) {
             return parent::getRedirectResponseAfterSave($context, $action);
         }
 
-        return $this->backTo($post, $from);
+        return $this->backTo($post, $this->from($context->getRequest()) ?? SocialCalendarController::WEEK);
     }
 
     // The series' page, the drafts' page - on its period by default - or the calendar's day a post's screen was opened from
@@ -166,7 +125,7 @@ class SocialPostCrudController extends AbstractCrudController
         return $this->redirectToRoute(SocialCalendarController::ROUTE, ['date' => $post->getPlannedAt()->format('Y-m-d'), 'view' => $from]);
     }
 
-    // A post deleted from its own screen goes back to where that screen was opened from, the list otherwise
+    // A post deleted from its own screen goes back to where that screen was opened from, the calendar's week otherwise
     #[\Override]
     public function delete(AdminContext $context): KeyValueStore | Response
     {
@@ -174,10 +133,10 @@ class SocialPostCrudController extends AbstractCrudController
         $response = parent::delete($context);
         $from = $this->from($context->getRequest());
 
-        return $post instanceof SocialPost && null !== $from ? $this->backTo($post, $from) : $response;
+        return $post instanceof SocialPost ? $this->backTo($post, $from ?? SocialCalendarController::WEEK) : $response;
     }
 
-    // Deleting is refused for a post gone out, kept as the record of what was sent - the list and the batch reaching here too - and while a "Publish" is sending it, what goes out then would leave no record
+    // Deleting is refused for a post gone out, kept as the record of what was sent - and while a "Publish" is sending it, what goes out then would leave no record
     #[\Override]
     public function deleteEntity(EntityManagerInterface $entityManager, $entityInstance): void
     {
@@ -193,32 +152,6 @@ class SocialPostCrudController extends AbstractCrudController
     {
         $role = $this->configService->get('site-role-editor');
 
-        // Built as an url rather than linked to the crud action, so the csrf token it checks travels with it: it posts under the site's name, and a link that does is a link somebody else's page can make the editor follow
-        $publish = Action::new('publishPost', t('label.social_post_publish', [], 'social'), 'fa fa-paper-plane')
-            ->linkToUrl(fn (SocialPost $post): string => $this->publishUrl($post))
-            ->displayIf(static fn (SocialPost $post): bool => $post->getTargets()->exists(static fn (int $key, $target): bool => $target->isPending()))
-        ;
-
-        // Lets the post go out at its planned moment, rather than sending it now
-        $approve = Action::new('approvePost', t('label.social_post_approve', [], 'social'), 'fa fa-calendar-check')
-            ->linkToUrl(fn (SocialPost $post): string => $this->entityActionUrl('approvePost', $post))
-            ->displayIf(static fn (SocialPost $post): bool => $post->isApprovable())
-        ;
-        $unapprove = Action::new('unapprovePost', t('label.social_post_unapprove', [], 'social'), 'fa fa-calendar-xmark')
-            ->linkToUrl(fn (SocialPost $post): string => $this->entityActionUrl('unapprovePost', $post))
-            ->displayIf(static fn (SocialPost $post): bool => $post->isApproved())
-        ;
-
-        // A series of drafts at a steady pace, read and approved afterwards
-        $generateSeries = Action::new('generateSeries', t('label.social_series_generate', [], 'social'), 'fa fa-layer-group')
-            ->linkToUrl(fn (): string => $this->actionUrl('generateSeries'))
-            ->createAsGlobalAction()
-        ;
-        // The drafts checked on the list approved together, each going out at its own moment
-        $approveSelection = Action::new('approveSelection', t('label.social_post_approve_selection', [], 'social'), 'fa fa-calendar-check')
-            ->createAsBatchAction()
-            ->linkToCrudAction('approveSelection')
-        ;
         // The site's own pictures and videos, from the libraries other bundles offer - from the saved post, the form's changes not carried
         $pickMedia = Action::new('pickMedia', t('label.social_media_pick', [], 'social'), 'fa fa-images')
             ->linkToUrl(fn (SocialPost $post): string => $this->entityActionUrl('pickMedia', $post))
@@ -234,57 +167,25 @@ class SocialPostCrudController extends AbstractCrudController
             ->linkToUrl(fn (SocialPost $post): string => $this->entityActionUrl('changeContent', $post))
             ->displayIf(fn (SocialPost $post): bool => null !== $this->socialPublisher->browsableSourceOf($post))
         ;
-        // Any page, of this site or another one, read from its Open Graph tags
-        $prepareUrl = Action::new('prepareUrlPost', t('label.social_post_prepare_url', [], 'social'), 'fa fa-link')
-            ->linkToUrl(fn (): string => $this->actionUrl('prepareUrlPost'))
-            ->createAsGlobalAction()
-        ;
-
-        // EasyAdmin's own Edit and Delete as icons on the list, their label kept as the title
-        EasyAdminActionHelper::iconOnlyDefaults($actions, $this->translator);
 
         return $actions
-            ->setPermission(Action::INDEX, $role)
             ->setPermission(Action::NEW, $role)
             ->setPermission(Action::EDIT, $role)
             ->setPermission(Action::DELETE, $role)
             ->setPermission('publishPost', $role)
-            ->setPermission('approvePost', $role)
-            ->setPermission('unapprovePost', $role)
             ->setPermission('prepareUrlPost', $role)
             ->setPermission('generateSeries', $role)
-            ->setPermission('approveSelection', $role)
             ->setPermission('pickMedia', $role)
             ->setPermission('changeContent', $role)
             ->setPermission('prolongSeries', $role)
-            ->add(Crud::PAGE_INDEX, $generateSeries)
-            ->add(Crud::PAGE_INDEX, $approveSelection)
-            ->add(Crud::PAGE_INDEX, $prepareUrl)
             ->add(Crud::PAGE_EDIT, $pickMedia)
             ->add(Crud::PAGE_EDIT, $changeContent)
             ->add(Crud::PAGE_EDIT, $prolongSeries)
-            // Deleting cancels a post from its own page too, one gone out staying as the record of what was sent
+            // Deleting cancels a post from its own page, one gone out staying as the record of what was sent
             ->add(Crud::PAGE_EDIT, Action::DELETE)
             ->update(Crud::PAGE_EDIT, Action::DELETE, static fn (Action $action): Action => $action->displayIf(static fn (SocialPost $post): bool => !$post->hasGoneOut()))
-            ->update(Crud::PAGE_INDEX, Action::DELETE, static fn (Action $action): Action => $action->displayIf(static fn (SocialPost $post): bool => !$post->hasGoneOut()))
-            ->disable(Action::DETAIL)
-            // From the list only: on the post's page, a link would send the text as saved, not as just corrected
-            ->add(Crud::PAGE_INDEX, $approve)
-            ->add(Crud::PAGE_INDEX, $unapprove)
-            ->add(Crud::PAGE_INDEX, $publish)
-            // Every row action of the list is an icon, its name kept as the title
-            ->update(Crud::PAGE_INDEX, 'approvePost', fn (Action $action) => EasyAdminActionHelper::toIconOnly(
-                $action,
-                $this->translator->trans('label.social_post_approve', [], 'social'),
-            ))
-            ->update(Crud::PAGE_INDEX, 'unapprovePost', fn (Action $action) => EasyAdminActionHelper::toIconOnly(
-                $action,
-                $this->translator->trans('label.social_post_unapprove', [], 'social'),
-            ))
-            ->update(Crud::PAGE_INDEX, 'publishPost', fn (Action $action) => EasyAdminActionHelper::toIconOnly(
-                $action,
-                $this->translator->trans('label.social_post_publish', [], 'social'),
-            ))
+            // No list: a post is found, approved and sent from the calendar, its screen opened from there
+            ->disable(Action::INDEX, Action::DETAIL)
         ;
     }
 
@@ -300,12 +201,6 @@ class SocialPostCrudController extends AbstractCrudController
         if (!$manual) {
             yield TextField::new('title', t('label.social_post_title', [], 'social'))->setDisabled()->onlyOnForms();
         }
-        // The title with each network's status under it, what waits for a decision being why the list is opened. Anchored on the title rather than on the targets: a TextField refuses a collection before any formatValue() is called
-        yield TextField::new('title', t('label.social_post_title', [], 'social'))
-            ->formatValue(fn (mixed $value, SocialPost $post): string => $this->thumbnail($post, 80) . htmlspecialchars($post->getTitle()) . '<br>' . $this->statuses($post))
-            ->renderAsHtml()
-            ->onlyOnIndex()
-        ;
         // The text every network's own is cut from, Donovan's marker putting the rephrase and the translation under it
         if ($ownText) {
             yield TextareaField::new('text', t('label.social_post_text', [], 'social'))
@@ -473,7 +368,7 @@ class SocialPostCrudController extends AbstractCrudController
         return \in_array($network, $this->socialPublisher->getConnectedNetworkNames(), true) || \in_array($network, $post?->getNetworks() ?? [], true);
     }
 
-    // Sends every target of the post not out yet, then says which networks took it and which refused
+    // Sends every target of the post not out yet, then says which networks took it and which refused, back where it was sent from
     #[AdminRoute('/{entityId}/publish-post')]
     public function publishPost(AdminContext $context, Request $request): RedirectResponse
     {
@@ -481,13 +376,13 @@ class SocialPostCrudController extends AbstractCrudController
 
         $post = $context->getEntity()->getInstance();
         if (!$post instanceof SocialPost || !$this->isCsrfTokenValid(self::PUBLISH_CSRF_TOKEN, $request->query->getString('token'))) {
-            return $this->redirect($this->indexUrl());
+            return $this->redirect($this->calendarUrl());
         }
 
         $report = $this->socialPublisher->publish($post);
         null === $report ? $this->addFlash('warning', t('flash.social_post_publishing', [], 'social')) : $this->flashReport($report);
 
-        return $this->redirect($this->indexUrl());
+        return $this->backTo($post, $this->from($request) ?? SocialCalendarController::WEEK);
     }
 
     // The address a refusal's email leads to (see PublishCommand): the networks that refused the post and why, then those targets sent again once confirmed - or the post opened, to correct it first
@@ -498,7 +393,7 @@ class SocialPostCrudController extends AbstractCrudController
 
         $post = $context->getEntity()->getInstance();
         if (!$post instanceof SocialPost) {
-            return $this->redirect($this->indexUrl());
+            return $this->redirect($this->calendarUrl());
         }
 
         if ($request->request->has('retry') && $this->isCsrfTokenValid(self::PUBLISH_CSRF_TOKEN, $request->request->getString('token'))) {
@@ -513,20 +408,6 @@ class SocialPostCrudController extends AbstractCrudController
             'failed' => $post->getTargets()->filter(static fn (SocialPostTarget $target): bool => SocialPostStatus::Failed === $target->getStatus() || $target->isFollowUpPending()),
             'edit_url' => $this->editUrl($post),
         ]);
-    }
-
-    // Lets the post go out at its planned moment
-    #[AdminRoute('/{entityId}/approve-post')]
-    public function approvePost(AdminContext $context, Request $request): RedirectResponse
-    {
-        return $this->changeApproval($context, $request, true);
-    }
-
-    // Takes the post back to a draft, at the same moment
-    #[AdminRoute('/{entityId}/unapprove-post')]
-    public function unapprovePost(AdminContext $context, Request $request): RedirectResponse
-    {
-        return $this->changeApproval($context, $request, false);
     }
 
     // Asks what the series is, then makes its drafts and shows them on the calendar, from its first moment
@@ -573,33 +454,6 @@ class SocialPostCrudController extends AbstractCrudController
         return $this->render('@c975LSocial/management/social_series.html.twig', ['form' => $form]);
     }
 
-    // The drafts checked approved, each going out at its own moment - one whose medias a network does not take left a draft, said why
-    #[AdminRoute('/approve-selection')]
-    public function approveSelection(BatchActionDto $batchActionDto): RedirectResponse
-    {
-        $this->denyAccessUnlessGranted($this->configService->get('site-role-editor'));
-
-        // The token EasyAdmin gives each batch action, as its own batchDelete checks it
-        if (!$this->isCsrfTokenValid('ea-batch-action-' . $batchActionDto->getName() . '-' . $batchActionDto->getEntityFqcn(), $batchActionDto->getCsrfToken())) {
-            return $this->redirect($this->indexUrl());
-        }
-
-        $posts = [];
-        foreach ($batchActionDto->getEntityIds() as $id) {
-            $post = $this->entityManager->find(SocialPost::class, $id);
-            if ($post instanceof SocialPost && $post->isApprovable()) {
-                $posts[] = $post;
-            }
-        }
-        $refused = $this->approver->approveAll($posts);
-        foreach ($refused as $refusal) {
-            $this->flashProblems($refusal['problems'], 'danger');
-        }
-        $this->addFlash('success', t('flash.social_posts_approved', ['%count%' => \count($posts) - \count($refused)], 'social'));
-
-        return $this->redirect($this->indexUrl());
-    }
-
     // Lists the libraries' medias, a search narrowing them, then adds those checked after the post's own and goes back to it
     #[AdminRoute('/{entityId}/pick-media')]
     public function pickMedia(AdminContext $context, Request $request): Response
@@ -608,7 +462,7 @@ class SocialPostCrudController extends AbstractCrudController
 
         $post = $context->getEntity()->getInstance();
         if (!$post instanceof SocialPost) {
-            return $this->redirect($this->indexUrl());
+            return $this->redirect($this->calendarUrl());
         }
 
         $search = trim($request->request->getString('search'));
@@ -639,7 +493,7 @@ class SocialPostCrudController extends AbstractCrudController
         $post = $context->getEntity()->getInstance();
         $series = $post instanceof SocialPost ? $post->getSeries() : null;
         if (!$post instanceof SocialPost || null === $series) {
-            return $this->redirect($post instanceof SocialPost ? $this->editUrl($post) : $this->indexUrl());
+            return $this->redirect($post instanceof SocialPost ? $this->editUrl($post) : $this->calendarUrl());
         }
 
         if ($request->request->has('prolong') && $this->isCsrfTokenValid(self::PUBLISH_CSRF_TOKEN, $request->request->getString('token'))) {
@@ -689,7 +543,7 @@ class SocialPostCrudController extends AbstractCrudController
         $post = $context->getEntity()->getInstance();
         $source = $post instanceof SocialPost ? $this->socialPublisher->browsableSourceOf($post) : null;
         if (!$post instanceof SocialPost || null === $source) {
-            return $this->redirect($post instanceof SocialPost ? $this->editUrl($post, $this->from($request)) : $this->indexUrl());
+            return $this->redirect($post instanceof SocialPost ? $this->editUrl($post, $this->from($request)) : $this->calendarUrl());
         }
 
         if (($request->request->has('redraw') || $request->request->has('choose')) && $this->isCsrfTokenValid(self::PUBLISH_CSRF_TOKEN, $request->request->getString('token'))) {
@@ -740,7 +594,7 @@ class SocialPostCrudController extends AbstractCrudController
             try {
                 $this->flashReport($this->socialPublisher->prepareUrl((string) $form->get('url')->getData(), $this->planner->round($form->get('plannedAt')->getData())));
 
-                return $this->redirect($this->indexUrl());
+                return $this->redirect($this->calendarUrl());
             } catch (\Throwable $exception) {
                 // The page did not answer, or said nothing: the editor stays on the form, the address still in it
                 $this->addFlash('danger', htmlspecialchars($exception->getMessage()));
@@ -748,26 +602,6 @@ class SocialPostCrudController extends AbstractCrudController
         }
 
         return $this->render('@c975LSocial/management/social_post_prepare_url.html.twig', ['form' => $form]);
-    }
-
-    // The two gestures on approval, checked against the token "Publish" carries: an approved post goes out under the site's name
-    private function changeApproval(AdminContext $context, Request $request, bool $approve): RedirectResponse
-    {
-        $this->denyAccessUnlessGranted($this->configService->get('site-role-editor'));
-
-        $post = $context->getEntity()->getInstance();
-        if ($post instanceof SocialPost && $this->isCsrfTokenValid(self::PUBLISH_CSRF_TOKEN, $request->query->getString('token'))) {
-            // A media a network does not take would only make it refuse the post at its moment
-            if ($approve && $this->flashMediaProblems($post, 'danger')) {
-                return $this->redirect($this->indexUrl());
-            }
-
-            $approve ? $post->approve() : $post->unapprove();
-            $this->entityManager->flush();
-            $this->addFlash('success', t($approve ? 'flash.social_post_approved' : 'flash.social_post_unapproved', ['%title%' => htmlspecialchars($post->getTitle())], 'social'));
-        }
-
-        return $this->redirect($this->indexUrl());
     }
 
     // One message per network: published, waiting for review, or the network's own refusal
@@ -823,27 +657,6 @@ class SocialPostCrudController extends AbstractCrudController
         return null === $imageUrl ? '' : sprintf('<img src="%s" width="%d" alt="" loading="lazy" class="d-block mb-1 rounded">', htmlspecialchars($imageUrl), $width);
     }
 
-    // One badge per network, its name in it - the title and the status of every network being what the list is read for
-    private function statuses(SocialPost $post): string
-    {
-        $badges = [];
-        foreach ($post->getTargets() as $target) {
-            $badges[] = sprintf(
-                '<span class="badge badge-%s" title="%s">%s</span>',
-                $target->getStatus()->badge(),
-                htmlspecialchars($target->getStatus()->trans($this->translator)),
-                htmlspecialchars(ucfirst($target->getNetwork())),
-            );
-        }
-
-        return implode(' ', $badges);
-    }
-
-    private function publishUrl(SocialPost $post): string
-    {
-        return $this->entityActionUrl('publishPost', $post);
-    }
-
     // An action on one post, carrying the token its route checks
     private function entityActionUrl(string $action, SocialPost $post): string
     {
@@ -851,17 +664,6 @@ class SocialPostCrudController extends AbstractCrudController
             ->setController(self::class)
             ->setAction($action)
             ->setEntityId($post->getId())
-            ->set('token', $this->csrfTokenManager->getToken(self::PUBLISH_CSRF_TOKEN)->getValue())
-            ->generateUrl();
-    }
-
-    // A global action's url, carrying the same token as "Publish"
-    private function actionUrl(string $action): string
-    {
-        return $this->adminUrlGenerator
-            ->unsetAll()
-            ->setController(self::class)
-            ->setAction($action)
             ->set('token', $this->csrfTokenManager->getToken(self::PUBLISH_CSRF_TOKEN)->getValue())
             ->generateUrl();
     }
@@ -886,12 +688,9 @@ class SocialPostCrudController extends AbstractCrudController
         return \in_array($from, [...SocialCalendarController::VIEWS, SocialCalendarController::SERIES, SocialCalendarController::DRAFTS], true) ? $from : null;
     }
 
-    private function indexUrl(): string
+    // The calendar, where the posts are read and handled, the posts having no list
+    private function calendarUrl(): string
     {
-        return $this->adminUrlGenerator
-            ->unsetAll()
-            ->setController(self::class)
-            ->setAction(Action::INDEX)
-            ->generateUrl();
+        return $this->generateUrl(SocialCalendarController::ROUTE);
     }
 }

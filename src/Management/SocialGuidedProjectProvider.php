@@ -166,7 +166,7 @@ class SocialGuidedProjectProvider implements GuidedProjectProviderInterface
         ];
     }
 
-    // A series of drafts at a steady pace, walked down its form - the screen also opened from the posts' list and from the calendar
+    // A series of drafts at a steady pace, walked down its form - the screen also opened from the calendar
     private function seriesProject(): array
     {
         return [
@@ -221,7 +221,7 @@ class SocialGuidedProjectProvider implements GuidedProjectProviderInterface
                     'highlight' => 'form[name="social_series"] button[type="submit"]',
                 ],
                 [
-                    // The screen after generating is the calendar: the sidebar's "Séries" entry, matched on the href, opens the series ending first - the one just generated when no other runs
+                    // The screen after generating is the calendar: its "Series" button, matched on the href, opens the series ending first - the one just generated when no other runs
                     'label' => 'label.guided_step_social_series_review',
                     'description' => 'description.guided_step_social_series_review',
                     'narration' => 'narration.guided_step_social_series_review',
@@ -263,7 +263,7 @@ class SocialGuidedProjectProvider implements GuidedProjectProviderInterface
         ];
     }
 
-    // What the editor does with the posts: prepare them, read them, correct them, approve or send them - saving before sending, "Publish" being offered on the list alone
+    // What the editor does with the posts, all from the calendar: prepare them, read them, correct them on their screen, approve or send them from their panel
     private function socialPostsProject(): array
     {
         return [
@@ -272,34 +272,35 @@ class SocialGuidedProjectProvider implements GuidedProjectProviderInterface
             'description' => 'description.guided_project_social_posts',
             'translation_domain' => 'social',
             'order' => 4070,
-            // The bar SocialPostCrudController states on its own rows
+            // The bar SocialCalendarController and SocialPostCrudController state on their own actions
             'role' => $this->configService->get('site-role-editor'),
             'steps' => [
                 [
                     'label' => 'label.guided_step_social_posts_open',
                     'description' => 'description.guided_step_social_posts_open',
                     'narration' => 'narration.guided_step_social_posts_open',
-                    'url' => $this->indexUrl(SocialPostCrudController::class),
+                    'url' => $this->urlGenerator->generate(SocialCalendarController::ROUTE),
                 ],
                 [
                     // A series of drafts at a steady pace, from one text, the AI or the sources
                     'label' => 'label.guided_step_social_posts_series',
                     'description' => 'description.guided_step_social_posts_series',
                     'narration' => 'narration.guided_step_social_posts_series',
-                    'highlight' => '.action-generateSeries',
+                    'highlight' => '.social-calendar-series',
                 ],
                 [
-                    // The global action preparing a draft of any page by its address
+                    // The calendar's button preparing a draft of any page by its address
                     'label' => 'label.guided_step_social_posts_prepare',
                     'description' => 'description.guided_step_social_posts_prepare',
                     'narration' => 'narration.guided_step_social_posts_prepare',
-                    'highlight' => '.action-prepareUrlPost',
+                    'highlight' => '.social-calendar-prepare',
                 ],
                 [
+                    // The panel's link to the post's screen, there once a post is clicked
                     'label' => 'label.guided_step_social_posts_edit',
                     'description' => 'description.guided_step_social_posts_edit',
                     'narration' => 'narration.guided_step_social_posts_edit',
-                    'highlight' => '.action-edit',
+                    'highlight' => '.social-calendar-edit',
                 ],
                 [
                     // Matches nothing on a post written by hand, the same as publishPost on a post gone out
@@ -358,18 +359,18 @@ class SocialGuidedProjectProvider implements GuidedProjectProviderInterface
                     'highlight' => '.action-saveAndReturn',
                 ],
                 [
-                    // The way a post goes out at its moment, before "Publish" sending it at once
+                    // The way a post goes out at its moment, before "Publish" sending it at once - both in the panel, opened again once back on the calendar
                     'label' => 'label.guided_step_social_posts_approve',
                     'description' => 'description.guided_step_social_posts_approve',
                     'narration' => 'narration.guided_step_social_posts_approve',
-                    'highlight' => '.action-approvePost',
+                    'highlight' => '[data-action="social-calendar#place"][data-to="approve"]',
                 ],
                 [
-                    // Rendered as an icon, it keeps its action-publishPost class - and matches nothing on a post every network already took
+                    // Matches nothing on a post every network already took
                     'label' => 'label.guided_step_social_posts_publish',
                     'description' => 'description.guided_step_social_posts_publish',
                     'narration' => 'narration.guided_step_social_posts_publish',
-                    'highlight' => '.action-publishPost',
+                    'highlight' => '.social-calendar-publish',
                 ],
             ],
         ];
@@ -722,7 +723,7 @@ class SocialGuidedProjectProvider implements GuidedProjectProviderInterface
                     'label' => 'label.guided_step_social_slots_new',
                     'description' => 'description.guided_step_social_slots_new',
                     'narration' => 'narration.guided_step_social_slots_new',
-                    'highlight' => '.social-slot-form',
+                    'highlight' => '.social-slot-new',
                 ],
                 [
                     'label' => 'label.guided_step_social_slots_series',
@@ -737,10 +738,11 @@ class SocialGuidedProjectProvider implements GuidedProjectProviderInterface
                     'highlight' => '#social_slot_instructions',
                 ],
                 [
+                    // The highlights are folded under the week, their summary showing until unfolded
                     'label' => 'label.guided_step_social_slots_highlights',
                     'description' => 'description.guided_step_social_slots_highlights',
                     'narration' => 'narration.guided_step_social_slots_highlights',
-                    'highlight' => '.social-highlight-new',
+                    'highlight' => '.social-plan-highlights > summary',
                 ],
                 [
                     // No highlight: the button only shows once a series' drafts stand off its slots

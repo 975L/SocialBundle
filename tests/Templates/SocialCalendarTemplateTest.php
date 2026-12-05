@@ -29,8 +29,9 @@ class SocialCalendarTemplateTest extends TestCase
     /**
      * @param list<array<string, mixed>>                $shared       other sites' posts, on the 4th
      * @param list<array{site: string, reason: string}> $sharedErrors
+     * @param list<string>                              $connected    the networks the site is connected to
      */
-    private function render(string $view = 'month', ?string $feedUrl = null, array $shared = [], array $sharedErrors = []): string
+    private function render(string $view = 'month', ?string $feedUrl = null, array $shared = [], array $sharedErrors = [], array $connected = ['bluesky']): string
     {
         $twig = $this->twig();
 
@@ -55,7 +56,7 @@ class SocialCalendarTemplateTest extends TestCase
             'day_date' => '2026-09-28',
             'hours' => 'month' !== $view ? ['06:00', '07:00'] : [],
             'networks' => [['name' => 'bluesky', 'connected' => true], ['name' => 'linkedin', 'connected' => false]],
-            'connected' => ['bluesky'],
+            'connected' => $connected,
             'connections_route' => 'management_social_connections',
             'weekdays' => ['lun.', 'mar.', 'mer.', 'jeu.', 'ven.', 'sam.', 'dim.'],
             'weeks' => [[
@@ -76,6 +77,7 @@ class SocialCalendarTemplateTest extends TestCase
             'open_id' => 0,
             'new_url' => '/new',
             'series_url' => '/series',
+            'prepare_url' => '/prepare',
             'token' => 'social_calendar',
             'feed_url' => $feedUrl,
             'feed_token_url' => '/management/social-calendar/feed',
@@ -122,6 +124,7 @@ class SocialCalendarTemplateTest extends TestCase
             'options_networks' => $optionsNetworks,
             'series_drafts' => $seriesDrafts,
             'series_url' => $seriesUrl,
+            'publish_url' => 'published' === $state ? null : '/publish/7',
             'siblings' => $siblings,
             'connected' => ['bluesky'],
             'offered_networks' => ['bluesky', 'facebook'],
@@ -677,13 +680,15 @@ class SocialCalendarTemplateTest extends TestCase
         return ['day' => $day, 'series' => $series] + $this->seriesCard($id, $state);
     }
 
-    // The cards in one grid, a day heading those it starts, each naming its series; the selection and "Approve all" going through the drafts' own approval, the period changed by a date field
+    // The cards in one grid, each day grouping its label and its cards, each naming its series; the selection and "Approve all" going through the drafts' own approval, the period changed by a date field
     public function testTheDraftsPageGroupsTheCardsByDayAndApprovesThemAll(): void
     {
         $html = $this->drafts([$this->draftCard(1, 'draft', 'lundi 7 décembre', 'item-1'), $this->draftCard(2, 'approved', 'lundi 7 décembre', null), $this->draftCard(3, 'draft', 'mardi 8 décembre', 'item-2')]);
 
         $this->assertSame(1, substr_count($html, 'class="social-series-review-grid"'));
         $this->assertSame(2, substr_count($html, '<h2 class="social-series-review-day">'));
+        $this->assertSame(2, substr_count($html, '<div class="social-series-review-day-group">'));
+        $this->assertMatchesRegularExpression('/<\/article>\s*<\/div>\s*<\/div>/', $html);
         $this->assertStringContainsString('<h2 class="social-series-review-day is-approved">', $this->drafts([$this->draftCard(1, 'approved', 'lundi 7 décembre', null), $this->draftCard(2, 'draft', 'mardi 8 décembre', null)]));
         $this->assertStringContainsString('Lundi 7 décembre', $html);
         $this->assertSame(2, substr_count($html, 'class="social-series-review-series'));
@@ -710,5 +715,29 @@ class SocialCalendarTemplateTest extends TestCase
     public function testTheCalendarLeadsToTheDraftsPage(): void
     {
         $this->assertStringContainsString('social-calendar-drafts" role="button" href="/management_social_calendar_drafts"', $this->render('week'));
+    }
+
+    // The list's gestures brought to the calendar, the list being out of the sidebar: a draft from an address, and the series still running
+    public function testTheCalendarPreparesFromAnAddressAndLeadsToTheSeries(): void
+    {
+        $html = $this->render('week');
+
+        $this->assertStringContainsString('social-calendar-prepare" role="button" href="/prepare"', $html);
+        $this->assertStringContainsString('social-calendar-series-review" role="button" href="/management_social_calendar_series"', $html);
+    }
+
+    // Nothing goes out before a network is connected: the calendar says so, leading to the connections
+    public function testTheCalendarSaysWhenNoNetworkIsConnected(): void
+    {
+        $this->assertStringContainsString('label.info_no_connected_network', $this->render('week', connected: []));
+        $this->assertStringNotContainsString('label.info_no_connected_network', $this->render('week'));
+    }
+
+    // "Publish" in the panel while a network is still to take the post, its screen a link away
+    public function testThePanelPublishesAPostNotGoneOut(): void
+    {
+        $this->assertStringContainsString('href="/publish/7"', $this->panel('draft'));
+        $this->assertStringContainsString('social-calendar-edit', $this->panel('draft'));
+        $this->assertStringNotContainsString('social-calendar-publish', $this->panel('published'));
     }
 }

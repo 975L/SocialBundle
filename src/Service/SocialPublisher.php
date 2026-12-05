@@ -356,6 +356,14 @@ class SocialPublisher
         return null;
     }
 
+    // One content named "<source type>:<id>", as c975l:social:contents lists it - null for a name without its id, a source not installed here or a content gone
+    public function findContentOf(string $source): ?SocialContent
+    {
+        [$type, $id] = explode(':', $source, 2) + [1 => ''];
+
+        return '' === $id ? null : $this->findContent($type, $id);
+    }
+
     // Whether a content is held by a post still to come outside a series - what an imported draft cannot take, the posts of its own file sharing it at will and a content gone out being posted again when a person chose it
     public function isHeldOutside(string $sourceType, string $sourceId, ?SocialSeries $series): bool
     {
