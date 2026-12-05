@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.48.2
+
+A post without picture flagged by the plan
+
+- `SocialSlotPlan` flagging a post going out with neither picture nor video among its problems (05/12/2026)
+
 ## v2.48.1
 
 An agent changes a post's content and deletes a series

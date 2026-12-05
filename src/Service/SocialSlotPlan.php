@@ -19,7 +19,7 @@ use c975L\SocialBundle\Repository\SocialSlotRepository;
 use Psr\Clock\ClockInterface;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// The plan of the coming days up to a day, read before the month's drafts are approved: every moment of the template week with the post holding it or left empty, the posts off the slots as well, how many go out each day, what a network would refuse in each post, for each series drawing from the contents on the slots how many slots it still has to fill against the contents left, and the highlights of the period, flagged when their day has no post
+// The plan of the coming days up to a day, read before the month's drafts are approved: every moment of the template week with the post holding it or left empty, the posts off the slots as well, how many go out each day, what a network would refuse in each post and whether it lacks a picture, for each series drawing from the contents on the slots how many slots it still has to fill against the contents left, and the highlights of the period, flagged when their day has no post
 class SocialSlotPlan
 {
     // The most moments of the slots read, a busy week over three months
@@ -97,11 +97,11 @@ class SocialSlotPlan
         ];
     }
 
-    // A post as the plan shows it: its state, networks and what a network would refuse in its medias
+    // A post as the plan shows it: its state, networks and what a network would refuse in its medias, a post going out with neither picture nor video said too
     /** @return array<string, mixed> */
     private function post(SocialPost $post): array
     {
-        $problems = [];
+        $problems = null === $post->getThumbnailUrl() && !$post->hasVideo() ? [$this->translator->trans('label.social_series_review_no_image', [], 'social')] : [];
         foreach ($this->mediaChecker->check($post) as $network => $messages) {
             foreach ($messages as $message) {
                 $problems[] = $network . ': ' . $message->trans($this->translator);

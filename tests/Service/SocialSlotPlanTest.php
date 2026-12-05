@@ -31,10 +31,10 @@ use Symfony\Contracts\Translation\TranslatorInterface;
 
 class SocialSlotPlanTest extends TestCase
 {
-    // A post at a moment, on one network
-    private function post(int $id, string $at, ?SocialSeries $series = null): SocialPost
+    // A post at a moment, on one network, with its content's picture unless none is given
+    private function post(int $id, string $at, ?SocialSeries $series = null, ?string $image = 'https://example.com/item.jpg'): SocialPost
     {
-        $post = new SocialPost(SocialPost::SOURCE_MANUAL, 'item-' . $id, 'item-' . $id, '', null, new \DateTimeImmutable($at));
+        $post = new SocialPost(SocialPost::SOURCE_MANUAL, 'item-' . $id, 'item-' . $id, '', $image, new \DateTimeImmutable($at));
         new SocialPostTarget($post, 'bluesky', 'item-' . $id);
         $post->setSeries($series);
         new \ReflectionProperty(SocialPost::class, 'id')->setValue($post, $id);
@@ -100,6 +100,14 @@ class SocialSlotPlanTest extends TestCase
         $plan = $this->plan([], [$this->post(1, '2026-12-01 09:00')], ['instagram' => [new TranslatableMessage('A picture is required.')]])->read(new \DateTimeImmutable('2026-12-02'));
 
         $this->assertSame(['instagram: A picture is required.'], $plan['moments'][0]['post']['problems']);
+    }
+
+    // A post going out with neither picture nor video is said to have none
+    public function testAPostWithoutPictureIsFlagged(): void
+    {
+        $plan = $this->plan([], [$this->post(1, '2026-12-01 09:00', null, null)])->read(new \DateTimeImmutable('2026-12-02'));
+
+        $this->assertSame(['label.social_series_review_no_image'], $plan['moments'][0]['post']['problems']);
     }
 
     // A series drawing from the contents runs out when it has more slots left empty than contents free
