@@ -10,10 +10,13 @@
 
 namespace c975L\SocialBundle\Tests\Mcp;
 
+use c975L\ConfigBundle\Mcp\McpGuard;
+use c975L\ConfigBundle\Service\ConfigServiceInterface;
 use c975L\SocialBundle\Entity\SocialPost;
 use c975L\SocialBundle\Entity\SocialPostTarget;
 use c975L\SocialBundle\Entity\SocialSeries;
 use c975L\SocialBundle\Entity\SocialSlot;
+use c975L\SocialBundle\Mcp\SocialMcpAccess;
 use c975L\SocialBundle\Mcp\SocialSeriesTools;
 use c975L\SocialBundle\Repository\SocialPostRepository;
 use c975L\SocialBundle\Repository\SocialSeriesRepository;
@@ -21,6 +24,7 @@ use c975L\SocialBundle\Repository\SocialSlotRepository;
 use c975L\SocialBundle\Service\SocialMediaFile;
 use c975L\SocialBundle\Service\SocialPostWriter;
 use c975L\SocialBundle\Service\SocialPublisher;
+use c975L\SocialBundle\Service\SocialSeriesDeleter;
 use c975L\SocialBundle\Service\SocialSeriesGenerator;
 use c975L\SocialBundle\Service\SocialSeriesProlonger;
 use c975L\SocialBundle\Service\SocialSlotCalendar;
@@ -29,7 +33,9 @@ use Doctrine\ORM\EntityManagerInterface;
 use Mcp\Server\Exception\ToolCallException;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
+use Symfony\Bundle\SecurityBundle\Security;
 use Symfony\Component\Clock\MockClock;
+use Symfony\Component\Validator\Validator\ValidatorInterface;
 
 class SocialSeriesToolsTest extends TestCase
 {
@@ -169,6 +175,44 @@ class SocialSeriesToolsTest extends TestCase
         yield 'too far' => ['2027-02-22'];
     }
 
+    // A series deleted as its page does, what it cancelled and kept told back
+    public function testDelete(): void
+    {
+        $seriesRepository = $this->createStub(SocialSeriesRepository::class);
+        $seriesRepository->method('find')->willReturn($this->series(4));
+        $deleter = $this->createMock(SocialSeriesDeleter::class);
+        $deleter->expects($this->once())->method('delete')->willReturn(['cancelled' => 2, 'kept' => 1]);
+
+        $this->assertSame(['series' => 4, 'cancelled' => 2, 'kept' => 1], $this->tools($seriesRepository, deleter: $deleter)->delete(4));
+    }
+
+    // A series one post of which is being sent is kept, to try again
+    public function testDeleteRefusedWhileAPostIsSent(): void
+    {
+        $seriesRepository = $this->createStub(SocialSeriesRepository::class);
+        $seriesRepository->method('find')->willReturn($this->series(4));
+        $deleter = $this->createStub(SocialSeriesDeleter::class);
+        $deleter->method('delete')->willReturn(null);
+
+        $this->expectExceptionMessageIsOrContains('being sent');
+        $this->tools($seriesRepository, deleter: $deleter)->delete(4);
+    }
+
+    // An editor who is no administrator deletes no series
+    public function testDeleteRefusedToAnEditor(): void
+    {
+        $security = $this->createStub(Security::class);
+        $security->method('isGranted')->willReturnCallback(static fn (string $role): bool => 'ROLE_site-role-editor' === $role);
+        $config = $this->createStub(ConfigServiceInterface::class);
+        $config->method('get')->willReturnCallback(static fn (string $key): string => 'ROLE_' . $key);
+        $deleter = $this->createMock(SocialSeriesDeleter::class);
+        $deleter->expects($this->never())->method('delete');
+        $tools = new SocialSeriesTools($this->createStub(SocialSeriesRepository::class), $this->createStub(SocialPostRepository::class), $this->createStub(SocialSlotRepository::class), $this->createStub(SocialSeriesProlonger::class), $deleter, new SocialMcpAccess($config, $security), new McpGuard($security, $config, $this->createStub(ValidatorInterface::class)), new MockClock('2026-11-21 10:00'));
+
+        $this->expectExceptionMessageIsOrContains('Only an administrator');
+        $tools->delete(4);
+    }
+
     // A series asked by an id it does not have is refused, read or prolonged
     #[DataProvider('byId')]
     public function testAnUnknownSeriesIsRefused(string $tool): void
@@ -190,6 +234,7 @@ class SocialSeriesToolsTest extends TestCase
     {
         yield 'get' => ['get'];
         yield 'prolong' => ['prolong'];
+        yield 'delete' => ['delete'];
     }
 
     /** @return iterable<string, array{string}> */
@@ -205,6 +250,7 @@ class SocialSeriesToolsTest extends TestCase
         match ($tool) {
             'list' => $tools->list(),
             'get' => $tools->get($series),
+            'delete' => $tools->delete($series),
             default => $tools->prolong($series, '2026-12-14'),
         };
     }
@@ -219,8 +265,8 @@ class SocialSeriesToolsTest extends TestCase
     }
 
     // The tools on stubs, the account an editor unless said otherwise
-    private function tools(?SocialSeriesRepository $series = null, ?SocialPostRepository $posts = null, ?SocialSlotRepository $slots = null, ?SocialSeriesProlonger $prolonger = null, bool $granted = true): SocialSeriesTools
+    private function tools(?SocialSeriesRepository $series = null, ?SocialPostRepository $posts = null, ?SocialSlotRepository $slots = null, ?SocialSeriesProlonger $prolonger = null, bool $granted = true, ?SocialSeriesDeleter $deleter = null): SocialSeriesTools
     {
-        return new SocialSeriesTools($series ?? $this->createStub(SocialSeriesRepository::class), $posts ?? $this->createStub(SocialPostRepository::class), $slots ?? $this->createStub(SocialSlotRepository::class), $prolonger ?? $this->createStub(SocialSeriesProlonger::class), $this->access($granted), new MockClock('2026-11-21 10:00'));
+        return new SocialSeriesTools($series ?? $this->createStub(SocialSeriesRepository::class), $posts ?? $this->createStub(SocialPostRepository::class), $slots ?? $this->createStub(SocialSlotRepository::class), $prolonger ?? $this->createStub(SocialSeriesProlonger::class), $deleter ?? $this->createStub(SocialSeriesDeleter::class), $this->access($granted), new McpGuard($this->security($granted), $this->editorConfig(), $this->createStub(ValidatorInterface::class)), new MockClock('2026-11-21 10:00'));
     }
 }

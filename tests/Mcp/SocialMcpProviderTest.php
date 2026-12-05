@@ -26,10 +26,12 @@ use c975L\SocialBundle\Repository\SocialSlotRepository;
 use c975L\SocialBundle\Service\SocialMediaChecker;
 use c975L\SocialBundle\Service\SocialPlanner;
 use c975L\SocialBundle\Service\SocialPublisher;
+use c975L\SocialBundle\Service\SocialSeriesDeleter;
 use c975L\SocialBundle\Service\SocialSeriesProlonger;
 use c975L\SocialBundle\Service\SocialSlotCalendar;
 use c975L\SocialBundle\Service\SocialSlotPlan;
 use c975L\SocialBundle\Service\SocialSlotRelayer;
+use c975L\UiBundle\Contract\BrowsableSocialContentSourceInterface;
 use c975L\UiBundle\Model\SocialContent;
 use c975L\UiBundle\Repository\BlockRepository;
 use Doctrine\ORM\EntityManagerInterface;
@@ -50,9 +52,9 @@ class SocialMcpProviderTest extends TestCase
         $tools = iterator_to_array($this->provider()->getMcpTools(), false);
 
         $this->assertSame('social', $this->provider()->getMcpKey());
-        $this->assertSame(['social_list', 'social_get', 'social_create', 'social_edit', 'social_slots', 'social_slot_save', 'social_slot_delete', 'social_plan', 'social_slot_relay', 'social_highlights', 'social_highlight_save', 'social_highlight_delete', 'social_series', 'social_series_get', 'social_series_prolong', 'social_approve', 'social_publish_now', 'social_delete', 'social_settings', 'social_settings_edit'], array_map(static fn ($tool): string => $tool->name, $tools));
-        $this->assertSame([false, false, true, true, false, true, true, false, true, false, true, true, false, false, true, true, true, true, false, true], array_map(static fn ($tool): bool => $tool->writes, $tools));
-        $this->assertSame([false, false, false, false, false, false, true, false, false, false, false, true, false, false, false, false, false, true, false, false], array_map(static fn ($tool): bool => $tool->destroys, $tools));
+        $this->assertSame(['social_list', 'social_get', 'social_create', 'social_edit', 'social_change_content', 'social_slots', 'social_slot_save', 'social_slot_delete', 'social_plan', 'social_slot_relay', 'social_highlights', 'social_highlight_save', 'social_highlight_delete', 'social_series', 'social_series_get', 'social_series_prolong', 'social_series_delete', 'social_approve', 'social_publish_now', 'social_delete', 'social_settings', 'social_settings_edit'], array_map(static fn ($tool): string => $tool->name, $tools));
+        $this->assertSame([false, false, true, true, true, false, true, true, false, true, false, true, true, false, false, true, true, true, true, true, false, true], array_map(static fn ($tool): bool => $tool->writes, $tools));
+        $this->assertSame([false, false, false, false, false, false, false, true, false, false, false, false, true, false, false, false, true, false, false, true, false, false], array_map(static fn ($tool): bool => $tool->destroys, $tools));
     }
 
     // The posts planned in the days asked, in their order, each network with its status
@@ -127,6 +129,58 @@ class SocialMcpProviderTest extends TestCase
         $this->provider($repository, publisher: $this->sourcePublisher(false))->edit(1, 'text-2', 'page:12');
 
         $this->assertSame(['page', '12', 'text-2', 'https://example.com/item-1'], [$post->getSourceType(), $post->getSourceId(), $post->getText(), $post->getUrl()]);
+    }
+
+    // A post moved to the content named, its source type's prefix taken off, or to one drawn again when none is named
+    public function testChangeContent(): void
+    {
+        $repository = $this->createStub(SocialPostRepository::class);
+        $repository->method('find')->willReturn($this->post('item-1', '2026-11-22 09:00'));
+        $publisher = $this->createMock(SocialPublisher::class);
+        $publisher->method('browsableSourceOf')->willReturn($this->createStub(BrowsableSocialContentSourceInterface::class));
+        $publisher->expects($this->once())->method('changeContent')->with($this->anything(), 'item-2')->willReturn(true);
+        $publisher->expects($this->once())->method('redraw')->willReturn(true);
+        $provider = $this->provider($repository, publisher: $publisher);
+
+        $this->assertSame('item-1', $provider->changeContent(1, 'manual:item-2')['title']);
+        $provider->changeContent(1);
+    }
+
+    // A post written on its screen has no source to change its content in
+    public function testChangeContentRefusedWithoutSource(): void
+    {
+        $repository = $this->createStub(SocialPostRepository::class);
+        $repository->method('find')->willReturn($this->post('item-1', '2026-11-22 09:00'));
+
+        $this->expectExceptionMessageIsOrContains('may not change');
+        $this->provider($repository)->changeContent(1);
+    }
+
+    // An approved post keeps its content, its approval holding what goes out
+    public function testChangeContentRefusesAnApprovedPost(): void
+    {
+        $approved = $this->post('item-1', '2026-11-22 09:00');
+        $approved->approve();
+        $repository = $this->createStub(SocialPostRepository::class);
+        $repository->method('find')->willReturn($approved);
+        $publisher = $this->createMock(SocialPublisher::class);
+        $publisher->expects($this->never())->method('changeContent');
+
+        $this->expectExceptionMessageIsOrContains('no draft');
+        $this->provider($repository, publisher: $publisher)->changeContent(1, 'item-2');
+    }
+
+    // A content taken or unknown is refused, the post left as it was
+    public function testChangeContentRefusesAContentTaken(): void
+    {
+        $repository = $this->createStub(SocialPostRepository::class);
+        $repository->method('find')->willReturn($this->post('item-1', '2026-11-22 09:00'));
+        $publisher = $this->createStub(SocialPublisher::class);
+        $publisher->method('browsableSourceOf')->willReturn($this->createStub(BrowsableSocialContentSourceInterface::class));
+        $publisher->method('changeContent')->willReturn(false);
+
+        $this->expectExceptionMessageIsOrContains('no free content');
+        $this->provider($repository, publisher: $publisher)->changeContent(1, 'item-2');
     }
 
     // A post read with its text and each network's version
@@ -277,9 +331,10 @@ class SocialMcpProviderTest extends TestCase
         $entityManager ??= $this->createStub(EntityManagerInterface::class);
         $slotTools = new SocialSlotTools($this->createStub(SocialSlotRepository::class), $this->createStub(SocialSeriesRepository::class), new SocialSlotCalendar(), $this->createStub(SocialSlotRelayer::class), $entityManager, $this->createStub(ValidatorInterface::class), $access, $clock, $this->createStub(SocialSlotPlan::class));
 
-        $seriesTools = new SocialSeriesTools($this->createStub(SocialSeriesRepository::class), $this->createStub(SocialPostRepository::class), $this->createStub(SocialSlotRepository::class), $this->createStub(SocialSeriesProlonger::class), $access, $clock);
+        $guard = new McpGuard($security, $config, $this->createStub(ValidatorInterface::class));
+        $seriesTools = new SocialSeriesTools($this->createStub(SocialSeriesRepository::class), $this->createStub(SocialPostRepository::class), $this->createStub(SocialSlotRepository::class), $this->createStub(SocialSeriesProlonger::class), $this->createStub(SocialSeriesDeleter::class), $access, $guard, $clock);
 
-        $adminTools = new SocialAdminTools(new McpGuard($security, $config, $this->createStub(ValidatorInterface::class)), $repository ?? $this->createStub(SocialPostRepository::class), $publisher, $this->createStub(SocialMediaChecker::class), $this->createStub(BlockRepository::class), $this->createStub(FormFactoryInterface::class), $entityManager, $this->createStub(TranslatorInterface::class));
+        $adminTools = new SocialAdminTools($guard, $repository ?? $this->createStub(SocialPostRepository::class), $publisher, $this->createStub(SocialMediaChecker::class), $this->createStub(BlockRepository::class), $this->createStub(FormFactoryInterface::class), $entityManager, $this->createStub(TranslatorInterface::class));
 
         $highlightTools = new SocialHighlightTools($this->createStub(SocialHighlightRepository::class), $entityManager, $this->createStub(ValidatorInterface::class), $access);
 

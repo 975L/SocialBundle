@@ -3,6 +3,16 @@
         "date": "2026-12-05",
         "description": [
             {
+                "en": "Social networks: an AI agent connected to the site can now tie a draft post to another content of its source, as the \"Change the content\" screen does, and an administrator's agent can delete a series, as its page does.",
+                "fr": "Réseaux sociaux : un agent IA connecté au site peut maintenant rattacher un brouillon à un autre contenu de sa source, comme le fait l'écran « Changer le contenu », et l'agent d'un administrateur peut supprimer une série, comme le fait sa page.",
+                "es": "Redes sociales: un agente de IA conectado al sitio puede ahora vincular un borrador a otro contenido de su fuente, como lo hace la pantalla «Cambiar el contenido», y el agente de un administrador puede eliminar una serie, como lo hace su página."
+            }
+        ]
+    },
+    {
+        "date": "2026-12-05",
+        "description": [
+            {
                 "en": "Social networks: everything about posts now starts from the \"Calendar\": its buttons write a post, prepare one \"From an address\", generate a series and open the \"Series\" and the \"Drafts to approve\", and a post's panel offers \"Publish\" to send it at once. \"Series\" and \"Drafts to approve\" have left the menu, and the \"Posts\" list is gone.",
                 "fr": "Réseaux sociaux : tout ce qui touche aux publications part désormais du « Calendrier » : ses boutons écrivent une publication, la préparent « Depuis une adresse », génèrent une série et ouvrent les « Séries » et les « Brouillons à valider », et le panneau d'une publication propose « Publier » pour l'envoyer tout de suite. « Séries » et « Brouillons à valider » quittent le menu, et la liste « Publications » disparaît.",
                 "es": "Redes sociales: todo lo relativo a las publicaciones parte ahora del «Calendario»: sus botones escriben una publicación, la preparan «Desde una dirección», generan una serie y abren las «Series» y los «Borradores por validar», y el panel de una publicación ofrece «Publicar» para enviarla enseguida. «Series» y «Borradores por validar» salen del menú, y la lista «Publicaciones» desaparece."

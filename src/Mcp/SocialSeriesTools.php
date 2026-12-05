@@ -10,6 +10,7 @@
 
 namespace c975L\SocialBundle\Mcp;
 
+use c975L\ConfigBundle\Mcp\McpGuard;
 use c975L\ConfigBundle\Mcp\McpTool;
 use c975L\SocialBundle\Entity\SocialPost;
 use c975L\SocialBundle\Entity\SocialSeries;
@@ -17,12 +18,13 @@ use c975L\SocialBundle\Entity\SocialSlot;
 use c975L\SocialBundle\Repository\SocialPostRepository;
 use c975L\SocialBundle\Repository\SocialSeriesRepository;
 use c975L\SocialBundle\Repository\SocialSlotRepository;
+use c975L\SocialBundle\Service\SocialSeriesDeleter;
 use c975L\SocialBundle\Service\SocialSeriesGenerator;
 use c975L\SocialBundle\Service\SocialSeriesProlonger;
 use Mcp\Server\Exception\ToolCallException;
 use Psr\Clock\ClockInterface;
 
-// The series on the site's MCP endpoint, as on their page of the calendar (see SocialCalendarController::series()): listed, read with their posts to come, prolonged until a day as c975l:social:series:prolong does - approving, deleting and their texts left to the back office
+// The series on the site's MCP endpoint, as on their page of the calendar (see SocialCalendarController::series()): listed, read with their posts to come, prolonged until a day as c975l:social:series:prolong does, deleted by an administrator as their page does - approving and their texts left to the back office
 class SocialSeriesTools
 {
     // Days ahead an agent prolongs a series at most: each post of a series written by the AI is a paid call
@@ -33,7 +35,9 @@ class SocialSeriesTools
         private readonly SocialPostRepository $postRepository,
         private readonly SocialSlotRepository $slotRepository,
         private readonly SocialSeriesProlonger $prolonger,
+        private readonly SocialSeriesDeleter $deleter,
         private readonly SocialMcpAccess $access,
+        private readonly McpGuard $guard,
         private readonly ClockInterface $clock,
     ) {
     }
@@ -45,6 +49,7 @@ class SocialSeriesTools
         yield new McpTool('social_series', 'Social series', 'The series, the one ending first first: mode, pace, networks, how many posts are to come and how many of them are drafts, the moment of the last post and the slots it is prolonged on.', $this->list(...));
         yield new McpTool('social_series_get', 'One social series', 'A series with its settings and its posts to come, each with its moment and state.', $this->get(...));
         yield new McpTool('social_series_prolong', 'Prolong a series', 'Prolongs a series until a day as the back office does, on its slots or at its pace: only drafts are made, a human approves them; a minute another post holds is passed over and said. An imported or ended series is refused, its next posts being imported or the back office prolonging it.', $this->prolong(...), true);
+        yield new McpTool('social_series_delete', 'Delete a series', 'For an administrator: deletes a series as its page does, its posts not gone out cancelled, those gone out kept outside any series as the record of what was sent; refused while one of them is being sent.', $this->delete(...), true, true);
     }
 
     // Every series holding posts, the one ending first first, each with its counts and its slots - four queries whatever their number
@@ -129,6 +134,24 @@ class SocialSeriesTools
         [$made, $end, $short, $skipped] = $this->prolonger->until($found, $last, $day->setTime(23, 59, 59));
 
         return ['series' => $series, 'made' => $made, 'last' => $end->format('Y-m-d H:i'), 'short' => $short, 'passed_over' => $skipped];
+    }
+
+    // A series deleted by an administrator as its page does (SocialSeriesDeleter): its posts not gone out cancelled, those gone out kept outside any series - refused while one is being sent
+    /**
+     * @param int $series id of the series
+     *
+     * @return array{series: int, cancelled: int, kept: int}
+     */
+    public function delete(int $series): array
+    {
+        $this->access->guard();
+        $this->guard->role('site-role-admin', 'Only an administrator deletes a series.');
+        $deleted = $this->deleter->delete($this->found($series));
+        if (null === $deleted) {
+            throw new ToolCallException(sprintf('A post of the series %d is being sent: try again in a moment.', $series));
+        }
+
+        return ['series' => $series, ...$deleted];
     }
 
     // A series by its id

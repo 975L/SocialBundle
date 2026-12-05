@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.48.1
+
+An agent changes a post's content and deletes a series
+
+- `social_series_delete`, an administrator's agent deleting a series as its page does (05/12/2026)
+- `social_change_content`, an agent tying a draft to another content of its source as its "Change the content" screen does (05/12/2026)
+
 ## v2.48.0
 
 Posts handled from the calendar alone, a post holds its source

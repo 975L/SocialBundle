@@ -61,6 +61,7 @@ class SocialMcpProvider implements McpToolProviderInterface
         yield new McpTool('social_get', 'Social post', 'A post: its text, link, moment, series, and for each network its text, first comment, status, publication moment and refusal.', $this->get(...));
         yield new McpTool('social_create', 'Write a draft post', 'Writes a post as a draft at a moment to come, its text cut to each network; it is neither approved nor sent.', $this->create(...), true);
         yield new McpTool('social_edit', 'Correct a post', 'Changes the text of a draft written with a text of its own, every network\'s text written from it again; an approved post is left to the back office.', $this->edit(...), true);
+        yield new McpTool('social_change_content', 'Change the content of a post', 'Ties a draft to another content of its source, as the "Change the content" screen does: the one named among those still free, else one drawn again in its group, its picture and the texts it did not write itself taken from it; an approved post is left to the back office.', $this->changeContent(...), true);
         yield from $this->slotTools->getMcpTools();
         yield from $this->highlightTools->getMcpTools();
         yield from $this->seriesTools->getMcpTools();
@@ -171,6 +172,35 @@ class SocialMcpProvider implements McpToolProviderInterface
         $this->entityManager->flush();
 
         return ['id' => $found->getId(), 'state' => $found->getState()];
+    }
+
+    // A draft moved to another content of its source as its "Change the content" screen does: the one named among those still free, else one drawn again in its group - a post approved, written on its screen, read from a page or gone out refused, as is a content taken or none left
+    /**
+     * @param int     $post    id of the post
+     * @param ?string $content content chosen, "<source type>:<id>" as c975l:social:contents lists it or its id alone, none to draw one
+     *
+     * @return array{id: ?int, source: string, title: string, state: string}
+     */
+    public function changeContent(int $post, ?string $content = null): array
+    {
+        $found = $this->found($post);
+        if ('draft' !== $found->getState()) {
+            throw new ToolCallException(sprintf('The post %d is no draft: its content changes on the back office.', $post));
+        }
+        if (null === $this->publisher->browsableSourceOf($found)) {
+            throw new ToolCallException(sprintf('The content of the post %d may not change: written on its screen, read from a page, or gone out.', $post));
+        }
+
+        $id = trim((string) $content);
+        $prefix = $found->getSourceType() . ':';
+        $id = str_starts_with($id, $prefix) ? substr($id, \strlen($prefix)) : $id;
+        $changed = '' === $id ? $this->publisher->redraw($found) : $this->publisher->changeContent($found, $id);
+        if (!$changed) {
+            throw new ToolCallException('' === $id ? sprintf('No other content is left for the post %d.', $post) : sprintf('The content "%s" is no free content of the post\'s source.', $content));
+        }
+        $this->entityManager->flush();
+
+        return ['id' => $found->getId(), 'source' => $found->getSourceType() . ':' . $found->getSourceId(), 'title' => $found->getTitle(), 'state' => $found->getState()];
     }
 
     // The content a post is written from held by it, as an imported draft's "source" is: refused when it is no content of the site or a post to come already holds it, its link the one given else the content's, its picture none but its own
