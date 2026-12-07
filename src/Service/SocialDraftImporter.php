@@ -20,7 +20,7 @@ use c975L\SocialBundle\Repository\SocialSlotRepository;
 use Doctrine\ORM\EntityManagerInterface;
 use Symfony\Component\HttpFoundation\File\File;
 
-// Drafts written elsewhere - each its own text, a network's own one in "texts" (kept until "text" changes once taken out of the file, as a text corrected by hand), picture or list of pictures (a carousel where the network makes one), a network's own ones in "medias" in place of them there, first comment, reshare on the member's profile and story, which no series draws from the site's contents - made at once from a JSON file (see c975l:social:draft), as one series so that its ending is announced like any other. Never sent before being read and approved, as every draft. A post given a "key" is imported again rather than twice: left as it is when unchanged, updated and taken back to a draft when it changed, never touched once it went out, taken back to a draft when its key left the file - a file gives every post a key, or none. A post saying the content it was written from ("source": "book:12") holds it as a series' draft does, so that nothing else posts it again - a content held by a post to come of another series being refused, the posts of the file sharing one at will - and goes out with its own picture alone
+// Drafts written elsewhere - each its own text, a network's own one in "texts" (kept until "text" changes once taken out of the file, as a text corrected by hand), picture or list of pictures (a carousel where the network makes one), a network's own ones in "medias" in place of them there, first comment, reshare on the member's profile and story, which no series draws from the site's contents - made at once from a JSON file (see c975l:social:draft), as one series so that its ending is announced like any other. Never sent before being read and approved, as every draft. A post given a "key" is imported again rather than twice: left as it is when unchanged, updated and taken back to a draft when it changed, never touched once it went out, taken back to a draft when its key left the file - a file gives every post a key, or none. A post saying the content it was written from ("source": "book:12") holds it as a series' draft does, so that nothing else posts it again - a content held by a post to come of another series being refused, the posts of the file sharing one at will - and goes out with its picture when "media" gives none
 class SocialDraftImporter
 {
     // The pictures' sha1, by path, each file read once
@@ -458,7 +458,7 @@ class SocialDraftImporter
         };
     }
 
-    // The content a draft names held by its post, else none any more - its link the draft's, else the content's, and its picture the draft's alone: a post without "media" never goes out with the content's
+    // The content a draft names held by its post, picture included, else none any more - its link the draft's, else the content's
     /** @param array{at: \DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, texts: array<string, string>, medias: array<string, list<string>>} $draft */
     private function writeSource(SocialPost $post, array $draft): void
     {
@@ -467,9 +467,6 @@ class SocialDraftImporter
             $post->takeSource(explode(':', (string) $draft['source'], 2)[0], $content);
         } elseif (!$post->isManual()) {
             $post->dropSource();
-        }
-        if ([] === $draft['media']) {
-            $post->dropImageUrl();
         }
         $post->setUrl($draft['url'] ?? $content?->url);
     }

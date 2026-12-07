@@ -631,7 +631,8 @@
   min-width: 0;
 }
 .social-drafts-review .social-series-review-grid .social-series-review-card {
-  flex: 0 0 160px;
+  flex: none;
+  width: 160px;
 }
 .social-drafts-review .social-series-review-grid .social-series-review-day {
   margin: 0;
@@ -748,6 +749,13 @@
 }
 img + .social-series-review-no-image {
   display: none;
+}
+.social-series-review-no-image.is-repost {
+  padding: 0.25rem;
+  color: var(--bs-info-text-emphasis, #055160);
+  background: var(--bs-info-bg-subtle, #cff4fc);
+  text-align: center;
+  overflow-wrap: anywhere;
 }
 
 .social-series-review-body {

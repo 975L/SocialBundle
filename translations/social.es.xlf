@@ -2454,6 +2454,10 @@
                 <source>label.social_series_review_no_image</source>
                 <target>Sin imagen</target>
             </trans-unit>
+            <trans-unit id="Rp9sTq4">
+                <source>label.social_series_review_repost</source>
+                <target>Repost de %account%</target>
+            </trans-unit>
             <trans-unit id="5ej7CCE">
                 <source>label.social_series_review_others</source>
                 <target>Series en curso</target>

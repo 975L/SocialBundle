@@ -620,6 +620,16 @@ class SocialCalendarTemplateTest extends TestCase
         $this->assertMatchesRegularExpression('/<img src="\/photo-2.webp"[^>]*>\s*<span class="social-series-review-no-image">/', $html);
     }
 
+    // A repost says whose post it shares rather than lacking a picture
+    public function testTheSeriesSaysAPostIsARepost(): void
+    {
+        $html = $this->series([['image' => null, 'repost' => 'other.bsky.social'] + $this->seriesCard(1, 'draft')]);
+
+        $this->assertMatchesRegularExpression('/data-panel-id="1" data-panel-card[^>]*>\s*<span class="social-series-review-no-image is-repost"><i class="fa fa-retweet"/', $html);
+        $this->assertStringContainsString('label.social_series_review_repost', $html);
+        $this->assertStringNotContainsString('label.social_series_review_no_image', $html);
+    }
+
     // A post gone out somewhere keeps its networks, and a series with nothing to come says so
     public function testTheSeriesLocksAPostGoneOutAndSaysWhenEmpty(): void
     {

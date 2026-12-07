@@ -97,11 +97,11 @@ class SocialSlotPlan
         ];
     }
 
-    // A post as the plan shows it: its state, networks and what a network would refuse in its medias, a post going out with neither picture nor video said too
+    // A post as the plan shows it: its state, networks and what a network would refuse in its medias, a post going out with neither picture nor video said too - a repost showing the reposted post's
     /** @return array<string, mixed> */
     private function post(SocialPost $post): array
     {
-        $problems = null === $post->getThumbnailUrl() && !$post->hasVideo() ? [$this->translator->trans('label.social_series_review_no_image', [], 'social')] : [];
+        $problems = null === $post->getThumbnailUrl() && !$post->hasVideo() && null === $post->getRepostedAccount() ? [$this->translator->trans('label.social_series_review_no_image', [], 'social')] : [];
         foreach ($this->mediaChecker->check($post) as $network => $messages) {
             foreach ($messages as $message) {
                 $problems[] = $network . ': ' . $message->trans($this->translator);

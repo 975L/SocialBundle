@@ -300,6 +300,8 @@ class SocialCalendarController extends AbstractController
         return $this->card($post, $view) + [
             // The video played at its size, a picture of the post being UiBundle's lightbox
             'video_url' => $post->getVideoUrl(),
+            // The account reposted by every network, shown in place of the missing picture
+            'repost' => $post->getRepostedAccount(),
             // The text read on the card, a few lines of it: the post's own, else its first network's, else its title
             'excerpt' => $post->getText() ?? ($post->getTargets()->first() ?: null)?->getText() ?: $post->getTitle(),
             // Every network the post goes to, pending or not, the toggles ticking them

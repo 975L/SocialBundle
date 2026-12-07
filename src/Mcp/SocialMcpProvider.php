@@ -203,7 +203,7 @@ class SocialMcpProvider implements McpToolProviderInterface
         return ['id' => $found->getId(), 'source' => $found->getSourceType() . ':' . $found->getSourceId(), 'title' => $found->getTitle(), 'state' => $found->getState()];
     }
 
-    // The content a post is written from held by it, as an imported draft's "source" is: refused when it is no content of the site or a post to come already holds it, its link the one given else the content's, its picture none but its own
+    // The content a post is written from held by it, as an imported draft's "source" is: refused when it is no content of the site or a post to come already holds it, its link the one given else the content's, its picture the content's
     private function holdSource(SocialPost $post, ?string $source, ?string $url = null): void
     {
         $source = trim((string) $source);
@@ -225,7 +225,6 @@ class SocialMcpProvider implements McpToolProviderInterface
 
         $post->takeSource($type, $content);
         $post->setUrl('' === trim((string) $url) ? $content->url : $this->url($url));
-        $post->dropImageUrl();
     }
 
     // A post by its id

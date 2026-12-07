@@ -110,6 +110,17 @@ class SocialSlotPlanTest extends TestCase
         $this->assertSame(['label.social_series_review_no_image'], $plan['moments'][0]['post']['problems']);
     }
 
+    // A repost shows the reposted post's picture: nothing missing
+    public function testARepostWithoutPictureIsNotFlagged(): void
+    {
+        $post = $this->post(1, '2026-12-01 09:00', null, null);
+        $post->getTargets()->first()->setRepost('other.bsky.social');
+
+        $plan = $this->plan([], [$post])->read(new \DateTimeImmutable('2026-12-02'));
+
+        $this->assertSame([], $plan['moments'][0]['post']['problems']);
+    }
+
     // A series drawing from the contents runs out when it has more slots left empty than contents free
     public function testASeriesOnSlotsRunsOutOfContents(): void
     {

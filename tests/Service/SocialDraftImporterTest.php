@@ -659,14 +659,14 @@ class SocialDraftImporterTest extends TestCase
         $this->assertSame(['linkedin', 'bluesky'], $series->getNetworks());
     }
 
-    // A draft naming a content without "media" goes out with no picture of the content's, the media still required where the network asks for one
-    public function testADraftWithoutMediaLeavesTheContentsPicture(): void
+    // A draft naming a content without "media" takes the content's picture, shown on its card as it goes out
+    public function testADraftWithoutMediaTakesTheContentsPicture(): void
     {
         $at = new \DateTimeImmutable('+7 days')->format('Y-m-d') . ' 09:30';
         $importer = $this->importer();
         $post = $importer->import('T', $importer->read(['title' => 'T', 'posts' => [['at' => $at, 'networks' => ['linkedin'], 'text' => 'One idea', 'source' => 'book:13']]], $this->dir)['drafts'])['created'][0];
 
         $this->assertSame('13', $post->getSourceId());
-        $this->assertNull($post->getImageUrl());
+        $this->assertSame('https://example.org/cover.jpg', $post->getThumbnailUrl());
     }
 }

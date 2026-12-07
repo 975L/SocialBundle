@@ -49,8 +49,12 @@
                     {# The post's panel, as a card of the calendar opens it - its screen in a new tab with a modifier key #}
                     <a href="{{ post.edit_url }}" data-action="social-calendar#open" data-panel-id="{{ post.id }}" data-panel-card title="{{ post.title }}">
                         {% if post.image %}<img src="{{ post.image }}" alt="{{ post.title }}" loading="lazy">{% endif %}
-                        {# Nothing to show with the post: said at a glance, before it goes out bare - hidden by a picture before it (see management.scss), so the panel only adds or removes the picture #}
-                        <span class="social-series-review-no-image"><i class="fa fa-image" aria-hidden="true"></i>{{ 'label.social_series_review_no_image'|trans({}, 'social') }}</span>
+                        {# Nothing to show with the post: said at a glance, before it goes out bare, a repost saying whose post it shares - hidden by a picture before it (see management.scss), so the panel only adds or removes the picture #}
+                        {% if post.repost|default %}
+                            <span class="social-series-review-no-image is-repost"><i class="fa fa-retweet" aria-hidden="true"></i>{{ 'label.social_series_review_repost'|trans({'%account%': post.repost}, 'social') }}</span>
+                        {% else %}
+                            <span class="social-series-review-no-image"><i class="fa fa-image" aria-hidden="true"></i>{{ 'label.social_series_review_no_image'|trans({}, 'social') }}</span>
+                        {% endif %}
                     </a>
                 {% endif %}
             </div>

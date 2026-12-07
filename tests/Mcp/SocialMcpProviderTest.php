@@ -93,7 +93,7 @@ class SocialMcpProviderTest extends TestCase
         $this->provider()->create('text-1', '2026-11-20 09:00');
     }
 
-    // A draft written from a content holds it, its link the content's, a content held elsewhere or unknown refused
+    // A draft written from a content holds it, its link and picture the content's, a content held elsewhere or unknown refused
     public function testCreateHoldsItsSource(): void
     {
         $publisher = $this->sourcePublisher(false);
@@ -105,7 +105,7 @@ class SocialMcpProviderTest extends TestCase
 
         $this->provider(entityManager: $entityManager, publisher: $publisher)->create('text-1', '2026-11-22 09:00', null, [], 'page:12');
 
-        $this->assertSame(['page', '12', 'https://example.com/item-1', null], [$persisted[0]->getSourceType(), $persisted[0]->getSourceId(), $persisted[0]->getUrl(), $persisted[0]->getImageUrl()]);
+        $this->assertSame(['page', '12', 'https://example.com/item-1', 'https://example.com/item-1.jpg'], [$persisted[0]->getSourceType(), $persisted[0]->getSourceId(), $persisted[0]->getUrl(), $persisted[0]->getImageUrl()]);
         $this->assertSame('text-1', $persisted[0]->getText());
 
         $this->expectException(ToolCallException::class);

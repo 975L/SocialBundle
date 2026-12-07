@@ -1,5 +1,20 @@
 [
     {
+        "date": "2026-12-07",
+        "description": [
+            {
+                "en": "Social networks: a post written by an AI agent or imported from a file now shows the picture of the content it is written from, the one it goes out with.",
+                "fr": "Réseaux sociaux : un post écrit par un agent IA ou importé d'un fichier montre désormais l'image du contenu dont il parle, celle avec laquelle il part.",
+                "es": "Redes sociales: una publicación escrita por un agente de IA o importada de un archivo muestra ahora la imagen del contenido del que habla, la que sale con ella."
+            },
+            {
+                "en": "Social networks: a repost now says whose post it shares on the drafts to approve, instead of \"No picture\".",
+                "fr": "Réseaux sociaux : un repost dit désormais de qui il partage le post dans les brouillons à valider, au lieu de « Sans image ».",
+                "es": "Redes sociales: un repost indica ahora de quién comparte la publicación en los borradores por validar, en lugar de «Sin imagen»."
+            }
+        ]
+    },
+    {
         "date": "2026-12-05",
         "description": [
             {

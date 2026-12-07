@@ -108,6 +108,19 @@ class SocialPostTest extends TestCase
         $this->assertNull($post->takeDroppedRepost('bluesky'));
     }
 
+    // A post every network reposts names the account, one sending its own text somewhere none
+    public function testTheRepostedAccountIsNamedOnlyWhenEveryNetworkReposts(): void
+    {
+        $post = new SocialPost('gallery_media', '42', 'Title', 'https://example.org/42', null, new \DateTimeImmutable());
+        $this->assertNull($post->getRepostedAccount());
+
+        new SocialPostTarget($post, 'bluesky', 'Text')->setRepost('other.bsky.social');
+        $this->assertSame('other.bsky.social', $post->getRepostedAccount());
+
+        new SocialPostTarget($post, 'linkedin', 'Text');
+        $this->assertNull($post->getRepostedAccount());
+    }
+
     // The language picked is kept trimmed, an empty one leaving the site's default
     public function testTheLanguageIsTrimmedAndEmptiedToNone(): void
     {

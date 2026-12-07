@@ -532,8 +532,10 @@ $quarter: 1.25rem;
         min-width: 0;
     }
 
+    // A width rather than a basis alone, so a long series name never widens its day's group
     .social-series-review-card {
-        flex: 0 0 160px;
+        flex: none;
+        width: 160px;
     }
 
     .social-series-review-day {
@@ -662,6 +664,15 @@ $quarter: 1.25rem;
     // Always rendered, said only while no picture comes before it - the calendar's panel adding or removing the picture alone
     img + & {
         display: none;
+    }
+
+    // A repost carries the reposted post's picture: said in the info colour, nothing missing
+    &.is-repost {
+        padding: .25rem;
+        color: var(--bs-info-text-emphasis, #055160);
+        background: var(--bs-info-bg-subtle, #cff4fc);
+        text-align: center;
+        overflow-wrap: anywhere;
     }
 }
 

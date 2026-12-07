@@ -1,5 +1,13 @@
 # Changelog
 
+## v2.48.4
+
+A post keeps its content's picture, a repost said as such
+
+- `social_create`, `social_edit` and the drafts' import keep the picture of the content a post holds, shown on its card as it goes out (07/12/2026)
+- A repost says whose post it shares on the drafts' cards rather than "No picture", and is no longer flagged by the plan (07/12/2026)
+- The drafts' page no longer leaving a gap after a day whose series name is long (07/12/2026)
+
 ## v2.48.3
 
 A draft reads again the content it holds

@@ -435,6 +435,14 @@ class SocialPost implements \Stringable
         return $this->targets;
     }
 
+    // The account whose post every network reposts, none when one network at least sends its own text - such a post goes out with the reposted post's picture, never its own
+    public function getRepostedAccount(): ?string
+    {
+        $accounts = array_unique($this->targets->map(static fn (SocialPostTarget $target): ?string => $target->getRepost())->getValues());
+
+        return 1 === \count($accounts) ? $accounts[0] : null;
+    }
+
     // The picture the post is shown with on the screens: its first own picture, the content's otherwise
     public function getThumbnailUrl(): ?string
     {
