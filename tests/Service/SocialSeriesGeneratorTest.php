@@ -38,6 +38,10 @@ class SocialSeriesGeneratorTest extends TestCase
 
     private int $aiCalls = 0;
 
+    // Whether each draft drawn from the sources asked for a content with a picture
+    /** @var list<bool> */
+    private array $pictured = [];
+
     // A publisher writing each post's texts from its own, Bluesky, LinkedIn and Instagram connected - Instagram taking stories
     private function generator(array $variants = [], ?\DateTimeImmutable $lastPlannedAt = null, ?\DateTimeImmutable $firstPlannedAt = null, array $slots = [], array $taken = []): SocialSeriesGenerator
     {
@@ -57,7 +61,8 @@ class SocialSeriesGeneratorTest extends TestCase
         });
         // Two photographs left in the galleries picked, then none
         $photos = ['12', '34'];
-        $publisher->method('createFromSources')->willReturnCallback(static function (\DateTimeImmutable $at) use (&$photos): ?SocialPost {
+        $publisher->method('createFromSources')->willReturnCallback(function (\DateTimeImmutable $at, array $sources, bool $pictured = true) use (&$photos): ?SocialPost {
+            $this->pictured[] = $pictured;
             $id = array_shift($photos);
 
             return null === $id ? null : new SocialPost('gallery_media', $id, 'Photo ' . $id, 'https://example.org/photo-' . $id, 'https://example.org/' . $id . '.jpg', $at);
@@ -247,6 +252,23 @@ class SocialSeriesGeneratorTest extends TestCase
         $this->assertCount(2, $posts);
         $this->assertSame(['gallery_media', '34', 'Photo 34', 'https://example.org/34.jpg', 'Photo du jour'], [$posts[1]->getSourceType(), $posts[1]->getSourceId(), $posts[1]->getTitle(), $posts[1]->getThumbnailUrl(), $posts[1]->getText()]);
         $this->assertTrue($posts[1]->hasOwnText());
+    }
+
+    // A draft drawn from the sources asks for a content with a picture, unless the series gives every draft its own media
+    public function testOnlyASeriesWithoutItsOwnMediaAsksForAPicturedContent(): void
+    {
+        $path = (string) tempnam(sys_get_temp_dir(), 'series');
+        imagejpeg(imagecreatetruecolor(40, 30), $path);
+        $start = new \DateTimeImmutable('2026-11-01 09:00');
+
+        $this->generator()->generate($this->series(1, SocialSeriesGenerator::MODE_TEXT, ['bluesky'], 'Photo du jour', ['gallery_media:3']), $start);
+        $posts = $this->generator()->generate($this->series(1, SocialSeriesGenerator::MODE_TEXT, ['bluesky'], 'Photo du jour', ['gallery_media:3']), $start, new File($path));
+
+        try {
+            $this->assertSame([true, false], $this->pictured);
+        } finally {
+            @unlink(sys_get_temp_dir() . '/public/' . $posts[0]->getMedias()->first()->getFilename());
+        }
     }
 
     // The site's contents are prepared one per moment, among the sources picked

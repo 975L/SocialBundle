@@ -218,7 +218,7 @@ class SocialSeriesGenerator
         return \array_slice($coming, 0, max(1, $series->getCount()));
     }
 
-    // The drafts of the series at its moments, on its networks - fewer than asked when the AI answers fewer texts or the sources run out, a dated source only passing over the moments without content. With sources picked, each draft written from a text takes the picture of their next content, reserved as a draft of its own is; the series' media goes with every draft instead. $textMissing says the AI left a draft without a text
+    // The drafts of the series at its moments, on its networks - fewer than asked when the AI answers fewer texts or the sources run out, a dated source only passing over the moments without content. With sources picked, each draft written from a text takes the picture of their next content with one, reserved as a draft of its own is; the series' media goes with every draft instead, any content then taken. $textMissing says the AI left a draft without a text
     /**
      * @param list<\DateTimeImmutable> $moments
      *
@@ -247,7 +247,7 @@ class SocialSeriesGenerator
 
         $posts = [];
         foreach ($moments as $moment) {
-            $post = [] === $sources ? $this->socialPublisher->createManual($moment) : $this->socialPublisher->createFromSources($moment, $sources);
+            $post = [] === $sources ? $this->socialPublisher->createManual($moment) : $this->socialPublisher->createFromSources($moment, $sources, null === $media);
             if (null === $post) {
                 if ($passesOver) {
                     continue;

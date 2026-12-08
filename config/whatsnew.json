@@ -1,5 +1,15 @@
 [
     {
+        "date": "2026-12-08",
+        "description": [
+            {
+                "en": "Social networks: a series drawing from the site's contents now passes over those without a picture, so that no post goes out without one; \"Change the content\" does the same unless the post has its own medias.",
+                "fr": "Réseaux sociaux : une série tirée des contenus du site passe désormais ceux qui n'ont pas d'image, pour qu'aucun post ne parte sans image ; « Changer le contenu » fait de même, sauf si le post a ses propres médias.",
+                "es": "Redes sociales: una serie sacada de los contenidos del sitio omite ahora los que no tienen imagen, para que ninguna publicación salga sin imagen; «Cambiar el contenido» hace lo mismo, salvo si la publicación tiene sus propios medios."
+            }
+        ]
+    },
+    {
         "date": "2026-12-07",
         "description": [
             {

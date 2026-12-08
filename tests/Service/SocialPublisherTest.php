@@ -74,7 +74,7 @@ class SocialPublisherTest extends TestCase
         $source->method('getNextContent')->willReturnCallback(function (array $excludedIds) use ($type, $nextId): ?SocialContent {
             $this->asked[$type]['excluded'] = $excludedIds;
 
-            return null === $nextId ? null : new SocialContent($nextId, 'Title ' . $nextId, 'https://example.org/' . $nextId);
+            return null === $nextId ? null : new SocialContent($nextId, 'Title ' . $nextId, 'https://example.org/' . $nextId, imageUrl: 'https://example.org/item.jpg');
         });
         $source->method('getContent')->willReturnCallback(static fn (string $id): ?SocialContent => $gone ? null : new SocialContent($id, 'Fresh', 'https://example.org/' . $id, imagePath: $pictureless ? null : '/moved.webp'));
 
@@ -92,7 +92,7 @@ class SocialPublisherTest extends TestCase
             $this->asked[$type]['dates'][] = $day;
             $this->asked[$type]['excluded'] = $excludedIds;
 
-            return isset($contents[$day]) ? new SocialContent($contents[$day], 'Title', 'https://example.org/' . $contents[$day]) : null;
+            return isset($contents[$day]) ? new SocialContent($contents[$day], 'Title', 'https://example.org/' . $contents[$day], imageUrl: 'https://example.org/item.jpg') : null;
         });
 
         return $source;
@@ -106,7 +106,7 @@ class SocialPublisherTest extends TestCase
         $source->method('getNextContent')->willReturnCallback(function () use ($type, &$left): ?SocialContent {
             $this->asked[$type]['times'] = ($this->asked[$type]['times'] ?? 0) + 1;
 
-            return $left-- > 0 ? new SocialContent('item-' . $left, 'Title', 'https://example.org/item') : null;
+            return $left-- > 0 ? new SocialContent('item-' . $left, 'Title', 'https://example.org/item', imageUrl: 'https://example.org/item.jpg') : null;
         });
 
         return $source;
@@ -122,12 +122,12 @@ class SocialPublisherTest extends TestCase
         $source->method('getNextContent')->willReturnCallback(function () use ($type, $nextId): SocialContent {
             $this->asked[$type]['scopes'] = [];
 
-            return new SocialContent($nextId, 'Title ' . $nextId, 'https://example.org/' . $nextId);
+            return new SocialContent($nextId, 'Title ' . $nextId, 'https://example.org/' . $nextId, imageUrl: 'https://example.org/item.jpg');
         });
         $source->method('getNextScopedContent')->willReturnCallback(function (array $excludedIds, array $scopeIds) use ($type, $nextId): SocialContent {
             $this->asked[$type]['scopes'] = $scopeIds;
 
-            return new SocialContent($nextId, 'Title ' . $nextId, 'https://example.org/' . $nextId);
+            return new SocialContent($nextId, 'Title ' . $nextId, 'https://example.org/' . $nextId, imageUrl: 'https://example.org/item.jpg');
         });
 
         return $source;
@@ -140,11 +140,11 @@ class SocialPublisherTest extends TestCase
         $source->method('getSourceType')->willReturn('gallery_media');
         $source->method('getContentScope')->willReturn('3');
         $source->method('getContent')->willReturnCallback(static fn (string $id): SocialContent => new SocialContent($id, 'Photo ' . $id, 'https://example.org/' . $id, imageUrl: 'https://example.org/' . $id . '.jpg'));
-        $source->method('getNextContent')->willReturn(new SocialContent('43', 'Photo 43', 'https://example.org/43'));
+        $source->method('getNextContent')->willReturn(new SocialContent('43', 'Photo 43', 'https://example.org/43', imageUrl: 'https://example.org/item.jpg'));
         $source->method('findContents')->willReturnCallback(function (array $excludedIds, array $scopeIds, int $limit): array {
             $this->asked['gallery_media'] = ['excluded' => $excludedIds, 'scopes' => $scopeIds];
 
-            return [] === $scopeIds || \in_array('3', $scopeIds, true) ? [new SocialContent('44', 'Photo 44', 'https://example.org/44')] : [];
+            return [] === $scopeIds || \in_array('3', $scopeIds, true) ? [new SocialContent('44', 'Photo 44', 'https://example.org/44', imageUrl: 'https://example.org/item.jpg')] : [];
         });
 
         return $source;
@@ -521,12 +521,12 @@ class SocialPublisherTest extends TestCase
 
             public function getNextScopedContent(array $excludedIds, array $scopeIds): ?SocialContent
             {
-                return new SocialContent('item-2', 'Title', 'https://example.org/item-2');
+                return new SocialContent('item-2', 'Title', 'https://example.org/item-2', imageUrl: 'https://example.org/item.jpg');
             }
 
             public function getContentForDate(\DateTimeImmutable $date, array $excludedIds): ?SocialContent
             {
-                return new SocialContent('item-1', 'Title', 'https://example.org/item-1');
+                return new SocialContent('item-1', 'Title', 'https://example.org/item-1', imageUrl: 'https://example.org/item.jpg');
             }
         };
 
@@ -545,6 +545,54 @@ class SocialPublisherTest extends TestCase
         $this->assertSame('item-1', $post?->getSourceId());
         $this->assertNull($publisher->createFromSources(new \DateTimeImmutable('2026-11-04 09:00'), ['dated']));
         $this->assertSame(['2026-11-03', '2026-11-04'], $this->asked['dated']['dates']);
+    }
+
+    // A source handing out pictureless contents first, then one with a picture once those are excluded - each content it was asked for being recorded
+    private function createPicturelessFirstSource(string $type, int $pictureless): SocialContentSourceInterface
+    {
+        $source = $this->createStub(SocialContentSourceInterface::class);
+        $source->method('getSourceType')->willReturn($type);
+        $source->method('getNextContent')->willReturnCallback(function (array $excludedIds) use ($type, $pictureless): SocialContent {
+            $this->asked[$type]['excluded'] = $excludedIds;
+            $index = \count(array_filter($excludedIds, static fn (string $id): bool => str_starts_with($id, 'bare-')));
+
+            return $index < $pictureless
+                ? new SocialContent('bare-' . $index, 'Title', 'https://example.org/bare-' . $index)
+                : new SocialContent('item-1', 'Title', 'https://example.org/item-1', imageUrl: 'https://example.org/item-1.jpg');
+        });
+
+        return $source;
+    }
+
+    // A draft never goes out without a picture: the contents without one are passed over for the next one with one
+    public function testADraftPassesOverTheContentsWithoutAPicture(): void
+    {
+        $publisher = $this->createPublisher([$this->createPicturelessFirstSource('page', 2)], [$this->createNetwork('bluesky')]);
+
+        $posts = $publisher->prepareDrafts([new \DateTimeImmutable('2026-11-03 09:00')]);
+
+        $this->assertCount(1, $posts);
+        $this->assertSame('item-1', $posts[0]->getSourceId());
+        $this->assertSame(['bare-0', 'bare-1'], \array_slice($this->asked['page']['excluded'], -2));
+    }
+
+    // A source handing out the same content without a picture again, whatever is excluded, gives no draft rather than asking forever
+    public function testASourceRepeatingAPicturelessContentGivesNoDraft(): void
+    {
+        $source = $this->createStub(SocialContentSourceInterface::class);
+        $source->method('getSourceType')->willReturn('page');
+        $source->method('getNextContent')->willReturn(new SocialContent('bare', 'Title', 'https://example.org/bare'));
+
+        $this->assertSame([], $this->createPublisher([$source], [$this->createNetwork('bluesky')])->prepareDrafts([new \DateTimeImmutable('2026-11-03 09:00')]));
+    }
+
+    // A caller giving the post its own media takes a content without a picture too
+    public function testAPostWithItsOwnMediaTakesAContentWithoutAPicture(): void
+    {
+        $publisher = $this->createPublisher([$this->createPicturelessFirstSource('page', 1)], [$this->createNetwork('bluesky')]);
+
+        $this->assertSame('bare-0', $publisher->createFromSources(new \DateTimeImmutable('2026-11-03 09:00'), ['page'], false)?->getSourceId());
+        $this->assertSame('item-1', $publisher->createFromSources(new \DateTimeImmutable('2026-11-03 09:00'), ['page'])?->getSourceId());
     }
 
     public function testTheSourceChoicesListEachSourceThenItsGroups(): void
@@ -898,7 +946,7 @@ class SocialPublisherTest extends TestCase
 
             public function getNextContent(array $excludedIds): ?SocialContent
             {
-                return new SocialContent('item-undated', 'Title', 'https://example.org/item');
+                return new SocialContent('item-undated', 'Title', 'https://example.org/item', imageUrl: 'https://example.org/item.jpg');
             }
 
             public function getContent(string $sourceId): ?SocialContent
@@ -918,7 +966,7 @@ class SocialPublisherTest extends TestCase
 
             public function getContentForDate(\DateTimeImmutable $date, array $excludedIds): ?SocialContent
             {
-                return new SocialContent('item-' . $date->format('Ymd'), 'Title', 'https://example.org/item');
+                return new SocialContent('item-' . $date->format('Ymd'), 'Title', 'https://example.org/item', imageUrl: 'https://example.org/item.jpg');
             }
         };
         $publisher = $this->createPublisher([$source], [$this->createNetwork('bluesky')]);
@@ -966,6 +1014,43 @@ class SocialPublisherTest extends TestCase
 
         $publisher->contentChoices($post, '3', 10);
         $this->assertSame(['excluded' => ['7'], 'scopes' => ['3']], $this->asked['gallery_media']);
+    }
+
+    // A source listing a content without a picture before one with a picture, drawing the first one not excluded
+    private function createPicturelessBrowsableSource(): BrowsableSocialContentSourceInterface
+    {
+        $source = $this->createStub(BrowsableSocialContentSourceInterface::class);
+        $source->method('getSourceType')->willReturn('gallery_media');
+        $source->method('getContentScope')->willReturn('3');
+        $source->method('getNextContent')->willReturnCallback(static fn (array $excludedIds): SocialContent => \in_array('bare', $excludedIds, true)
+            ? new SocialContent('item-1', 'Photo 1', 'https://example.org/item-1', imageUrl: 'https://example.org/item-1.jpg')
+            : new SocialContent('bare', 'Bare', 'https://example.org/bare'));
+        $source->method('findContents')->willReturn([new SocialContent('bare', 'Bare', 'https://example.org/bare'), new SocialContent('item-1', 'Photo 1', 'https://example.org/item-1', imageUrl: 'https://example.org/item-1.jpg')]);
+
+        return $source;
+    }
+
+    // Drawn again, a post without medias of its own passes over the contents without a picture, one with its own medias takes them too
+    public function testARedrawPassesOverTheContentsWithoutAPictureUnlessThePostHasItsOwnMedias(): void
+    {
+        $publisher = $this->createPublisher([$this->createPicturelessBrowsableSource()], [$this->createNetwork('bluesky')]);
+        $post = new SocialPost('gallery_media', '42', 'Photo 42', 'https://example.org/42', null, new \DateTimeImmutable('+1 day'));
+        $this->assertTrue($publisher->redraw($post));
+        $this->assertSame('item-1', $post->getSourceId());
+
+        $owned = new SocialPost('gallery_media', '42', 'Photo 42', 'https://example.org/42', null, new \DateTimeImmutable('+1 day'));
+        $owned->addMedia(SocialMedia::reference($owned, 'medias/a.jpg', 'image/jpeg'));
+        $this->assertTrue($publisher->redraw($owned));
+        $this->assertSame('bare', $owned->getSourceId());
+    }
+
+    // A series' contents left are counted among those with a picture alone, the only ones its drafts take
+    public function testTheFreeContentsOfASeriesHoldAPicture(): void
+    {
+        $publisher = $this->createPublisher([$this->createPicturelessBrowsableSource()], [$this->createNetwork('bluesky')]);
+
+        $this->assertSame(['item-1'], array_map(static fn (array $row): string => $row['content']->sourceId, $publisher->freeContentsOf(['gallery_media'], 10)));
+        $this->assertCount(2, $publisher->freeContents(['gallery_media'], 10));
     }
 
     // Gone out on a network, a post keeps the content it went out with

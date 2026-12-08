@@ -1,5 +1,13 @@
 # Changelog
 
+## v2.48.5
+
+A series passes over the contents without a picture
+
+- A series drawing from the site's contents passes over those without a picture for the next one with one, unless it gives every draft its own media (08/12/2026)
+- "Change the content" passes over the contents without a picture, unless the post has its own medias (08/12/2026)
+- The communication plan counts a series' contents left among those with a picture alone (08/12/2026)
+
 ## v2.48.4
 
 A post keeps its content's picture, a repost said as such

@@ -40,6 +40,9 @@ class SocialPublisher
 {
     public const string DRY_RUN = 'dry_run';
 
+    // How many contents without a picture a source may hand out in a row before it is taken as having none with one
+    private const int MAX_PICTURELESS = 20;
+
     // The post the last prepare() saved, its report being keyed by network
     private ?SocialPost $prepared = null;
 
@@ -130,7 +133,7 @@ class SocialPublisher
         return $report;
     }
 
-    // One draft per moment, the next content each time, $sources narrowing them to some sources or groups of them (the keys of getSourceChoices()) - never sent until approved. Fewer when the contents run out, a dated source only passing over the moments without content, none while no network is connected
+    // One draft per moment, the next content with a picture each time, $sources narrowing them to some sources or groups of them (the keys of getSourceChoices()) - never sent until approved. Fewer when the contents run out, a dated source only passing over the moments without content, none while no network is connected
     /**
      * @param list<\DateTimeImmutable> $moments
      * @param list<string>             $sources
@@ -335,11 +338,11 @@ class SocialPublisher
         );
     }
 
-    // A post planned at $at from the next content of $sources (see prepareDrafts()), with no network yet: its text and its networks are its caller's - null when no network is connected, the sources ran out or hold nothing for $at
+    // A post planned at $at from the next content of $sources (see prepareDrafts()), with no network yet: its text and its networks are its caller's - null when no network is connected, the sources ran out or hold nothing for $at. $pictured false takes a content without a picture too, for a caller giving the post its own media
     /** @param list<string> $sources */
-    public function createFromSources(\DateTimeImmutable $at, array $sources): ?SocialPost
+    public function createFromSources(\DateTimeImmutable $at, array $sources, bool $pictured = true): ?SocialPost
     {
-        [$sourceType, $content] = $this->hasConnectedNetwork() ? $this->nextContent($this->scopesOf($sources), $at) : ['', null];
+        [$sourceType, $content] = $this->hasConnectedNetwork() ? $this->nextContent($this->scopesOf($sources), $at, $pictured) : ['', null];
 
         return null === $content ? null : new SocialPost($sourceType, $content->sourceId, $content->title, $content->url, $content->imageUrl, $at)->setLocale($content->locale);
     }
@@ -399,7 +402,7 @@ class SocialPublisher
         return $this->freeContentsIn(array_fill_keys($sourceTypes, []), $limit);
     }
 
-    // The contents still free among the sources a series picked (see scopesOf()), every source for none
+    // The contents still free among the sources a series picked (see scopesOf()), every source for none - those with a picture alone, the only ones its drafts take
     /**
      * @param list<string> $sources
      *
@@ -407,7 +410,7 @@ class SocialPublisher
      */
     public function freeContentsOf(array $sources, int $limit): array
     {
-        return $this->freeContentsIn($this->scopesOf($sources), $limit);
+        return array_values(array_filter($this->freeContentsIn($this->scopesOf($sources), $limit), static fn (array $free): bool => self::hasPicture($free['content'])));
     }
 
     // The contents still free in the sources of $scopes (see scopesOf()), each source asked within its groups picked
@@ -461,7 +464,7 @@ class SocialPublisher
         return $source?->findContents($this->excludedIds($source), '' === $scope ? [] : [$scope], $limit) ?? [];
     }
 
-    // Another content drawn for the post in the group of the one it holds, or for its planned date from a dated source, its texts written again from it - false when none is left there
+    // Another content drawn for the post in the group of the one it holds, or for its planned date from a dated source, its texts written again from it - one with a picture unless the post has its own medias, false when none is left there
     public function redraw(SocialPost $post): bool
     {
         $source = $this->browsableSourceOf($post);
@@ -471,7 +474,7 @@ class SocialPublisher
 
         $scope = $source->getContentScope($post->getSourceId());
 
-        return $this->switchContent($post, $this->askSource($source, $this->excludedIds($source), null === $scope ? [] : [$scope], $post->getPlannedAt()));
+        return $this->switchContent($post, $this->askContent($source, $this->excludedIds($source), null === $scope ? [] : [$scope], $post->getPlannedAt(), $post->getMedias()->isEmpty()));
     }
 
     // The content chosen for the post, only among those still free or the one it holds, read again for a picture or a title changed since, its texts written again from it - an id typed by hand, or taken meanwhile, changing nothing
@@ -596,13 +599,13 @@ class SocialPublisher
         return $report;
     }
 
-    // The next content, asked of the source that had a post least recently first, so a site with photos and stories alternates between them, a source with nothing for $at leaving the moment to the next one. At equal recency a dated source goes first, what it has being good for this date alone. $scopes narrows it to some sources (see scopesOf())
+    // The next content, asked of the source that had a post least recently first, so a site with photos and stories alternates between them, a source with nothing for $at leaving the moment to the next one. At equal recency a dated source goes first, what it has being good for this date alone. $scopes narrows it to some sources (see scopesOf()); $pictured passes over the contents without a picture, no post going out without one
     /**
      * @param array<string, list<string>> $scopes
      *
      * @return array{0: string, 1: ?SocialContent}
      */
-    private function nextContent(array $scopes = [], ?\DateTimeImmutable $at = null): array
+    private function nextContent(array $scopes = [], ?\DateTimeImmutable $at = null, bool $pictured = true): array
     {
         $lastCreated = $this->postRepository->findLastCreatedAtBySourceType();
         $sources = iterator_to_array($this->sources, false);
@@ -614,7 +617,7 @@ class SocialPublisher
                 continue;
             }
 
-            $content = $this->askSource($source, $this->excludedIds($source), $scopes[$type] ?? [], $at);
+            $content = $this->askContent($source, $this->excludedIds($source), $scopes[$type] ?? [], $at, $pictured);
             if (null !== $content) {
                 return [$source->getSourceType(), $content];
             }
@@ -637,6 +640,33 @@ class SocialPublisher
         return $source instanceof ScopedSocialContentSourceInterface && [] !== $scopeIds
             ? $source->getNextScopedContent($excludedIds, $scopeIds)
             : $source->getNextContent($excludedIds);
+    }
+
+    // What a source hands out, with a picture when $pictured, the contents without one passed over - null once it hands out none, or the same one again, or too many in a row
+    /**
+     * @param list<string> $excludedIds
+     * @param list<string> $scopeIds
+     */
+    private function askContent(SocialContentSourceInterface $source, array $excludedIds, array $scopeIds, ?\DateTimeImmutable $at, bool $pictured): ?SocialContent
+    {
+        for ($asked = 0; $asked < self::MAX_PICTURELESS; ++$asked) {
+            $content = $this->askSource($source, $excludedIds, $scopeIds, $at);
+            if (!$pictured || null === $content || self::hasPicture($content)) {
+                return $content;
+            }
+            if (\in_array($content->sourceId, $excludedIds, true)) {
+                return null;
+            }
+            $excludedIds[] = $content->sourceId;
+        }
+
+        return null;
+    }
+
+    // Whether the content carries a picture, on disk or at an address
+    private static function hasPicture(SocialContent $content): bool
+    {
+        return null !== $content->imagePath || null !== $content->imageUrl;
     }
 
     // The ids of a source a post holds, the ones past its repeat delay offered again

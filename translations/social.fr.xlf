@@ -800,7 +800,7 @@
             </trans-unit>
             <trans-unit id="a1xocww">
                 <source>help.social_series_sources</source>
-                <target>Avec les contenus du site, rien de coché les prend tous, à tour de rôle. Avec un texte ou l'IA, chaque publication prend une photo au hasard parmi ceux cochés, réservée jusqu'à sa publication et modifiable dans sa fiche. Un contenu lié à une date ne sort que ce jour-là, un jour sans contenu étant passé.</target>
+                <target>Avec les contenus du site, rien de coché les prend tous, à tour de rôle. Avec un texte ou l'IA, chaque publication prend une photo au hasard parmi ceux cochés, réservée jusqu'à sa publication et modifiable dans sa fiche. Un contenu lié à une date ne sort que ce jour-là, un jour sans contenu étant passé. Un contenu sans image est passé lui aussi, sauf si la série donne son propre média.</target>
             </trans-unit>
             <trans-unit id="J69dshv">
                 <source>help.social_series_story</source>
@@ -2454,10 +2454,6 @@
                 <source>label.social_series_review_no_image</source>
                 <target>Sans image</target>
             </trans-unit>
-            <trans-unit id="Rp9sTq4">
-                <source>label.social_series_review_repost</source>
-                <target>Repost de %account%</target>
-            </trans-unit>
             <trans-unit id="5ej7CCE">
                 <source>label.social_series_review_others</source>
                 <target>Séries en cours</target>
@@ -2469,6 +2465,10 @@
             <trans-unit id="vQDK.B_">
                 <source>label.social_series_review_pick_all</source>
                 <target>Tout sélectionner</target>
+            </trans-unit>
+            <trans-unit id="Rfyxs7q">
+                <source>label.social_series_review_repost</source>
+                <target>Repost de %account%</target>
             </trans-unit>
             <trans-unit id="ZZMxgeB">
                 <source>label.social_series_review_skipped</source>
