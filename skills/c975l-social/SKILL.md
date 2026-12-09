@@ -334,7 +334,7 @@ the `SCOPE` consented to: changing `SCOPE` flags every connection as to connect 
 The Meta keys `social-meta-app-id` and `social-meta-app-secret` are `restricted`; the Meta tile fills
 the Page, its token, the Instagram id and their names (`social-meta-page-name`, `social-meta-instagram-username`, shown and linked on the tile), an account managing several Pages picking the site's one on
 "Choisir la Page" (`SocialMetaPageController::index()`). Meta gets a JPEG copy written by
-`SocialImageExporter` under `public/medias/social/`, never the site's WebP.
+`SocialImageExporter` under `public/medias/social/`, never the site's WebP; an SVG picture is first drawn as a PNG by UiBundle's `SvgRasterizer` (`ext-imagick` with SVG support), never one naming a file, an address or an entity outside itself.
 
 LinkedIn's tile offers "Connect a profile" and "Connect a Page", both on the same `social-linkedin-client-id`: a Page's consent asks `LinkedInClient::PAGE_SCOPES`, the member read through `/v2/me` and the Pages they administer or post for as content administrator through `/rest/organizationAcls`, their names in one `/rest/organizations?ids=List(...)` call. A single Page is stored at once in `social-linkedin-organization-id` and `social-linkedin-organization-name`, several picked on "Choisir la Page LinkedIn"; connecting a profile empties both. A consent refused with `unauthorized_scope_error` says the app is the wrong one for that button.
 

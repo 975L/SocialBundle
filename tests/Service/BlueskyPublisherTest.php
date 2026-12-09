@@ -20,6 +20,7 @@ use c975L\SocialBundle\Service\BlueskyPublisher;
 use c975L\SocialBundle\Service\SocialImageExporter;
 use c975L\SocialBundle\Service\SocialStoryComposer;
 use c975L\UiBundle\Model\SocialContent;
+use c975L\UiBundle\Service\SvgRasterizer;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\HttpClient\MockHttpClient;
 use Symfony\Component\HttpClient\Response\MockResponse;
@@ -55,7 +56,7 @@ class BlueskyPublisherTest extends TestCase
             return new MockResponse($remoteImage);
         });
 
-        return new BlueskyPublisher(new SocialImageExporter($httpClient, $this->createStub(SiteUrlResolver::class), sys_get_temp_dir(), $configService, $this->createStub(SocialStoryComposer::class)), $oauthClient, $configService, new SiteLocales(['fr', 'en'], 'fr'), $publicReader ?? $this->createStub(BlueskyPublicReader::class));
+        return new BlueskyPublisher(new SocialImageExporter($httpClient, $this->createStub(SiteUrlResolver::class), sys_get_temp_dir(), $configService, $this->createStub(SocialStoryComposer::class), new SvgRasterizer()), $oauthClient, $configService, new SiteLocales(['fr', 'en'], 'fr'), $publicReader ?? $this->createStub(BlueskyPublicReader::class));
     }
 
     /**

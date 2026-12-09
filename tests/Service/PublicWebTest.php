@@ -17,6 +17,7 @@ use c975L\SocialBundle\Service\SocialImageExporter;
 use c975L\SocialBundle\Service\SocialPageReader;
 use c975L\SocialBundle\Service\SocialStoryComposer;
 use c975L\UiBundle\Model\SocialContent;
+use c975L\UiBundle\Service\SvgRasterizer;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\HttpClient\Exception\TransportException;
@@ -49,7 +50,7 @@ class PublicWebTest extends TestCase
     #[DataProvider('forbiddenAddresses')]
     public function testTheImageExporterRefusesIt(string $url): void
     {
-        $exporter = new SocialImageExporter($this->unreachedClient(), $this->createStub(SiteUrlResolver::class), sys_get_temp_dir(), $this->createStub(ConfigServiceInterface::class), $this->createStub(SocialStoryComposer::class));
+        $exporter = new SocialImageExporter($this->unreachedClient(), $this->createStub(SiteUrlResolver::class), sys_get_temp_dir(), $this->createStub(ConfigServiceInterface::class), $this->createStub(SocialStoryComposer::class), new SvgRasterizer());
 
         $this->expectException(\RuntimeException::class);
 

@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.48.6
+
+A post whose picture is an SVG goes out
+
+- `SocialImageExporter` draws an SVG picture as a PNG 1080 pixels wide before framing it, GD having no SVG decoder, unless it names a file, an address or an entity outside itself (09/12/2026)
+- `c975l/core-bundle` required in ^1.115.0, for `SvgRasterizer::rasterize()` (09/12/2026)
+
 ## v2.48.5
 
 A series passes over the contents without a picture

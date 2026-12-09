@@ -16,12 +16,16 @@ use c975L\SocialBundle\Service\SocialFontProvider;
 use c975L\SocialBundle\Service\SocialImageExporter;
 use c975L\SocialBundle\Service\SocialStoryComposer;
 use c975L\UiBundle\Model\SocialContent;
+use c975L\UiBundle\Service\SvgRasterizer;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\Filesystem\Filesystem;
 use Symfony\Component\HttpClient\MockHttpClient;
+use Symfony\Component\HttpClient\Response\MockResponse;
 
 class SocialImageExporterTest extends TestCase
 {
+    private const string SVG = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 50"><rect width="100" height="50" fill="#e63946"/></svg>';
+
     private string $projectDir;
 
     protected function setUp(): void
@@ -33,6 +37,13 @@ class SocialImageExporterTest extends TestCase
     protected function tearDown(): void
     {
         new Filesystem()->remove($this->projectDir);
+    }
+
+    private function skipWithoutSvg(): void
+    {
+        if (!SvgRasterizer::isSupported()) {
+            $this->markTestSkipped('ext-imagick with SVG support is needed to draw an SVG.');
+        }
     }
 
     // A WebP file of the given size, the format the site's own images are stored in
@@ -54,7 +65,7 @@ class SocialImageExporterTest extends TestCase
         $fontProvider = $this->createStub(SocialFontProvider::class);
         $fontProvider->method('path')->willReturn($font);
 
-        return new SocialImageExporter(new MockHttpClient(), $siteUrlResolver, $this->projectDir, $configService, new SocialStoryComposer($fontProvider, $configService));
+        return new SocialImageExporter(new MockHttpClient(), $siteUrlResolver, $this->projectDir, $configService, new SocialStoryComposer($fontProvider, $configService), new SvgRasterizer());
     }
 
     /**
@@ -191,5 +202,51 @@ class SocialImageExporterTest extends TestCase
         $path = $this->webp(600, 849);
 
         $this->assertSame((string) file_get_contents($path), $this->exporter()->bytes(new SocialContent('1', 'Title', 'https://example.org/1', imagePath: $path)));
+    }
+
+    // GD has no SVG decoder: an insignia drawn as a vector goes out as a JPEG all the same
+    public function testAnSvgOnDiskIsCopiedAsAJpeg(): void
+    {
+        $this->skipWithoutSvg();
+
+        $path = $this->projectDir . '/public/medias/item-1.svg';
+        file_put_contents($path, self::SVG);
+        $url = $this->exporter()->jpegUrl(new SocialContent('1', 'Title', 'https://example.org', imagePath: $path));
+
+        $this->assertSame('image/jpeg', $this->exported((string) $url)['mime']);
+    }
+
+    // An SVG downloaded from a page reaches the network as a PNG, drawn wide enough for any of them
+    public function testADownloadedSvgIsReadAsAPng(): void
+    {
+        $this->skipWithoutSvg();
+
+        $exporter = new SocialImageExporter(new MockHttpClient(new MockResponse(self::SVG)), $this->createStub(SiteUrlResolver::class), $this->projectDir, $this->createStub(ConfigServiceInterface::class), $this->createStub(SocialStoryComposer::class), new SvgRasterizer());
+        $size = getimagesizefromstring((string) $exporter->read(new SocialContent('1', 'Title', 'https://example.org', imageUrl: 'https://93.184.216.34/item-1.svg')));
+
+        $this->assertNotFalse($size);
+        $this->assertSame([1080, 'image/png'], [$size[0], $size['mime']]);
+    }
+
+    // An SVG pointing outside itself is not drawn: ImageMagick would embed a local file or fetch an address in the published picture
+    public function testAnSvgNamingAFileIsNotDrawn(): void
+    {
+        $this->skipWithoutSvg();
+
+        $svg = '<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="50" height="50"><image xlink:href="file:///etc/item-1.png" width="50" height="50"/></svg>';
+        $path = $this->projectDir . '/public/medias/item-1.svg';
+        file_put_contents($path, $svg);
+
+        $this->assertSame($svg, $this->exporter()->read(new SocialContent('1', 'Title', 'https://example.org', imagePath: $path)));
+    }
+
+    // A binary picture carrying "<svg" in its metadata is read as it is, never handed to the SVG renderer
+    public function testABinaryMentioningSvgIsReadAsItIs(): void
+    {
+        $bytes = "GIF89a\x01\x00\x01\x00<svg xmlns=\"http://www.w3.org/2000/svg\"/>";
+        $path = $this->projectDir . '/public/medias/item-1.gif';
+        file_put_contents($path, $bytes);
+
+        $this->assertSame($bytes, $this->exporter()->read(new SocialContent('1', 'Title', 'https://example.org', imagePath: $path)));
     }
 }

@@ -13,6 +13,7 @@ namespace c975L\SocialBundle\Service;
 use c975L\ConfigBundle\Service\ConfigServiceInterface;
 use c975L\ConfigBundle\Service\SiteUrlResolver;
 use c975L\UiBundle\Model\SocialContent;
+use c975L\UiBundle\Service\SvgRasterizer;
 use Symfony\Contracts\HttpClient\HttpClientInterface;
 
 // The image of a content as the networks take it. Bluesky wants its bytes, Meta a public url it downloads itself - and Meta refuses WebP, the format the site's own images are stored in, Instagram even taking JPEG alone and within a range of ratios. So Meta gets a JPEG copy written under public/medias/social, framed rather than cropped: a panorama loses nothing of the picture, it gains bands in the site's background colour. The site's default image is no picture of the post: it gets the post's title and the site's name drawn beside it (see SocialStoryComposer). A site choosing "square" in "social-image-format" gets one 1080 x 1080 square on every network instead
@@ -29,12 +30,16 @@ class SocialImageExporter
     // The side of the one square every network gets, "social-image-format" set to "square"
     private const int SQUARE = 1080;
 
+    // The width an SVG picture (an insignia, a logo) is drawn at, no network having a decoder for it
+    private const int SVG_WIDTH = 1080;
+
     public function __construct(
         private readonly HttpClientInterface $httpClient,
         private readonly SiteUrlResolver $siteUrlResolver,
         private readonly string $projectDir,
         private readonly ConfigServiceInterface $configService,
         private readonly SocialStoryComposer $storyComposer,
+        private readonly SvgRasterizer $svgRasterizer,
     ) {
     }
 
@@ -46,11 +51,11 @@ class SocialImageExporter
         return null === $bytes || !$this->isSquare() ? $bytes : $this->toJpeg($bytes, 1.0, 1.0, self::SQUARE);
     }
 
-    // The image's bytes, read from disk when the content has it there, downloaded otherwise (a post prepared from a page's Open Graph tags) - null when there is none, or none that answers, and throwing on an address off the public web
+    // The image's bytes, read from disk when the content has it there, downloaded otherwise (a post prepared from a page's Open Graph tags), an SVG drawn as a PNG - null when there is none, or none that answers, and throwing on an address off the public web
     public function read(SocialContent $content): ?string
     {
         if (null !== $content->imagePath && is_file($content->imagePath)) {
-            return (string) file_get_contents($content->imagePath);
+            return $this->pixels((string) file_get_contents($content->imagePath), $content->imagePath);
         }
 
         if (null === $content->imageUrl) {
@@ -59,7 +64,37 @@ class SocialImageExporter
 
         $response = PublicWeb::get($this->httpClient, $content->imageUrl);
 
-        return 200 === $response->getStatusCode() ? $response->getContent() : null;
+        return 200 === $response->getStatusCode() ? $this->pixels($response->getContent()) : null;
+    }
+
+    // The bytes as they are, an SVG drawn as a PNG from its file - a downloaded one written aside for it. An SVG that cannot be drawn, or may not be, is left as it is, for the error to name it
+    private function pixels(string $bytes, ?string $path = null): string
+    {
+        if (!$this->isSelfContainedSvg($bytes)) {
+            return $bytes;
+        }
+
+        $file = $path ?? sys_get_temp_dir() . '/social-' . bin2hex(random_bytes(8)) . '.svg';
+        if (null === $path) {
+            file_put_contents($file, $bytes);
+        }
+
+        try {
+            return $this->svgRasterizer->rasterize($file, self::SVG_WIDTH) ?? $bytes;
+        } finally {
+            if (null === $path) {
+                unlink($file);
+            }
+        }
+    }
+
+    // Markup opening on an <svg> root and naming nothing outside itself: ImageMagick fetches whatever an href, a url() or an entity points to, a local file included, and would publish it drawn in the picture. A JPEG or a WebP carrying "<svg" in its metadata is no SVG either
+    private function isSelfContainedSvg(string $bytes): bool
+    {
+        $inline = '(?!#|data:image\/(?:png|jpe?g|gif|webp)[;,])';
+
+        return 1 === preg_match('/^(?:\xEF\xBB\xBF)?\s*<(?:.*?<)?svg\b/is', substr($bytes, 0, 8192))
+            && 1 !== preg_match('/<!ENTITY|\b(?:href|src)\s*=\s*["\']\s*' . $inline . '|url\(\s*["\']?\s*' . $inline . '/i', $bytes);
     }
 
     // The public url of a JPEG copy whose width/height ratio lies between the two given (see toJpeg() for its rounding), null when the content has no image or the site no "site-url" to serve it from. Written once per image and range, the next post of the same picture finding it there
