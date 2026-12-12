@@ -16,7 +16,7 @@ use Symfony\Component\HttpFoundation\File\File;
 use Symfony\Component\Validator\Constraints as Assert;
 use Vich\UploaderBundle\Mapping\Attribute as Vich;
 
-// A picture or a video a post goes out with, in the order given: uploaded here (one JPEG for a picture, hashed and downscaled, see SocialMediaUploadListener), or a file of the site's own taken as it is (a gallery's, by its path) - nothing copied then
+// A picture or a video a post goes out with, in the order given: uploaded here (one JPEG for a picture, hashed and downscaled, see SocialMediaUploadListener), or a file of the site's own taken as it is (the media library's or a gallery's, by its path) - nothing copied then
 #[ORM\Entity]
 #[ORM\Table(name: 'social_media')]
 #[ORM\Index(name: 'social_media_source', columns: ['source_type', 'source_id'])]

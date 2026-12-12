@@ -22,7 +22,7 @@ use Doctrine\ORM\EntityManagerInterface;
 use Mcp\Server\Exception\ToolCallException;
 use Psr\Clock\ClockInterface;
 
-// The posts of the social calendar on the site's MCP endpoint, for an account that edits them on the back office: listed, read, a draft written and its text corrected, approving and sending left to a human - the template week's tools joined from SocialSlotTools, the highlights' from SocialHighlightTools, the series' from SocialSeriesTools
+// The posts of the social calendar on the site's MCP endpoint, for an account that edits them on the back office: listed, read, a draft written and its text corrected, approving and sending left to a human - a draft's medias picked through SocialMediaTools, the template week's tools joined from SocialSlotTools, the highlights' from SocialHighlightTools, the series' from SocialSeriesTools
 class SocialMcpProvider implements McpToolProviderInterface
 {
     // Days a list covers at most
@@ -42,6 +42,7 @@ class SocialMcpProvider implements McpToolProviderInterface
         private readonly ClockInterface $clock,
         private readonly SocialAdminTools $adminTools,
         private readonly SocialHighlightTools $highlightTools,
+        private readonly SocialMediaTools $mediaTools,
     ) {
     }
 
@@ -52,16 +53,17 @@ class SocialMcpProvider implements McpToolProviderInterface
 
     public function getMcpInstructions(): string
     {
-        return 'Social posts are planned on the calendar of the site, one text per network. A post written by an agent is a draft: nothing goes out until an administrator approves it (social_approve) or sends it at once (social_publish_now), and only a draft is corrected; deleting one is an administrator\'s too. The communication plan is the template week, whose slots the series are prolonged on and the imports name, each with its instructions, and the highlights of the year: read it before choosing a moment or writing a post, two posts never share a minute. A series prolonged by an agent only gains drafts. The links to the site\'s own accounts and its share buttons are read by social_settings and written by an administrator. Connecting a network stays on the back office.';
+        return 'Social posts are planned on the calendar of the site, one text per network. A post written by an agent is a draft: nothing goes out until an administrator approves it (social_approve) or sends it at once (social_publish_now), and only a draft is corrected, its pictures and videos picked among the site\'s own files (social_media_libraries, social_media_attach), an upload staying on the back office; deleting one is an administrator\'s too. The communication plan is the template week, whose slots the series are prolonged on and the imports name, each with its instructions, and the highlights of the year: read it before choosing a moment or writing a post, two posts never share a minute. A series prolonged by an agent only gains drafts. The links to the site\'s own accounts and its share buttons are read by social_settings and written by an administrator. Connecting a network stays on the back office.';
     }
 
     public function getMcpTools(): iterable
     {
         yield new McpTool('social_list', 'Social posts', 'The posts planned between two days, drafts, approved and sent alike, with the state of each network, in their order.', $this->list(...));
-        yield new McpTool('social_get', 'Social post', 'A post: its text, link, moment, series, and for each network its text, first comment, status, publication moment and refusal.', $this->get(...));
+        yield new McpTool('social_get', 'Social post', 'A post: its text, link, moment, series, medias, and for each network its text, first comment, status, publication moment and refusal.', $this->get(...));
         yield new McpTool('social_create', 'Write a draft post', 'Writes a post as a draft at a moment to come, its text cut to each network; it is neither approved nor sent.', $this->create(...), true);
         yield new McpTool('social_edit', 'Correct a post', 'Changes the text of a draft written with a text of its own, every network\'s text written from it again; an approved post is left to the back office.', $this->edit(...), true);
         yield new McpTool('social_change_content', 'Change the content of a post', 'Ties a draft to another content of its source, as the "Change the content" screen does: the one named among those still free, else one drawn again in its group, its picture and the texts it did not write itself taken from it; the content it already holds, named, is read again, to take a picture or a title changed since; an approved post is left to the back office.', $this->changeContent(...), true);
+        yield from $this->mediaTools->getMcpTools();
         yield from $this->slotTools->getMcpTools();
         yield from $this->highlightTools->getMcpTools();
         yield from $this->seriesTools->getMcpTools();
@@ -105,6 +107,7 @@ class SocialMcpProvider implements McpToolProviderInterface
             'text' => $found->getText(),
             'url' => '' === $found->getUrl() ? null : $found->getUrl(),
             'series' => $found->getSeries()?->getTitle(),
+            'medias' => SocialMediaTools::medias($found),
             'targets' => array_map($this->target(...), $found->getTargets()->getValues()),
         ];
     }
@@ -322,7 +325,7 @@ class SocialMcpProvider implements McpToolProviderInterface
         if ([] !== $unknown) {
             throw new ToolCallException(sprintf('Not connected: %s. Connected: %s.', implode(', ', $unknown), implode(', ', $connected)));
         }
-        // A draft written here has no media, so a network taking videos alone could never send it
+        // A draft is written here without media, so a network taking videos alone could not send it while none is attached
         $videoOnly = array_diff($networks, $this->publisher->getNetworkNamesWithoutVideo());
         if ([] !== $videoOnly) {
             throw new ToolCallException(sprintf('Videos only: %s. A video is added from the back office.', implode(', ', $videoOnly)));

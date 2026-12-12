@@ -756,7 +756,7 @@
             </trans-unit>
             <trans-unit id="TRKXywk">
                 <source>help.social_media_reference</source>
-                <target>A gallery file: it is changed in the gallery, and never deleted with the post.</target>
+                <target>A file of the site's own (media library, gallery): it is changed where it is kept, and never deleted with the post.</target>
             </trans-unit>
             <trans-unit id="pIwpMTT">
                 <source>help.social_post_comment</source>
@@ -768,7 +768,7 @@
             </trans-unit>
             <trans-unit id="MzBnBYd">
                 <source>help.social_post_medias</source>
-                <target>In the order they go out. A photo is stored as a JPEG, the one format every network takes. When the site has a gallery, "Add from the site" takes a photo or a video from it. With no photo nor video, a post prepared from a content goes out with that content's picture. Each ticked network's rules are checked when saving, and the approval is refused while a network does not take the medias. A media kept for one network replaces the others there: a single picture for one, a carousel for another.</target>
+                <target>In the order they go out. A photo is stored as a JPEG, the one format every network takes. "Add from the site" takes a photo or a video from the media library, or from the gallery when the site has one. With no photo nor video, a post prepared from a content goes out with that content's picture. Each ticked network's rules are checked when saving, and the approval is refused while a network does not take the medias. A media kept for one network replaces the others there: a single picture for one, a carousel for another.</target>
             </trans-unit>
             <trans-unit id="6dpEFVs">
                 <source>help.social_post_planned_at</source>

@@ -1,5 +1,15 @@
 [
     {
+        "date": "2026-12-12",
+        "description": [
+            {
+                "en": "Social networks: \"Add from the site\" now offers the pictures and videos of the media library too, and an AI agent can attach them to a draft post.",
+                "fr": "Réseaux sociaux : « Ajouter depuis le site » propose désormais aussi les images et vidéos de la médiathèque, et un agent IA peut les joindre à un brouillon de post.",
+                "es": "Redes sociales: «Añadir desde el sitio» ofrece ahora también las imágenes y vídeos de la mediateca, y un agente de IA puede adjuntarlos a un borrador de publicación."
+            }
+        ]
+    },
+    {
         "date": "2026-12-09",
         "description": [
             {

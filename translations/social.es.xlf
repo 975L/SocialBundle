@@ -756,7 +756,7 @@
             </trans-unit>
             <trans-unit id="TRKXywk">
                 <source>help.social_media_reference</source>
-                <target>Archivo de la galería: se modifica en la galería, y nunca se borra con la publicación.</target>
+                <target>Archivo del sitio (mediateca, galería): se modifica donde está guardado, y nunca se borra con la publicación.</target>
             </trans-unit>
             <trans-unit id="pIwpMTT">
                 <source>help.social_post_comment</source>
@@ -768,7 +768,7 @@
             </trans-unit>
             <trans-unit id="MzBnBYd">
                 <source>help.social_post_medias</source>
-                <target>En el orden en que salen. Una foto se guarda en JPEG, el único formato que aceptan todas las redes. Cuando el sitio tiene una galería, «Añadir desde el sitio» toma de ella una foto o un vídeo. Sin foto ni vídeo, una publicación preparada desde un contenido sale con la imagen de ese contenido. Las reglas de cada red marcada se comprueban al guardar, y la validación se rechaza mientras una red no acepte los medios. Un medio reservado a una red sustituye allí a los demás: una sola imagen para una, un carrusel para otra.</target>
+                <target>En el orden en que salen. Una foto se guarda en JPEG, el único formato que aceptan todas las redes. «Añadir desde el sitio» toma una foto o un vídeo de la mediateca, o de la galería cuando el sitio tiene una. Sin foto ni vídeo, una publicación preparada desde un contenido sale con la imagen de ese contenido. Las reglas de cada red marcada se comprueban al guardar, y la validación se rechaza mientras una red no acepte los medios. Un medio reservado a una red sustituye allí a los demás: una sola imagen para una, un carrusel para otra.</target>
             </trans-unit>
             <trans-unit id="6dpEFVs">
                 <source>help.social_post_planned_at</source>

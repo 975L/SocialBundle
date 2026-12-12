@@ -17,6 +17,7 @@ use c975L\SocialBundle\Mcp\SocialAdminTools;
 use c975L\SocialBundle\Mcp\SocialHighlightTools;
 use c975L\SocialBundle\Mcp\SocialMcpAccess;
 use c975L\SocialBundle\Mcp\SocialMcpProvider;
+use c975L\SocialBundle\Mcp\SocialMediaTools;
 use c975L\SocialBundle\Mcp\SocialSeriesTools;
 use c975L\SocialBundle\Mcp\SocialSlotTools;
 use c975L\SocialBundle\Repository\SocialHighlightRepository;
@@ -24,6 +25,7 @@ use c975L\SocialBundle\Repository\SocialPostRepository;
 use c975L\SocialBundle\Repository\SocialSeriesRepository;
 use c975L\SocialBundle\Repository\SocialSlotRepository;
 use c975L\SocialBundle\Service\SocialMediaChecker;
+use c975L\SocialBundle\Service\SocialMediaPicker;
 use c975L\SocialBundle\Service\SocialPlanner;
 use c975L\SocialBundle\Service\SocialPublisher;
 use c975L\SocialBundle\Service\SocialSeriesDeleter;
@@ -52,9 +54,9 @@ class SocialMcpProviderTest extends TestCase
         $tools = iterator_to_array($this->provider()->getMcpTools(), false);
 
         $this->assertSame('social', $this->provider()->getMcpKey());
-        $this->assertSame(['social_list', 'social_get', 'social_create', 'social_edit', 'social_change_content', 'social_slots', 'social_slot_save', 'social_slot_delete', 'social_plan', 'social_slot_relay', 'social_highlights', 'social_highlight_save', 'social_highlight_delete', 'social_series', 'social_series_get', 'social_series_prolong', 'social_series_delete', 'social_approve', 'social_publish_now', 'social_delete', 'social_settings', 'social_settings_edit'], array_map(static fn ($tool): string => $tool->name, $tools));
-        $this->assertSame([false, false, true, true, true, false, true, true, false, true, false, true, true, false, false, true, true, true, true, true, false, true], array_map(static fn ($tool): bool => $tool->writes, $tools));
-        $this->assertSame([false, false, false, false, false, false, false, true, false, false, false, false, true, false, false, false, true, false, false, true, false, false], array_map(static fn ($tool): bool => $tool->destroys, $tools));
+        $this->assertSame(['social_list', 'social_get', 'social_create', 'social_edit', 'social_change_content', 'social_media_libraries', 'social_media_attach', 'social_media_remove', 'social_slots', 'social_slot_save', 'social_slot_delete', 'social_plan', 'social_slot_relay', 'social_highlights', 'social_highlight_save', 'social_highlight_delete', 'social_series', 'social_series_get', 'social_series_prolong', 'social_series_delete', 'social_approve', 'social_publish_now', 'social_delete', 'social_settings', 'social_settings_edit'], array_map(static fn ($tool): string => $tool->name, $tools));
+        $this->assertSame([false, false, true, true, true, false, true, true, false, true, true, false, true, false, true, true, false, false, true, true, true, true, true, false, true], array_map(static fn ($tool): bool => $tool->writes, $tools));
+        $this->assertSame([false, false, false, false, false, false, false, true, false, false, true, false, false, false, false, true, false, false, false, true, false, false, true, false, false], array_map(static fn ($tool): bool => $tool->destroys, $tools));
     }
 
     // The posts planned in the days asked, in their order, each network with its status
@@ -191,7 +193,7 @@ class SocialMcpProviderTest extends TestCase
 
         $post = $this->provider($repository)->get(1);
 
-        $this->assertSame(['item-1', null, null], [$post['text'], $post['url'], $post['series']]);
+        $this->assertSame(['item-1', null, null, []], [$post['text'], $post['url'], $post['series'], $post['medias']]);
         $this->assertSame([['network' => 'catalog', 'status' => 'draft', 'text' => 'item-1', 'comment' => null, 'published' => null, 'error' => null]], $post['targets']);
     }
 
@@ -337,7 +339,8 @@ class SocialMcpProviderTest extends TestCase
         $adminTools = new SocialAdminTools($guard, $repository ?? $this->createStub(SocialPostRepository::class), $publisher, $this->createStub(SocialMediaChecker::class), $this->createStub(BlockRepository::class), $this->createStub(FormFactoryInterface::class), $entityManager, $this->createStub(TranslatorInterface::class));
 
         $highlightTools = new SocialHighlightTools($this->createStub(SocialHighlightRepository::class), $entityManager, $this->createStub(ValidatorInterface::class), $access);
+        $mediaTools = new SocialMediaTools($repository ?? $this->createStub(SocialPostRepository::class), $this->createStub(SocialMediaPicker::class), $entityManager, $access, $this->createStub(TranslatorInterface::class));
 
-        return new SocialMcpProvider($repository ?? $this->createStub(SocialPostRepository::class), $publisher, new SocialPlanner(), $entityManager, $access, $slotTools, $seriesTools, $clock, $adminTools, $highlightTools);
+        return new SocialMcpProvider($repository ?? $this->createStub(SocialPostRepository::class), $publisher, new SocialPlanner(), $entityManager, $access, $slotTools, $seriesTools, $clock, $adminTools, $highlightTools, $mediaTools);
     }
 }

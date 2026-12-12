@@ -756,7 +756,7 @@
             </trans-unit>
             <trans-unit id="TRKXywk">
                 <source>help.social_media_reference</source>
-                <target>Fichier de la galerie : il se modifie dans la galerie, et n'est jamais supprimé avec la publication.</target>
+                <target>Fichier du site (médiathèque, galerie) : il se modifie là où il est rangé, et n'est jamais supprimé avec la publication.</target>
             </trans-unit>
             <trans-unit id="pIwpMTT">
                 <source>help.social_post_comment</source>
@@ -768,7 +768,7 @@
             </trans-unit>
             <trans-unit id="MzBnBYd">
                 <source>help.social_post_medias</source>
-                <target>Dans l'ordre où elles partent. Une photo est enregistrée en JPEG, le seul format que tous les réseaux acceptent. Quand le site a une galerie, « Ajouter depuis le site » y reprend une photo ou une vidéo. Sans photo ni vidéo, une publication préparée depuis un contenu part avec l'image de ce contenu. Les règles de chaque réseau coché sont vérifiées à l'enregistrement, et la validation est refusée tant qu'un réseau n'accepte pas les médias. Un média réservé à un réseau y remplace les autres : une seule image pour l'un, un carrousel pour l'autre.</target>
+                <target>Dans l'ordre où elles partent. Une photo est enregistrée en JPEG, le seul format que tous les réseaux acceptent. « Ajouter depuis le site » reprend une photo ou une vidéo de la médiathèque, ou de la galerie quand le site en a une. Sans photo ni vidéo, une publication préparée depuis un contenu part avec l'image de ce contenu. Les règles de chaque réseau coché sont vérifiées à l'enregistrement, et la validation est refusée tant qu'un réseau n'accepte pas les médias. Un média réservé à un réseau y remplace les autres : une seule image pour l'un, un carrousel pour l'autre.</target>
             </trans-unit>
             <trans-unit id="6dpEFVs">
                 <source>help.social_post_planned_at</source>

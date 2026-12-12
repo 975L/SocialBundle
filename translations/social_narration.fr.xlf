@@ -196,7 +196,7 @@
             </trans-unit>
             <trans-unit id="HRyz2B3">
                 <source>narration.guided_step_social_posts_medias</source>
-                <target>Ajoutez ici des photos ou une vidéo, dans l'ordre où elles partent, ou reprenez-en de la galerie avec « Ajouter depuis le site ». Les règles de chaque réseau coché sont vérifiées à l'enregistrement. Un média réservé à un réseau remplace pour lui les autres.</target>
+                <target>Ajoutez ici des photos ou une vidéo, dans l'ordre où elles partent, ou reprenez-en de la médiathèque ou de la galerie avec « Ajouter depuis le site ». Les règles de chaque réseau coché sont vérifiées à l'enregistrement. Un média réservé à un réseau remplace pour lui les autres.</target>
             </trans-unit>
             <trans-unit id="kNA4Y5N">
                 <source>narration.guided_step_social_posts_networks</source>

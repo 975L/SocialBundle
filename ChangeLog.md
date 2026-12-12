@@ -1,5 +1,14 @@
 # Changelog
 
+## v2.49.0
+
+A draft's medias picked from the site through MCP
+
+- `social_media_libraries`, `social_media_attach` and `social_media_remove` MCP tools, a draft taking the site's own pictures and videos as "Add from the site" does (12/12/2026)
+- `social_get` lists the post's medias (12/12/2026)
+- The post's medias help names the media library beside the gallery for "Add from the site" and a referenced file (12/12/2026)
+- `c975l/core-bundle` required in ^1.116.0, for the media library offered to be picked (12/12/2026)
+
 ## v2.48.7
 
 EasyAdmin 5.11 required

@@ -196,7 +196,7 @@
             </trans-unit>
             <trans-unit id="HRyz2B3">
                 <source>narration.guided_step_social_posts_medias</source>
-                <target>Añada aquí fotos o un vídeo, en el orden en que salen, o tómelos de la galería con «Añadir desde el sitio». Las reglas de cada red marcada se comprueban al guardar. Un medio reservado a una red sustituye allí a los demás.</target>
+                <target>Añada aquí fotos o un vídeo, en el orden en que salen, o tómelos de la mediateca o de la galería con «Añadir desde el sitio». Las reglas de cada red marcada se comprueban al guardar. Un medio reservado a una red sustituye allí a los demás.</target>
             </trans-unit>
             <trans-unit id="kNA4Y5N">
                 <source>narration.guided_step_social_posts_networks</source>

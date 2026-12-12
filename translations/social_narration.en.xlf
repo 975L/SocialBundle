@@ -196,7 +196,7 @@
             </trans-unit>
             <trans-unit id="HRyz2B3">
                 <source>narration.guided_step_social_posts_medias</source>
-                <target>Add photos or a video here, in the order they go out, or take some from the gallery with "Add from the site". Each ticked network's rules are checked when saving. A media kept for one network replaces the others there.</target>
+                <target>Add photos or a video here, in the order they go out, or take some from the media library or the gallery with "Add from the site". Each ticked network's rules are checked when saving. A media kept for one network replaces the others there.</target>
             </trans-unit>
             <trans-unit id="kNA4Y5N">
                 <source>narration.guided_step_social_posts_networks</source>
