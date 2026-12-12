@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.48.7
+
+EasyAdmin 5.11 required
+
+- `easycorp/easyadmin-bundle` ^5.11 required (12/12/2026)
+
 ## v2.48.6
 
 A post whose picture is an SVG goes out
