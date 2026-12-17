@@ -20,6 +20,7 @@ use Doctrine\ORM\EntityManager;
 use Doctrine\ORM\EntityManagerInterface;
 use Doctrine\ORM\Mapping\UnderscoreNamingStrategy;
 use Doctrine\ORM\ORMSetup;
+use Doctrine\ORM\PersistentCollection;
 use Doctrine\ORM\Tools\SchemaTool;
 use Doctrine\Persistence\ManagerRegistry;
 use PHPUnit\Framework\Attributes\RequiresPhpExtension;
@@ -102,6 +103,26 @@ class SocialPostRepositoryTest extends TestCase
         $this->entityManager->clear();
 
         $this->assertSame(['1' => 2, '2' => 2], $this->targetCounts($this->repository->findPlannedBetween(new \DateTimeImmutable(), new \DateTimeImmutable('+3 days'))));
+    }
+
+    // The calendar's cards show each post's picture: its medias come with the post, past or coming, no query per card
+    public function testTheCalendarPostsComeWithTheirMedias(): void
+    {
+        $this->post('1', null, '+1 day');
+        $this->post('2', static fn (SocialPostTarget $target) => $target->markPublished('external-1'), '-1 day');
+        $this->entityManager->clear();
+
+        $posts = [
+            ...$this->repository->findPlannedBetween(new \DateTimeImmutable(), new \DateTimeImmutable('+3 days')),
+            ...$this->repository->findPublishedBetween(new \DateTimeImmutable('-1 minute'), new \DateTimeImmutable('+1 minute')),
+        ];
+
+        $this->assertCount(2, $posts);
+        foreach ($posts as $post) {
+            $medias = $post->getMedias();
+            $this->assertInstanceOf(PersistentCollection::class, $medias);
+            $this->assertTrue($medias->isInitialized());
+        }
     }
 
     // The drafts' page: every post after the moment and before the bound, series or not, in their order with its targets - one gone by or past the bound left out

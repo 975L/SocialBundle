@@ -82,9 +82,9 @@ class YoutubePublisher implements NetworkPublisherInterface, CommentCountPublish
         $video = $this->video($medias);
         $uploaded = $this->youtubeClient->uploadVideo($video->path, $video->mimeType, $this->resource($text, $content));
 
-        // An unaudited API project gets every upload locked private, whatever was asked: said in the log, the video being online all the same
+        // The channel's own settings may keep an upload private whatever was asked: said in the log, the video being online all the same
         if ('' !== $uploaded['privacyStatus'] && 'public' !== $uploaded['privacyStatus']) {
-            $this->logger->warning('YouTube kept the video {id} {privacy}: the Google Cloud project has to pass YouTube\'s API audit before its uploads can be public.', ['id' => $uploaded['id'], 'privacy' => $uploaded['privacyStatus']]);
+            $this->logger->warning('YouTube kept the video {id} {privacy}: the channel\'s settings in YouTube Studio decide, the video has to be made public there.', ['id' => $uploaded['id'], 'privacy' => $uploaded['privacyStatus']]);
         }
 
         return $uploaded['id'];

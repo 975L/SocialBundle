@@ -420,7 +420,7 @@
             </trans-unit>
             <trans-unit id="7jaXTbn">
                 <source>description.guided_step_social_youtube_prerequisites</source>
-                <target>This part happens on console.cloud.google.com, in the Google OAuth client's project (the Google listing's, or a new one): enable "YouTube Data API v3", add the youtube.upload, youtube.readonly and youtube.force-ssl scopes to the consent screen and set it "In production", then declare in the OAuth client the site's address followed by "/social/youtube/callback". For the videos to go out public, the project also has to pass YouTube's API audit.</target>
+                <target>This part happens on console.cloud.google.com, in the Google OAuth client's project (the Google listing's, or a new one): enable "YouTube Data API v3", add the youtube.upload, youtube.readonly and youtube.force-ssl scopes to the consent screen and set it "In production", then declare in the OAuth client the site's address followed by "/social/youtube/callback".</target>
             </trans-unit>
             <trans-unit id="yuPeBS_">
                 <source>description.social_drafts_due</source>

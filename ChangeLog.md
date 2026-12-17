@@ -1,5 +1,13 @@
 # Changelog
 
+## v2.49.1
+
+Fewer queries on the calendar and the slots
+
+- Calendar reading the medias with each post (17/12/2026)
+- Slots page counting the drafts off slot from the slots already read (17/12/2026)
+- YouTube's quota and privacy told as they stand since Google's 2026 changes, no audit needed for public uploads (17/12/2026)
+
 ## v2.49.0
 
 A draft's medias picked from the site through MCP

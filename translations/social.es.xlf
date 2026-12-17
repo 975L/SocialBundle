@@ -420,7 +420,7 @@
             </trans-unit>
             <trans-unit id="7jaXTbn">
                 <source>description.guided_step_social_youtube_prerequisites</source>
-                <target>Esta parte se hace en console.cloud.google.com, en el proyecto del cliente OAuth de Google (el de la ficha de Google o uno nuevo): activar «YouTube Data API v3», añadir los scopes youtube.upload, youtube.readonly y youtube.force-ssl a la pantalla de consentimiento y pasarla «En producción», y declarar en el cliente OAuth la dirección del sitio seguida de «/social/youtube/callback». Para que los vídeos salgan públicos, el proyecto también debe pasar la auditoría de la API de YouTube.</target>
+                <target>Esta parte se hace en console.cloud.google.com, en el proyecto del cliente OAuth de Google (el de la ficha de Google o uno nuevo): activar «YouTube Data API v3», añadir los scopes youtube.upload, youtube.readonly y youtube.force-ssl a la pantalla de consentimiento y pasarla «En producción», y declarar en el cliente OAuth la dirección del sitio seguida de «/social/youtube/callback».</target>
             </trans-unit>
             <trans-unit id="yuPeBS_">
                 <source>description.social_drafts_due</source>

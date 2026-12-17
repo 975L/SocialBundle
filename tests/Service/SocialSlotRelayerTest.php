@@ -50,6 +50,22 @@ class SocialSlotRelayerTest extends TestCase
         return new SocialSlotRelayer($slots, $calendar, new SocialSlotFinder($calendar, $repository), $repository, $this->createStub(EntityManagerInterface::class));
     }
 
+    // The slots a page already holds are used as they are, only those of the series counting: no query for them
+    public function testTheSlotsInHandAreFilteredOnTheSeries(): void
+    {
+        $series = new SocialSeries('item-1', 1, 'days', 1, [], 'text', 'Text', [], ['bluesky']);
+        $other = new SocialSeries('item-2', 1, 'days', 1, [], 'text', 'Text', [], ['bluesky']);
+        $slots = $this->createMock(SocialSlotRepository::class);
+        $slots->expects($this->never())->method('findBySeries');
+        $repository = $this->createStub(SocialPostRepository::class);
+        $repository->method('findComingBySeries')->willReturn([$this->post(1, '+1 day')]);
+        $calendar = new SocialSlotCalendar();
+        $relayer = new SocialSlotRelayer($slots, $calendar, new SocialSlotFinder($calendar, $repository), $repository, $this->createStub(EntityManagerInterface::class));
+
+        $this->assertSame(0, $relayer->countOffSlot($series, [new SocialSlot()->setLabel('item-1')->setWeekday(5)->setTime('21:00')->setSeries($other)]));
+        $this->assertSame(1, $relayer->countOffSlot($series, [new SocialSlot()->setLabel('item-1')->setWeekday(5)->setTime('21:00')->setSeries($series)]));
+    }
+
     // The drafts off the slot are counted, then laid on its next free Fridays in their order, an approved post left where it is and a minute held passed over
     public function testTheDraftsAreLaidAgainOnTheSlots(): void
     {

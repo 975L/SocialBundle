@@ -180,7 +180,7 @@ class SocialSlotsController extends AbstractController
         foreach ($slots as $slot) {
             $series = $slot->getSeries();
             if (null !== $series && !isset($rows[(int) $series->getId()])) {
-                $rows[(int) $series->getId()] = ['series' => $series, 'off' => $this->relayer->countOffSlot($series)];
+                $rows[(int) $series->getId()] = ['series' => $series, 'off' => $this->relayer->countOffSlot($series, $slots)];
             }
         }
 

@@ -98,14 +98,15 @@ class SocialPostRepository extends ServiceEntityRepository
         return $this->findWithTargetStatus(SocialPostStatus::Approved);
     }
 
-    // The posts with a target published between the two moments, what the calendar shows of the past - every target loaded
+    // The posts with a target published between the two moments, what the calendar shows of the past - every target and media loaded
     /** @return list<SocialPost> */
     public function findPublishedBetween(\DateTimeImmutable $from, \DateTimeImmutable $to): array
     {
         /* @var list<SocialPost> */
         return $this->createQueryBuilder('p')
-            ->addSelect('t')
+            ->addSelect('t', 'pm')
             ->innerJoin('p.targets', 't')
+            ->leftJoin('p.medias', 'pm')
             ->innerJoin('p.targets', 'm')
             ->where('m.status = :published')
             ->andWhere('m.publishedAt >= :from')
@@ -146,14 +147,15 @@ class SocialPostRepository extends ServiceEntityRepository
         return $taken;
     }
 
-    // The posts planned between the two moments, whatever their targets became - what the calendar lays at their moment
+    // The posts planned between the two moments, whatever their targets became, every target and media loaded - what the calendar lays at their moment
     /** @return list<SocialPost> */
     public function findPlannedBetween(\DateTimeImmutable $from, \DateTimeImmutable $to): array
     {
         /* @var list<SocialPost> */
         return $this->createQueryBuilder('p')
-            ->addSelect('t')
+            ->addSelect('t', 'pm')
             ->leftJoin('p.targets', 't')
+            ->leftJoin('p.medias', 'pm')
             ->where('p.plannedAt >= :from')
             ->andWhere('p.plannedAt < :to')
             ->setParameter('from', $from)

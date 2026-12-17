@@ -74,7 +74,7 @@ class YoutubeClient
         return $this->googleOAuthClient->getAccessToken(self::REFRESH_TOKEN);
     }
 
-    // Uploads a video in one resumable session - announced with its metadata, then its bytes streamed from disk rather than read into memory - answering what YouTube made of it: its id, and the privacy it actually got, an unaudited API project having every upload locked private whatever was asked
+    // Uploads a video in one resumable session - announced with its metadata, then its bytes streamed from disk rather than read into memory - answering what YouTube made of it: its id, and the privacy it actually got, the channel's own settings able to keep it private whatever was asked
     /**
      * @param array<string, mixed> $metadata the "snippet" and "status" parts of the video resource
      *

@@ -974,7 +974,7 @@ img + .social-series-review-no-image {
   }
 }
 .social-plan-fields > :has(textarea) {
-  grid-column: 1/-1;
+  grid-column: 1 / -1;
 }
 
 .social-plan-section {

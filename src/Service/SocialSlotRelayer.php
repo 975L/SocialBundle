@@ -12,6 +12,7 @@ namespace c975L\SocialBundle\Service;
 
 use c975L\SocialBundle\Entity\SocialPost;
 use c975L\SocialBundle\Entity\SocialSeries;
+use c975L\SocialBundle\Entity\SocialSlot;
 use c975L\SocialBundle\Repository\SocialPostRepository;
 use c975L\SocialBundle\Repository\SocialSlotRepository;
 use Doctrine\ORM\EntityManagerInterface;
@@ -28,10 +29,11 @@ class SocialSlotRelayer
     ) {
     }
 
-    // How many drafts to come of the series stand off its slots - none for a series without slots
-    public function countOffSlot(SocialSeries $series): int
+    // How many drafts to come of the series stand off its slots - none for a series without slots. A page already holding every slot hands them over, rather than one query per series
+    /** @param list<SocialSlot>|null $slots */
+    public function countOffSlot(SocialSeries $series, ?array $slots = null): int
     {
-        $slots = $this->slotRepository->findBySeries($series);
+        $slots = null === $slots ? $this->slotRepository->findBySeries($series) : array_values(array_filter($slots, static fn (SocialSlot $slot): bool => $series === $slot->getSeries()));
         if ([] === $slots) {
             return 0;
         }
