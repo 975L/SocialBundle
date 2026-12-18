@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.49.2
+
+Slots page reading the series' posts without their medias
+
+- Slots page reading the series' posts to come with their targets only, their medias left unread (18/12/2026)
+
 ## v2.49.1
 
 Fewer queries on the calendar and the slots

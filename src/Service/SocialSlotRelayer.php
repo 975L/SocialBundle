@@ -64,10 +64,10 @@ class SocialSlotRelayer
         return $moved;
     }
 
-    // The series' posts to come still drafts everywhere, in their order
+    // The series' posts to come still drafts everywhere, in their order, their medias left unread
     /** @return list<SocialPost> */
     private function drafts(SocialSeries $series): array
     {
-        return array_values(array_filter($this->postRepository->findComingBySeries($series, new \DateTimeImmutable()), static fn (SocialPost $post): bool => 'draft' === $post->getState()));
+        return array_values(array_filter($this->postRepository->findComingWithTargetsBySeries($series, new \DateTimeImmutable()), static fn (SocialPost $post): bool => 'draft' === $post->getState()));
     }
 }

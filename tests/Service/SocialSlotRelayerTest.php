@@ -43,7 +43,7 @@ class SocialSlotRelayerTest extends TestCase
         $slots = $this->createStub(SocialSlotRepository::class);
         $slots->method('findBySeries')->willReturn([new SocialSlot()->setLabel('item-1')->setWeekday(5)->setTime('21:00')]);
         $repository = $this->createStub(SocialPostRepository::class);
-        $repository->method('findComingBySeries')->willReturn($posts);
+        $repository->method('findComingWithTargetsBySeries')->willReturn($posts);
         $repository->method('findTakenAt')->willReturnCallback(static fn (array $moments): array => array_intersect_key($taken, array_flip(array_map(static fn (\DateTimeImmutable $moment): string => $moment->format('Y-m-d H:i'), $moments))));
         $calendar = new SocialSlotCalendar();
 
@@ -58,7 +58,7 @@ class SocialSlotRelayerTest extends TestCase
         $slots = $this->createMock(SocialSlotRepository::class);
         $slots->expects($this->never())->method('findBySeries');
         $repository = $this->createStub(SocialPostRepository::class);
-        $repository->method('findComingBySeries')->willReturn([$this->post(1, '+1 day')]);
+        $repository->method('findComingWithTargetsBySeries')->willReturn([$this->post(1, '+1 day')]);
         $calendar = new SocialSlotCalendar();
         $relayer = new SocialSlotRelayer($slots, $calendar, new SocialSlotFinder($calendar, $repository), $repository, $this->createStub(EntityManagerInterface::class));
 

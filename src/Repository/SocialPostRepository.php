@@ -177,6 +177,18 @@ class SocialPostRepository extends ServiceEntityRepository
         return $this->comingInSeries($builder, $series, $after)->getQuery()->getResult();
     }
 
+    // The posts of a series still to come with their targets only, in their order - enough to tell their state and move them, what the slots read
+    /** @return list<SocialPost> */
+    public function findComingWithTargetsBySeries(SocialSeries $series, \DateTimeImmutable $after): array
+    {
+        $builder = $this->createQueryBuilder('p')
+            ->addSelect('t')
+            ->leftJoin('p.targets', 't');
+
+        /* @var list<SocialPost> */
+        return $this->comingInSeries($builder, $series, $after)->getQuery()->getResult();
+    }
+
     // The ids of a series' posts still to come, in their order, nothing else loaded - what the panel steps through
     /** @return list<int> */
     public function findComingIdsBySeries(SocialSeries $series, \DateTimeImmutable $after): array

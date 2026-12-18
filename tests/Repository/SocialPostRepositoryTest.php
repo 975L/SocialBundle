@@ -248,6 +248,33 @@ class SocialPostRepositoryTest extends TestCase
         $this->assertSame(['Text'], $this->repository->findPublishedTexts('facebook', 3));
     }
 
+    // The slots read a series' posts to come in their order with their targets, their medias left unread - one gone by or of another series left out
+    public function testTheSeriesComingPostsAreReadWithTheirTargetsOnly(): void
+    {
+        $series = new SocialSeries('Series', 3, 'daily', 1, [], 'text', 'Text', [], ['bluesky']);
+        $other = new SocialSeries('Other', 3, 'daily', 1, [], 'text', 'Text', [], ['bluesky']);
+        $post = static function (string $id, SocialSeries $series, string $plannedAt): SocialPost {
+            $post = new SocialPost('manual', $id, $id, '', null, new \DateTimeImmutable($plannedAt));
+            $post->setSeries($series);
+            new SocialPostTarget($post, 'bluesky', 'Text');
+            new SocialPostTarget($post, 'facebook', 'Text');
+
+            return $post;
+        };
+        array_map($this->entityManager->persist(...), [$series, $other, $post('item-2', $series, '+2 days'), $post('item-1', $series, '+1 day'), $post('item-3', $series, '-1 day'), $post('item-4', $other, '+1 day')]);
+        $this->entityManager->flush();
+        $this->entityManager->clear();
+
+        $posts = $this->repository->findComingWithTargetsBySeries($this->entityManager->find(SocialSeries::class, $series->getId()), new \DateTimeImmutable());
+
+        $this->assertSame(['item-1' => 2, 'item-2' => 2], $this->targetCounts($posts));
+        foreach ($posts as $found) {
+            $medias = $found->getMedias();
+            $this->assertInstanceOf(PersistentCollection::class, $medias);
+            $this->assertFalse($medias->isInitialized());
+        }
+    }
+
     // The series' coming drafts are counted: a post approved, refused or gone by left out, as is another series'
     public function testTheSeriesComingDraftsAreCounted(): void
     {
