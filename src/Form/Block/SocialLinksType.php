@@ -10,20 +10,21 @@
 
 namespace c975L\SocialBundle\Form\Block;
 
+use c975L\UiBundle\Form\Block\AbstractBlockType;
 use c975L\UiBundle\Form\TrixEditorType;
 use c975L\UiBundle\Form\Util\PositionSorter;
-use Symfony\Component\Form\AbstractType;
 use Symfony\Component\Form\Extension\Core\Type\CheckboxType;
 use Symfony\Component\Form\Extension\Core\Type\ChoiceType;
 use Symfony\Component\Form\Extension\Core\Type\CollectionType;
 use Symfony\Component\Form\FormBuilderInterface;
 use Symfony\Component\Form\FormEvent;
 use Symfony\Component\Form\FormEvents;
-use Symfony\Component\OptionsResolver\OptionsResolver;
 
 // Data form of the "social_links" block kind - the list of links is a plain array stored in the Block's JSON "data" column (data.links), not a separate entity/table (see SocialLinkEntryType)
-class SocialLinksType extends AbstractType
+class SocialLinksType extends AbstractBlockType
 {
+    protected const string TRANSLATION_DOMAIN = 'social';
+
     // Matches the ".social-links--{style}" variants styled in sass/_social.scss. Public: the block showcase renders one card per style (see GalleryShowcaseProvider) and must not carry a second copy of the list
     public const ICON_STYLES = ['minimal', 'colored', 'outline', 'text'];
 
@@ -73,13 +74,5 @@ class SocialLinksType extends AbstractType
                 }
             })
         ;
-    }
-
-    public function configureOptions(OptionsResolver $resolver): void
-    {
-        $resolver->setDefaults([
-            'data_class' => null,
-            'translation_domain' => 'social',
-        ]);
     }
 }

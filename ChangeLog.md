@@ -1,5 +1,14 @@
 # Changelog
 
+## v2.49.3
+
+Guided projects and shared code moved onto CoreBundle's bases
+
+- Moved the guided projects onto CoreBundle's `AbstractGuidedProjectProvider` (19/12/2026)
+- Moved the narration test onto CoreBundle's `NarrationCatalogueTestCase` (19/12/2026)
+- Moved the block forms onto CoreBundle's `AbstractBlockType` (19/12/2026)
+- Required `c975l/core-bundle` ^1.123 (19/12/2026)
+
 ## v2.49.2
 
 Slots page reading the series' posts without their medias

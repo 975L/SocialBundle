@@ -10,17 +10,10 @@
 
 namespace c975L\SocialBundle\Form\Block;
 
-use Symfony\Component\Form\AbstractType;
-use Symfony\Component\OptionsResolver\OptionsResolver;
+use c975L\UiBundle\Form\Block\AbstractBlockType;
 
 // Data form of the "social_links_display" block kind - no fields: this block only points at the site-wide "social_links" singleton (see SocialLinksCrudController), it holds no data of its own
-class SocialLinksDisplayType extends AbstractType
+class SocialLinksDisplayType extends AbstractBlockType
 {
-    public function configureOptions(OptionsResolver $resolver): void
-    {
-        $resolver->setDefaults([
-            'data_class' => null,
-            'translation_domain' => 'social',
-        ]);
-    }
+    protected const string TRANSLATION_DOMAIN = 'social';
 }

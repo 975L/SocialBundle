@@ -10,22 +10,23 @@
 
 namespace c975L\SocialBundle\Form\Block;
 
+use c975L\UiBundle\Form\Block\AbstractBlockType;
 use c975L\UiBundle\Form\Block\HasAnchorFieldTrait;
 use c975L\UiBundle\Service\BlockAnchorSlugger;
-use Symfony\Component\Form\AbstractType;
 use Symfony\Component\Form\Event\PreSetDataEvent;
 use Symfony\Component\Form\Extension\Core\Type\IntegerType;
 use Symfony\Component\Form\Extension\Core\Type\TextType;
 use Symfony\Component\Form\FormBuilderInterface;
 use Symfony\Component\Form\FormEvents;
-use Symfony\Component\OptionsResolver\OptionsResolver;
 use Symfony\Component\Validator\Constraints\Positive;
 use Symfony\Component\Validator\Constraints\PositiveOrZero;
 
 // Data form of the "google_reviews" block kind - only how the imported Google reviews are shown: which of them is a matter of the reviews' own "displayed" switch, on UiBundle's moderation list
-class GoogleReviewsType extends AbstractType
+class GoogleReviewsType extends AbstractBlockType
 {
     use HasAnchorFieldTrait;
+
+    protected const string TRANSLATION_DOMAIN = 'social';
 
     // Seconds between two turns of the carousel, a figure an editor reads at a glance where the slider's milliseconds are not
     public const int DEFAULT_DURATION = 5;
@@ -73,14 +74,5 @@ class GoogleReviewsType extends AbstractType
                 $event->setData($data);
             }
         );
-    }
-
-    // No data class, the block's data being an array, and the bundle's own translations
-    public function configureOptions(OptionsResolver $resolver): void
-    {
-        $resolver->setDefaults([
-            'data_class' => null,
-            'translation_domain' => 'social',
-        ]);
     }
 }

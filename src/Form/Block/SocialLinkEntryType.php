@@ -10,9 +10,9 @@
 
 namespace c975L\SocialBundle\Form\Block;
 
+use c975L\UiBundle\Form\Block\AbstractBlockType;
 use c975L\UiBundle\Form\IconPickerType;
 use c975L\UiBundle\Validator\SafeUrl;
-use Symfony\Component\Form\AbstractType;
 use Symfony\Component\Form\Extension\Core\Type\HiddenType;
 use Symfony\Component\Form\Extension\Core\Type\TextType;
 use Symfony\Component\Form\Extension\Core\Type\UrlType;
@@ -20,8 +20,10 @@ use Symfony\Component\Form\FormBuilderInterface;
 use Symfony\Component\OptionsResolver\OptionsResolver;
 
 // One entry of SocialLinksType::$links - plain array (no entity, stored straight into the parent Block's JSON "data" column). "network" drives label/icon at render time (see SocialLinkExtension and SocialLinks.html.twig), so they're never stored here - leaving it empty is the escape hatch for a network with no icon in public/icons/ (or bundles/*/icons/), via customLabel/customIcon.
-class SocialLinkEntryType extends AbstractType
+class SocialLinkEntryType extends AbstractBlockType
 {
+    protected const string TRANSLATION_DOMAIN = 'social';
+
     // Curated on purpose, not the full IconServiceInterface::getIcons(): that also serves UiBundle's generic UI glyphs (alerts, faces, arrows...), which have no business showing up as a "network" choice. Every key here is expected to have a public/icons/{key}.svg (see README).
     private const array NETWORKS = [
         'applepodcasts', 'behance', 'blogger', 'bluesky', 'deezer', 'discord', 'dribbble', 'email',
@@ -68,10 +70,8 @@ class SocialLinkEntryType extends AbstractType
 
     public function configureOptions(OptionsResolver $resolver): void
     {
-        $resolver->setDefaults([
-            'data_class' => null,
-            'label' => false,
-            'translation_domain' => 'social',
-        ]);
+        parent::configureOptions($resolver);
+
+        $resolver->setDefault('label', false);
     }
 }
