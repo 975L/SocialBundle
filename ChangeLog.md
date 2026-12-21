@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.49.4
+
+Composer stability settings removed
+
+- Removed `minimum-stability: dev` and `prefer-stable` from `composer.json`, every dependency resolving to a stable release (21/12/2026)
+
 ## v2.49.3
 
 Guided projects and shared code moved onto CoreBundle's bases
