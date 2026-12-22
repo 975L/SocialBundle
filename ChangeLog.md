@@ -1,5 +1,16 @@
 # Changelog
 
+## v2.49.5
+
+Back-office pages on EasyAdmin 5.12 components
+
+- `easycorp/easyadmin-bundle` required at `^5.12` (22/12/2026)
+- Calendar, drafts review and series review: header rendered by `<twig:ea:PageHeader>` (back link, description, period, actions) (22/12/2026)
+- Calendar: day/week/month switch rendered by `<twig:ea:ToggleGroup>`, previous/today/next by `<twig:ea:ButtonGroup>` (22/12/2026)
+- Series review: the other series listed in a `<twig:ea:ToggleGroup>` (22/12/2026)
+- Slots: series state shown with `<twig:ea:Badge>` (22/12/2026)
+- Template test kernel: Twig `HtmlExtension` registered for `html_classes()` (22/12/2026)
+
 ## v2.49.4
 
 Composer stability settings removed

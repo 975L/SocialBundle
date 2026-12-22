@@ -100,14 +100,14 @@
                     <li class="d-flex flex-wrap align-items-center gap-2 mb-2">
                         <span>{{ row.series.title }}</span>
                         {% if row.off > 0 %}
-                            <span class="badge text-bg-warning">{{ 'label.social_slots_off'|trans({'%count%': row.off}, 'social') }}</span>
+                            <twig:ea:Badge color="warning">{{ 'label.social_slots_off'|trans({'%count%': row.off}, 'social') }}</twig:ea:Badge>
                             <form method="post" action="{{ relay_url }}">
                                 <input type="hidden" name="token" value="{{ csrf_token(token) }}">
                                 <input type="hidden" name="series" value="{{ row.series.id }}">
                                 <twig:ea:Button icon="fa fa-arrows-rotate" size="sm" class="social-slots-relay">{{ 'label.social_slots_relay'|trans({}, 'social') }}</twig:ea:Button>
                             </form>
                         {% else %}
-                            <span class="badge text-bg-success">{{ 'label.social_slots_on'|trans({}, 'social') }}</span>
+                            <twig:ea:Badge color="success">{{ 'label.social_slots_on'|trans({}, 'social') }}</twig:ea:Badge>
                         {% endif %}
                     </li>
                 {% endfor %}

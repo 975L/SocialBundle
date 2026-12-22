@@ -9,28 +9,26 @@
         data-action="keydown.esc@window->social-calendar#closePanel"
         {{ include('@c975LSocial/management/_social_calendar_values.html.twig') }}>
 
-        <div class="d-flex flex-wrap align-items-end justify-content-between gap-2 mb-3">
-            <div>
-                <a href="{{ path('management_social_calendar') }}" class="small">{{ 'label.social_calendar'|trans({}, 'social') }}</a>
-                <h1 class="mb-0">{{ series.title }}</h1>
-                <p class="small text-muted mb-0">{{ 'label.info_social_series_review'|trans({}, 'social') }}</p>
-                {% if last %}<p class="small text-muted mb-0">{{ 'label.social_series_review_last'|trans({'%date%': last|date('d/m/Y H:i')}, 'social') }}</p>{% endif %}
-            </div>
-            <div class="d-flex flex-wrap gap-2">
+        <twig:ea:PageHeader title="{{ series.title }}" description="{{ 'label.info_social_series_review'|trans({}, 'social') }}">
+            <twig:block name="context"><a href="{{ path('management_social_calendar') }}" class="small">{{ 'label.social_calendar'|trans({}, 'social') }}</a></twig:block>
+            <twig:block name="metadata">{% if last %}{{ 'label.social_series_review_last'|trans({'%date%': last|date('d/m/Y H:i')}, 'social') }}{% endif %}</twig:block>
+            <twig:block name="actions">
                 {% if prolong_url %}
                     <twig:ea:Button htmlElement="a" href="{{ prolong_url }}" icon="fa fa-forward">{{ 'label.social_series_prolong'|trans({}, 'social') }}</twig:ea:Button>
                 {% endif %}
                 {# Its posts not gone out cancelled, those gone out kept, once confirmed on a page of its own #}
                 <twig:ea:Button htmlElement="a" href="{{ delete_series_url }}" color="danger" icon="fa fa-trash">{{ 'label.social_series_delete'|trans({}, 'social') }}</twig:ea:Button>
-            </div>
-        </div>
+            </twig:block>
+        </twig:ea:PageHeader>
 
         {# The other series still running, a click away #}
         {% if others|length > 1 %}
             <nav class="social-series-review-others mb-3" aria-label="{{ 'label.social_series_review_others'|trans({}, 'social') }}">
-                {% for row in others %}
-                    <twig:ea:Button htmlElement="a" href="{{ path('management_social_calendar_series', {id: row.series.id}) }}" size="sm" color="{{ row.series is same as(series) ? 'primary' : 'default' }}">{{ row.series.title }}</twig:ea:Button>
-                {% endfor %}
+                <twig:ea:ToggleGroup gap="sm" size="sm" class="flex-wrap">
+                    {% for row in others %}
+                        <twig:ea:ToggleGroup:Item href="{{ path('management_social_calendar_series', {id: row.series.id}) }}" :selected="row.series is same as(series)">{{ row.series.title }}</twig:ea:ToggleGroup:Item>
+                    {% endfor %}
+                </twig:ea:ToggleGroup>
             </nav>
         {% endif %}
 
@@ -38,7 +36,7 @@
         {% if ended is not empty %}
             <details class="social-series-review-ended mb-3">
                 <summary class="small">{{ 'label.social_series_review_ended'|trans({'%count%': ended|length}, 'social') }}</summary>
-                <nav class="social-series-review-others mt-2" aria-label="{{ 'label.social_series_review_ended'|trans({'%count%': ended|length}, 'social') }}">
+                <nav class="social-series-review-others d-flex flex-wrap gap-2 mt-2" aria-label="{{ 'label.social_series_review_ended'|trans({'%count%': ended|length}, 'social') }}">
                     {% for row in ended %}
                         <twig:ea:Button htmlElement="a" href="{{ path('management_social_calendar_series', {id: row.series.id}) }}" size="sm">{{ row.series.title }} <span class="text-muted">{{ 'label.social_series_review_ended_at'|trans({'%date%': row.lastPlannedAt|date('d/m/Y')}, 'social') }}</span></twig:ea:Button>
                     {% endfor %}

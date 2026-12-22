@@ -163,7 +163,7 @@ class SocialCalendarTemplateTest extends TestCase
 
         $this->assertStringContainsString('social-week social-week--day', $html);
         $this->assertStringContainsString('class="social-week-hour">06:00', $html);
-        $this->assertStringContainsString('btn-primary btn-solid" role="button" href="/management_social_calendar?view=day&amp;date=2026-09-28"', $html);
+        $this->assertMatchesRegularExpression('#<a (?=[^>]*aria-current="true")[^>]*href="/management_social_calendar\\?view=day&amp;date=2026-09-28"#', $html);
         $this->assertStringContainsString('view=day&amp;date=2026-10-04', $this->render('week'));
         $this->assertStringContainsString('view=day&amp;date=2026-10-04', $this->render('month'));
         $this->assertStringNotContainsString('social-week--day', $this->render('week'));

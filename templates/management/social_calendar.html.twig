@@ -43,9 +43,8 @@
         {{ include('@c975LSocial/management/_social_calendar_values.html.twig') }}
         data-social-calendar-new-url-value="{{ new_url }}">
 
-        <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
-            <h1 class="mb-0">{{ 'label.social_calendar'|trans({}, 'social') }} - {{ title|capitalize }}</h1>
-            <div class="d-flex flex-wrap gap-2">
+        <twig:ea:PageHeader title="{{ 'label.social_calendar'|trans({}, 'social') ~ ' - ' ~ title|capitalize }}" description="{{ 'label.info_social_calendar'|trans({}, 'social') }}">
+            <twig:block name="actions">
                 <twig:ea:Button htmlElement="a" href="{{ new_url }}" color="primary" icon="fa fa-plus" class="social-calendar-new">{{ 'label.social_calendar_new'|trans({}, 'social') }}</twig:ea:Button>
                 <twig:ea:Button htmlElement="a" href="{{ prepare_url }}" icon="fa fa-link" class="social-calendar-prepare">{{ 'label.social_post_prepare_url'|trans({}, 'social') }}</twig:ea:Button>
                 <twig:ea:Button htmlElement="a" href="{{ series_url }}" icon="fa fa-layer-group" class="social-calendar-series">{{ 'label.social_series_generate'|trans({}, 'social') }}</twig:ea:Button>
@@ -53,20 +52,18 @@
                 <twig:ea:Button htmlElement="a" href="{{ path('management_social_calendar_series') }}" icon="fa fa-table-cells" class="social-calendar-series-review">{{ 'label.social_series_review_menu'|trans({}, 'social') }}</twig:ea:Button>
                 {# Every coming post, every series mixed, read and approved in one go #}
                 <twig:ea:Button htmlElement="a" href="{{ path('management_social_calendar_drafts') }}" icon="fa fa-list-check" class="social-calendar-drafts">{{ 'label.social_drafts_review_menu'|trans({}, 'social') }}</twig:ea:Button>
-                <div class="btn-group">
-                    <twig:ea:Button htmlElement="a" href="{{ path('management_social_calendar', {view: 'day', date: day_date}) }}" color="{{ view == 'day' ? 'primary' : 'default' }}">{{ 'label.social_calendar_day'|trans({}, 'social') }}</twig:ea:Button>
-                    <twig:ea:Button htmlElement="a" href="{{ path('management_social_calendar', {view: 'week', date: date}) }}" color="{{ view == 'week' ? 'primary' : 'default' }}">{{ 'label.social_calendar_week'|trans({}, 'social') }}</twig:ea:Button>
-                    <twig:ea:Button htmlElement="a" href="{{ path('management_social_calendar', {view: 'month', date: date}) }}" color="{{ view == 'month' ? 'primary' : 'default' }}">{{ 'label.social_calendar_month'|trans({}, 'social') }}</twig:ea:Button>
-                </div>
-                <div class="btn-group">
+                <twig:ea:ToggleGroup>
+                    <twig:ea:ToggleGroup:Item href="{{ path('management_social_calendar', {view: 'day', date: day_date}) }}" :selected="view == 'day'">{{ 'label.social_calendar_day'|trans({}, 'social') }}</twig:ea:ToggleGroup:Item>
+                    <twig:ea:ToggleGroup:Item href="{{ path('management_social_calendar', {view: 'week', date: date}) }}" :selected="view == 'week'">{{ 'label.social_calendar_week'|trans({}, 'social') }}</twig:ea:ToggleGroup:Item>
+                    <twig:ea:ToggleGroup:Item href="{{ path('management_social_calendar', {view: 'month', date: date}) }}" :selected="view == 'month'">{{ 'label.social_calendar_month'|trans({}, 'social') }}</twig:ea:ToggleGroup:Item>
+                </twig:ea:ToggleGroup>
+                <twig:ea:ButtonGroup>
                     <twig:ea:Button htmlElement="a" href="{{ path('management_social_calendar', {view: view, date: previous}) }}" icon="fa fa-chevron-left" aria-label="{{ 'label.social_calendar_previous'|trans({}, 'social') }}" />
                     <twig:ea:Button htmlElement="a" href="{{ path('management_social_calendar', {view: view}) }}">{{ 'label.social_calendar_today'|trans({}, 'social') }}</twig:ea:Button>
                     <twig:ea:Button htmlElement="a" href="{{ path('management_social_calendar', {view: view, date: next}) }}" icon="fa fa-chevron-right" aria-label="{{ 'label.social_calendar_next'|trans({}, 'social') }}" />
-                </div>
-            </div>
-        </div>
-
-        <p>{{ 'label.info_social_calendar'|trans({}, 'social') }}</p>
+                </twig:ea:ButtonGroup>
+            </twig:block>
+        </twig:ea:PageHeader>
 
         {# Nothing goes out before a network is connected: said here, with the way to the screen that connects them #}
         {% if connected is empty %}

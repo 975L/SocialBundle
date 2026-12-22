@@ -24,6 +24,7 @@ use Symfony\Component\DependencyInjection\ServiceLocator;
 use Symfony\Component\HttpKernel\Kernel;
 use Symfony\UX\TwigComponent\TwigComponentBundle;
 use Twig\Environment;
+use Twig\Extra\Html\HtmlExtension;
 use Twig\Loader\ArrayLoader;
 
 use function Symfony\Component\DependencyInjection\Loader\Configurator\service;
@@ -98,6 +99,9 @@ class TemplateTestKernel extends Kernel
         // The layout the pages extend reduced to its block, ahead of EasyAdmin's own templates
         $services->set('test.twig.layout_loader', ArrayLoader::class)->args([['@EasyAdmin/page/content.html.twig' => '{%% block main %%}{%% endblock %%}']])->tag('twig.loader', ['priority' => 10]);
         $services->set('test.twig.functions', TemplateTestFunctions::class)->tag('twig.extension');
+
+        // html_classes(), which ea:ToggleGroup and other EasyAdmin 5.12 components call, registered by TwigExtraBundle in an application
+        $services->set(HtmlExtension::class)->tag('twig.extension');
 
         // EasyAdmin's own Twig extension, which its form theme reads, its admin context absent
         $services->set('test.ea.locator', ServiceLocator::class)->args([[]]);
