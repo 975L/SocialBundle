@@ -10,7 +10,7 @@
         {{ include('@c975LSocial/management/_social_calendar_values.html.twig') }}>
 
         <twig:ea:PageHeader title="{{ series.title }}" description="{{ 'label.info_social_series_review'|trans({}, 'social') }}">
-            <twig:block name="context"><a href="{{ path('management_social_calendar') }}" class="small">{{ 'label.social_calendar'|trans({}, 'social') }}</a></twig:block>
+            <twig:block name="context"><twig:ea:Button htmlElement="a" href="{{ path('management_social_calendar') }}" variant="link" size="sm" icon="fa fa-arrow-left">{{ 'label.social_calendar'|trans({}, 'social') }}</twig:ea:Button></twig:block>
             <twig:block name="metadata">{% if last %}{{ 'label.social_series_review_last'|trans({'%date%': last|date('d/m/Y H:i')}, 'social') }}{% endif %}</twig:block>
             <twig:block name="actions">
                 {% if prolong_url %}

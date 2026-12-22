@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.49.6
+
+Back link to the calendar shown as a link
+
+- Drafts review and series review: the "Calendar" back link above the title rendered by `<twig:ea:Button variant="link">` with an arrow, instead of a plain link EasyAdmin's page header painted in its text colour (22/12/2026)
+- Template test: the back link to the calendar checked on both review pages (22/12/2026)
+
 ## v2.49.5
 
 Back-office pages on EasyAdmin 5.12 components

@@ -10,7 +10,7 @@
         data-social-calendar-approve-url-value="{{ approve_url }}">
 
         <twig:ea:PageHeader title="{{ 'label.social_drafts_review'|trans({}, 'social') }}" description="{{ 'label.info_social_drafts_review'|trans({}, 'social') }}">
-            <twig:block name="context"><a href="{{ path('management_social_calendar') }}" class="small">{{ 'label.social_calendar'|trans({}, 'social') }}</a></twig:block>
+            <twig:block name="context"><twig:ea:Button htmlElement="a" href="{{ path('management_social_calendar') }}" variant="link" size="sm" icon="fa fa-arrow-left">{{ 'label.social_calendar'|trans({}, 'social') }}</twig:ea:Button></twig:block>
             <twig:block name="metadata">{{ 'label.social_drafts_review_period'|trans({'%from%': from|date('d/m/Y'), '%until%': until|date('d/m/Y'), '%to_approve%': to_approve, '%approved%': approved}, 'social') }}</twig:block>
             <twig:block name="actions">
                 {# Another last day, the page read again up to it #}

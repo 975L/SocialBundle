@@ -721,6 +721,14 @@ class SocialCalendarTemplateTest extends TestCase
         $this->assertStringNotContainsString('approveListed', $html);
     }
 
+    // The drafts' page and a series' page lead back to the calendar by a link button with its arrow
+    public function testTheReviewPagesLeadBackToTheCalendar(): void
+    {
+        foreach ([$this->drafts([]), $this->series([])] as $html) {
+            $this->assertMatchesRegularExpression('#<a [^>]*class="[^"]*btn-link[^"]*"[^>]*href="/management_social_calendar"[^>]*><span [^>]*>\\s*<i class="fa fa-arrow-left">#', $html);
+        }
+    }
+
     // The calendar leads to the drafts' page, every series mixed
     public function testTheCalendarLeadsToTheDraftsPage(): void
     {
