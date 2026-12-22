@@ -107,8 +107,8 @@ class InstagramLoginClient
         ]);
         // The documentation shows it wrapped in "data", some answers giving it bare
         $short = \is_array($short['data'][0] ?? null) ? $short['data'][0] : $short;
-        // Posted, its token and the app's secret in the body rather than in the address Symfony logs
-        $values = $this->token($this->metaGraphClient->requestAt(self::HOST, 'POST', '/access_token', [
+        // Instagram takes this exchange only as a GET, its token and the app's secret in the query
+        $values = $this->token($this->metaGraphClient->requestAt(self::HOST, 'GET', '/access_token', [
             'grant_type' => 'ig_exchange_token',
             'client_secret' => $this->config('social-instagram-app-secret'),
             'access_token' => (string) ($short['access_token'] ?? ''),

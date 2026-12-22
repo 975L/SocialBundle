@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.49.7
+
+Instagram connection without a Page: long token asked by GET
+
+- Instagram Login: the short token traded for the long one by `GET graph.instagram.com/access_token`, Meta refusing the POST with "Unsupported post request" (22/12/2026)
+
 ## v2.49.6
 
 Back link to the calendar shown as a link
