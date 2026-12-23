@@ -74,7 +74,7 @@ never re-entered per page.
 whose values are **gone, not mapped**: a call still passing one renders at the defaults.
 
 Other Twig functions: `social_link_block()` (the singleton block), `social_link_icon()`, `social_link_label()` (the network's brand spelling, else its key capitalized),
-`share_buttons_default(id)` (the dashboard-defined band), `share_buttons_edit_url()`.
+`share_buttons_default(id, url)` (the dashboard-defined band, `url` replacing the page's address; the band's template takes it as `shareUrl`), `share_buttons_edit_url()`.
 
 ## Site-wide auto-display
 

@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.49.8
+
+Share band given another address than the page's
+
+- Share band: `shareUrl` given to its template, or `url` to `share_buttons_default()`, shared instead of the page's address (23/12/2026)
+
 ## v2.49.7
 
 Instagram connection without a Page: long token asked by GET

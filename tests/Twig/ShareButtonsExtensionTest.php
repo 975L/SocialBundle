@@ -359,6 +359,23 @@ class ShareButtonsExtensionTest extends TestCase
         $this->assertSame('minimal', $context['fill']);
     }
 
+    // The address given is shared instead of the page's
+    public function testRenderDefaultShareButtonsSharesTheAddressGiven(): void
+    {
+        $calls = [];
+        $shareButtonsService = $this->createShareButtonsService(['facebook'], $calls, ['facebook' => 'https://share/facebook']);
+        $extension = $this->createExtension($shareButtonsService, [], null, Request::create('https://example.com/page'));
+        $template = null;
+        $context = null;
+        $renderCallCount = 0;
+        $environment = $this->createEnvironment($template, $context, $renderCallCount);
+
+        $extension->renderDefaultShareButtons($environment, url: 'https://example.com/item-1');
+
+        $this->assertStringContainsString('https://example.com/item-1', (string) json_encode($calls, \JSON_UNESCAPED_SLASHES));
+        $this->assertStringNotContainsString('https://example.com/page', (string) json_encode($calls, \JSON_UNESCAPED_SLASHES));
+    }
+
     // Before the settings singleton has ever been saved, share_buttons_default() must behave like share_buttons()
     public function testRenderDefaultShareButtonsFallsBackToMainNetworksAndDefaultPairWhenNoSettingsBlockExists(): void
     {

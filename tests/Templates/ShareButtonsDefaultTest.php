@@ -38,4 +38,10 @@ class ShareButtonsDefaultTest extends TestCase
             $this->template()
         );
     }
+
+    // A host passing "shareUrl" has the band share that address, the page's own one staying the default
+    public function testTheBandSharesTheAddressTheHostGives(): void
+    {
+        $this->assertStringContainsString('share_buttons_default(url: shareUrl|default(null))', $this->template());
+    }
 }

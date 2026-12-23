@@ -62,9 +62,9 @@ class ShareButtonsExtension
     }
 
     // Uses the dashboard settings, falling back to share_buttons()' defaults until the singleton is saved
-    // A null $id falls back to the singleton's anchor; an empty string does not, both bands sharing a page
+    // A null $id falls back to the singleton's anchor; an empty string does not, both bands sharing a page. A null $url shares the page shown
     #[AsTwigFunction('share_buttons_default', needsEnvironment: true, isSafe: ['html'])]
-    public function renderDefaultShareButtons(Environment $environment, ?string $id = null): string
+    public function renderDefaultShareButtons(Environment $environment, ?string $id = null, ?string $url = null): string
     {
         $settings = $this->getSettingsBlock()?->getData() ?? [];
 
@@ -75,6 +75,7 @@ class ShareButtonsExtension
             // A singleton saved before shape and fill became two settings only carries the old "style", which is ignored: it renders at these defaults until an admin saves the form again
             $settings['shape'] ?? 'wide',
             $settings['fill'] ?? 'solid',
+            url: $url,
             id: $this->defaultAnchor($settings, $id),
             // Shown unless an admin unchecked it - a singleton saved before this setting existed carries no key at all, and the line is what the band is meant to look like
             displayIntro: $settings['displayIntro'] ?? true,
