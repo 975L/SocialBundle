@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.49.9
+
+Contact address of the 975L Community
+
+- Contact address of the 975L Community author given in `composer.json` (25/12/2026)
+
 ## v2.49.8
 
 Share band given another address than the page's
