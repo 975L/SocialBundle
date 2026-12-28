@@ -194,7 +194,7 @@ class SocialMcpProviderTest extends TestCase
         $post = $this->provider($repository)->get(1);
 
         $this->assertSame(['item-1', null, null, []], [$post['text'], $post['url'], $post['series'], $post['medias']]);
-        $this->assertSame([['network' => 'catalog', 'status' => 'draft', 'text' => 'item-1', 'comment' => null, 'published' => null, 'error' => null]], $post['targets']);
+        $this->assertSame([['network' => 'catalog', 'status' => 'draft', 'text' => 'item-1', 'comment' => null, 'made_for_kids' => null, 'published' => null, 'error' => null]], $post['targets']);
     }
 
     // A day PHP would roll over is refused rather than read as another one
@@ -273,6 +273,37 @@ class SocialMcpProviderTest extends TestCase
 
         $this->assertSame('draft', $this->provider($repository, publisher: $publisher)->edit(1, 'text-2')['state']);
         $this->assertSame('text-2', $post->getText());
+    }
+
+    // The kids' answer given with the text, left as it is without one
+    public function testEditAnswersMadeForKids(): void
+    {
+        $post = $this->post('item-1', '2026-11-22 09:00');
+        $repository = $this->createStub(SocialPostRepository::class);
+        $repository->method('find')->willReturn($post);
+        $publisher = $this->createStub(SocialPublisher::class);
+        $publisher->method('supportsMadeForKids')->willReturn(true);
+        $provider = $this->provider($repository, publisher: $publisher);
+
+        $provider->edit(1, 'text-2', madeForKids: false);
+        $provider->edit(1, 'text-3');
+
+        $this->assertFalse($post->getTargets()->first()->getMadeForKids());
+    }
+
+    // An answer about kids on a post that does not go to YouTube is refused rather than lost, the post left as it was
+    public function testEditRefusesMadeForKidsWithoutYoutube(): void
+    {
+        $post = $this->post('item-1', '2026-11-22 09:00');
+        $repository = $this->createStub(SocialPostRepository::class);
+        $repository->method('find')->willReturn($post);
+
+        try {
+            $this->provider($repository)->edit(1, 'text-2', madeForKids: false);
+            $this->fail('The answer should be refused.');
+        } catch (ToolCallException) {
+            $this->assertSame('item-1', $post->getText());
+        }
     }
 
     // An approved post is left to the back office

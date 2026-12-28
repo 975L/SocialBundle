@@ -24,6 +24,7 @@ use c975L\SocialBundle\Entity\SocialPost;
 use c975L\SocialBundle\Entity\SocialPostTarget;
 use c975L\SocialBundle\Entity\SocialSeries;
 use c975L\SocialBundle\Enum\SocialPostStatus;
+use c975L\SocialBundle\Form\YoutubeOptionsType;
 use c975L\SocialBundle\Model\MediaRules;
 use c975L\SocialBundle\Model\PostMedia;
 use c975L\SocialBundle\Repository\SocialPostRepository;
@@ -1522,6 +1523,38 @@ class SocialPublisherTest extends TestCase
             $statuses[$target->getNetwork()] = $target->getStatus();
         }
         $this->assertSame(['linkedin' => SocialPostStatus::Approved, 'tiktok' => SocialPostStatus::Draft, 'bluesky' => SocialPostStatus::Approved], $statuses);
+    }
+
+    // A network whose choices may be left unanswered is approved with the post, and says whether it asks about kids
+    public function testANetworkWaitingForNoChoiceIsApprovedWithThePost(): void
+    {
+        $youtube = $this->createFollowingNetwork(PostOptionsPublisherInterface::class, 'youtube', 5000, 0);
+        $youtube->method('getOptionsType')->willReturn(YoutubeOptionsType::class);
+        $youtube->method('checkOptions')->willReturn([]);
+        $post = $this->approvedPost(new \DateTimeImmutable('+1 day'), 'linkedin');
+        $publisher = $this->createPublisher([$this->createSource('gallery_media', null)], [$youtube, $this->createOptionsNetwork(), $this->createNetwork('bluesky')]);
+
+        $publisher->addTargets($post, ['youtube']);
+
+        $this->assertSame(SocialPostStatus::Approved, $post->getTargets()->last()->getStatus());
+        $this->assertSame([true, false, false], array_map($publisher->supportsMadeForKids(...), ['youtube', 'tiktok', 'bluesky']));
+    }
+
+    // YouTube unticked then ticked again on an approved post: approved with the answer given before, not the site's setting
+    public function testANetworkTickedAgainKeepsItsMadeForKidsAnswer(): void
+    {
+        $youtube = $this->createFollowingNetwork(PostOptionsPublisherInterface::class, 'youtube', 5000, 0);
+        $youtube->method('checkOptions')->willReturn([]);
+        $post = $this->approvedPost(new \DateTimeImmutable('+1 day'), 'linkedin');
+        new SocialPostTarget($post, 'youtube', 'Text')->setMadeForKids(true);
+        $publisher = $this->createPublisher([$this->createSource('gallery_media', null)], [$youtube]);
+
+        $post->setNetworks(['linkedin']);
+        $post->setNetworks(['linkedin', 'youtube']);
+        $publisher->addTargets($post, $post->takeAddedNetworks());
+
+        $target = $post->getTargets()->last();
+        $this->assertSame(['youtube', true, SocialPostStatus::Approved], [$target->getNetwork(), $target->getMadeForKids(), $target->getStatus()]);
     }
 
     // The contents still free: a source listing them lists them, its posted ids left out, one handing them out gives its next; a source not named, or not installed, gives nothing

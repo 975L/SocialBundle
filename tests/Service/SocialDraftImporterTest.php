@@ -64,6 +64,7 @@ class SocialDraftImporterTest extends TestCase
         $publisher->method('supportsReshare')->willReturnCallback(static fn (string $network): bool => 'linkedin' === $network);
         $publisher->method('supportsRepost')->willReturnCallback(static fn (string $network): bool => 'bluesky' === $network);
         $publisher->method('supportsStory')->willReturnCallback(static fn (string $network): bool => 'bluesky' === $network);
+        $publisher->method('supportsMadeForKids')->willReturnCallback(static fn (string $network): bool => 'bluesky' === $network);
         $publisher->method('findContentOf')->willReturnCallback(static fn (string $source): ?SocialContent => \in_array($source, ['book:12', 'book:13'], true) ? new SocialContent(substr($source, 5), 'Le Cerf-volant', 'https://example.org/histoire/cerf-volant', imageUrl: 'https://example.org/cover.jpg') : null);
         $publisher->method('isHeldOutside')->willReturnCallback(static fn (string $type, string $id, ?SocialSeries $own): bool => null === $own && \in_array($type . ':' . $id, $held, true));
         $publisher->method('createManual')->willReturnCallback(static function (\DateTimeImmutable $at): SocialPost {
@@ -305,6 +306,40 @@ class SocialDraftImporterTest extends TestCase
         $target = $importer->import('T', $read['drafts'])['created'][0]->getTargets()->first();
 
         $this->assertSame('other.bsky.social', $target->getRepost());
+    }
+
+    // The answer about kids goes on the target asking it alone, false kept apart from no answer
+    public function testTheMadeForKidsAnswerIsKeptOnItsTarget(): void
+    {
+        $importer = $this->importer();
+        $at = new \DateTimeImmutable('+7 days')->format('Y-m-d') . ' 12:00';
+        $read = $importer->read(['title' => 'T', 'posts' => [['at' => $at, 'networks' => ['bluesky', 'linkedin'], 'text' => 'Text', 'made_for_kids' => false]]], $this->dir);
+        $this->assertSame([], $read['errors']);
+
+        $answers = [];
+        foreach ($importer->import('T', $read['drafts'])['created'][0]->getTargets() as $target) {
+            $answers[$target->getNetwork()] = $target->getMadeForKids();
+        }
+
+        $this->assertSame(['bluesky' => false, 'linkedin' => null], $answers);
+    }
+
+    // An answer that is no boolean is told rather than read as none
+    public function testAMadeForKidsAnswerThatIsNoBooleanIsRefused(): void
+    {
+        $at = new \DateTimeImmutable('+7 days')->format('Y-m-d') . ' 12:00';
+        $read = $this->importer()->read(['title' => 'T', 'posts' => [['at' => $at, 'networks' => ['bluesky'], 'text' => 'Text', 'made_for_kids' => 'false']]], $this->dir);
+
+        $this->assertSame(['Post 1: "made_for_kids" is neither true nor false.'], $read['errors']);
+    }
+
+    // An answer on a post going to no network asking it is told rather than lost, "no" as much as "yes"
+    public function testAMadeForKidsAnswerWithoutItsNetworkIsRefused(): void
+    {
+        $at = new \DateTimeImmutable('+7 days')->format('Y-m-d') . ' 12:00';
+        $read = $this->importer()->read(['title' => 'T', 'posts' => [['at' => $at, 'networks' => ['linkedin'], 'text' => 'Text', 'made_for_kids' => false]]], $this->dir);
+
+        $this->assertSame(['Post 1: "made_for_kids" needs youtube among its "networks".'], $read['errors']);
     }
 
     // No link to find the post by, or a network unable to repost: told before anything is written

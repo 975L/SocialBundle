@@ -256,7 +256,7 @@
             </trans-unit>
             <trans-unit id="ZmDlFm6">
                 <source>description.social_youtube_made_for_kids</source>
-                <target>Marcado, cada vídeo enviado a YouTube se declara «creado para niños», como YouTube exige a un canal infantil. YouTube desactiva entonces los comentarios y las notificaciones.</target>
+                <target>Marcado, cada vídeo enviado a YouTube se declara «creado para niños», como YouTube exige a un canal infantil. YouTube desactiva entonces los comentarios y las notificaciones. Cada publicación puede responder otra cosa en su pantalla.</target>
             </trans-unit>
             <trans-unit id=".bHuPqM">
                 <source>description.social_youtube_oauth_refresh_token</source>

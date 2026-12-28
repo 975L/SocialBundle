@@ -15,6 +15,7 @@ use c975L\SocialBundle\Entity\SocialPostTarget;
 use c975L\SocialBundle\Form\SocialPostTargetType;
 use c975L\SocialBundle\Service\SocialPublisher;
 use PHPUnit\Framework\TestCase;
+use Symfony\Component\Form\Extension\Core\Type\FormType;
 use Symfony\Component\Form\Forms;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
@@ -55,5 +56,17 @@ class SocialPostTargetTypeTest extends TestCase
         $target->markFailed('Down');
 
         $this->assertSame('label.social_post_failed_help', $this->help($target));
+    }
+
+    // The choices a network asks are named after it, for the guided project to highlight each network's own
+    public function testTheChoicesOfANetworkCarryItsName(): void
+    {
+        $publisher = $this->createStub(SocialPublisher::class);
+        $publisher->method('getOptionsType')->willReturn(FormType::class);
+        $factory = Forms::createFormFactoryBuilder()->addType(new SocialPostTargetType($publisher, $this->createStub(TranslatorInterface::class)))->getFormFactory();
+
+        $options = $factory->create(SocialPostTargetType::class, $this->target())->get('options');
+
+        $this->assertSame(['class' => 'social-post-options-bluesky'], $options->getConfig()->getOption('row_attr'));
     }
 }

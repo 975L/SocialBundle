@@ -21,6 +21,9 @@ use Symfony\Component\Validator\Constraints as Assert;
 #[ORM\UniqueConstraint(name: 'social_post_target_network', columns: ['post_id', 'network'])]
 class SocialPostTarget implements \Stringable
 {
+    // The option saying whether a video is made for kids, true or false, absent to follow the site's setting
+    public const string MADE_FOR_KIDS = 'made_for_kids';
+
     #[ORM\Id]
     #[ORM\GeneratedValue]
     #[ORM\Column]
@@ -302,6 +305,22 @@ class SocialPostTarget implements \Stringable
         unset($options['repost']);
 
         return $this->setOptions(null === $account ? $options : ['repost' => $account] + $options);
+    }
+
+    // Whether this target's video is declared made for kids, null leaving it to the site's setting, kept among its options (see YoutubeOptionsType)
+    public function getMadeForKids(): ?bool
+    {
+        $madeForKids = $this->options[self::MADE_FOR_KIDS] ?? null;
+
+        return \is_bool($madeForKids) ? $madeForKids : null;
+    }
+
+    public function setMadeForKids(?bool $madeForKids): self
+    {
+        $options = $this->getOptions();
+        unset($options[self::MADE_FOR_KIDS]);
+
+        return $this->setOptions(null === $madeForKids ? $options : [self::MADE_FOR_KIDS => $madeForKids] + $options);
     }
 
     public function getCommentCount(): ?int

@@ -298,6 +298,10 @@
                 <source>description.guided_step_social_posts_series</source>
                 <target>Prepara varios borradores de una vez, cada día, semana o mes: un mismo texto, textos escritos por la IA a partir de una consigna, o los próximos contenidos del sitio. Después se revisan y validan, uno a uno o juntos.</target>
             </trans-unit>
+            <trans-unit id="6zlzogz">
+                <source>description.guided_step_social_posts_youtube_options</source>
+                <target>YouTube pregunta por cada vídeo si está creado para niños. En la pantalla de una publicación que sale en YouTube, el bloque «Opciones de YouTube» sigue el ajuste del sitio, salvo respuesta dada aquí: un canal infantil puede así dirigirse a los padres en un vídeo. Un vídeo dirigido a los niños sigue siendo «creado para niños».</target>
+            </trans-unit>
             <trans-unit id="OFmbv9e">
                 <source>description.guided_step_social_series_approve_picked</source>
                 <target>Todos los borradores están marcados al principio: desmarque los que quiera conservar como borradores y luego «Validar la selección» valida los demás juntos, cada uno en su momento. «Seleccionar todo» los marca o desmarca todos.</target>
@@ -862,6 +866,10 @@
                 <source>help.social_tiktok_processing</source>
                 <target>Tras el envío, TikTok procesa el vídeo unos minutos: puede que no aparezca enseguida en el perfil.</target>
             </trans-unit>
+            <trans-unit id="eqiNMyu">
+                <source>help.social_youtube_kids</source>
+                <target>«No» para un vídeo que habla a los padres (aplicación, libros, entre bastidores): conserva comentarios y notificaciones. Un vídeo dirigido a los niños debe quedar en «Sí», YouTube lo exige.</target>
+            </trans-unit>
             <trans-unit id="PmT6SQr">
                 <source>label.anchor</source>
                 <target>Ancla</target>
@@ -1337,6 +1345,10 @@
             <trans-unit id="8rAjvT7">
                 <source>label.guided_step_social_posts_story</source>
                 <target>Publicar también como historia</target>
+            </trans-unit>
+            <trans-unit id="JFghIOt">
+                <source>label.guided_step_social_posts_youtube_options</source>
+                <target>Decir si el vídeo de YouTube es para niños</target>
             </trans-unit>
             <trans-unit id="OSuwsuF">
                 <source>label.guided_step_social_series_approve_picked</source>
@@ -2745,6 +2757,30 @@
             <trans-unit id="8gwiHSV">
                 <source>label.social_tiktok_video_too_long</source>
                 <target>Esta cuenta de TikTok acepta vídeos de %max% segundos como máximo.</target>
+            </trans-unit>
+            <trans-unit id="jSl6lvB">
+                <source>label.social_youtube_kids</source>
+                <target>Vídeo creado para niños</target>
+            </trans-unit>
+            <trans-unit id="nxxT0SP">
+                <source>label.social_youtube_kids_default_no</source>
+                <target>Ajuste del sitio: no</target>
+            </trans-unit>
+            <trans-unit id="EGasBmz">
+                <source>label.social_youtube_kids_default_yes</source>
+                <target>Ajuste del sitio: sí</target>
+            </trans-unit>
+            <trans-unit id="yfl7BhB">
+                <source>label.social_youtube_kids_no</source>
+                <target>No, se dirige a los adultos</target>
+            </trans-unit>
+            <trans-unit id="Q71O6VX">
+                <source>label.social_youtube_kids_yes</source>
+                <target>Sí, se dirige a los niños</target>
+            </trans-unit>
+            <trans-unit id="YcB96RE">
+                <source>label.social_youtube_options</source>
+                <target>Opciones de YouTube</target>
             </trans-unit>
             <trans-unit id="XWMpUxP">
                 <source>label.style</source>

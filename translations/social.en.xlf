@@ -298,6 +298,10 @@
                 <source>description.guided_step_social_posts_series</source>
                 <target>Prepares several drafts at once, every day, week or month: one text, texts written by the AI from an instruction, or the site's next contents. They are then read and approved, one by one or together.</target>
             </trans-unit>
+            <trans-unit id="6zlzogz">
+                <source>description.guided_step_social_posts_youtube_options</source>
+                <target>YouTube asks of each video whether it is made for kids. On the screen of a post going out on YouTube, the "YouTube choices" block follows the site's setting unless answered here: a children's channel can so speak to the parents in one video. A video aimed at children stays "made for kids".</target>
+            </trans-unit>
             <trans-unit id="OFmbv9e">
                 <source>description.guided_step_social_series_approve_picked</source>
                 <target>Every draft is checked to begin with: uncheck those to keep as drafts, then "Approve the selection" approves the others together, each at its own moment. "Select all" checks or unchecks them all.</target>
@@ -862,6 +866,10 @@
                 <source>help.social_tiktok_processing</source>
                 <target>Once sent, TikTok processes the video for a few minutes: it may not show on the profile at once.</target>
             </trans-unit>
+            <trans-unit id="eqiNMyu">
+                <source>help.social_youtube_kids</source>
+                <target>"No" for a video speaking to the parents (app, books, behind the scenes): it keeps comments and notifications. A video aimed at children has to stay on "Yes", as YouTube requires.</target>
+            </trans-unit>
             <trans-unit id="PmT6SQr">
                 <source>label.anchor</source>
                 <target>Anchor</target>
@@ -1337,6 +1345,10 @@
             <trans-unit id="8rAjvT7">
                 <source>label.guided_step_social_posts_story</source>
                 <target>Post as a story too</target>
+            </trans-unit>
+            <trans-unit id="JFghIOt">
+                <source>label.guided_step_social_posts_youtube_options</source>
+                <target>Say whether the YouTube video is for kids</target>
             </trans-unit>
             <trans-unit id="OSuwsuF">
                 <source>label.guided_step_social_series_approve_picked</source>
@@ -2745,6 +2757,30 @@
             <trans-unit id="8gwiHSV">
                 <source>label.social_tiktok_video_too_long</source>
                 <target>This TikTok account takes videos of %max% seconds at most.</target>
+            </trans-unit>
+            <trans-unit id="jSl6lvB">
+                <source>label.social_youtube_kids</source>
+                <target>Video made for kids</target>
+            </trans-unit>
+            <trans-unit id="nxxT0SP">
+                <source>label.social_youtube_kids_default_no</source>
+                <target>Site's setting: no</target>
+            </trans-unit>
+            <trans-unit id="EGasBmz">
+                <source>label.social_youtube_kids_default_yes</source>
+                <target>Site's setting: yes</target>
+            </trans-unit>
+            <trans-unit id="yfl7BhB">
+                <source>label.social_youtube_kids_no</source>
+                <target>No, it is aimed at adults</target>
+            </trans-unit>
+            <trans-unit id="Q71O6VX">
+                <source>label.social_youtube_kids_yes</source>
+                <target>Yes, it is aimed at children</target>
+            </trans-unit>
+            <trans-unit id="YcB96RE">
+                <source>label.social_youtube_options</source>
+                <target>YouTube choices</target>
             </trans-unit>
             <trans-unit id="XWMpUxP">
                 <source>label.style</source>

@@ -1,5 +1,16 @@
 # Changelog
 
+## v2.50.0
+
+YouTube: "made for kids" answered post by post
+
+- YouTube: "made for kids" answered on each post's screen, `social-youtube-made-for-kids` being the default (28/12/2026)
+- Drafts file: `made_for_kids`, true or false, for the post's YouTube video, refused without YouTube (28/12/2026)
+- MCP: `made_for_kids` given by `social_get`, `madeForKids` taken by `social_edit` (28/12/2026)
+- Duplicated post: "made for kids" answer kept (28/12/2026)
+- YouTube unticked then ticked again: "made for kids" answer kept [Needs db update] (28/12/2026)
+- Guided project of the posts: step for the YouTube choices (28/12/2026)
+
 ## v2.49.10
 
 CI no longer failing on an outage of Codacy

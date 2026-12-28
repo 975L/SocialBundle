@@ -234,6 +234,10 @@
                 <source>narration.guided_step_social_posts_story</source>
                 <target>Sur Facebook et Instagram, cochez « Aussi en story » pour que l'image de la publication parte aussi en story pendant 24 heures, avec son titre et le nom du site, sans lien. Une publication sans image, ou avec la seule image par défaut du site, n'en fait pas.</target>
             </trans-unit>
+            <trans-unit id="bcyPkHQ">
+                <source>narration.guided_step_social_posts_youtube_options</source>
+                <target>Sur un post qui part sur YouTube, dites si la vidéo est conçue pour les enfants. Sans réponse, le réglage du site s'applique. Une vidéo qui s'adresse aux enfants doit le rester.</target>
+            </trans-unit>
             <trans-unit id="1n62VPw">
                 <source>narration.guided_step_social_series_approve_picked</source>
                 <target>Tous les brouillons sont cochés au départ. Décochez ceux que vous voulez garder en brouillon, puis cliquez sur « Valider la sélection » : les autres sont validés ensemble, chacun à son moment.</target>

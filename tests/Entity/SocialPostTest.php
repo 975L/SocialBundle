@@ -108,6 +108,20 @@ class SocialPostTest extends TestCase
         $this->assertNull($post->takeDroppedRepost('bluesky'));
     }
 
+    // An answer about kids unticked with its network, "no" included, is handed over once to the target ticked in its place
+    public function testAMadeForKidsAnswerUntickedIsKeptForOneTarget(): void
+    {
+        $post = new SocialPost('gallery_media', '42', 'Title', 'https://example.org/42', null, new \DateTimeImmutable());
+        new SocialPostTarget($post, 'youtube', 'Text')->setMadeForKids(false);
+        new SocialPostTarget($post, 'linkedin', 'Text');
+
+        $post->setNetworks([]);
+
+        $this->assertNull($post->takeDroppedMadeForKids('linkedin'));
+        $this->assertFalse($post->takeDroppedMadeForKids('youtube'));
+        $this->assertNull($post->takeDroppedMadeForKids('youtube'));
+    }
+
     // A post every network reposts names the account, one sending its own text somewhere none
     public function testTheRepostedAccountIsNamedOnlyWhenEveryNetworkReposts(): void
     {

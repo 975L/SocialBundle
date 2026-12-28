@@ -256,7 +256,7 @@
             </trans-unit>
             <trans-unit id="ZmDlFm6">
                 <source>description.social_youtube_made_for_kids</source>
-                <target>Coché, chaque vidéo envoyée sur YouTube est déclarée « conçue pour les enfants », ce que YouTube exige d'une chaîne jeunesse. YouTube y coupe alors les commentaires et les notifications.</target>
+                <target>Coché, chaque vidéo envoyée sur YouTube est déclarée « conçue pour les enfants », ce que YouTube exige d'une chaîne jeunesse. YouTube y coupe alors les commentaires et les notifications. Chaque post peut répondre autrement sur son écran.</target>
             </trans-unit>
             <trans-unit id=".bHuPqM">
                 <source>description.social_youtube_oauth_refresh_token</source>

@@ -59,9 +59,9 @@ class SocialMcpProvider implements McpToolProviderInterface
     public function getMcpTools(): iterable
     {
         yield new McpTool('social_list', 'Social posts', 'The posts planned between two days, drafts, approved and sent alike, with the state of each network, in their order.', $this->list(...));
-        yield new McpTool('social_get', 'Social post', 'A post: its text, link, moment, series, medias, and for each network its text, first comment, status, publication moment and refusal.', $this->get(...));
+        yield new McpTool('social_get', 'Social post', 'A post: its text, link, moment, series, medias, and for each network its text, first comment, status, publication moment and refusal, and whether its YouTube video is made for kids (null following the site\'s setting).', $this->get(...));
         yield new McpTool('social_create', 'Write a draft post', 'Writes a post as a draft at a moment to come, its text cut to each network; it is neither approved nor sent.', $this->create(...), true);
-        yield new McpTool('social_edit', 'Correct a post', 'Changes the text of a draft written with a text of its own, every network\'s text written from it again; an approved post is left to the back office.', $this->edit(...), true);
+        yield new McpTool('social_edit', 'Correct a post', 'Changes the text of a draft written with a text of its own, every network\'s text written from it again, and says whether its YouTube video is made for kids; an approved post is left to the back office.', $this->edit(...), true);
         yield new McpTool('social_change_content', 'Change the content of a post', 'Ties a draft to another content of its source, as the "Change the content" screen does: the one named among those still free, else one drawn again in its group, its picture and the texts it did not write itself taken from it; the content it already holds, named, is read again, to take a picture or a title changed since; an approved post is left to the back office.', $this->changeContent(...), true);
         yield from $this->mediaTools->getMcpTools();
         yield from $this->slotTools->getMcpTools();
@@ -153,13 +153,14 @@ class SocialMcpProvider implements McpToolProviderInterface
 
     // A draft's own text changed, every network's text written from it again - a post approved, refused, gone out anywhere or written from a content left to the back office
     /**
-     * @param int     $post   id of the post
-     * @param string  $text   new text of the post, cut to each network
-     * @param ?string $source content it is written from, "<source type>:<id>" as c975l:social:contents lists it, held by the post from now on, its link becoming the content's
+     * @param int     $post        id of the post
+     * @param string  $text        new text of the post, cut to each network
+     * @param ?string $source      content it is written from, "<source type>:<id>" as c975l:social:contents lists it, held by the post from now on, its link becoming the content's
+     * @param ?bool   $madeForKids whether its YouTube video is made for kids, none to leave the answer as it is
      *
      * @return array{id: ?int, state: string}
      */
-    public function edit(int $post, string $text, ?string $source = null): array
+    public function edit(int $post, string $text, ?string $source = null, ?bool $madeForKids = null): array
     {
         $found = $this->found($post);
         if (!$found->hasOwnText() || 'draft' !== $found->getState() || $found->hasGoneOut()) {
@@ -169,12 +170,30 @@ class SocialMcpProvider implements McpToolProviderInterface
             throw new ToolCallException('The text is empty.');
         }
 
+        // Refused before anything of the post is changed
+        $this->answerMadeForKids($found, $madeForKids);
         $found->setText($text);
         $this->holdSource($found, $source);
         $this->writeTargets($found);
         $this->entityManager->flush();
 
         return ['id' => $found->getId(), 'state' => $found->getState()];
+    }
+
+    // The kids' answer given to the post's YouTube video, refused on a post that has none
+    private function answerMadeForKids(SocialPost $post, ?bool $madeForKids): void
+    {
+        if (null === $madeForKids) {
+            return;
+        }
+
+        $targets = $post->getTargets()->filter(fn (SocialPostTarget $target): bool => $this->publisher->supportsMadeForKids($target->getNetwork()));
+        if ($targets->isEmpty()) {
+            throw new ToolCallException(sprintf('The post %d does not go to YouTube.', (int) $post->getId()));
+        }
+        foreach ($targets as $target) {
+            $target->setMadeForKids($madeForKids);
+        }
     }
 
     // A draft moved to another content of its source as its "Change the content" screen does: the one named among those still free or the one it holds read again, else one drawn again in its group - a post approved, written on its screen, read from a page or gone out refused, as is a content taken or none left
@@ -268,7 +287,7 @@ class SocialMcpProvider implements McpToolProviderInterface
     }
 
     // One network's version of a post
-    /** @return array{network: string, status: string, text: string, comment: ?string, published: ?string, error: ?string} */
+    /** @return array{network: string, status: string, text: string, comment: ?string, made_for_kids: ?bool, published: ?string, error: ?string} */
     private function target(SocialPostTarget $target): array
     {
         return [
@@ -276,6 +295,7 @@ class SocialMcpProvider implements McpToolProviderInterface
             'status' => $target->getStatus()->value,
             'text' => $target->getText(),
             'comment' => $target->getComment(),
+            'made_for_kids' => $target->getMadeForKids(),
             'published' => $target->getPublishedAt()?->format('Y-m-d H:i'),
             'error' => $target->getError(),
         ];

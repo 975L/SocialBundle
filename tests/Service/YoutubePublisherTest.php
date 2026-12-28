@@ -11,6 +11,8 @@
 namespace c975L\SocialBundle\Tests\Service;
 
 use c975L\ConfigBundle\Service\ConfigServiceInterface;
+use c975L\SocialBundle\Entity\SocialPost;
+use c975L\SocialBundle\Entity\SocialPostTarget;
 use c975L\SocialBundle\Model\PostMedia;
 use c975L\SocialBundle\Service\YoutubeClient;
 use c975L\SocialBundle\Service\YoutubePublisher;
@@ -96,6 +98,17 @@ class YoutubePublisherTest extends TestCase
         $this->publisher('false')->publish('Titre', $this->content(), [$this->video()]);
 
         $this->assertSame([true, false], array_map(static fn (array $upload): bool => $upload['metadata']['status']['selfDeclaredMadeForKids'], $this->uploads));
+    }
+
+    // The post's own answer wins over the site's setting, one left empty follows it, and none is waited for
+    public function testMadeForKidsIsThePostsOwnAnswer(): void
+    {
+        $this->publisher('true')->withOptions([SocialPostTarget::MADE_FOR_KIDS => false])->publish('Titre', $this->content(), [$this->video()]);
+        $this->publisher('false')->withOptions([SocialPostTarget::MADE_FOR_KIDS => true])->publish('Titre', $this->content(), [$this->video()]);
+        $this->publisher('true')->withOptions([SocialPostTarget::MADE_FOR_KIDS => null])->publish('Titre', $this->content(), [$this->video()]);
+
+        $this->assertSame([false, true, true], array_map(static fn (array $upload): bool => $upload['metadata']['status']['selfDeclaredMadeForKids'], $this->uploads));
+        $this->assertSame([], $this->publisher()->checkOptions([], new SocialPost(SocialPost::SOURCE_MANUAL, 'none', '', '', null, new \DateTimeImmutable())));
     }
 
     // YouTube limits the description in bytes: an accented text is cut within them, on a character's boundary

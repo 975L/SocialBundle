@@ -67,6 +67,11 @@ class SocialPost implements \Stringable
     #[ORM\Column(type: Types::JSON, nullable: true)]
     private ?array $droppedReposts = null;
 
+    // The "made for kids" answers of the networks unticked, by network: ticked again, the video keeps the answer given rather than following the site's setting
+    /** @var array<string, bool>|null */
+    #[ORM\Column(type: Types::JSON, nullable: true)]
+    private ?array $droppedMadeForKids = null;
+
     // The language it is written in ("fr", "en"), the content's when prepared from one - null for the site's default. Bluesky files the post under it
     #[ORM\Column(length: 8, nullable: true)]
     #[Assert\Length(max: 8)]
@@ -386,6 +391,7 @@ class SocialPost implements \Stringable
         foreach ($this->targets->toArray() as $target) {
             if ($target->isPending() && !\in_array($target->getNetwork(), $networks, true)) {
                 $this->keepDroppedRepost($target);
+                $this->keepDroppedMadeForKids($target);
                 $this->removeTarget($target);
             }
         }
@@ -410,6 +416,24 @@ class SocialPost implements \Stringable
         $this->droppedReposts = [] === $dropped ? null : $dropped;
 
         return $account;
+    }
+
+    private function keepDroppedMadeForKids(SocialPostTarget $target): void
+    {
+        if (null !== $target->getMadeForKids()) {
+            $this->droppedMadeForKids = [...$this->droppedMadeForKids ?? [], $target->getNetwork() => $target->getMadeForKids()];
+        }
+    }
+
+    // Hands the "made for kids" answer unticked with $network over once, to the target ticked in its place
+    public function takeDroppedMadeForKids(string $network): ?bool
+    {
+        $dropped = $this->droppedMadeForKids ?? [];
+        $madeForKids = $dropped[$network] ?? null;
+        unset($dropped[$network]);
+        $this->droppedMadeForKids = [] === $dropped ? null : $dropped;
+
+        return $madeForKids;
     }
 
     // Hands the networks ticked with no text yet over once, to whoever writes their texts

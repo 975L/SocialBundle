@@ -22,6 +22,7 @@ use c975L\SocialBundle\Entity\SocialPost;
 use c975L\SocialBundle\Entity\SocialPostTarget;
 use c975L\SocialBundle\Entity\SocialSeries;
 use c975L\SocialBundle\Enum\SocialPostStatus;
+use c975L\SocialBundle\Form\YoutubeOptionsType;
 use c975L\SocialBundle\Model\MediaRules;
 use c975L\SocialBundle\Model\PostMedia;
 use c975L\SocialBundle\Repository\SocialPostRepository;
@@ -517,7 +518,7 @@ class SocialPublisher
         return true;
     }
 
-    // Writes a text for each network ticked on a post that had none, the way prepare() does - approved along with the rest of the post when it was; a post written on its screen gets its own text, cut to each network. A network not connected gets no text: it could not send it. A repost unticked comes back a repost
+    // Writes a text for each network ticked on a post that had none, the way prepare() does - approved along with the rest of the post when it was; a post written on its screen gets its own text, cut to each network. A network not connected gets no text: it could not send it. A repost unticked comes back a repost, a video with its "made for kids" answer
     /** @param list<string> $networks */
     public function addTargets(SocialPost $post, array $networks): void
     {
@@ -531,9 +532,9 @@ class SocialPublisher
         foreach ($targets as $name => $network) {
             $text = $post->hasOwnText() ? $this->textBuilder->cut((string) $post->getText(), $network->getMaxLength()) : ($written[$name] ?? $this->textBuilder->build($content, $network->getMaxLength()));
             $target = new SocialPostTarget($post, $name, $text);
-            $target->setRepost($post->takeDroppedRepost($name));
-            // A network asking choices of its own waits for them to be made, approved from the post's screen
-            if ($post->isApproved() && !$network instanceof PostOptionsPublisherInterface) {
+            $target->setRepost($post->takeDroppedRepost($name))->setMadeForKids($post->takeDroppedMadeForKids($name));
+            // A network whose own choices are still to be made waits for them, approved from the post's screen
+            if ($post->isApproved() && [] === $this->checkOptions($target)) {
                 $target->approve();
             }
         }
@@ -932,6 +933,12 @@ class SocialPublisher
         $publisher = $this->allNetworks()[$network] ?? null;
 
         return $publisher instanceof PostOptionsPublisherInterface ? $publisher->getOptionsType() : null;
+    }
+
+    // Whether a network asks of each video if it is made for kids, which a post may then answer otherwise than the site's setting
+    public function supportsMadeForKids(string $network): bool
+    {
+        return YoutubeOptionsType::class === $this->getOptionsType($network);
     }
 
     // What keeps a target from being approved with the choices made on it, empty on a network asking none - $live asking the network too

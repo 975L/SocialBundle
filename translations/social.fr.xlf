@@ -298,6 +298,10 @@
                 <source>description.guided_step_social_posts_series</source>
                 <target>Prépare plusieurs brouillons d'un coup, chaque jour, semaine ou mois : un même texte, des textes écrits par l'IA à partir d'une consigne, ou les prochains contenus du site. Ils sont ensuite relus et validés, un par un ou ensemble.</target>
             </trans-unit>
+            <trans-unit id="6zlzogz">
+                <source>description.guided_step_social_posts_youtube_options</source>
+                <target>YouTube demande pour chaque vidéo si elle est conçue pour les enfants. Sur l'écran d'un post qui part sur YouTube, le bloc « Choix YouTube » suit le réglage du site, sauf réponse donnée ici : une chaîne jeunesse peut ainsi s'adresser aux parents dans une vidéo. Une vidéo qui s'adresse aux enfants reste « conçue pour les enfants ».</target>
+            </trans-unit>
             <trans-unit id="OFmbv9e">
                 <source>description.guided_step_social_series_approve_picked</source>
                 <target>Tous les brouillons sont cochés au départ : décochez ceux à garder en brouillon, puis « Valider la sélection » valide les autres ensemble, chacun à son moment. « Tout sélectionner » les coche ou les décoche tous.</target>
@@ -862,6 +866,10 @@
                 <source>help.social_tiktok_processing</source>
                 <target>Après l'envoi, TikTok traite la vidéo quelques minutes : elle peut ne pas apparaître tout de suite sur le profil.</target>
             </trans-unit>
+            <trans-unit id="eqiNMyu">
+                <source>help.social_youtube_kids</source>
+                <target>« Non » pour une vidéo qui parle aux parents (application, livres, coulisses) : elle garde commentaires et notifications. Une vidéo qui s'adresse aux enfants doit rester sur « Oui », YouTube l'exige.</target>
+            </trans-unit>
             <trans-unit id="PmT6SQr">
                 <source>label.anchor</source>
                 <target>Ancre</target>
@@ -1337,6 +1345,10 @@
             <trans-unit id="8rAjvT7">
                 <source>label.guided_step_social_posts_story</source>
                 <target>Publier aussi en story</target>
+            </trans-unit>
+            <trans-unit id="JFghIOt">
+                <source>label.guided_step_social_posts_youtube_options</source>
+                <target>Dire si la vidéo YouTube est pour les enfants</target>
             </trans-unit>
             <trans-unit id="OSuwsuF">
                 <source>label.guided_step_social_series_approve_picked</source>
@@ -2745,6 +2757,30 @@
             <trans-unit id="8gwiHSV">
                 <source>label.social_tiktok_video_too_long</source>
                 <target>Ce compte TikTok prend des vidéos de %max% secondes au plus.</target>
+            </trans-unit>
+            <trans-unit id="jSl6lvB">
+                <source>label.social_youtube_kids</source>
+                <target>Vidéo conçue pour les enfants</target>
+            </trans-unit>
+            <trans-unit id="nxxT0SP">
+                <source>label.social_youtube_kids_default_no</source>
+                <target>Réglage du site : non</target>
+            </trans-unit>
+            <trans-unit id="EGasBmz">
+                <source>label.social_youtube_kids_default_yes</source>
+                <target>Réglage du site : oui</target>
+            </trans-unit>
+            <trans-unit id="yfl7BhB">
+                <source>label.social_youtube_kids_no</source>
+                <target>Non, elle s'adresse aux adultes</target>
+            </trans-unit>
+            <trans-unit id="Q71O6VX">
+                <source>label.social_youtube_kids_yes</source>
+                <target>Oui, elle s'adresse aux enfants</target>
+            </trans-unit>
+            <trans-unit id="YcB96RE">
+                <source>label.social_youtube_options</source>
+                <target>Choix YouTube</target>
             </trans-unit>
             <trans-unit id="XWMpUxP">
                 <source>label.style</source>

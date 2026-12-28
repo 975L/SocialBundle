@@ -43,7 +43,7 @@ class SocialDraftImporter
     /**
      * @param array<mixed, mixed> $data
      *
-     * @return array{errors: list<string>, notes: list<string>, drafts: list<array{at: \DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, texts: array<string, string>, medias: array<string, list<string>>}>}
+     * @return array{errors: list<string>, notes: list<string>, drafts: list<array{at: \DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, made_for_kids: ?bool, texts: array<string, string>, medias: array<string, list<string>>}>}
      */
     public function read(array $data, string $baseDir): array
     {
@@ -65,6 +65,7 @@ class SocialDraftImporter
         foreach (array_values($posts) as $index => $post) {
             $name = sprintf('Post %d', $index + 1);
             [$post, $slotErrors] = $this->withSlot(\is_array($post) ? $post : [], $name);
+            $errors = [...$errors, ...self::kidsErrors($name, $post['made_for_kids'] ?? null)];
             $draft = $this->draft($post, $baseDir);
             $found[$index] = $this->findPost($seriesPosts, $draft);
             if ([] !== $slotErrors) {
@@ -82,7 +83,7 @@ class SocialDraftImporter
 
     // What is wrong across the posts of the file: a key given twice - a source may be shared, the same content going out on several networks or days - and a post without a key beside keyed ones, which would be made again at each import
     /**
-     * @param list<array{at: ?\DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, texts: array<string, string>, medias: array<string, list<string>>}> $drafts
+     * @param list<array{at: ?\DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, made_for_kids: ?bool, texts: array<string, string>, medias: array<string, list<string>>}> $drafts
      *
      * @return list<string>
      */
@@ -180,8 +181,8 @@ class SocialDraftImporter
 
     // The posts the import would make or move to a minute another post holds - on the site, or in the file - whatever their networks: one post goes to several networks rather than two at the same minute. A post left where it is, gone out or gone by is never checked, so a file imported again keeps going
     /**
-     * @param list<array{at: ?\DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, texts: array<string, string>, medias: array<string, list<string>>}> $drafts
-     * @param array<int, ?SocialPost>                                                                                                                                                                                                                                                           $found
+     * @param list<array{at: ?\DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, made_for_kids: ?bool, texts: array<string, string>, medias: array<string, list<string>>}> $drafts
+     * @param array<int, ?SocialPost>                                                                                                                                                                                                                                                                                 $found
      *
      * @return list<string>
      */
@@ -218,15 +219,22 @@ class SocialDraftImporter
         return $errors;
     }
 
+    // What is wrong with the kids' answer as the file writes it: "false" between quotes would silently follow the site's setting
+    /** @return list<string> */
+    private static function kidsErrors(string $name, mixed $madeForKids): array
+    {
+        return null === $madeForKids || \is_bool($madeForKids) ? [] : [$name . ': "made_for_kids" is neither true nor false.'];
+    }
+
     // One post of the file as a draft, its moment null when it is not one
     /**
      * @param array<mixed, mixed> $post
      *
-     * @return array{at: ?\DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, texts: array<string, string>, medias: array<string, list<string>>}
+     * @return array{at: ?\DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, made_for_kids: ?bool, texts: array<string, string>, medias: array<string, list<string>>}
      */
     private function draft(array $post, string $baseDir): array
     {
-        $post += ['at' => null, 'networks' => null, 'text' => '', 'comment' => '', 'reshare' => '', 'story' => false, 'url' => '', 'media' => '', 'key' => '', 'source' => '', 'repost' => '', 'texts' => [], 'medias' => []];
+        $post += ['at' => null, 'networks' => null, 'text' => '', 'comment' => '', 'reshare' => '', 'story' => false, 'url' => '', 'media' => '', 'key' => '', 'source' => '', 'repost' => '', 'made_for_kids' => null, 'texts' => [], 'medias' => []];
         $comment = trim((string) $post['comment']);
         $reshare = trim((string) $post['reshare']);
         $url = trim((string) $post['url']);
@@ -246,6 +254,7 @@ class SocialDraftImporter
             'key' => '' === $key ? null : $key,
             'source' => '' === $source ? null : $source,
             'repost' => '' === $repost ? null : $repost,
+            'made_for_kids' => \is_bool($post['made_for_kids']) ? $post['made_for_kids'] : null,
             // Anything but an object of texts comes out named after no network, or empty, and so refused
             'texts' => array_map(static fn (mixed $text): string => \is_scalar($text) ? trim((string) $text) : '', (array) $post['texts']),
             // A network's own pictures, written as "media" is - the same way an object of them only is read
@@ -264,8 +273,8 @@ class SocialDraftImporter
 
     // What is wrong with a draft, $name saying which post of the file it is, $series the one a former import made of the file
     /**
-     * @param array{at: ?\DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, texts: array<string, string>, medias: array<string, list<string>>} $draft
-     * @param list<string>                                                                                                                                                                                                                                                                $connected
+     * @param array{at: ?\DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, made_for_kids: ?bool, texts: array<string, string>, medias: array<string, list<string>>} $draft
+     * @param list<string>                                                                                                                                                                                                                                                                                      $connected
      *
      * @return list<string>
      */
@@ -298,7 +307,7 @@ class SocialDraftImporter
 
     // What is wrong with what a draft points at: a picture that is not there, a link no post may hold
     /**
-     * @param array{at: ?\DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, texts: array<string, string>, medias: array<string, list<string>>} $draft
+     * @param array{at: ?\DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, made_for_kids: ?bool, texts: array<string, string>, medias: array<string, list<string>>} $draft
      *
      * @return list<string>
      */
@@ -314,12 +323,12 @@ class SocialDraftImporter
             $errors[] = $name . ': "url" is not an http or https address.';
         }
 
-        return [...$errors, ...$this->repostErrors($name, $draft), ...$this->textsErrors($name, $draft), ...$this->mediasErrors($name, $draft)];
+        return [...$errors, ...$this->repostErrors($name, $draft), ...$this->kidsNetworkErrors($name, $draft), ...$this->textsErrors($name, $draft), ...$this->mediasErrors($name, $draft)];
     }
 
     // What is wrong with a network's own pictures: a network the draft does not go to, or none given
     /**
-     * @param array{at: ?\DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, texts: array<string, string>, medias: array<string, list<string>>} $draft
+     * @param array{at: ?\DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, made_for_kids: ?bool, texts: array<string, string>, medias: array<string, list<string>>} $draft
      *
      * @return list<string>
      */
@@ -339,7 +348,7 @@ class SocialDraftImporter
 
     // What is wrong with a network's own text: a network the draft does not go to, a text empty or too long for it
     /**
-     * @param array{at: ?\DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, texts: array<string, string>, medias: array<string, list<string>>} $draft
+     * @param array{at: ?\DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, made_for_kids: ?bool, texts: array<string, string>, medias: array<string, list<string>>} $draft
      *
      * @return list<string>
      */
@@ -362,7 +371,7 @@ class SocialDraftImporter
 
     // What keeps a draft from reposting: the link the post is found by, and a connection able to, one granted before reposting came to be connected again
     /**
-     * @param array{at: ?\DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, texts: array<string, string>, medias: array<string, list<string>>} $draft
+     * @param array{at: ?\DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, made_for_kids: ?bool, texts: array<string, string>, medias: array<string, list<string>>} $draft
      *
      * @return list<string>
      */
@@ -382,9 +391,24 @@ class SocialDraftImporter
         return $errors;
     }
 
+    // What is wrong with an answer about kids: none of the draft's networks asks for it, which would lose it without a word
+    /**
+     * @param array{at: ?\DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, made_for_kids: ?bool, texts: array<string, string>, medias: array<string, list<string>>} $draft
+     *
+     * @return list<string>
+     */
+    private function kidsNetworkErrors(string $name, array $draft): array
+    {
+        if (null === $draft['made_for_kids'] || array_any($draft['networks'], $this->socialPublisher->supportsMadeForKids(...))) {
+            return [];
+        }
+
+        return [$name . ': "made_for_kids" needs youtube among its "networks".'];
+    }
+
     // The series and its drafts, saved - each picture copied, the file given being left where it is. The series of the same title is taken up again when the file gives a post a key, a keyed post found in it imported again rather than made twice; a file without any key makes a new series
     /**
-     * @param list<array{at: \DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, texts: array<string, string>, medias: array<string, list<string>>}> $drafts
+     * @param list<array{at: \DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, made_for_kids: ?bool, texts: array<string, string>, medias: array<string, list<string>>}> $drafts
      *
      * @return array{created: list<SocialPost>, updated: list<SocialPost>, unchanged: int, out: int, past: int}
      */
@@ -445,7 +469,7 @@ class SocialDraftImporter
     }
 
     // What importing a draft does to the post found for it: taken up without a key, left gone by, made, left gone out, left unchanged, or updated
-    /** @param array{at: \DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, texts: array<string, string>, medias: array<string, list<string>>} $draft */
+    /** @param array{at: \DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, made_for_kids: ?bool, texts: array<string, string>, medias: array<string, list<string>>} $draft */
     private function outcome(?SocialPost $post, array $draft, string $hash, \DateTimeImmutable $now): string
     {
         return match (true) {
@@ -459,7 +483,7 @@ class SocialDraftImporter
     }
 
     // The content a draft names held by its post, picture included, else none any more - its link the draft's, else the content's
-    /** @param array{at: \DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, texts: array<string, string>, medias: array<string, list<string>>} $draft */
+    /** @param array{at: \DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, made_for_kids: ?bool, texts: array<string, string>, medias: array<string, list<string>>} $draft */
     private function writeSource(SocialPost $post, array $draft): void
     {
         $content = null === $draft['source'] ? null : $this->socialPublisher->findContentOf($draft['source']);
@@ -486,8 +510,8 @@ class SocialDraftImporter
 
     // The post a former import of the series gave the draft's key, else one it made without a key at the same moment on the same networks - none for a draft without a key
     /**
-     * @param list<SocialPost>                                                                                                                                                                                                                                                            $seriesPosts
-     * @param array{at: ?\DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, texts: array<string, string>, medias: array<string, list<string>>} $draft
+     * @param list<SocialPost>                                                                                                                                                                                                                                                                                  $seriesPosts
+     * @param array{at: ?\DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, made_for_kids: ?bool, texts: array<string, string>, medias: array<string, list<string>>} $draft
      */
     private function findPost(array $seriesPosts, array $draft): ?SocialPost
     {
@@ -519,7 +543,7 @@ class SocialDraftImporter
     }
 
     // Whether a post already says everything the draft writes - its networks being the draft's ones: its text, its link, its picture read by its content, and the first comment, reshare and story of each target still to go where the network offers them
-    /** @param array{at: \DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, texts: array<string, string>, medias: array<string, list<string>>} $draft */
+    /** @param array{at: \DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, made_for_kids: ?bool, texts: array<string, string>, medias: array<string, list<string>>} $draft */
     private function sameAs(SocialPost $post, array $draft): bool
     {
         if ($post->getText() !== $draft['text'] || $post->getUrl() !== (string) $draft['url'] || !$this->sameMedia($post, $draft)) {
@@ -539,18 +563,19 @@ class SocialDraftImporter
     }
 
     // Whether a target still to go says something else than the draft, where the network offers it
-    /** @param array{at: \DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, texts: array<string, string>, medias: array<string, list<string>>} $draft */
+    /** @param array{at: \DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, made_for_kids: ?bool, texts: array<string, string>, medias: array<string, list<string>>} $draft */
     private function targetDiffers(SocialPostTarget $target, string $network, array $draft): bool
     {
         return ($this->socialPublisher->supportsComment($network) && $target->getComment() !== $draft['comment'])
             || ($this->socialPublisher->supportsReshare($network) && $target->getReshare() !== $draft['reshare'])
             || ($this->socialPublisher->supportsStory($network) && $target->isStory() !== $draft['story'])
             || ($this->socialPublisher->supportsRepost($network) && $target->getRepost() !== $draft['repost'])
+            || ($this->socialPublisher->supportsMadeForKids($network) && $target->getMadeForKids() !== $draft['made_for_kids'])
             || (isset($draft['texts'][$network]) && $target->getText() !== $draft['texts'][$network]);
     }
 
     // Whether the post's pictures are the draft's ones, in their order and kept for the same networks, read by their content - no picture and no path being the same too
-    /** @param array{at: \DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, texts: array<string, string>, medias: array<string, list<string>>} $draft */
+    /** @param array{at: \DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, made_for_kids: ?bool, texts: array<string, string>, medias: array<string, list<string>>} $draft */
     private function sameMedia(SocialPost $post, array $draft): bool
     {
         $paths = $this->mediaPaths($draft);
@@ -571,7 +596,7 @@ class SocialDraftImporter
 
     // Every picture a draft writes with the network it is kept for: those of every network first, then each network's own, networks in the order of their names
     /**
-     * @param array{at: ?\DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, texts: array<string, string>, medias: array<string, list<string>>} $draft
+     * @param array{at: ?\DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, made_for_kids: ?bool, texts: array<string, string>, medias: array<string, list<string>>} $draft
      *
      * @return list<array{?string, string}>
      */
@@ -596,7 +621,7 @@ class SocialDraftImporter
     }
 
     // A draft written on its post: networks, text, a network's own one, link, first comment, reshare and story where the network offers them, and its pictures in place of any other - kept rather than copied again when they are the same
-    /** @param array{at: \DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, texts: array<string, string>, medias: array<string, list<string>>} $draft */
+    /** @param array{at: \DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, made_for_kids: ?bool, texts: array<string, string>, medias: array<string, list<string>>} $draft */
     private function write(SocialPost $post, array $draft): void
     {
         $this->writeSource($post, $draft);
@@ -621,6 +646,9 @@ class SocialDraftImporter
             if ($this->socialPublisher->supportsRepost($target->getNetwork())) {
                 $target->setRepost($draft['repost']);
             }
+            if ($this->socialPublisher->supportsMadeForKids($target->getNetwork())) {
+                $target->setMadeForKids($draft['made_for_kids']);
+            }
         }
         if ($this->sameMedia($post, $draft)) {
             return;
@@ -634,7 +662,7 @@ class SocialDraftImporter
     }
 
     // What a draft writes, its networks in any order and its pictures read by their content rather than their name - by its name when gone, as for a post already out
-    /** @param array{at: \DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, texts: array<string, string>, medias: array<string, list<string>>} $draft */
+    /** @param array{at: \DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, made_for_kids: ?bool, texts: array<string, string>, medias: array<string, list<string>>} $draft */
     private function hash(array $draft): string
     {
         $draft['at'] = $draft['at']->format('Y-m-d H:i');
@@ -645,6 +673,10 @@ class SocialDraftImporter
         // No repost leaves the hash a former import stored as it was, an unchanged file staying unchanged
         if (null === $draft['repost']) {
             unset($draft['repost']);
+        }
+        // Nor an unanswered audience
+        if (null === $draft['made_for_kids']) {
+            unset($draft['made_for_kids']);
         }
         // No own text either, and own texts in any order
         ksort($draft['texts']);

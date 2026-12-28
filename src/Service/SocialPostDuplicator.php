@@ -49,7 +49,8 @@ class SocialPostDuplicator
                     ->setComment($target->getComment())
                     ->setReshare($this->socialPublisher->supportsReshare($network) ? $target->getReshare() : null)
                     ->setStory($this->socialPublisher->supportsStory($network) && $target->isStory())
-                    ->setRepost($this->socialPublisher->supportsRepost($network) ? $target->getRepost() : null);
+                    ->setRepost($this->socialPublisher->supportsRepost($network) ? $target->getRepost() : null)
+                    ->setMadeForKids($this->socialPublisher->supportsMadeForKids($network) ? $target->getMadeForKids() : null);
             }
         }
 

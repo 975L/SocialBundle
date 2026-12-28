@@ -234,6 +234,10 @@
                 <source>narration.guided_step_social_posts_story</source>
                 <target>En Facebook e Instagram, marque «También como historia» para que la imagen de la publicación salga también como historia durante 24 horas, con su título y el nombre del sitio, sin enlace. Una publicación sin imagen, o solo con la imagen por defecto del sitio, no la genera.</target>
             </trans-unit>
+            <trans-unit id="bcyPkHQ">
+                <source>narration.guided_step_social_posts_youtube_options</source>
+                <target>En una publicación que sale en YouTube, diga si el vídeo está creado para niños. Sin respuesta, se aplica el ajuste del sitio. Un vídeo dirigido a los niños debe seguir siéndolo.</target>
+            </trans-unit>
             <trans-unit id="1n62VPw">
                 <source>narration.guided_step_social_series_approve_picked</source>
                 <target>Todos los borradores están marcados al principio. Desmarque los que quiera conservar como borradores y luego haga clic en «Validar la selección»: los demás se validan juntos, cada uno en su momento.</target>

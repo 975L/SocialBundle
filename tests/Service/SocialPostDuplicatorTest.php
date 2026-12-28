@@ -57,6 +57,7 @@ class SocialPostDuplicatorTest extends TestCase
         $publisher = $this->createStub(SocialPublisher::class);
         $publisher->method('supportsReshare')->willReturnCallback(static fn (string $network): bool => 'linkedin' === $network);
         $publisher->method('supportsStory')->willReturnCallback(static fn (string $network): bool => 'facebook' === $network);
+        $publisher->method('supportsMadeForKids')->willReturnCallback(static fn (string $network): bool => 'youtube' === $network);
 
         $repository = $this->createStub(SocialPostRepository::class);
         $repository->method('findTakenAt')->willReturnCallback(fn (array $moments): array => array_intersect_key($this->held, array_flip(array_map(static fn (\DateTimeImmutable $moment): string => $moment->format('Y-m-d H:i'), $moments))));
@@ -75,6 +76,18 @@ class SocialPostDuplicatorTest extends TestCase
 
         $this->assertSame(['Shared', false], [$targets[0]->getReshare(), $targets[0]->isStory()]);
         $this->assertSame([null, true], [$targets[1]->getReshare(), $targets[1]->isStory()]);
+    }
+
+    // The answer about kids goes with the video it was given for, on YouTube alone
+    public function testTheCopyKeepsTheMadeForKidsAnswer(): void
+    {
+        $post = $this->post('+2 days 09:30');
+        new SocialPostTarget($post, 'youtube', 'YouTube text')->setMadeForKids(false);
+        new SocialPostTarget($post, 'facebook', 'Facebook text')->setMadeForKids(false);
+
+        $targets = $this->duplicator()->duplicate($post, ['youtube', 'facebook'])->getTargets()->getValues();
+
+        $this->assertSame([false, null], [$targets[0]->getMadeForKids(), $targets[1]->getMadeForKids()]);
     }
 
     // The texts and first comments copied as they read, on the connected networks only, every one a draft again - one gone out as well

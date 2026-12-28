@@ -13,6 +13,10 @@ namespace c975L\SocialBundle\Service;
 use c975L\ConfigBundle\Service\ConfigServiceInterface;
 use c975L\SocialBundle\Contract\CommentCountPublisherInterface;
 use c975L\SocialBundle\Contract\NetworkPublisherInterface;
+use c975L\SocialBundle\Contract\PostOptionsPublisherInterface;
+use c975L\SocialBundle\Entity\SocialPost;
+use c975L\SocialBundle\Entity\SocialPostTarget;
+use c975L\SocialBundle\Form\YoutubeOptionsType;
 use c975L\SocialBundle\Model\CommentCount;
 use c975L\SocialBundle\Model\MediaRules;
 use c975L\SocialBundle\Model\PostMedia;
@@ -21,7 +25,7 @@ use Psr\Log\LoggerInterface;
 use Psr\Log\NullLogger;
 
 // Uploads the post's video on the connected YouTube channel - a vertical one of three minutes at most becoming a Short on its own. The text's first line is the title, the rest the description; a post with no video of its own never goes out, the content's picture being no stand-in on a network of videos
-class YoutubePublisher implements NetworkPublisherInterface, CommentCountPublisherInterface
+class YoutubePublisher implements NetworkPublisherInterface, CommentCountPublisherInterface, PostOptionsPublisherInterface
 {
     // What a video's description accepts, in bytes
     private const int MAX_LENGTH = 5000;
@@ -29,11 +33,31 @@ class YoutubePublisher implements NetworkPublisherInterface, CommentCountPublish
     // What a video's title accepts
     private const int MAX_TITLE = 100;
 
+    /** @param array<string, mixed> $options */
     public function __construct(
         private readonly YoutubeClient $youtubeClient,
         private readonly ConfigServiceInterface $configService,
         private readonly LoggerInterface $logger = new NullLogger(),
+        private readonly array $options = [],
     ) {
+    }
+
+    // The form saying whether the video is made for kids, on the post's screen
+    public function getOptionsType(): string
+    {
+        return YoutubeOptionsType::class;
+    }
+
+    // Nothing to wait for: a post saying nothing follows the site's setting
+    public function checkOptions(array $options, SocialPost $post, bool $live = false): array
+    {
+        return [];
+    }
+
+    // The same publisher, carrying the choice made on one post
+    public function withOptions(array $options): NetworkPublisherInterface
+    {
+        return new self($this->youtubeClient, $this->configService, $this->logger, $options);
     }
 
     public function getName(): string
@@ -108,7 +132,7 @@ class YoutubePublisher implements NetworkPublisherInterface, CommentCountPublish
         throw new \RuntimeException('YouTube takes a video only: add one to the post.');
     }
 
-    // The "snippet" and "status" parts of the video: its title is the text's first line, the content's title when the text is empty, its description the lines after - the whole text for a single line. The "made for kids" declaration YouTube requires of every upload comes from the site's own setting
+    // The "snippet" and "status" parts of the video: its title is the text's first line, the content's title when the text is empty, its description the lines after - the whole text for a single line. The "made for kids" declaration YouTube requires of every upload is the post's own choice, else the site's setting
     /** @return array<string, mixed> */
     private function resource(string $text, SocialContent $content): array
     {
@@ -124,7 +148,7 @@ class YoutubePublisher implements NetworkPublisherInterface, CommentCountPublish
             ],
             'status' => [
                 'privacyStatus' => 'public',
-                'selfDeclaredMadeForKids' => $this->configService->getBool($this->configService->get('social-youtube-made-for-kids')),
+                'selfDeclaredMadeForKids' => $this->options[SocialPostTarget::MADE_FOR_KIDS] ?? $this->configService->getBool($this->configService->get('social-youtube-made-for-kids')),
             ],
         ];
     }

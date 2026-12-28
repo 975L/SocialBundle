@@ -234,6 +234,10 @@
                 <source>narration.guided_step_social_posts_story</source>
                 <target>On Facebook and Instagram, tick “Also as a story” for the post's picture to go out as a story too, for 24 hours, with its title and the site's name, without a link. A post without a picture, or with only the site's default one, makes none.</target>
             </trans-unit>
+            <trans-unit id="bcyPkHQ">
+                <source>narration.guided_step_social_posts_youtube_options</source>
+                <target>On a post going out on YouTube, say whether the video is made for kids. Left unanswered, the site's setting applies. A video aimed at children has to stay so.</target>
+            </trans-unit>
             <trans-unit id="1n62VPw">
                 <source>narration.guided_step_social_series_approve_picked</source>
                 <target>Every draft is checked to begin with. Uncheck those you want to keep as drafts, then click "Approve the selection": the others are approved together, each at its own moment.</target>

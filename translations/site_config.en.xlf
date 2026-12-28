@@ -256,7 +256,7 @@
             </trans-unit>
             <trans-unit id="ZmDlFm6">
                 <source>description.social_youtube_made_for_kids</source>
-                <target>Ticked, every video sent to YouTube is declared "made for kids", as YouTube requires of a children's channel. YouTube then turns off its comments and notifications.</target>
+                <target>Ticked, every video sent to YouTube is declared "made for kids", as YouTube requires of a children's channel. YouTube then turns off its comments and notifications. Each post can answer otherwise on its screen.</target>
             </trans-unit>
             <trans-unit id=".bHuPqM">
                 <source>description.social_youtube_oauth_refresh_token</source>

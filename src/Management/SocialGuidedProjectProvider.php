@@ -182,13 +182,15 @@ class SocialGuidedProjectProvider extends AbstractGuidedProjectProvider
             // No highlight either, the box shown on a network taking stories alone
             ['key' => 'story', 'description' => 'help.social_post_story'],
             [
-                // The block shown on a network asking its own choices post by post alone (TikTok's), the TikTok parcours' own step said again where its screen is
+                // The block shown on a post going to TikTok alone, the TikTok parcours' own step said again where its screen is
                 'key' => 'options',
                 'label' => 'label.guided_step_social_tiktok_options',
                 'description' => 'description.guided_step_social_tiktok_options',
                 'narration' => 'narration.guided_step_social_tiktok_options',
-                'highlight' => '.social-post-options',
+                'highlight' => '.social-post-options-tiktok',
             ],
+            // The block shown on a post going to YouTube alone, whether its video is made for kids
+            ['key' => 'youtube_options', 'highlight' => '.social-post-options-youtube'],
             ['key' => 'save', 'description' => null, 'highlight' => '.action-saveAndReturn'],
             // The way a post goes out at its moment, before "Publish" sending it at once - both in the panel, opened again once back on the calendar
             ['key' => 'approve', 'highlight' => '[data-action="social-calendar#place"][data-to="approve"]'],
