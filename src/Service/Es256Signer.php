@@ -10,7 +10,7 @@
 
 namespace c975L\SocialBundle\Service;
 
-// The ES256 JSON Web Tokens the AT Protocol's OAuth wants - the client's assertion and every DPoP proof - signed with openssl alone rather than a JWT library, the two kinds of token being all this bundle ever signs
+// ES256 JWTs for AT Protocol OAuth signed with openssl alone, without a JWT library
 class Es256Signer
 {
     // A new P-256 private key, as PEM

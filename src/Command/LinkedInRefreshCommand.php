@@ -18,7 +18,7 @@ use Symfony\Component\Console\Input\InputOption;
 use Symfony\Component\Console\Output\OutputInterface;
 use Symfony\Component\Console\Style\SymfonyStyle;
 
-// A Page app's access token lasts 60 days and its refresh token a year: renewed nightly once the access token is within LinkedInClient::REFRESH_BEFORE of its end. A refusal only warns, c975l:social:linkedin:reminder mailing "email-to" 14 days before the token ends, then 3. A profile app holds no refresh token, and is stepped over. Scheduled nightly (see SocialMaintenanceTaskProvider)
+// Renews Page app LinkedIn tokens nightly near expiry, only warning on refusal, profile apps having none to renew
 #[AsCommand(
     name: 'c975l:social:linkedin:refresh',
     description: 'Renews the LinkedIn token of a Page app before it expires',

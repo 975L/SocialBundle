@@ -145,7 +145,7 @@ class LinkedInClientTest extends TestCase
         $this->assertSame(['r_basicprofile w_member_social w_organization_social rw_organization_admin', 'https://example.org/social/linkedin/callback'], [$page['scope'], $page['redirect_uri']]);
     }
 
-    // A Page's connection reads the member through /v2/me, then the Pages they administer or post for as content administrator, LinkedIn naming each as "organization" or as "organizationTarget", and their names in one call
+    // Reads the member via /v2/me and administered Pages as "organization" or "organizationTarget"
     public function testAPageConnectionKeepsTheMemberAndThePagesTheyAdminister(): void
     {
         $connection = $this->client([

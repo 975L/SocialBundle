@@ -103,7 +103,7 @@ class ConfigsJsonTest extends TestCase
         }
     }
 
-    // A drawer is either one of ConfigBundle's shared ones (Config::GROUPS) or named by this bundle, which then labels it in the "config" domain - named and unlabelled, it reads as a raw "label.group_x" on the "pick a group" screen
+    // A drawer is a shared ConfigBundle group or one named and labelled here, else it shows a raw key
     public function testGroupsAreEitherSharedOrLabelledByThisBundle(): void
     {
         $groups = array_values(array_unique(array_filter(array_map(
@@ -128,11 +128,8 @@ class ConfigsJsonTest extends TestCase
         }
     }
 
-    /**
-     * The "config" domain of this bundle, where a drawer of its own is labelled - absent for a bundle naming none.
-     *
-     * @return array<string, string>
-     */
+    // The "config" domain of this bundle, where a drawer of its own is labelled - absent for a bundle naming none.
+    /** @return array<string, string> */
     private function loadGroupLabels(string $locale): array
     {
         $path = __DIR__ . '/../translations/config.' . $locale . '.xlf';

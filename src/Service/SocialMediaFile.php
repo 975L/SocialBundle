@@ -17,7 +17,7 @@ use Imagine\Image\ImageInterface;
 use Imagine\Image\Palette\RGB;
 use Imagine\Image\Point;
 
-// A media file made into what every network takes, and measured: a picture rewritten as a downscaled JPEG, a video read by ffprobe where the host has it - what an upload (see SocialMediaUploadListener) and a series' media (see SocialSeriesGenerator) both go through
+// Turns media into the universal format and measures it, shared by uploads and series media
 class SocialMediaFile
 {
     // The longest side kept, above what any network shows

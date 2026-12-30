@@ -30,7 +30,7 @@ class SocialPostRepository extends ServiceEntityRepository
         parent::__construct($registry, SocialPost::class);
     }
 
-    // The posts holding some contents of a source - as their own content, or through a media picked from one - their targets with them, the latest planned last: what tells the owning bundle which of its contents are reserved or gone out. The medias are joined to filter only, never loaded half
+    // Posts holding contents of a source directly or via media, latest last, with medias joined only to filter
     /**
      * @param list<string> $sourceIds
      *
@@ -54,7 +54,7 @@ class SocialPostRepository extends ServiceEntityRepository
             ->getResult();
     }
 
-    // The ids of a source already taken for a post, as its content or as one of its medias, since a date or ever - a post prepared counts whatever its networks made of it, a draft nobody published included. A media may be picked long after its post was prepared, so it also counts while that post is planned since the date
+    // Ids already taken as content or media, a picked media counting while its post is planned since the date
     /** @return list<string> */
     public function findSourceIds(string $sourceType, ?\DateTimeImmutable $since): array
     {
@@ -118,7 +118,7 @@ class SocialPostRepository extends ServiceEntityRepository
             ->getResult();
     }
 
-    // The minutes among $moments a post already holds, whatever its networks, with that post's title - the posts of $exceptIds, the ones being moved, left out: two posts never go out at the same minute on a site, one post going to several networks instead
+    // Minutes already held by posts, excluding $exceptIds being moved, as two posts never share a minute
     /**
      * @param list<\DateTimeImmutable> $moments
      * @param list<int>                $exceptIds
@@ -198,7 +198,7 @@ class SocialPostRepository extends ServiceEntityRepository
         return array_values(array_map(intval(...), $ids));
     }
 
-    // The posts of every series, or of none, planned after $after and before $before, every target and media loaded - the medias being checked before each approval -, in their order: what the drafts' page lists and approves
+    // Series and standalone posts between $after and $before with targets and medias loaded for approval checks
     /** @return list<SocialPost> */
     public function findComingBefore(\DateTimeImmutable $after, \DateTimeImmutable $before): array
     {
@@ -249,7 +249,7 @@ class SocialPostRepository extends ServiceEntityRepository
             ->getResult();
     }
 
-    // How many posts of a series still to come are drafts - waiting on a network, none approved nor refused anywhere (see SocialPost::getState()) -, counted without loading them: what "Approve the series" says it will approve
+    // Counts a series' coming drafts without loading them, for the "Approve the series" message
     public function countComingDraftsBySeries(SocialSeries $series, \DateTimeImmutable $after): int
     {
         $builder = $this->createQueryBuilder('p')
@@ -262,7 +262,7 @@ class SocialPostRepository extends ServiceEntityRepository
         return (int) $this->draftsOnly($builder)->getQuery()->getSingleScalarResult();
     }
 
-    // The posts still to come of every series and the drafts among them, counted as countComingDraftsBySeries() does, by series id - what the MCP list of the series reads in two queries whatever their number
+    // Coming posts and drafts per series id in two queries, for the MCP series list
     /** @return array<int, array{coming: int, drafts: int}> */
     public function countComingBySeries(\DateTimeImmutable $after): array
     {

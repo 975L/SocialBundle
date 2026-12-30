@@ -15,7 +15,7 @@ use c975L\SocialBundle\Model\MediaRules;
 use c975L\SocialBundle\Model\PostMedia;
 use c975L\UiBundle\Model\SocialContent;
 
-// Pins the post on the board picked (see PinterestClient): its video, uploaded, with the content's picture as cover (the site's default one failing that), or one picture - the post's own, the content's otherwise - its title the text's first line, its description the lines after, and the content's address as the pin's link, which is what a pin is for. Pictures are served to Pinterest as a JPEG copy, the format it fetches every time
+// Pins video with cover or one picture, title from the first line, link to content, pictures served as JPEG
 class PinterestPublisher implements NetworkPublisherInterface
 {
     // What a pin's description accepts
@@ -115,7 +115,7 @@ class PinterestPublisher implements NetworkPublisherInterface
         return $media?->onContent($content) ?? $content;
     }
 
-    // The body of POST /v5/pins, the picture served as a JPEG, as the pin or as its video's cover: the title is the text's first line, the content's title when the text is empty, the description the lines after - the whole text for a single line too long a title, none otherwise
+    // Pins body: first line as title (else content title), rest as description, or whole text if one long line
     /**
      * @param array<string, string>|null $video
      *

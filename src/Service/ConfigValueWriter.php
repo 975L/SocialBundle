@@ -15,7 +15,7 @@ use c975L\ConfigBundle\Service\ConfigServiceInterface;
 use c975L\ConfigBundle\Service\VaultEncryptor;
 use Doctrine\ORM\EntityManagerInterface;
 
-// ConfigServiceInterface only reads, and the values written here are never typed by hand: the Google connection hands back a refresh token and the ids of the listing it opened, which have to land in the same configs the rest of the bundle reads
+// Writes the Google refresh token and listing ids itself, as ConfigServiceInterface only reads
 class ConfigValueWriter
 {
     public function __construct(

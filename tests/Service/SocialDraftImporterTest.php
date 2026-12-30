@@ -49,7 +49,7 @@ class SocialDraftImporterTest extends TestCase
         rmdir($this->dir);
     }
 
-    // LinkedIn taking a first comment and a reshare, Bluesky a story alone - both connected. $series is the series of the same title already there, $existing the post found in it by its key, $keyless the posts a former import made without a key at the draft's moment, $held the contents held by a post to come of another series, $keyed the series a keyed import made when it is not the latest one
+    // LinkedIn and Bluesky connected, with fixtures for existing series, posts, keys and held contents
     /**
      * @param list<SocialPost>      $keyless
      * @param list<string>          $held

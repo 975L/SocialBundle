@@ -12,7 +12,7 @@
     </span>
 {% endmacro %}
 
-{# A post on the calendar, coloured by its state: one gone out everywhere only opens, any other is dragged to another moment. Another site's post (see SocialSharedCalendar) is only read: greyed, its site's name on it, a click opening it on that site #}
+{# Calendar post colored by state, draggable unless sent, other sites' posts greyed and read-only #}
 {% macro card(post, connected) %}
     {% if post.kind|default('') == 'shared' %}
         {% set tag = post.url ? 'a' : 'span' %}

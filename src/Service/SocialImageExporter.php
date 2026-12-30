@@ -16,7 +16,7 @@ use c975L\UiBundle\Model\SocialContent;
 use c975L\UiBundle\Service\SvgRasterizer;
 use Symfony\Contracts\HttpClient\HttpClientInterface;
 
-// The image of a content as the networks take it. Bluesky wants its bytes, Meta a public url it downloads itself - and Meta refuses WebP, the format the site's own images are stored in, Instagram even taking JPEG alone and within a range of ratios. So Meta gets a JPEG copy written under public/medias/social, framed rather than cropped: a panorama loses nothing of the picture, it gains bands in the site's background colour. The site's default image is no picture of the post: it gets the post's title and the site's name drawn beside it (see SocialStoryComposer). A site choosing "square" in "social-image-format" gets one 1080 x 1080 square on every network instead
+// Content image per network: bytes for Bluesky, framed JPEG copy for Meta, which refuses WebP
 class SocialImageExporter
 {
     public const string DIRECTORY = 'medias/social';
@@ -51,7 +51,7 @@ class SocialImageExporter
         return null === $bytes || !$this->isSquare() ? $bytes : $this->toJpeg($bytes, 1.0, 1.0, self::SQUARE);
     }
 
-    // The image's bytes, read from disk when the content has it there, downloaded otherwise (a post prepared from a page's Open Graph tags), an SVG drawn as a PNG - null when there is none, or none that answers, and throwing on an address off the public web
+    // Image bytes from disk or download, SVG drawn as PNG, null if none, throwing on non-public addresses
     public function read(SocialContent $content): ?string
     {
         if (null !== $content->imagePath && is_file($content->imagePath)) {
@@ -88,7 +88,7 @@ class SocialImageExporter
         }
     }
 
-    // Markup opening on an <svg> root and naming nothing outside itself: ImageMagick fetches whatever an href, a url() or an entity points to, a local file included, and would publish it drawn in the picture. A JPEG or a WebP carrying "<svg" in its metadata is no SVG either
+    // Accepts SVG only with no external reference, as ImageMagick would fetch local files and publish them
     private function isSelfContainedSvg(string $bytes): bool
     {
         $inline = '(?!#|data:image\/(?:png|jpe?g|gif|webp)[;,])';
@@ -97,7 +97,7 @@ class SocialImageExporter
             && 1 !== preg_match('/<!ENTITY|\b(?:href|src)\s*=\s*["\']\s*' . $inline . '|url\(\s*["\']?\s*' . $inline . '/i', $bytes);
     }
 
-    // The public url of a JPEG copy whose width/height ratio lies between the two given (see toJpeg() for its rounding), null when the content has no image or the site no "site-url" to serve it from. Written once per image and range, the next post of the same picture finding it there
+    // Public url of a JPEG copy within the ratio range, written once, null without image or "site-url"
     public function jpegUrl(SocialContent $content, float $minRatio = 0.0, float $maxRatio = \PHP_FLOAT_MAX): ?string
     {
         // The site's default image says nothing of the post: it goes out with the post's title and the site's name, framed as plainly when the title has no font to be drawn with
@@ -179,7 +179,7 @@ class SocialImageExporter
         return ThemeColor::parse($this->configService->get('theme-color-background')) ?? self::BAND_COLOR;
     }
 
-    // Draws the picture centred on a canvas stretched to the nearest accepted ratio, on the site's background, then scaled down to MAX_WIDTH - or, $size given, to that width. The canvas is rounded towards the wider: the lowest ratio is held exactly, Instagram's being the one its pictures are framed to, the highest within a pixel
+    // Draws the picture on a canvas padded to the nearest accepted ratio, then scales, holding the lowest exactly
     private function toJpeg(string $bytes, float $minRatio, float $maxRatio, ?int $size = null): string
     {
         $source = imagecreatefromstring($bytes);

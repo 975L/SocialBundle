@@ -20,7 +20,7 @@ use Symfony\Component\Console\Input\InputInterface;
 use Symfony\Component\Console\Output\OutputInterface;
 use Symfony\Component\Console\Style\SymfonyStyle;
 
-// Frees the disk of what the networks hold already, once "social-media-retention-days" have passed (0 keeps everything): the medias uploaded for a post gone out everywhere - the post itself staying, as the record of what went out and of the contents taken - and the JPEG copies Meta downloaded. A file of the site's own, only referenced, is never deleted (see SocialMediaUploadListener). Scheduled nightly (see SocialMaintenanceTaskProvider)
+// After "social-media-retention-days" (0 keeps all) deletes uploaded media and Meta JPEGs, never site files
 #[AsCommand(
     name: 'c975l:social:media:purge',
     description: 'Deletes the medias of the social posts gone out, once their retention has passed',

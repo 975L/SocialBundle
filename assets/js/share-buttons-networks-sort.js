@@ -8,7 +8,7 @@
 
 import { addSortGesture } from "@c975l/ui-bundle/pointer-sort.js";
 
-// Drag-and-drop reordering for the "networks" checkbox list (see share_buttons_style_preview_theme.html.twig's "share_buttons_networks_widget" block). The gesture is UiBundle's (pointer-sort.js, mouse and finger alike, where native HTML5 drag and drop never fires at the finger), this file owning only where an item lands. No hidden order field either: reordering the <li>s also reorders their checkbox <input>s, and plain form submission serializes same-name fields in DOM order - ShareButtonsSettingsType reads that order straight back off the submitted "networks" array.
+// Drag reorders the networks checkboxes via pointer-sort.js, DOM order being the submitted order
 document.addEventListener("DOMContentLoaded", () => {
     const container = document.querySelector("[data-share-networks-sortable]");
     if (!container) return;

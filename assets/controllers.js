@@ -1,7 +1,15 @@
+/*
+ * (c) 2026: 975L <contact@975l.com>
+ * (c) 2026: Laurent Marquet <laurent.marquet@laposte.net>
+ *
+ * This source file is subject to the MIT license that is bundled
+ * with this source code in the file LICENSE.
+ */
+
 import { startStimulusApp } from '@symfony/stimulus-bundle';
 import ShareButtonsPopupController from './js/share-buttons-popup.js';
 
-// Front-end controllers, used on public pages Loaded as its own <script type="module"> tag (see importmap.php). One Stimulus application per page, shared with the other bundles - see UiBundle's controllers.js
+// Front-end controllers for public pages, a separate module sharing one Stimulus app
 globalThis.c975lStimulusApp ??= startStimulusApp();
 const app = globalThis.c975lStimulusApp;
 app.register('shareButtonsPopup', ShareButtonsPopupController);

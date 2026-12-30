@@ -30,7 +30,7 @@ class ShareButtonsSettingsType extends AbstractType
     ) {
     }
 
-    // Both fields are (re)built from scratch on PRE_SET_DATA, not added directly below - "networks" needs the entity's currently saved order to sort its choices (see reorderNetworkChoices()), which isn't available yet while the form is still being defined here. Building "style" here too, instead of leaving it in a plain ->add() call, keeps it after "networks" in the rendered field order - fields added from inside the listener are appended after any already added directly, which would otherwise flip the two around.
+    // Fields built in PRE_SET_DATA so "networks" sorts by saved order and "style" still renders after it
     public function buildForm(FormBuilderInterface $builder, array $options): void
     {
         $networkChoices = array_combine(
@@ -61,7 +61,7 @@ class ShareButtonsSettingsType extends AbstractType
                         'multiple' => true,
                         'expanded' => true,
                         'required' => false,
-                        // Rendered as a draggable list, not ChoiceType's default expanded layout - see share_buttons_style_preview_theme.html.twig's "share_buttons_networks_widget" block and assets/js/share-buttons-networks-sort.js. Reordering it there changes the checkboxes' DOM order, which is what reorderNetworkChoices() above reads back on the next save (plain checkbox submission follows DOM order).
+                        // Draggable list whose DOM order is read back by reorderNetworkChoices() on the next save
                         'block_prefix' => 'share_buttons_networks',
                     ])
                     ->add('shape', ChoiceType::class, [
@@ -80,7 +80,7 @@ class ShareButtonsSettingsType extends AbstractType
                         'expanded' => false,
                         'attr' => ['data-share-fill-select' => true],
                     ])
-                    // The invitation line above the buttons ("label.share_intro"), whose wording is the bundle's own, translated - only its display is a setting. "data" (not empty_data) is what makes it default to checked: an unchecked box submits no value at all, and empty_data would then force it back to true on every save, making it impossible to ever uncheck
+                    // Intro line toggle, defaulting via "data" since empty_data would recheck an unchecked box on save
                     ->add('displayIntro', CheckboxType::class, [
                         'label' => 'label.display_share_intro',
                         'help' => 'label.display_share_intro_help',
@@ -89,7 +89,7 @@ class ShareButtonsSettingsType extends AbstractType
                         // Hooked by assets/js/share-buttons-preview.js to show/hide the line in the live preview below
                         'attr' => ['data-share-display-intro-checkbox' => true],
                     ])
-                    // Not added through UiBundle's HasAnchorFieldTrait, unlike every block kind offering an anchor: that trait adds its field directly, which would place it before the two above (fields added from inside this listener are appended after any added directly) - an anchor ahead of the networks reads backwards on a settings screen
+                    // Anchor added here, not through HasAnchorFieldTrait, so it does not render before the networks
                     ->add('anchor', TextType::class, [
                         'label' => 'label.anchor',
                         'help' => 'label.anchor_help',
@@ -99,13 +99,13 @@ class ShareButtonsSettingsType extends AbstractType
             },
         );
 
-        // Same slugification as HasAnchorFieldTrait's: whatever is typed always ends up a valid HTML id. No title to fall back on here, so an empty anchor stays empty and the band renders with no id at all, exactly as before this field existed
+        // Same slugification as HasAnchorFieldTrait, an empty anchor staying empty with no id
         $builder->addEventListener(
             FormEvents::SUBMIT,
             function (FormEvent $event): void {
                 $data = $event->getData();
                 $data['anchor'] = $this->anchorSlugger->slugify($data['anchor'] ?? null, null);
-                // The old, single "style" key was only read to open the two selects on the right values (see PRE_SET_DATA above) - keys no field maps to survive a submit untouched, so it's dropped here rather than left behind, now stale, next to the pair that replaced it
+                // Drops the old "style" key, only read to fill the two selects, so it does not linger stale
                 unset($data['style']);
                 $event->setData($data);
             },
@@ -120,7 +120,7 @@ class ShareButtonsSettingsType extends AbstractType
         ]);
     }
 
-    // Puts previously saved, checked networks first (in their saved order), then every other network in ShareButtonsService::getNetworks()'s fixed order - without this, the sortable list would reset to that fixed order on every page load, discarding whatever order was last dragged and saved.
+    // Saved checked networks first in their order, so dragging order is not reset on each load
     private function reorderNetworkChoices(array $networkChoices, array $savedOrder): array
     {
         if ([] === $savedOrder) {

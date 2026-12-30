@@ -15,7 +15,7 @@ use c975L\ConfigBundle\Management\HealthCheckProviderInterface;
 use c975L\SocialBundle\Service\InstagramLoginClient;
 use Symfony\Component\Routing\Generator\UrlGeneratorInterface;
 
-// The token of an Instagram connected with no Facebook Page renews itself nightly (see InstagramRefreshCommand), a month before its end: past its end the account has to connect again, closer than the window's last days the renewal stopped working. Read from the config only, no call to Instagram
+// Instagram token without a Page renews a month before its end, else reconnect, read from config only
 class InstagramHealthCheckProvider implements HealthCheckProviderInterface
 {
     use SkippedRowTrait;

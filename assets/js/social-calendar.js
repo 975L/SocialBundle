@@ -9,12 +9,12 @@
 import { Controller } from "@hotwired/stimulus";
 import { addSortGesture } from "@c975l/ui-bundle/pointer-sort.js";
 
-// The publications calendar (see management/social_calendar.html.twig): a card dragged onto a quarter of an hour of the week is planned at that moment, onto a day of the month at its own time that day, its approval untouched; a coming moment double-clicked writes a new post there. The gesture is UiBundle's (pointer-sort.js), this controller owning only where a card lands, saved on the spot then the page reloaded, the server computing where every other post falls
+// Calendar drag plans posts and double click writes one, saving at once and reloading
 export default class extends Controller {
     static targets = ["item", "zone", "panel", "planAt", "group", "media", "thumbnail", "badges", "drop", "zoom", "pick", "pickAll", "notice", "question"];
     static values = { url: String, token: String, panelUrl: String, mediasUrl: String, uploadUrl: String, textsUrl: String, networksUrl: String, duplicateUrl: String, deleteUrl: String, retryUrl: String, approveUrl: String, openId: Number, newUrl: String, failedLabel: String, openFailedLabel: String, textsFailedLabel: String, retryFailedLabel: String };
 
-    // A copy just made, or the next draft after an approval from a series' panel, opens its panel with the page - said when it is gone meanwhile - its id then taken off the address so a reload does not open it again
+    // Opens the panel of a new copy or next draft, then drops its id from the address
     connect() {
         if (this.openIdValue <= 0) return;
 
@@ -49,7 +49,7 @@ export default class extends Controller {
         this.over = null;
     }
 
-    // Hit-tested through everything stacked under the pointer: the card dragged is out of hit-testing (pointer-sort.js), and the other cards laid over a week's quarters of an hour must not hide the quarter they stand on
+    // Hit-tests through stacked elements so other cards cannot hide the target quarter hour
     moveTo(item, x, y) {
         this.start ??= { x, y };
         item.style.transform = `translate(${x - this.start.x}px, ${y - this.start.y}px)`;
@@ -145,7 +145,7 @@ export default class extends Controller {
         return -1 === index ? null : cards.slice(index + 1).find((card) => card.classList.contains("is-draft"))?.querySelector("[data-panel-id]")?.dataset.panelId ?? null;
     }
 
-    // Armed per media of the panel as it is read: dragged among the others, it takes the place of the one under the pointer - before it from its left half, after it from its right - the order saved once let go, and put back as it stood when the gesture is cancelled
+    // Drag panel medias to reorder by pointer half, saving on release and restoring on cancel
     mediaTargetConnected(media) {
         addSortGesture(media, {
             item: media,
@@ -293,7 +293,7 @@ export default class extends Controller {
         this.postPanel(this.networksUrlValue, body).catch(() => this.saved(false));
     }
 
-    // A network's badge clicked on the series' page (see social_calendar_series.html.twig): the networks then ticked saved at once, the page reloaded to show what was - no panel there to answer into, so none asked for; a refusal says its reason when the server gives one
+    // Network badge click saves ticked networks and reloads, showing the server's refusal reason
     toggleNetworks(event) {
         const form = event.currentTarget;
         const body = new URLSearchParams(new FormData(form));
@@ -379,7 +379,7 @@ export default class extends Controller {
         });
     }
 
-    // A refused network sent again at once from its text, the button held while it goes - texts corrected in the panel saved first, so the correction is what goes out - the panel answered with its new status, a refusal saying the server's reason
+    // Resends a refused network after saving corrected texts, showing status or the server's reason
     retry(event) {
         const button = event.currentTarget;
         const form = button.closest("form");
@@ -400,7 +400,7 @@ export default class extends Controller {
         this.postPanel(this.textsUrlValue, texts).then(send, refused(this.textsFailedLabelValue));
     }
 
-    // The panel read again says the post's networks and state as they now are, which its card on the calendar takes - whether it can be dragged changing only with the page, the server refusing a move of a post gone out anyway
+    // The reread panel updates the card's networks and state, draggability changing only on reload
     badgesTargetConnected(badges) {
         const card = this.element.querySelector(`[data-panel-card][data-panel-id="${badges.dataset.postId}"]`);
         if (!card) return;
@@ -451,7 +451,7 @@ export default class extends Controller {
         said.then(() => this.reload(ok, next));
     }
 
-    // Announced before the reload, cancelable, so a page refreshing its calendar on its own may take over - a post to open next is put in the address first, the reload keeping the scroll and the filter (see connect())
+    // Cancelable event before reload so a self-refreshing page takes over, next post put in the address
     reload(ok, next) {
         const event = this.dispatch("saved", { detail: { ok, next }, cancelable: true });
         if (event.defaultPrevented) return;

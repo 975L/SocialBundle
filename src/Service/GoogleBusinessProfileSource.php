@@ -122,11 +122,8 @@ class GoogleBusinessProfileSource implements ReviewsReplySourceInterface
         return is_array($review) ? self::RATINGS[$review['starRating'] ?? ''] ?? null : null;
     }
 
-    /**
-     * Left null when Google hands back no display name: naming the author is the template's call, and a label stored here would be frozen in the locale of the import.
-     *
-     * @return array{0: string|null, 1: string|null}
-     */
+    // Left null when Google hands back no display name: naming the author is the template's call, and a label stored here would be frozen in the locale of the import.
+    /** @return array{0: string|null, 1: string|null} */
     private function toAuthor(mixed $reviewer): array
     {
         if (!is_array($reviewer)) {
@@ -136,11 +133,8 @@ class GoogleBusinessProfileSource implements ReviewsReplySourceInterface
         return [$reviewer['displayName'] ?? null, $reviewer['profilePhotoUrl'] ?? null];
     }
 
-    /**
-     * What the owner answered, if they answered at all - a review Google hands back without a reply carries neither of the two.
-     *
-     * @return array{0: string|null, 1: \DateTimeImmutable|null}
-     */
+    // What the owner answered, if they answered at all - a review Google hands back without a reply carries neither of the two.
+    /** @return array{0: string|null, 1: \DateTimeImmutable|null} */
     private function toReply(mixed $reply): array
     {
         if (!is_array($reply)) {

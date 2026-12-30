@@ -6,7 +6,7 @@
  * with this source code in the file LICENSE.
  */
 
-// Keeps the "social_links" preview (see social_links_preview_theme.html.twig) in sync with the "icon style" <select> and "display label" checkbox - both styles share the same icon (CSS alone recolors it, see sass/_social.scss), so this just swaps the list's modifier class and toggles the label, never rebuilds entries. The "links" list itself stays static (see SocialLinksPreviewType for why), its order apart, which follows a drag (see reorderPreview()). Runs once on load too, not just on "change", to match their actual, server-rendered initial state.
+// Syncs the links preview's style and label toggle without rebuilding entries, on load too
 const ICON_STYLES = ['minimal', 'colored', 'outline', 'text'];
 
 function syncPreview() {
@@ -19,7 +19,7 @@ function syncPreview() {
         list.classList.add(`social-links--${styleSelect.value}`);
     }
 
-    // "text" hides the icons through CSS alone (see sass/_social.scss), so the label is all that is left to show: it is forced on whatever the checkbox says, exactly as the real render does (see blocks/SocialLinks.html.twig)
+    // "text" hides icons by CSS, so the label is forced on like the real render
     const textOnly = styleSelect !== null && styleSelect.value === 'text';
     const displayLabelCheckbox = document.querySelector('[data-social-links-display-label-checkbox]');
     if (displayLabelCheckbox) {
@@ -38,7 +38,7 @@ document.addEventListener('change', event => {
     }
 });
 
-// Puts the saved entries in the order their form rows were dragged to, matched by the row index their names carry ("[links][2][position]"). A row added since the last save has no entry to move, an entry whose row was removed stays after the others, and the Google listing stays last
+// Reorders saved preview entries by dragged row index, new rows skipped and Google listing last
 function reorderPreview(field) {
     const list = document.querySelector('[data-social-links-preview-list]');
     if (!list) return;

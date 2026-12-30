@@ -16,8 +16,7 @@ use c975L\SocialBundle\Service\GoogleBusinessProfileSource;
 use c975L\SocialBundle\Service\GoogleOAuthClient;
 use Symfony\Component\Routing\Generator\UrlGeneratorInterface;
 
-// Whether the Google connection still works, which is the one place this bundle fails without anyone seeing it: the refresh token is revoked by a password change, by an owner leaving the listing, or on its own every seven days while the Cloud project is unpublished - and the sync then stops importing while the site keeps serving the reviews of the last successful run, the listing's posts failing as quietly, so nothing on the page looks wrong
-// Run from c975l:health-check:run only - it goes to Google's token endpoint, and no dashboard page may block on that
+// Checks the Google refresh token, which fails silently, only in health-check since it calls Google
 class GoogleReviewsHealthCheckProvider implements HealthCheckProviderInterface
 {
     use SkippedRowTrait;
@@ -39,7 +38,7 @@ class GoogleReviewsHealthCheckProvider implements HealthCheckProviderInterface
 
     public function runChecks(): array
     {
-        // No Google application declared at all: a site neither importing reviews nor posting on a listing is not a site whose connection is broken. The reviews switched off are no reason to skip, the connection also carrying the listing's posts (see GoogleBusinessPublisher)
+        // No Google app means nothing broken, though reviews being off is no reason to skip the listing posts
         if (!$this->googleOAuthClient->isConfigured()) {
             return $this->skipped(GoogleBusinessProfileSource::NAME, 'Google Business Profile', 'No Google application is declared: nothing is imported nor posted.');
         }
@@ -68,7 +67,7 @@ class GoogleReviewsHealthCheckProvider implements HealthCheckProviderInterface
             ];
         }
 
-        // Asking for an access token is the only way to tell a live refresh token from a revoked one, both reading from the config as a plain string. The answer may come from the token cache, which only ever holds a token obtained within the hour - a weekly run outlives it
+        // Only requesting an access token tells a live refresh token from a revoked one; one from the cache is under an hour old
         try {
             $this->googleOAuthClient->getAccessToken();
         } catch (\Throwable $exception) {

@@ -19,7 +19,7 @@ use Doctrine\ORM\EntityManagerInterface;
 use Psr\Clock\ClockInterface;
 use Symfony\Component\HttpFoundation\File\File;
 
-// A series of drafts, one per moment from a start at a steady pace - its texts one generic text, the site's AI writing each from one instruction, or the next contents of the sources. The series is kept with its settings (see SocialSeries): its drafts are read, corrected and approved one by one, or together from the list, and it is prolonged from its last post with the same settings
+// A series of drafts at a steady pace from text, AI or sources, settings kept for prolonging
 class SocialSeriesGenerator
 {
     public const string MODE_TEXT = 'text';
@@ -59,7 +59,7 @@ class SocialSeriesGenerator
     ) {
     }
 
-    // The moments of the series, the first at $start - or, for some days of the week (ISO numbers, 1 for Monday), the first of those days from $start, at its time. Every month keeps the day of $start, the last of a month too short for it
+    // Series moments from $start, or the first matching ISO weekday, monthly keeping the day or the last
     /**
      * @param list<int> $weekdays
      *
@@ -123,7 +123,7 @@ class SocialSeriesGenerator
         return $posts;
     }
 
-    // As many drafts again, from the moment after the series' last post, at its pace - none for a series whose posts were all deleted, and none past $until when given. Its ending is announced again once this new end comes near. A series reading dates goes on past a stretch without content, which would otherwise stop it for good, its last post staying the same - but not past an AI giving no text, whose contents would be lost
+    // Prolongs drafts at the series pace up to $until, continuing past empty dates but not when AI fails
     /** @return list<SocialPost> */
     public function prolong(SocialSeries $series, ?\DateTimeImmutable $until = null): array
     {
@@ -150,7 +150,7 @@ class SocialSeriesGenerator
         return (self::MODE_SOURCE === $series->getMode() || [] !== $series->getSources()) && $this->socialPublisher->hasDatedSource($series->getSources());
     }
 
-    // The moments a prolongation from $last takes, on the series' slots of the template week when it has some, else at its pace - a minute another post holds passed over, none gone already, none past $until when given - none for an imported series, its next posts being imported. Nothing is written, so a dry run counts them
+    // Moments for prolonging on slots or pace, skipping taken or past ones, none for imported series
     /** @return list<\DateTimeImmutable> */
     public function prolongMoments(SocialSeries $series, \DateTimeImmutable $last, ?\DateTimeImmutable $until = null): array
     {
@@ -218,7 +218,7 @@ class SocialSeriesGenerator
         return \array_slice($coming, 0, max(1, $series->getCount()));
     }
 
-    // The drafts of the series at its moments, on its networks - fewer than asked when the AI answers fewer texts or the sources run out, a dated source only passing over the moments without content. With sources picked, each draft written from a text takes the picture of their next content with one, reserved as a draft of its own is; the series' media goes with every draft instead, any content then taken. $textMissing says the AI left a draft without a text
+    // Drafts the series on its moments, fewer if AI or sources fall short, $textMissing flagging no text
     /**
      * @param list<\DateTimeImmutable> $moments
      *

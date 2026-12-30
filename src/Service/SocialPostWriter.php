@@ -18,7 +18,7 @@ use c975L\UiBundle\Service\AiUsageTracker;
 use Psr\Log\LoggerInterface;
 use Symfony\Contracts\HttpClient\HttpClientInterface;
 
-// Writes a post's text for each network with the site's own AI key - Donovan's writer one ("ui-ai-assistant-writer-*"), whatever provider it names, so a site has one key to keep and nothing here is tied to one vendor. What it is told: each network's own rules (written here, the same for every site), the site's tone ("social-ai-guidelines", the site's alone) and the last texts the site posted on each network, which it was approved with. Null whenever it cannot answer, the template then writing the post as before
+// Writes network texts with the site's own AI writer key from rules, tone and past posts, null if unable
 class SocialPostWriter extends AbstractAiProviderClient
 {
     // Spent under its own row, so a month of posts never reads as rephrasing
@@ -27,7 +27,7 @@ class SocialPostWriter extends AbstractAiProviderClient
     // How many texts already posted on a network it is shown, enough for a tone without paying for a history
     private const int EXAMPLES = 3;
 
-    // The answer's ceiling: room for a reasoning model's thinking, then two tokens per character asked (accents, emojis and JSON escapes), never above UiBundle's widest (AiRephraseClient's), which every model takes - a ceiling is no cost, the tokens used being billed
+    // Answer cap covering reasoning plus two tokens per character, within AiRephraseClient's widest ceiling
     private const int CEILING_BASE = 2048;
 
     private const int CEILING_MAX = 8192;

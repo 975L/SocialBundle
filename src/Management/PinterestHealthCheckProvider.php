@@ -16,7 +16,7 @@ use c975L\SocialBundle\Controller\Management\SocialPinterestBoardController;
 use c975L\SocialBundle\Service\PinterestClient;
 use Symfony\Component\Routing\Generator\UrlGeneratorInterface;
 
-// The Pinterest tokens renew themselves nightly (see PinterestRefreshCommand): an access token past its end says the refresh stopped working, a refresh token past its end that the account has to connect again, a connection without a board that nothing is pinned. Read from the config only, no call to Pinterest
+// Checks Pinterest token ends and a missing board from config only, as they renew nightly
 class PinterestHealthCheckProvider implements HealthCheckProviderInterface
 {
     use SkippedRowTrait;

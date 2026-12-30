@@ -41,7 +41,7 @@ use Symfony\Component\Security\Csrf\CsrfTokenManagerInterface;
 use Symfony\Component\Translation\TranslatableMessage;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// The week - or the day, or the month - of publications: what went out, and every post still to go out at its planned moment, a draft as well as an approved one. A post is dragged onto another moment to plan it there, its approval untouched; a click opens it, where its whole series may be approved too; a double click on a coming moment writes a new one there
+// Calendar of sent and planned posts, drag to reschedule keeping approval, click to open, double click to write
 class SocialCalendarController extends AbstractController
 {
     // The dashboard prefixes the AdminRoute name with its own route name (see SocialConnectionsController::ROUTE)
@@ -198,7 +198,7 @@ class SocialCalendarController extends AbstractController
         ] + $this->panelUrls(['view' => $view]));
     }
 
-    // The addresses the social-calendar controller is handed (see _social_calendar_values.html.twig): the move, and the panel's own, carrying $query - the view, which the post's screens it links to come back to
+    // Addresses handed to the social-calendar controller, $query carried so post screens can come back
     /**
      * @param array<string, string> $query
      *
@@ -241,7 +241,7 @@ class SocialCalendarController extends AbstractController
         return '' === $token ? null : $this->generateUrl(SocialCalendarFeedController::ROUTE, ['token' => $token], UrlGeneratorInterface::ABSOLUTE_URL);
     }
 
-    // A series' coming posts side by side, to be read and approved one by one: each picture or video opened at its size, its networks ticked or unticked, its approval given or taken back - through the panel's own move and networks, the page reloaded after each. The other series still running are a click away, the ended ones listed apart
+    // A series' coming posts side by side to check networks and approve, other series a click away
     #[AdminRoute(path: '/social-calendar/series', name: 'social_calendar_series')]
     public function series(Request $request): Response
     {
@@ -310,7 +310,7 @@ class SocialCalendarController extends AbstractController
         ];
     }
 
-    // Every post still to go out until the end of the day asked for - the 5th of next month when none is -, whatever its series or none, side by side and grouped by day, to be read and approved in one go: the drafts first of all, the approved ones shown too. The calendar's panel, a card's networks and its approval work as on a series' page
+    // All posts to go out until a date (default 5th of next month), by day, drafts first, to approve in one go
     #[AdminRoute(path: '/social-calendar/drafts', name: 'social_calendar_drafts')]
     public function drafts(Request $request): Response
     {
@@ -342,7 +342,7 @@ class SocialCalendarController extends AbstractController
         ] + $this->panelUrls($query));
     }
 
-    // The drafts of the period approved, every series mixed: all of them, or those checked among them - an id no longer one (approved meanwhile, gone by, out of the period) said rather than dropped, a selection never empty
+    // Approves the period's drafts, all or checked, reporting ids no longer drafts, never with an empty selection
     #[AdminRoute(path: '/social-calendar/drafts/approve', name: 'social_calendar_drafts_approve', options: ['methods' => ['POST']])]
     public function approveListed(Request $request): Response
     {
@@ -422,7 +422,7 @@ class SocialCalendarController extends AbstractController
         return $this->redirectToRoute(self::ROUTE);
     }
 
-    // The panel a card opens beside the calendar: when the post goes out, the moment to set it to, its approval, its medias, its texts - the screen of the post a link away, where they are corrected and rephrased
+    // Panel a card opens: moment, approval, medias and texts, with a link to the post's screen for corrections
     #[AdminRoute(path: '/social-calendar/post', name: 'social_calendar_post')]
     public function panel(Request $request): Response
     {
@@ -436,7 +436,7 @@ class SocialCalendarController extends AbstractController
         return $this->renderPanel($post, $this->panelView($request));
     }
 
-    // The panel's medias put in the order given, kept for the network chosen, one of them taken off the post first when asked - its file going with it, and the content it was picked from freed. Answers the panel as it now reads, with what a network would refuse in them; a post gone out on a network keeps what it went out with
+    // Reorders or removes the panel's medias, freeing picked content, unchanged for networks already posted
     #[AdminRoute(path: '/social-calendar/medias', name: 'social_calendar_medias', options: ['methods' => ['POST']])]
     public function medias(Request $request): Response
     {
@@ -480,7 +480,7 @@ class SocialCalendarController extends AbstractController
         }
     }
 
-    // The pictures and videos dropped on the panel, or picked from its zone, added after the post's medias as files of its own - Vich storing each one as the post's screen does (see SocialMediaUploadListener). A file of another type, or one the server did not receive whole, refuses the whole drop, said in the answer; a post gone out on a network keeps what it went out with
+    // Adds dropped or picked files after the post's medias; one bad or partial file refuses the whole drop
     #[AdminRoute(path: '/social-calendar/upload', name: 'social_calendar_upload', options: ['methods' => ['POST']])]
     public function upload(Request $request): Response
     {
@@ -549,7 +549,7 @@ class SocialCalendarController extends AbstractController
         return $this->renderPanel($post, $this->panelView($request), true);
     }
 
-    // The networks ticked in the panel, among the connected ones, written the way the post's screen writes them: a network unticked drops its text, one ticked gets its text written - a network not connected left as it was, the panel not offering it. A post gone out anywhere keeps its networks
+    // Writes the ticked connected networks as the post screen does, sent posts keeping theirs
     #[AdminRoute(path: '/social-calendar/networks', name: 'social_calendar_networks', options: ['methods' => ['POST']])]
     public function networks(Request $request): Response
     {
@@ -572,7 +572,7 @@ class SocialCalendarController extends AbstractController
         return $this->renderPanel($post, $this->panelView($request), problems: $this->mediaChecker->check($post));
     }
 
-    // The post written again the day after, a draft on the networks still connected, its medias its own - answered by the address its panel opens at: the series' page it was asked from, the calendar on the copy's day otherwise
+    // Duplicates the post a day later as a draft on connected networks with its own medias, returning its panel url
     #[AdminRoute(path: '/social-calendar/duplicate', name: 'social_calendar_duplicate', options: ['methods' => ['POST']])]
     public function duplicate(Request $request): Response
     {
@@ -658,7 +658,7 @@ class SocialCalendarController extends AbstractController
         return $post;
     }
 
-    // The panel as it now reads, answered to a card opened and to its medias or its texts changed alike - $view the calendar's, which the post's screens it links to come back to, $textsSaved saying the texts just were, $problems what a network would refuse in its medias, warned as the post's screen does
+    // Returns the refreshed panel, with the calendar view, whether texts were saved and media problems
     /** @param array<string, list<TranslatableMessage>> $problems */
     private function renderPanel(SocialPost $post, string $view, bool $textsSaved = false, array $problems = []): Response
     {
@@ -693,7 +693,7 @@ class SocialCalendarController extends AbstractController
         ]);
     }
 
-    // A post dropped on a moment - a quarter of an hour of the week, or a day of the month, keeping its time there - planned at it, its approval untouched; or the panel's approval, its withdrawal, and the approval of its series. A post gone out on every network moves no more
+    // Handles drop to a moment keeping approval, and panel approval; posts sent everywhere no longer move
     #[AdminRoute(path: '/social-calendar/move', name: 'social_calendar_move', options: ['methods' => ['POST']])]
     public function move(Request $request): Response
     {
@@ -773,7 +773,7 @@ class SocialCalendarController extends AbstractController
         return [] === $refused ? new Response(null, Response::HTTP_NO_CONTENT) : new Response(implode("\n\n", $refused), Response::HTTP_UNPROCESSABLE_ENTITY);
     }
 
-    // The drafts of the post's series still to come, a moment gone being left alone: approved, it would go out at once. A post refused by a network is not one, retried by its own "Approve" only (see SocialPostRepository::countComingDraftsBySeries(), the panel's count)
+    // The series' coming drafts, skipping past ones that would send at once and refused ones, which retry alone
     /** @return list<SocialPost> */
     private function seriesDrafts(SocialPost $post): array
     {
@@ -846,7 +846,7 @@ class SocialCalendarController extends AbstractController
         return $day->modify('-' . ((int) $day->format('N') - 1) . ' days');
     }
 
-    // An ISO 8601 moment brought to the server's own time zone, the one the database stores and the planned run goes by. A day alone is a day of the month, the post keeping its time of day there; one with no offset is the panel's field, typed in that time zone and brought to the nearest quarter of an hour - a drop's moment staying exact
+    // Converts ISO 8601 to server time; day keeps the time, offsetless panel values round to a quarter hour
     private function moment(string $value, \DateTimeImmutable $current): ?\DateTimeImmutable
     {
         $day = \DateTimeImmutable::createFromFormat('!Y-m-d', $value);
@@ -867,7 +867,7 @@ class SocialCalendarController extends AbstractController
         return $moment;
     }
 
-    // Every day of the grid with what it holds, in time order: the posts that went out, and the ones still to go out at their moment - $month the month shown, the days around it faded, null for a week, which also gets its quarters of an hour. $view is the one shown, which a card's screen comes back to
+    // Grid days with sent and pending posts in time order, $month fading outer days, null meaning a week
     /** @return list<array<string, mixed>> */
     private function days(\DateTimeImmutable $start, \DateTimeImmutable $end, ?\DateTimeImmutable $month, string $view = self::WEEK): array
     {
@@ -928,7 +928,7 @@ class SocialCalendarController extends AbstractController
         return $items;
     }
 
-    // The posts that went out between the two days, by day: one card per post and run, its networks gathered on it - a network sent more than a quarter of an hour after the card's first one getting its own. $byDay is the month, whose day holds one card per post
+    // Sent posts by day, one card per post and run, networks over a quarter hour later getting their own
     /** @return array<string, array<string, array<string, mixed>>> */
     private function publishedItems(\DateTimeImmutable $start, \DateTimeImmutable $end, bool $byDay = false, string $view = self::WEEK): array
     {
@@ -988,7 +988,7 @@ class SocialCalendarController extends AbstractController
         return $cells;
     }
 
-    // The day's items gathered by the quarter of an hour they stand at, counted from the top of the grid - one before or after the hours shown kept at its edge. A card is taller than a quarter of an hour, so groups whose heights overlap are laid side by side in lanes, the way an agenda does, rather than one hiding the other
+    // Items bucketed by quarter hour, overlapping cards laid in lanes like an agenda instead of hiding
     /**
      * @param list<array<string, mixed>> $items
      *

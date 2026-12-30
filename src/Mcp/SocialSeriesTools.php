@@ -24,7 +24,7 @@ use c975L\SocialBundle\Service\SocialSeriesProlonger;
 use Mcp\Server\Exception\ToolCallException;
 use Psr\Clock\ClockInterface;
 
-// The series on the site's MCP endpoint, as on their page of the calendar (see SocialCalendarController::series()): listed, read with their posts to come, prolonged until a day as c975l:social:series:prolong does, deleted by an administrator as their page does - approving and their texts left to the back office
+// Series on MCP: list, read, prolong, delete (administrator), approval and texts left to the back office
 class SocialSeriesTools
 {
     // Days ahead an agent prolongs a series at most: each post of a series written by the AI is a paid call
@@ -102,7 +102,7 @@ class SocialSeriesTools
         ];
     }
 
-    // A series prolonged until the day given, as c975l:social:series:prolong does: drafts only, the minutes another post holds passed over - an imported series, an ended one, or one without any post left, refused
+    // Prolongs a series to a day with drafts only, refusing imported, ended or empty ones
     /**
      * @param int    $series id of the series
      * @param string $until  day the series is prolonged to, YYYY-MM-DD, its posts of that day included

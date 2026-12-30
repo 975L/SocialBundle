@@ -19,7 +19,7 @@ use Symfony\Component\Console\Input\InputOption;
 use Symfony\Component\Console\Output\OutputInterface;
 use Symfony\Component\Console\Style\SymfonyStyle;
 
-// The contents the site's sources still have free - neither posted nor held by a draft, a source's own delay of repetition counted - each named as an imported draft's "source" says it ("book:12"): what posts written elsewhere are chosen among, so that the site keeps the trace of what went out
+// Lists unused contents as drafts name them in "source", so posts written elsewhere stay traced
 #[AsCommand(
     name: 'c975l:social:contents',
     description: 'Lists the contents still free in the social sources, as an imported draft names them',

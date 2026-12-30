@@ -17,7 +17,7 @@ use c975L\SocialBundle\Model\MediaRules;
 use c975L\SocialBundle\Model\PostMedia;
 use c975L\UiBundle\Model\SocialContent;
 
-// Posts on the site's Facebook Page, never on a personal profile: the post's own pictures or video when it has some, else a photo with its text when the content has an image, a link otherwise - Facebook then drawing the page's own preview
+// Posts on the Facebook Page only: own media, else photo with text, else a link preview
 class FacebookPublisher implements NetworkPublisherInterface, StoryPublisherInterface
 {
     // What a Page post accepts
@@ -66,7 +66,7 @@ class FacebookPublisher implements NetworkPublisherInterface, StoryPublisherInte
         );
     }
 
-    // The post's own id ("pageid_postid", a video's id for a video or a reel), its public address being facebook.com/ followed by it. Several pictures are first uploaded unpublished, then attached to one post
+    // Returns the post id usable after facebook.com/, several pictures uploaded unpublished then attached
     public function publish(string $text, SocialContent $content, array $medias = []): string
     {
         $token = ['access_token' => (string) $this->metaGraphClient->pageToken()];
@@ -92,7 +92,7 @@ class FacebookPublisher implements NetworkPublisherInterface, StoryPublisherInte
         return $this->request($text, $content, $medias);
     }
 
-    // The story's id (developers.facebook.com/docs/page-stories-api): the video sent in the reel's phases to the Page's video stories, or the picture drawn as a story 9:16 uploaded unpublished - a photo already used by a published post being refused - then made a Page story
+    // Page story id, video in reel phases or 9:16 picture uploaded unpublished since a used photo is refused
     public function story(SocialContent $content, ?PostMedia $video = null): string
     {
         if (null !== $video) {

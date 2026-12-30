@@ -20,7 +20,7 @@ use Doctrine\ORM\EntityManagerInterface;
 use Mcp\Server\Exception\ToolCallException;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// The pictures and videos of a draft, as the post's screen picks them: the site's own files the libraries offer (its media library, a gallery) listed, attached after the post's medias, or one taken off - an upload staying on the back office
+// Lists and attaches the site's own library files to a draft or removes one, uploads stay in the back office
 class SocialMediaTools
 {
     public function __construct(

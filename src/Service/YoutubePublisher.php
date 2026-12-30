@@ -24,7 +24,7 @@ use c975L\UiBundle\Model\SocialContent;
 use Psr\Log\LoggerInterface;
 use Psr\Log\NullLogger;
 
-// Uploads the post's video on the connected YouTube channel - a vertical one of three minutes at most becoming a Short on its own. The text's first line is the title, the rest the description; a post with no video of its own never goes out, the content's picture being no stand-in on a network of videos
+// Uploads the video to YouTube (vertical under 3 min becomes a Short), first line as title, no video no post
 class YoutubePublisher implements NetworkPublisherInterface, CommentCountPublisherInterface, PostOptionsPublisherInterface
 {
     // What a video's description accepts, in bytes
@@ -75,7 +75,7 @@ class YoutubePublisher implements NetworkPublisherInterface, CommentCountPublish
         return self::MAX_LENGTH;
     }
 
-    // From developers.google.com/youtube/v3/docs/videos/insert: one video per upload, no picture; MP4 and MOV among the accepted containers, 256 GB at most, the duration beyond 15 min reserved to verified channels and not checked here
+    // YouTube limits: one MP4 or MOV, 256 GB, over 15 min only for verified channels, not checked here
     public function getMediaRules(): MediaRules
     {
         return new MediaRules(
@@ -132,7 +132,7 @@ class YoutubePublisher implements NetworkPublisherInterface, CommentCountPublish
         throw new \RuntimeException('YouTube takes a video only: add one to the post.');
     }
 
-    // The "snippet" and "status" parts of the video: its title is the text's first line, the content's title when the text is empty, its description the lines after - the whole text for a single line. The "made for kids" declaration YouTube requires of every upload is the post's own choice, else the site's setting
+    // Video snippet and status: first line as title, rest as description, "made for kids" from post or site
     /** @return array<string, mixed> */
     private function resource(string $text, SocialContent $content): array
     {

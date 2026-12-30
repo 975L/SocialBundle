@@ -10,7 +10,7 @@
 
 namespace c975L\SocialBundle\Model;
 
-// One review as a source hands it over, before ReviewSynchronizer turns it into a Review row - normalized here so a source only ever has to translate its own vocabulary, never to know how reviews are stored
+// A normalized review from a source, which translates vocabulary without knowing storage
 readonly class ReviewData
 {
     public function __construct(

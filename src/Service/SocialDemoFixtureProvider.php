@@ -15,16 +15,7 @@ use c975L\UiBundle\Entity\Review;
 use c975L\UiBundle\Enum\ReviewStatus;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-/**
- * The reviews a demo site shows as coming back from Google, which is what this bundle brings a site.
- *
- * The entity is UiBundle's, the rows are this bundle's: they carry the source it syncs, an identifier only that
- * platform hands out and the deep link its attribution rules demand - none of which UiBundle has any business
- * inventing. A demo installed without this bundle then shows a site collecting its own reviews and nothing more.
- *
- * Published rather than pending: an imported review is already public where it was written, and the screen exists
- * to answer it, not to let it through. One of the two is left unanswered - it is the row the guided project opens.
- */
+// Demo Google reviews seeded by this bundle only, published as already public, one left unanswered for the guide
 class SocialDemoFixtureProvider implements DemoFixtureProviderInterface
 {
     // Written down rather than taken from the clock, so a reloaded demo does not have "two weeks ago" say something else in every take of the same recorded sequence

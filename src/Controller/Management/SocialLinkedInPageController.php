@@ -21,7 +21,7 @@ use Symfony\Component\HttpFoundation\Response;
 
 use function Symfony\Component\Translation\t;
 
-// The end of a LinkedIn Page connection when the member administers several Pages (see LinkedInOAuthController::page()): the whole connection held in the session, nothing written until one Page is picked on this screen - the same shape as SocialMetaPageController
+// Picks one of several LinkedIn Pages, the connection held in session and nothing written until then
 class SocialLinkedInPageController extends AbstractController
 {
     // The dashboard prefixes the AdminRoute name with its own route name (see SocialConnectionsController::ROUTE)

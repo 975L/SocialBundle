@@ -27,7 +27,7 @@ use Symfony\Component\Console\Output\OutputInterface;
 use Symfony\Component\Console\Style\SymfonyStyle;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// Sends the approved posts whose planned moment has come - scheduled every quarter of an hour (see SocialMaintenanceTaskProvider). "--url" prepares a draft of any page instead, planned at "--at" or the next quarter of an hour, "--dry-run" prints what each network would receive and sends nothing - the JPEG copy Meta would download is written, being the one the post will use
+// Sends due approved posts quarter-hourly; "--url" drafts a page, "--dry-run" sends nothing but writes Meta's JPEG
 #[AsCommand(
     name: 'c975l:social:publish',
     description: 'Sends the approved social network posts whose planned moment has come',

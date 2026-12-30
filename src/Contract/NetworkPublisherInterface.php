@@ -14,7 +14,7 @@ use c975L\SocialBundle\Model\MediaRules;
 use c975L\SocialBundle\Model\PostMedia;
 use c975L\UiBundle\Model\SocialContent;
 
-// One network the scheduled publication posts to - auto-tagged by interface (see c975LSocialBundle::build()), so a site adding a network of its own only implements it. Each network reads its own configs, the slugs staying its business
+// A network for scheduled publication, auto-tagged by interface, so sites add their own by implementing it
 interface NetworkPublisherInterface
 {
     // The name stored with each target ("bluesky")
@@ -29,7 +29,7 @@ interface NetworkPublisherInterface
     // The pictures and videos it takes with a post, checked before a post is approved (see SocialMediaChecker)
     public function getMediaRules(): MediaRules;
 
-    // Posts the text with the post's own medias, in their order - the content's image when it has none - and returns the network's id for it. Throws rather than reporting failure, so the target is marked failed with the network's own reason
+    // Posts with the post's medias in order, or the content image, returning the id and throwing on failure
     /** @param list<PostMedia> $medias */
     public function publish(string $text, SocialContent $content, array $medias = []): string;
 

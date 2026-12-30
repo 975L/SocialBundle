@@ -16,7 +16,7 @@ use c975L\SocialBundle\Entity\SocialPostTarget;
 use c975L\SocialBundle\Repository\SocialPostRepository;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// The publications calendar as an iCalendar feed (RFC 5545), subscribed to by its secret address from Outlook, Evolution or Google Calendar: one event of a quarter of an hour per post, from two months back to a year ahead, its state before its title, its networks as its categories. The other sites listed in "social-calendar-shared-feeds" follow, their name before their title - unless the feed is asked for its own posts only, as another site reads it (see SocialSharedCalendar)
+// iCalendar (RFC 5545) feed of publications by secret address, merging shared feeds unless own posts only
 class SocialCalendarFeed
 {
     // The config holding the secret part of the feed's address, empty until the calendar's screen creates it

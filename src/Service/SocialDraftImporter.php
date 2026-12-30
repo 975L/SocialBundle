@@ -20,7 +20,7 @@ use c975L\SocialBundle\Repository\SocialSlotRepository;
 use Doctrine\ORM\EntityManagerInterface;
 use Symfony\Component\HttpFoundation\File\File;
 
-// Drafts written elsewhere - each its own text, a network's own one in "texts" (kept until "text" changes once taken out of the file, as a text corrected by hand), picture or list of pictures (a carousel where the network makes one), a network's own ones in "medias" in place of them there, first comment, reshare on the member's profile and story, which no series draws from the site's contents - made at once from a JSON file (see c975l:social:draft), as one series so that its ending is announced like any other. Never sent before being read and approved, as every draft. A post given a "key" is imported again rather than twice: left as it is when unchanged, updated and taken back to a draft when it changed, never touched once it went out, taken back to a draft when its key left the file - a file gives every post a key, or none. A post saying the content it was written from ("source": "book:12") holds it as a series' draft does, so that nothing else posts it again - a content held by a post to come of another series being refused, the posts of the file sharing one at will - and goes out with its picture when "media" gives none
+// Drafts from JSON as one series, keyed posts updated rather than duplicated, nothing sent before approval
 class SocialDraftImporter
 {
     // The pictures' sha1, by path, each file read once
@@ -39,7 +39,7 @@ class SocialDraftImporter
     ) {
     }
 
-    // The drafts the file describes, checked before anything is written - every mistake listed at once, nothing written while there is one, a keyed post already gone out never checked since it is left as it went. The notes say what the import will do that the file may not expect. $baseDir is where the pictures' paths start
+    // Checks drafts before writing, listing all errors at once, sent keyed posts skipped, $baseDir for picture paths
     /**
      * @param array<mixed, mixed> $data
      *
@@ -81,7 +81,7 @@ class SocialDraftImporter
         return ['errors' => $errors, 'notes' => $this->notes($series, array_values(array_filter(array_column($all, 'key'))), $seriesPosts), 'drafts' => [] === $errors ? $drafts : []];
     }
 
-    // What is wrong across the posts of the file: a key given twice - a source may be shared, the same content going out on several networks or days - and a post without a key beside keyed ones, which would be made again at each import
+    // Flags duplicate keys (sources may repeat) and unkeyed posts beside keyed ones, recreated each import
     /**
      * @param list<array{at: ?\DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, made_for_kids: ?bool, texts: array<string, string>, medias: array<string, list<string>>}> $drafts
      *
@@ -111,7 +111,7 @@ class SocialDraftImporter
         return $errors;
     }
 
-    // What the import will do that the file may not expect: a series of its title already there, which a file without any key does not take up, and the posts to come whose key left the file, taken back to drafts
+    // Warns of an existing series title a keyless file ignores and of posts whose key left the file
     /**
      * @param list<string>     $keys
      * @param list<SocialPost> $seriesPosts
@@ -179,7 +179,7 @@ class SocialDraftImporter
         return [$post, []];
     }
 
-    // The posts the import would make or move to a minute another post holds - on the site, or in the file - whatever their networks: one post goes to several networks rather than two at the same minute. A post left where it is, gone out or gone by is never checked, so a file imported again keeps going
+    // Flags new or moved posts colliding on a minute, leaving unchanged or past ones so reimport still works
     /**
      * @param list<array{at: ?\DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, made_for_kids: ?bool, texts: array<string, string>, medias: array<string, list<string>>}> $drafts
      * @param array<int, ?SocialPost>                                                                                                                                                                                                                                                                                 $found
@@ -406,7 +406,7 @@ class SocialDraftImporter
         return [$name . ': "made_for_kids" needs youtube among its "networks".'];
     }
 
-    // The series and its drafts, saved - each picture copied, the file given being left where it is. The series of the same title is taken up again when the file gives a post a key, a keyed post found in it imported again rather than made twice; a file without any key makes a new series
+    // Saves the series and drafts copying pictures, reusing the titled series only when posts have keys
     /**
      * @param list<array{at: \DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, made_for_kids: ?bool, texts: array<string, string>, medias: array<string, list<string>>}> $drafts
      *
@@ -542,7 +542,7 @@ class SocialDraftImporter
         return null;
     }
 
-    // Whether a post already says everything the draft writes - its networks being the draft's ones: its text, its link, its picture read by its content, and the first comment, reshare and story of each target still to go where the network offers them
+    // Whether a post already matches the draft: text, link, picture and remaining targets' comment, reshare, story
     /** @param array{at: \DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, made_for_kids: ?bool, texts: array<string, string>, medias: array<string, list<string>>} $draft */
     private function sameAs(SocialPost $post, array $draft): bool
     {
@@ -620,7 +620,7 @@ class SocialDraftImporter
         return $this->hashes[$path] ??= sha1_file($path);
     }
 
-    // A draft written on its post: networks, text, a network's own one, link, first comment, reshare and story where the network offers them, and its pictures in place of any other - kept rather than copied again when they are the same
+    // Writes a draft onto its post, keeping identical pictures rather than copying them again
     /** @param array{at: \DateTimeImmutable, networks: list<string>, text: string, comment: ?string, reshare: ?string, story: bool, url: ?string, media: list<string>, key: ?string, source: ?string, repost: ?string, made_for_kids: ?bool, texts: array<string, string>, medias: array<string, list<string>>} $draft */
     private function write(SocialPost $post, array $draft): void
     {

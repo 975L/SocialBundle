@@ -18,7 +18,7 @@ use Doctrine\ORM\Event\PreRemoveEventArgs;
 use Doctrine\ORM\Events;
 use Symfony\Contracts\Cache\TagAwareCacheInterface;
 
-// "social_links" and "share_buttons_settings" are both non-pickable singleton kinds (see BlockRegistry's own "pickable" exclusion) - each edited through its own dedicated CRUD (SocialLinksCrudController/ShareButtonsSettingsCrudController), never through a Page's generic block picker, so there is exactly one Block row per kind, cached by SocialLinkExtension/ShareButtonsExtension under "singleton_block_{kind}"
+// Singletons "social_links" and "share_buttons_settings" have their own CRUD, cached as "singleton_block_{kind}"
 #[AsDoctrineListener(event: Events::postPersist)]
 #[AsDoctrineListener(event: Events::postUpdate)]
 #[AsDoctrineListener(event: Events::preRemove)]

@@ -16,7 +16,7 @@ use Symfony\Component\Form\Test\TypeTestCase;
 
 class SocialLinksDisplayTypeTest extends TypeTestCase
 {
-    // Pre-seeds a stub before TypeTestCase::setUp() runs, since it otherwise creates its own EventDispatcherInterface mock with no configured expectations - forms do dispatch events internally (PRE_SET_DATA...), which PHPUnit 13 now flags as "mock used without expectations"
+    // Pre-seeds a stub dispatcher, since TypeTestCase's mock without expectations is flagged by PHPUnit 13
     protected function setUp(): void
     {
         $this->dispatcher = $this->createStub(EventDispatcherInterface::class);

@@ -15,7 +15,7 @@ use Symfony\Component\HttpFoundation\File\File;
 use Vich\UploaderBundle\Mapping\PropertyMappingInterface;
 use Vich\UploaderBundle\Naming\NamerInterface;
 
-// A media uploaded for a post, stored under public/medias/social/ by a random name: a picture always as a JPEG, the one format every network takes (see SocialMediaUploadListener), a video with its own extension
+// Uploaded post media stored under a random name, pictures always as JPEG, videos keeping their extension
 /** @implements NamerInterface<SocialMedia> */
 class SocialMediaNamer implements NamerInterface
 {

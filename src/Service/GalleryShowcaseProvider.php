@@ -16,7 +16,7 @@ use c975L\UiBundle\Service\IconServiceInterface;
 use Symfony\Contracts\Translation\TranslatorInterface;
 use Twig\Environment;
 
-// Shows every visual style of "social_links_display"/"share_buttons_display", and the "google_reviews" carousel, in a block gallery/showcase (see UiBundle's GalleryShowcaseRegistry, consumed by the public block showcase). Neither fits BlockFixtureProviderInterface: both always render a site-wide singleton regardless of their own data (see SocialLinksDisplay.html.twig/ShareButtonsDisplay.html.twig) - rendered here instead, directly against the same underlying components/markup, with a fixed sample set of networks (Laurent's own picks, one set per showcase) instead of the real singleton/current page URL that real render depends on.
+// Showcases social, share and review styles with fixed samples, as singletons defeat BlockFixtureProviderInterface
 class GalleryShowcaseProvider implements GalleryShowcaseProviderInterface
 {
     private const array SOCIAL_LINKS_NETWORKS = ['facebook', 'bluesky', 'linkedin'];
@@ -35,19 +35,19 @@ class GalleryShowcaseProvider implements GalleryShowcaseProviderInterface
     public function getShowcases(): array
     {
         return [
-            // Stands in for "social_links_display" - same feature, just previewed here without the singleton lookup that block kind's real render depends on. Its own regular (empty) preview card is suppressed by the gallery once "kind" is set here, so it only shows up once.
+            // Preview of "social_links_display" without the singleton, its empty card suppressed by setting "kind"
             $this->translator->trans('label.gallery_showcase_social_links', [], 'social') => [
                 'description' => $this->translator->trans('label.gallery_showcase_social_links_description', [], 'social'),
                 'kind' => 'social_links_display',
                 'variants' => $this->socialLinksVariants(),
             ],
-            // Stands in for "share_buttons_display" - same feature, just previewed here with a fixed sample set of networks instead of the real "share_buttons_settings" singleton (and the current page's own URL) that block's real render depends on. Its own regular (data-less) preview card is suppressed by the gallery once "kind" is set here, so it only shows up once. No "wide" needed: _share-buttons.scss's visual rules (colors/sizes/shapes) aren't gated by the 768px breakpoint, only the base visibility is - same as _social.scss, so the gallery's own ".social-share { display:flex !important }" override (see the previewIframe macro) is enough on its own, in a normal-width card.
+            // Preview of "share_buttons_display" with sample networks, needing no "wide" as CSS override suffices
             $this->translator->trans('label.gallery_showcase_share_buttons', [], 'social') => [
                 'description' => $this->translator->trans('label.gallery_showcase_share_buttons_description', [], 'social'),
                 'kind' => 'share_buttons_display',
                 'variants' => $this->shareButtonsVariants(),
             ],
-            // Stands in for "google_reviews" - which reviews it shows is the moderation list's say, never the block's own data, so a plain fixture would render empty on a site holding none. Sample reviews fed to the same partial the block draws through instead
+            // Preview of "google_reviews" with sample reviews, as real content comes from the moderation list
             $this->translator->trans('label.gallery_showcase_google_reviews', [], 'social') => [
                 'description' => $this->translator->trans('label.gallery_showcase_google_reviews_description', [], 'social'),
                 'kind' => 'google_reviews',
@@ -92,7 +92,7 @@ class GalleryShowcaseProvider implements GalleryShowcaseProviderInterface
         ]);
     }
 
-    // One per SocialLinksType::ICON_STYLES choice - rendered via the same "blocks/SocialLinks.html.twig" adapter a real block uses, just fed sample links directly instead of through render_block(), without the site's own Google listing
+    // One card per SocialLinksType::ICON_STYLES through the real adapter with sample links and no Google listing
     private function socialLinksVariants(): array
     {
         $links = array_map(
@@ -113,7 +113,7 @@ class GalleryShowcaseProvider implements GalleryShowcaseProviderInterface
         return $variants;
     }
 
-    // One card per shape, then one per fill other than "solid" - not the 20 cells of the two axes crossed, which would bury what each setting actually does under repetition. Each axis is shown against the other's default, "solid" being what the shape cards already stand on. displayText stays at its real default (false): every button is a fixed 50-65px icon badge (see _share-buttons.scss), too narrow to fit a network name next to the icon without it overlapping/getting clipped - real integrators leave it off for the same reason, relying on the icon/brand color to identify the network and the button's own aria-label (already rendered regardless of displayText) for accessibility.
+    // One card per shape then per fill, not all crossed, with displayText off as buttons are too narrow for names
     private function shareButtonsVariants(): array
     {
         $icons = $this->iconService->getIcons();
@@ -135,7 +135,7 @@ class GalleryShowcaseProvider implements GalleryShowcaseProviderInterface
         return $variants;
     }
 
-    // "transparent" is wrapped in the stand-in band of sass/_share-buttons.scss: it carries no color of its own, so on the gallery's own page background its card would show an empty row. The class only declares custom properties, which inherit, so wrapping paints the band inside just as putting it on the band would - and does it without ShareButtons.html.twig, a real front-end template, growing a preview-only parameter.
+    // Wraps "transparent" in a stand-in band, else its card looks empty, without changing ShareButtons.html.twig
     private function renderShareButtons(array $buttons, string $shape, string $fill): string
     {
         $rendered = $this->twig->render('@c975LSocial/shareButtons/ShareButtons.html.twig', [

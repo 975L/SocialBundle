@@ -12,7 +12,7 @@ namespace c975L\SocialBundle\Service;
 
 use Symfony\Contracts\HttpClient\HttpClientInterface;
 
-// The TrueType file of a theme's font, the only format GD draws with while the site serves WOFF2 alone. Google Fonts answers a client that is not a browser with a TTF: it is fetched once by family and kept under var/, nothing being added to the site's public files
+// Fetches the theme font's TTF from Google Fonts for GD, once, into var/ rather than public files
 class SocialFontProvider
 {
     private const string DIRECTORY = 'var/social-fonts';

@@ -20,7 +20,7 @@ class ShareButtonsDefaultTest extends TestCase
         return (string) file_get_contents(\dirname(__DIR__, 2) . '/templates/shareButtons/default.html.twig');
     }
 
-    // UiBundle draws the hover button for whatever carries the url, but only mounts its controller on a ".blocks" collection - which a page composing no block at all never renders, the gallery's own screens among them
+    // UiBundle mounts the hover button controller only on ".blocks", absent on pages composing no block
     public function testTheBandMountsTheOverlayControllerItself(): void
     {
         $template = $this->template();

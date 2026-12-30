@@ -13,7 +13,7 @@ namespace c975L\SocialBundle\Contract;
 use c975L\SocialBundle\Entity\SocialPost;
 use Symfony\Component\Translation\TranslatableMessage;
 
-// A network asking, post by post, choices the text does not carry (TikTok's privacy, interactions, disclosure and consent): a form of its own on the post's screen, kept on the target, checked before the post is approved, then handed to the publication. Implemented beside NetworkPublisherInterface, the publication checking for it
+// A network asking per-post choices (TikTok privacy and consent), checked before approval and passed to publication
 interface PostOptionsPublisherInterface
 {
     // The form type of the choices, mapped to an array and built on the post's screen with whatever the network says live

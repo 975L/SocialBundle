@@ -25,20 +25,19 @@ class SocialLinksType extends AbstractBlockType
 {
     protected const string TRANSLATION_DOMAIN = 'social';
 
-    // Matches the ".social-links--{style}" variants styled in sass/_social.scss. Public: the block showcase renders one card per style (see GalleryShowcaseProvider) and must not carry a second copy of the list
+    // Matches the ".social-links--{style}" variants, public so the showcase need not copy the list
     public const ICON_STYLES = ['minimal', 'colored', 'outline', 'text'];
 
     public function buildForm(FormBuilderInterface $builder, array $options): void
     {
         $builder
-            // Optional lead-in rendered centered above the icon row (see templates/blocks/SocialLinks.html.twig) - left empty, nothing at all is rendered, not even an empty wrapper. TrixEditorType, the editor every other rich-text field of the ecosystem uses: its widget/assets are registered dashboard-wide (see ConfigBundle's DashboardController), so nothing extra is needed here
+            // Optional lead-in above the icons in TrixEditorType, rendering nothing when empty
             ->add('intro', TrixEditorType::class, [
                 'label' => 'label.intro',
                 'help' => 'label.intro_help',
                 'required' => false,
             ])
-            // Whether every icon keeps its plain, monochrome color (inheriting the surrounding text color), gets a solid brand-colored badge behind it (white icon on top), or a lighter brand-colored ring that fills in on hover - same Font Awesome glyph in every case (see SocialLinkExtension::getSocialLinkIcon()), just recolored via CSS (sass/_social.scss), mirroring share_buttons()'s own per-network coloring/styles
-            // "text" is the one that shows no glyph at all, the network's name standing as the link - a footer row set as words, where a row of marks would compete with the site's own. It prints the label whatever the box below says (see templates/blocks/SocialLinks.html.twig): with the icon gone, an entry without it would have nothing left to click
+            // Icon style as plain, badge or ring, "text" showing only the name and always printing the label
             ->add('iconStyle', ChoiceType::class, [
                 'label' => 'label.icon_style',
                 'choices' => array_combine(
@@ -49,7 +48,7 @@ class SocialLinksType extends AbstractBlockType
                 // Hooked by assets/js/social-links-preview.js to refresh the live preview below (see SocialLinksCrudController) on change
                 'attr' => ['data-social-links-icon-style-select' => true],
             ])
-            // Whether the label is rendered as visible text next to the icon, for every entry - still used as aria-label/alt regardless. No empty_data: an unchecked checkbox submits no value at all, indistinguishable from "never touched" - empty_data would force it back to true on every submit, making it impossible to actually uncheck it once saved.
+            // Visible label toggle, without empty_data which would recheck an unchecked box on every save
             ->add('displayLabel', CheckboxType::class, [
                 'label' => 'label.display_label',
                 'required' => false,

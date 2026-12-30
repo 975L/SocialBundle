@@ -23,7 +23,7 @@ use Symfony\Component\Console\Output\OutputInterface;
 use Symfony\Component\Console\Style\SymfonyStyle;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// Tells "email-to" of the posts planned until the day after tomorrow still waiting on a network's approval, a draft never going out and the dashboard's alert being seen only when opened. Scheduled once each morning (see SocialMaintenanceTaskProvider), each post told from two days ahead until approved, a draft made later told too
+// Each morning alerts "email-to" of posts due within two days still unapproved, including later drafts
 #[AsCommand(
     name: 'c975l:social:drafts:reminder',
     description: 'Emails the social posts due until the day after tomorrow still in draft',

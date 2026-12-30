@@ -26,7 +26,7 @@ use Doctrine\Persistence\ManagerRegistry;
 use PHPUnit\Framework\Attributes\RequiresPhpExtension;
 use PHPUnit\Framework\TestCase;
 
-// The planned run and the calendar are read through these queries, a fetch join filtering the very collection it loads being the classic way to get them wrong: run on SQLite in memory rather than on a stub that would only echo what it was told
+// Queries run on in-memory SQLite, as fetch joins filtering their own collection fail on stubs
 #[RequiresPhpExtension('pdo_sqlite')]
 class SocialPostRepositoryTest extends TestCase
 {

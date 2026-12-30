@@ -16,7 +16,7 @@ use c975L\UiBundle\Repository\ReviewRepository;
 use c975L\UiBundle\Service\ReviewCollectionSourceProvider;
 use Twig\Attribute\AsTwigFunction;
 
-// What the "google_reviews" block draws (see blocks/GoogleReviews.html.twig): the imported Google reviews the moderation list leaves displayed, whatever "ui-enable-reviews" says - that switch governs what visitors write here, not what a platform already published
+// Imported Google reviews left displayed, regardless of "ui-enable-reviews" which governs visitor reviews
 class GoogleReviewsExtension
 {
     public function __construct(
@@ -25,7 +25,7 @@ class GoogleReviewsExtension
     ) {
     }
 
-    // Each card carries the variables ReviewItem.html.twig reads, mapped as the "collection" block maps them (see UiBundle's CollectionRuntime), so the two draws of a review never drift apart. The average covers every displayed review, never the "limit" first ones: a figure over a subset would turn the subset into a selection
+    // Cards mapped like the "collection" block, the average covering all displayed reviews, not only "limit"
     /**
      * @return array{items: array<int, array<string, mixed>>, count: int, average: float|null, listingUrl: string|null}
      */

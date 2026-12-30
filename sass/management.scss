@@ -7,7 +7,7 @@
  */
 @use '_social-brand-colors.scss';
 
-/* The back-office screens of the publication: the calendar (management/social_calendar.html.twig) and the network badges it shares with them. Loaded on the management screens only, through the ui.management_stylesheet tag */
+// Styles of the publication's back-office calendar and network badges, loaded on management screens only
 
 /* A network as a small badge: its own glyph, white on its official colour - greyed while the site is not connected to it */
 .social-network-badge {

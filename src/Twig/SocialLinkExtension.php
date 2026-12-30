@@ -21,7 +21,7 @@ use Twig\Attribute\AsTwigFunction;
 
 class SocialLinkExtension
 {
-    // The tag of the cached singleton and of every render of it, dropped when the block is saved (SingletonBlockCacheInvalidationListener) or the Google listing url changes (GoogleReviewsCacheInvalidationListener)
+    // Tag of the cached singleton and renders, dropped on block save or Google listing url change
     public const string CACHE_TAG = 'singleton_block_' . self::KIND;
 
     // Kind of the "social_links" singleton Block (see SocialLinksCrudController)
@@ -49,7 +49,7 @@ class SocialLinkExtension
     ) {
     }
 
-    // Cross-request cache: this singleton Block is read on every page rendering the site-wide footer links, and barely ever changes - invalidated by SingletonBlockCacheInvalidationListener whenever it's saved/removed. Safe to cache the entity directly: SocialLinks.html.twig (the "social_links" kind's own template, reached through render_block()) only ever reads block.data, never block.media/block.user
+    // Cross-request cache of the footer links Block, safe since its template only reads block.data
     #[AsTwigFunction('social_link_block')]
     public function getSocialLinkBlock(): ?Block
     {
@@ -61,7 +61,7 @@ class SocialLinkExtension
         });
     }
 
-    // Resolves a SocialLinkEntryType "network" key to its icon path - always the same flat Font Awesome glyph regardless of the block's "iconStyle" (see SocialLinksType), which only recolors it via CSS (sass/_social.scss), not a separate icon asset
+    // Maps a "network" key to one flat icon whatever "iconStyle", which only recolors it via CSS
     #[AsTwigFunction('social_link_icon')]
     public function getSocialLinkIcon(string $network): ?string
     {

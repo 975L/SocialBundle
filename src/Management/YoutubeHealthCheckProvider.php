@@ -16,7 +16,7 @@ use c975L\SocialBundle\Service\GoogleOAuthClient;
 use c975L\SocialBundle\Service\YoutubeClient;
 use Symfony\Component\Routing\Generator\UrlGeneratorInterface;
 
-// Whether the YouTube channel's refresh token still works, revoked by a password change or ended after seven days while the Google Cloud project is in testing, every planned video then failing. Run from c975l:health-check:run only, as it goes to Google's token endpoint
+// Checks the YouTube refresh token, revocable or 7-day in testing, only in health-check as it calls Google
 class YoutubeHealthCheckProvider implements HealthCheckProviderInterface
 {
     use SkippedRowTrait;

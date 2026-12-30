@@ -12,7 +12,7 @@ namespace c975L\SocialBundle\Service;
 
 use c975L\SocialBundle\Entity\SocialSlot;
 
-// The moments the slots of the template week fall on: every week, one week in two counted from the week it starts, a rank of the month or a date of the month. Nothing is read nor written, so the prolongation, the import and the week's screen share the same reckoning
+// Template slot moments by frequency, pure computation shared by prolongation, import and week screen
 class SocialSlotCalendar
 {
     // How far the moments are looked for, two years of days: a slot never falling within them falls nowhere

@@ -22,7 +22,7 @@ use Symfony\Component\OptionsResolver\OptionsResolver;
 
 use function Symfony\Component\Translation\t;
 
-// TikTok's own screen, as its Content Sharing Guidelines require it before a post: the account it goes out on, a privacy picked among the ones the account offers with none picked beforehand, the interactions off until ticked and greyed when the account turned them off, the commercial disclosure, then the consent - read live from TikTok each time the post's screen opens
+// TikTok's required pre-post screen (privacy, interactions, disclosure, consent), read live each time
 class TikTokOptionsType extends AbstractType
 {
     // TikTok's policies the consent refers to

@@ -10,7 +10,7 @@
 
 namespace c975L\SocialBundle\Contract;
 
-// A network that answers its own post with a first comment, where the link goes when the post leaves it out - LinkedIn showing a post carrying a link to fewer people. Implemented beside NetworkPublisherInterface, the publication checking for it
+// A network adding a first comment for the link, as LinkedIn shows posts carrying a link to fewer people
 interface FirstCommentPublisherInterface
 {
     // Comments the post $postId as the account that posted it, returning the comment's id. Throws rather than reporting failure, the post itself staying published

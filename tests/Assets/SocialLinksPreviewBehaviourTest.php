@@ -12,8 +12,7 @@ namespace c975L\SocialBundle\Tests\Assets;
 
 use PHPUnit\Framework\Attributes\Group;
 
-// assets/js/social-links-preview.js, and assets/js/social-link-network-toggle.js beside it - the two halves of the social links screen
-// The preview has one rule that is not in the form at all: "text" hides the icons through the stylesheet alone, so the label is all that is left and is forced on whatever the checkbox says - exactly as the real render does. A checkbox that says one thing and a preview that shows another is the whole failure this screen has to avoid
+// Tests both social links scripts, notably "text" style forcing the label like the real render
 #[Group('browser')]
 class SocialLinksPreviewBehaviourTest extends JsCase
 {

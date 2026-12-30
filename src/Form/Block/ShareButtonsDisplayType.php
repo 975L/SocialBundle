@@ -15,7 +15,7 @@ use c975L\UiBundle\Form\Block\HasAnchorFieldTrait;
 use c975L\UiBundle\Service\BlockAnchorSlugger;
 use Symfony\Component\Form\FormBuilderInterface;
 
-// Data form of the "share_buttons_display" block kind - carries no display data of its own: this block only points at the site-wide "share_buttons_settings" singleton (see ShareButtonsSettingsCrudController). Its single field is the in-page anchor every other section-level kind offers (see UiBundle's README, "Anchors"), so a menu entry can link straight to the share band instead of the block being unreachable from a navbar
+// Block form only pointing to the share settings singleton, its one field the anchor for menu links
 class ShareButtonsDisplayType extends AbstractBlockType
 {
     use HasAnchorFieldTrait;

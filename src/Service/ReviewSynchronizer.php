@@ -17,8 +17,7 @@ use c975L\UiBundle\Enum\ReviewStatus;
 use c975L\UiBundle\Repository\ReviewRepository;
 use Doctrine\ORM\EntityManagerInterface;
 
-// Pulls every configured source into UiBundle's Review table, which also holds what visitors write here - the two are the same thing seen from two sides, and only $source tells them apart
-// The one place that writes imported reviews, so a source only ever reads its platform and hands back ReviewData
+// Pulls every source into UiBundle's Review table beside visitor reviews, the only place writing imported ones
 class ReviewSynchronizer
 {
     /**
@@ -64,7 +63,7 @@ class ReviewSynchronizer
         $drifted = false;
 
         foreach ($source->fetch() as $data) {
-            // Google paginates on the mutable updateTime, so the same review can come back on two pages of one run - persisting it twice would break the whole flush on its unique source/externalId. The first pass is the freshest, hence the skip
+            // Skips duplicates from Google's paging on mutable updateTime, which would break the flush on source/externalId
             if (isset($seen[$data->externalId])) {
                 $drifted = true;
                 continue;
@@ -72,7 +71,7 @@ class ReviewSynchronizer
 
             $seen[$data->externalId] = true;
 
-            // Published on arrival only: the platform moderated it already, and holding it back would show a site's own reviews as more recent than the ones it re-publishes. A review already held keeps whatever the moderation list's switch made of it, so a hidden one stays hidden
+            // Published on arrival only as the platform moderated it, existing reviews keeping their visibility
             $review = $this->reviewRepository->findOneFromSource($name, $data->externalId) ?? new Review()->setStatus(ReviewStatus::Published);
             $review->setSource($name);
 
@@ -81,7 +80,7 @@ class ReviewSynchronizer
             ++$count;
         }
 
-        // Only when the run brought something back, in a stable order: a fetch answering empty on a revoked token would wipe every review, and a review seen twice means another one moved onto a page already read, absent here without being gone
+        // Deletes missing reviews only when results came back, since an empty fetch on a revoked token would wipe all
         if ([] !== $seen && !$drifted) {
             foreach ($this->reviewRepository->findMissing($name, array_keys($seen)) as $removed) {
                 $this->entityManager->remove($removed);
@@ -91,7 +90,7 @@ class ReviewSynchronizer
         return $count;
     }
 
-    // The source stays authoritative on every field it serves, reply included: a reply removed on the platform has to disappear here too, or the site keeps showing an answer its author has withdrawn. The status is not one of them - whether the site shows the review is its own decision
+    // The source is authoritative on all fields including removed replies, except status which the site decides
     private function fill(Review $review, ReviewData $data): void
     {
         $review

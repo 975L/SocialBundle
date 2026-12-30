@@ -17,7 +17,7 @@ use Symfony\Component\DependencyInjection\ContainerBuilder;
 
 class c975LSocialBundleTest extends TestCase
 {
-    // Mirrors how Symfony's own kernel invokes it (BundleExtension::load() builds the ContainerConfigurator and calls loadExtension() for us), so this also validates that config/services.yaml itself parses and wires without error
+    // Loads the extension as Symfony's kernel does, validating that config/services.yaml parses and wires
     public function testLoadExtensionImportsServicesYaml(): void
     {
         $container = new ContainerBuilder();
@@ -27,7 +27,7 @@ class c975LSocialBundleTest extends TestCase
         $this->assertTrue($container->hasDefinition(ShareButtonsService::class));
     }
 
-    // The glob in config/services.yaml registers everything under src/, so a new folder holding anything but services (DTOs, interfaces, entities) must be excluded or the consuming app's container stops compiling - this asserts every auto-registered class really is autowirable, which is what a real compile() would refuse
+    // services.yaml registers all of src/, so this asserts each class is autowirable, else containers fail
     public function testEveryAutoRegisteredClassIsAnAutowirableService(): void
     {
         $container = new ContainerBuilder();
@@ -60,7 +60,7 @@ class c975LSocialBundleTest extends TestCase
         }
     }
 
-    // Same real-kernel-hook approach as loadExtension() above (BundleExtension::prepend() calls prependExtension() for us) - asset_mapper needs this path so Twig's asset()/importmap can resolve "@c975l/social-bundle" to the bundle's own assets/ directory
+    // Declares assets/ to AssetMapper, so "@c975l/social-bundle" resolves; prependExtension() is called through BundleExtension::prepend()
     public function testPrependExtensionRegistersAssetMapperPathForBundleAssets(): void
     {
         $container = new ContainerBuilder();

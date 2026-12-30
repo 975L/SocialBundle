@@ -336,7 +336,7 @@ class BlueskyOAuthClientTest extends TestCase
         $this->assertSame('DPoP fresh', end($this->requests)['headers']['authorization']);
     }
 
-    // A blob never travels before the server's nonce of the moment is known: a bodiless request reads it before each upload, which then goes once, signed with it - the nonce kept from an earlier call having expired meanwhile
+    // Each upload first fetches the current nonce with a bodiless request, then goes once
     public function testABlobWaitsForTheServerNonce(): void
     {
         $this->config[BlueskyOAuthClient::SESSION_SLUG] = (string) json_encode([...$this->pending(), 'did' => 'did:plc:abc', 'pds' => 'https://pds.example', 'accessToken' => 'fresh', 'refreshToken' => 'refresh-fresh', 'expiresAt' => time() + 1800]);

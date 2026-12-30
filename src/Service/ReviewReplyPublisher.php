@@ -15,8 +15,7 @@ use c975L\SocialBundle\Contract\ReviewsSourceInterface;
 use c975L\UiBundle\Contract\ReviewReplyPublisherInterface;
 use c975L\UiBundle\Entity\Review;
 
-// Pushes an answer written in the back office back to the platform it belongs to - the only write an imported review ever gets, its text and its rating being the author's
-// Reached through the contract UiBundle declares (it owns the review and the screen answering it), so a site bringing no platform at all still gets a moderation screen that knows there is nothing to push
+// Pushes the back-office reply to the source platform, the only write an imported review gets, via UiBundle's contract
 class ReviewReplyPublisher implements ReviewReplyPublisherInterface
 {
     /**

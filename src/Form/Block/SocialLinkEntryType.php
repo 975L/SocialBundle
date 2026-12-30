@@ -19,12 +19,12 @@ use Symfony\Component\Form\Extension\Core\Type\UrlType;
 use Symfony\Component\Form\FormBuilderInterface;
 use Symfony\Component\OptionsResolver\OptionsResolver;
 
-// One entry of SocialLinksType::$links - plain array (no entity, stored straight into the parent Block's JSON "data" column). "network" drives label/icon at render time (see SocialLinkExtension and SocialLinks.html.twig), so they're never stored here - leaving it empty is the escape hatch for a network with no icon in public/icons/ (or bundles/*/icons/), via customLabel/customIcon.
+// A link entry as a plain array, "network" giving label and icon, empty allowing customLabel/customIcon
 class SocialLinkEntryType extends AbstractBlockType
 {
     protected const string TRANSLATION_DOMAIN = 'social';
 
-    // Curated on purpose, not the full IconServiceInterface::getIcons(): that also serves UiBundle's generic UI glyphs (alerts, faces, arrows...), which have no business showing up as a "network" choice. Every key here is expected to have a public/icons/{key}.svg (see README).
+    // Curated list excluding UiBundle's generic glyphs, each key needing public/icons/{key}.svg
     private const array NETWORKS = [
         'applepodcasts', 'behance', 'blogger', 'bluesky', 'deezer', 'discord', 'dribbble', 'email',
         'facebook', 'flickr', 'github', 'instagram', 'line', 'linkedin', 'mastodon', 'medium',

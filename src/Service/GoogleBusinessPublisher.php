@@ -17,7 +17,7 @@ use c975L\SocialBundle\Model\MediaRules;
 use c975L\SocialBundle\Model\PostMedia;
 use c975L\UiBundle\Model\SocialContent;
 
-// Posts on the Google listing the site was connected to (the reviews' connection, see GoogleBusinessClient): a "What's new" post, its text the summary, one picture - the post's own, the content's otherwise - served as a JPEG, and the content's address behind a "Learn more" button, a link written in the text not being one there. Ticked by hand only (see OnDemandPublisherInterface)
+// Google "What's new" post with summary, JPEG picture and a "Learn more" button, ticked by hand only
 class GoogleBusinessPublisher implements NetworkPublisherInterface, OnDemandPublisherInterface
 {
     public const string NAME = 'google';
@@ -84,7 +84,7 @@ class GoogleBusinessPublisher implements NetworkPublisherInterface, OnDemandPubl
         return $media?->onContent($content) ?? $content;
     }
 
-    // The body of POST .../localPosts: a standard post, in the content's language or the site's default one, Google filing a post without any as English, its picture and its button left out when it has none - the content's address taken out of the text, the template's own putting it there, since the button carries it
+    // localPosts body with a language since Google defaults to English, content url moved to the button
     /** @return array<string, mixed> */
     private function post(string $text, SocialContent $content, bool $preview = false): array
     {

@@ -15,7 +15,7 @@ use c975L\ConfigBundle\Management\HealthCheckProviderInterface;
 use c975L\SocialBundle\Service\TikTokClient;
 use Symfony\Component\Routing\Generator\UrlGeneratorInterface;
 
-// The TikTok tokens renew themselves nightly (see TikTokRefreshCommand): an access token over for more than a day and a half says the refresh stopped working, a refresh token past its end that the account has to connect again. Read from the config only, no call to TikTok
+// Reads TikTok token ends from config only, as they renew nightly
 class TikTokHealthCheckProvider implements HealthCheckProviderInterface
 {
     use SkippedRowTrait;

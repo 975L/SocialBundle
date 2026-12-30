@@ -23,7 +23,7 @@ use Symfony\Component\Translation\TranslatableMessage;
 
 use function Symfony\Component\Translation\t;
 
-// Posts the post's video on the connected TikTok account, the text as its caption. TikTok fetches the video itself from the site, whose domain has to be verified in the app; it then processes it for a few minutes, followed here up to five minutes before handing back. TikTok asks the choices of its own screen post by post - privacy, interactions, commercial disclosure, consent - made on the post's screen (see TikTokOptionsType) and checked before the post is approved. Until TikTok audits the app, every post stays private, on an account set private
+// Posts the video, TikTok pulling from the verified domain, private until the app is audited
 class TikTokPublisher implements NetworkPublisherInterface, PostOptionsPublisherInterface
 {
     // What a caption accepts, in UTF-16 units
@@ -62,7 +62,7 @@ class TikTokPublisher implements NetworkPublisherInterface, PostOptionsPublisher
         return self::MAX_LENGTH;
     }
 
-    // From developers.tiktok.com/doc/content-posting-api-media-transfer-guide: one video, no picture; MP4, MOV or WebM, 4 GB at most, 3 seconds to 10 minutes - the account's own limit, often 3 minutes, checked with its choices
+    // TikTok limits: MP4, MOV or WebM, 4 GB, 3 s to 10 min, the account's own limit checked with choices
     public function getMediaRules(): MediaRules
     {
         return new MediaRules(
@@ -194,7 +194,7 @@ class TikTokPublisher implements NetworkPublisherInterface, PostOptionsPublisher
         throw new \RuntimeException('TikTok takes a video only: add one to the post.');
     }
 
-    // The "post_info" of the post: the caption, and the choices made on the post's screen - the interactions off unless ticked, as TikTok requires them by default, and off whatever was ticked when $creator, the account asked live, turned them off. A choice left undone, or a privacy the account no longer offers, throws: nothing goes out that was not agreed to
+    // Builds "post_info" with interactions off unless ticked, throwing on unmade or unavailable choices
     /**
      * @param array{privacy_options: list<string>, comment_disabled: bool, duet_disabled: bool, stitch_disabled: bool}|null $creator
      *

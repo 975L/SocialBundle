@@ -20,7 +20,7 @@ use Symfony\Component\HttpFoundation\Response;
 
 use function Symfony\Component\Translation\t;
 
-// The end of the Meta connection (see MetaOAuthController::callback()): the Pages the account manages, held in the session, one of them becoming the site's - picked on this screen, or stored straight away when it is the only one
+// Picks which of the account's Pages, held in session, becomes the site's, or stores the only one at once
 class SocialMetaPageController extends AbstractController
 {
     // The dashboard prefixes the AdminRoute name with its own route name (see SocialConnectionsController::ROUTE)

@@ -7,7 +7,7 @@
  */
 import { Controller } from "@hotwired/stimulus";
 
-// Opens a share link in a small centered popup instead of a full navigation - migrated from c975L/ShareButtonsBundle's functions.js, scoped to "[data-controller=shareButtonsPopup]" via data-action instead of a global ".btn-share" listener
+// Opens share links in a centered popup instead of navigating, scoped by data-action
 export default class extends Controller {
     // The address the server built the share links with, before a page script (a calculator writing its choices into it) moves it on
     connect() {

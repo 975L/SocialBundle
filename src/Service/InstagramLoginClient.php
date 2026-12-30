@@ -12,7 +12,7 @@ namespace c975L\SocialBundle\Service;
 
 use c975L\ConfigBundle\Service\ConfigServiceInterface;
 
-// The connection of an Instagram professional account by Instagram Login, with no Facebook Page, for an account Meta refuses to link to one (see MetaGraphClient for the other way). Same calls as the Page's on graph.instagram.com, through the same seam, with a token of the account's own: it lasts 60 days and only renews itself before that end, which the nightly c975l:social:instagram:refresh sees to. The app is the one Meta's dashboard names under "API setup with Instagram login", with its own id and secret, the account an Instagram tester of it: in development mode it needs no App Review
+// Instagram Login connection without a Facebook Page, 60-day token renewed nightly, no App Review in dev
 class InstagramLoginClient
 {
     use ConfigValuesTrait;

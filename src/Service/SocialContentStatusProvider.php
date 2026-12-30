@@ -16,7 +16,7 @@ use c975L\SocialBundle\Repository\SocialPostRepository;
 use c975L\UiBundle\Contract\SocialContentStatusProviderInterface;
 use c975L\UiBundle\Model\SocialContentStatus;
 
-// Tells the bundles owning the contents which ones a post holds (see SocialContentStatusProviderInterface), as its own content or through a media picked from one: reserved at its planned moment until it goes out on a network, published at that moment after. A media taken off a post frees its content, nothing being kept of it
+// Tells content owners which contents posts hold, reserved until sent, published after, freed when media is removed
 class SocialContentStatusProvider implements SocialContentStatusProviderInterface
 {
     public function __construct(

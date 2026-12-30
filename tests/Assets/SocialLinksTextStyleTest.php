@@ -12,7 +12,7 @@ namespace c975L\SocialBundle\Tests\Assets;
 
 use PHPUnit\Framework\TestCase;
 
-// "text" is the one icon style showing no glyph at all, the network's name standing as the link - a footer row set as words. It spans a template, a stylesheet and the back-office preview's own script, and it only holds together if the three agree: hence one test over the three files rather than three unrelated ones
+// One test over template, stylesheet and preview script, which must agree on the "text" icon style
 class SocialLinksTextStyleTest extends TestCase
 {
     private function read(string $path): string
@@ -29,7 +29,7 @@ class SocialLinksTextStyleTest extends TestCase
         $this->assertStringContainsString('{% if not textOnly and icon is not empty %}', $template);
     }
 
-    // With the glyph gone the label is all that is left: an entry showing neither would have nothing to click, so the "display label" box loses its say under this style rather than being able to empty the row
+    // Without a glyph the "display label" box loses its say, or entries would be empty
     public function testTheTemplateForcesTheLabelUnderTheTextStyle(): void
     {
         $template = $this->read('templates/blocks/SocialLinks.html.twig');
@@ -37,7 +37,7 @@ class SocialLinksTextStyleTest extends TestCase
         $this->assertStringContainsString('{% if textOnly or displayLabel is not defined or displayLabel %}', $template);
     }
 
-    // A custom entry may be saved with no label at all: under the text style the glyph is gone too, so without this fallback the row would render an empty <a> - nothing to click, and an empty accessible name everywhere else
+    // Unlabelled custom entries need a fallback in text style, else an empty <a> with no accessible name
     public function testBothTemplatesFallBackToTheUrlWhenTheCustomLabelIsEmpty(): void
     {
         foreach (['templates/blocks/SocialLinks.html.twig', 'templates/management/social_links_preview_theme.html.twig'] as $file) {
@@ -84,7 +84,7 @@ class SocialLinksTextStyleTest extends TestCase
         }
     }
 
-    // The back-office preview renders every glyph and lets CSS decide (see social_links_preview_theme.html.twig), where the real row prints none - without this rule an editor would be shown a style the page never renders
+    // Preview renders all glyphs and CSS hides them, without which the editor sees a style never rendered
     public function testTheStylesheetHidesThePreviewIconsUnderTheTextStyle(): void
     {
         $css = $this->read('sass/_social.scss');

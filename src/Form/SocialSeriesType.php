@@ -31,7 +31,7 @@ use Symfony\Component\Validator\Context\ExecutionContextInterface;
 
 use function Symfony\Component\Translation\t;
 
-// What a series of drafts is (see SocialSeriesGenerator): how many, from when, at which pace, on which networks, and its texts - one text, an instruction for the site's AI, or the sources' next contents - a picture or a video going with every draft written here
+// Settings of a drafts series: count, start, pace, networks, texts and a media for each draft
 class SocialSeriesType extends AbstractType
 {
     // A series is prolonged as it comes to its end, rather than planned for a year

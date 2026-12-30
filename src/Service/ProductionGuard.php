@@ -12,7 +12,7 @@ namespace c975L\SocialBundle\Service;
 
 use Symfony\Component\DependencyInjection\Attribute\Autowire;
 
-// Whether this environment acts on the networks for real: a database imported locally or in staging holds production's tokens, the vault key being the same, and spending a single-use refresh token or posting there would end production's connection or post on its accounts
+// Guards against acting on networks from imported databases holding production tokens
 class ProductionGuard
 {
     public function __construct(

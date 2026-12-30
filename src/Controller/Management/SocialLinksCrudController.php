@@ -32,7 +32,7 @@ use Symfony\Contracts\Translation\TranslatorInterface;
 
 use function Symfony\Component\Translation\t;
 
-// Manages the site-wide "social_links" Block outside of any Page's block collection, reusing UiBundle's generic Block/data JSON storage - no dedicated entity/table. Its "kind" is fixed (never chosen), so the site-wide footer can render it via BlockRepository::findOneByKind() without it needing to be attached to a page first (see SiteBundle's SocialLinks Twig component). Tagged "pickable: false" in services.yaml, so it's deliberately absent from the normal per-page block picker - it's a singleton, editable only here, to avoid editors accidentally creating independent, separately-filled copies of it on individual pages.
+// Edits the fixed-kind "social_links" Block, not pickable so editors cannot create separate copies
 class SocialLinksCrudController extends AbstractCrudController
 {
     private const string KIND = 'social_links';
@@ -50,7 +50,7 @@ class SocialLinksCrudController extends AbstractCrudController
         return Block::class;
     }
 
-    // Redirects to editing the existing singleton instead of letting a second "social_links" Block be created - BlockRepository::findOneByKind() (used by the front-end renderer) has no ordering, so a duplicate row silently makes the newest links invisible instead of erroring
+    // Redirects to the existing singleton, as findOneByKind() is unordered and a duplicate hides the newest links
     #[\Override]
     public function new(AdminContext $context): KeyValueStore | Response
     {
@@ -90,7 +90,7 @@ class SocialLinksCrudController extends AbstractCrudController
             ->setEntityLabelInSingular(t('label.social_links', [], 'social'))
             ->setEntityLabelInPlural(t('label.social_links', [], 'social'))
             ->setEntityPermission($this->configService->get('site-role-editor'))
-            // EasyAdmin's new/edit templates apply "ea.crud.formThemes only", which drops the app-wide twig.form_themes (where UiBundle registers icon_picker_theme.html.twig) entirely - without this, the icon field silently falls back to a plain text input, no picker at all.
+            // Restores the icon picker theme that EasyAdmin's "ea.crud.formThemes only" drops, else a plain text input
             ->addFormTheme('@c975LUi/form/icon_picker_theme.html.twig')
             // Overrides how each SocialLinkEntryType is rendered inside the "links" CollectionType - see the template for why this is needed instead of EasyAdmin's default rendering.
             ->addFormTheme('@c975LSocial/management/social_link_entry_form_theme.html.twig')
@@ -131,7 +131,7 @@ class SocialLinksCrudController extends AbstractCrudController
     #[\Override]
     public function configureFields(string $pageName): iterable
     {
-        // Read once for the preview field below - only actually populated on New/Edit, where getContext()->getEntity()->getInstance() is already resolved by the time configureFields() runs (see AbstractCrudController::edit()/new())
+        // Read once for the preview, only populated on New/Edit where the entity is already resolved
         $data = $this->getContext()?->getEntity()?->getInstance()?->getData() ?? [];
 
         return [
@@ -145,7 +145,7 @@ class SocialLinksCrudController extends AbstractCrudController
     private function indexFields(): array
     {
         return [
-            // "data" (the Block's JSON column) holds data.links, an array of {network, url, customLabel, customIcon} - listed by its own template. The property name is made up (not "data"): giving a real, Doctrine-mapped property to a generic Field makes EasyAdmin silently rebuild it into an ArrayField (same reason HiddenField is used below for the form), which ignores the template. A fake property name keeps it "virtual"; setValue('') then prevents EasyAdmin from trying (and failing) to read that fake property straight off the entity.
+            // Fake property name keeps the virtual field on its template, since a mapped one becomes an ArrayField
             Field::new('socialLinksList', t('label.social_links', [], 'social'))
                 ->onlyOnIndex()
                 ->setValue('')
@@ -158,7 +158,7 @@ class SocialLinksCrudController extends AbstractCrudController
     private function formFields(): array
     {
         return [
-            // HiddenField, not Field/TextField: "data" is a Doctrine JSON column, so a plain Field::new() gets silently rebuilt by EasyAdmin into an ArrayField, which force-injects CollectionType-style "entry_type"/"allow_add"/... options that SocialLinksType doesn't declare, crashing the form. TextField avoids that rebuild but its own configurator then throws instead, because it requires the raw value to be a string/Stringable, and "data" is an array. HiddenField has no dedicated configurator at all, so nothing inspects or reshapes the value or options; setFormType() below fully takes over as intended. HiddenField has no dedicated JS of its own, unlike CollectionField/ArrayField which enqueue "field-collection.js" (the script behind the "add new item"/"delete" buttons). Since the nested CollectionType inside SocialLinksType renders those same buttons through EasyAdmin's generic form theme, the script must be added manually here or clicking "add" does nothing.
+            // HiddenField since other field types reshape the "data" array, adding field-collection.js by hand for add/delete
             HiddenField::new('data')
                 ->setLabel(t('label.social_links', [], 'social'))
                 ->setFormType(SocialLinksType::class)
@@ -171,7 +171,7 @@ class SocialLinksCrudController extends AbstractCrudController
     private function previewFields(array $data): array
     {
         return [
-            // Static preview of the links as last saved (see SocialLinksPreviewType for why it doesn't live-update as entries are edited above). "mapped" => false: same reason as "data" above would need if it weren't already routed entirely through setFormType() - here it's this field itself that has no matching Block property, so Symfony's form data mapper would otherwise crash trying to read/write it.
+            // Static preview of saved links, unmapped since Block has no such property for the data mapper
             Field::new('socialLinksPreview')
                 ->setLabel(t('label.preview', [], 'social'))
                 ->setValue('')

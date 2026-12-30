@@ -20,7 +20,7 @@ use Symfony\Component\Console\Output\OutputInterface;
 use Symfony\Component\Console\Style\SymfonyStyle;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// The token of an Instagram connected with no Facebook Page lasts 60 days and can only be renewed before that end: renewed nightly once it nears it, the connection never lapses, even on a site posting nothing for months. A renewal Instagram refuses is mailed to "email-to", the account having to connect again - the first night it fails and 3 days before the token ends, the nights between only warning. Scheduled nightly (see SocialMaintenanceTaskProvider)
+// Renews Page-less Instagram tokens (60 days) nightly before expiry, mailing refusals the first night and 3 days out
 #[AsCommand(
     name: 'c975l:social:instagram:refresh',
     description: 'Renews the Instagram token before it expires',

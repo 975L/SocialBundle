@@ -29,7 +29,7 @@ use Twig\Loader\ArrayLoader;
 
 use function Symfony\Component\DependencyInjection\Loader\Configurator\service;
 
-// Twig with TwigComponent and EasyAdmin's `ea:*` components wired as EasyAdmin wires them, so the bundle's templates render the HTML a back-office page gets - the dashboard aside, its admin context being none (FontAwesome icons, no prefix)
+// Twig wired like EasyAdmin so templates render real back-office HTML, without admin context
 class TemplateTestKernel extends Kernel
 {
     use MicroKernelTrait;

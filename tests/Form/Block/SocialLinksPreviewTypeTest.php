@@ -17,14 +17,14 @@ use Symfony\Component\Form\Test\TypeTestCase;
 
 class SocialLinksPreviewTypeTest extends TypeTestCase
 {
-    // Pre-seeds a stub before TypeTestCase::setUp() runs, since it otherwise creates its own EventDispatcherInterface mock with no configured expectations - forms do dispatch events internally (PRE_SET_DATA...), which PHPUnit 13 now flags as "mock used without expectations"
+    // Pre-seeds a stub dispatcher, since TypeTestCase's mock without expectations is flagged by PHPUnit 13
     protected function setUp(): void
     {
         $this->dispatcher = $this->createStub(EventDispatcherInterface::class);
         parent::setUp();
     }
 
-    // Dedicated block prefix so social_links_preview_theme.html.twig can override just this field's widget - see the class-level comment for why (EasyAdmin only honors setTemplatePath() on index/detail, never on New/Edit)
+    // Custom block prefix to override the widget, as setTemplatePath() is ignored on New/Edit
     public function testGetParentAndBlockPrefixEnableTheDedicatedFormTheme(): void
     {
         $type = new SocialLinksPreviewType();

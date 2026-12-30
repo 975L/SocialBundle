@@ -13,7 +13,7 @@ namespace c975L\SocialBundle\Contract;
 use c975L\SocialBundle\Model\PostMedia;
 use c975L\UiBundle\Model\SocialContent;
 
-// A network that shows the post's video or picture as a story too, for 24 hours, right after the post. A story created through the API takes no text, link nor sticker, so it never leads to the post: its picture carries the post's title and the site's name (see SocialStoryComposer). Implemented beside NetworkPublisherInterface, the publication checking for it
+// A network also showing the media as a 24 h story, which via API takes no link, so its picture carries title and site
 interface StoryPublisherInterface
 {
     // Publishes $video as a story when the post has one, $content's image drawn as a story otherwise, returning the story's id. Throws rather than reporting failure, the post itself staying published

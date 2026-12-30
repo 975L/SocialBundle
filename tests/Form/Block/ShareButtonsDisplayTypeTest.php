@@ -18,7 +18,7 @@ use Symfony\Component\String\Slugger\AsciiSlugger;
 
 class ShareButtonsDisplayTypeTest extends TypeTestCase
 {
-    // Pre-seeds a stub before TypeTestCase::setUp() runs, since it otherwise creates its own EventDispatcherInterface mock with no configured expectations - forms do dispatch events internally (PRE_SET_DATA...), which PHPUnit 13 now flags as "mock used without expectations"
+    // Pre-seeds a stub dispatcher, since TypeTestCase's mock without expectations is flagged by PHPUnit 13
     protected function setUp(): void
     {
         $this->dispatcher = $this->createStub(EventDispatcherInterface::class);
@@ -32,7 +32,7 @@ class ShareButtonsDisplayTypeTest extends TypeTestCase
         return [new ShareButtonsDisplayType(new BlockAnchorSlugger(new AsciiSlugger()))];
     }
 
-    // Only the anchor: the "share_buttons_display" block kind points at the "share_buttons_settings" singleton (see ShareButtonsSettingsCrudController) for everything it displays, and holds nothing else of its own
+    // Only the anchor: "share_buttons_display" points to the singleton for everything else
     public function testBuildFormAddsOnlyTheAnchorField(): void
     {
         $form = $this->factory->create(ShareButtonsDisplayType::class);

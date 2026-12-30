@@ -1,4 +1,4 @@
-{# The panel a card opens beside the calendar (see SocialCalendarController::renderPanel()): its buttons go through the same move as a drag, so a post planned here and a post dropped there are one and the same thing #}
+{# Calendar card panel whose buttons use the same move as a drag, so both behave identically #}
 {% import '@c975LSocial/management/social_calendar.html.twig' as calendar %}
 {# The full screen of the post a link away, for what the panel leaves to it: the text every network's own is cut from, rephrased #}
 <div class="social-calendar-panel-head">
@@ -101,7 +101,7 @@
             {% for media in medias %}
                 <li {% if editable %}data-social-calendar-target="media" data-post-id="{{ post.id }}"{% endif %} data-media-id="{{ media.id }}">
                     {% if media.video %}
-                        {# A moment in rather than the first frame, often black, and a play sign over it: a video reads as one at a glance. Focusable and opened by Enter or Space too, a <button> around it keeping the media from being dragged (see mediaTargetConnected) #}
+                        {# Video shows a later frame and play sign, focusable and keyboard opened, the button keeping it undraggable #}
                         <video src="{{ media.publicPath }}#t=1" preload="metadata" muted tabindex="0" role="button" data-action="click->social-calendar#zoom keydown.enter->social-calendar#zoom keydown.space->social-calendar#zoom" title="{{ 'label.social_calendar_media_play'|trans({}, 'social') }}" aria-label="{{ 'label.social_calendar_media_play'|trans({}, 'social') }}"></video>
                         <span class="social-calendar-panel-play" aria-hidden="true"><i class="fa fa-play"></i></span>
                     {% else %}

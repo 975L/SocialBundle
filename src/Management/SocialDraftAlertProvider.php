@@ -18,7 +18,7 @@ use c975L\SocialBundle\Repository\SocialPostRepository;
 use Symfony\Component\Routing\Generator\UrlGeneratorInterface;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// A draft never goes out, and nothing says so when its moment passes: the posts planned within a day still waiting on a network's approval are said on the dashboard, the calendar opening on the first of them
+// Warns on the dashboard of posts due within a day still unapproved, a draft never going out and nothing else saying so
 class SocialDraftAlertProvider implements AlertProviderInterface
 {
     // How far ahead a draft is worth saying, on the dashboard as by email (see DraftsReminderCommand) - a calendar day, so that one morning's window ends where the next one's starts across a clock change

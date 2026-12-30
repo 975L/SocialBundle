@@ -17,7 +17,7 @@ use c975L\SocialBundle\Model\MediaRules;
 use c975L\SocialBundle\Model\PostMedia;
 use c975L\UiBundle\Model\SocialContent;
 
-// Posts on the connected member's own LinkedIn profile, or on the Page connected instead (see LinkedInClient::author()), as an article card - the link, its title and the content's image, which LinkedIn does not fetch itself from an API post and is uploaded first - or with the post's own pictures or video
+// Posts to the profile or Page as an article card, uploading the image since LinkedIn does not fetch it
 class LinkedInPublisher implements NetworkPublisherInterface, FirstCommentPublisherInterface, ProfileResharePublisherInterface
 {
     // What a post's commentary accepts
@@ -45,7 +45,7 @@ class LinkedInPublisher implements NetworkPublisherInterface, FirstCommentPublis
         return self::MAX_LENGTH;
     }
 
-    // From learn.microsoft.com/linkedin/marketing/community-management/shares: Images API (JPG, GIF, PNG under 36,152,320 pixels), MultiImage API (2 to 20 pictures), Videos API (MP4, 3 s to 30 min, 75 KB to 500 MB)
+    // LinkedIn limits: images under 36,152,320 pixels, 2 to 20 pictures, MP4 3 s to 30 min and 75 KB to 500 MB
     public function getMediaRules(): MediaRules
     {
         return new MediaRules(
@@ -132,7 +132,7 @@ class LinkedInPublisher implements NetworkPublisherInterface, FirstCommentPublis
         return null === $media->alt || '' === $media->alt ? ['id' => $urn] : ['id' => $urn, 'altText' => $media->alt];
     }
 
-    // The body of the Posts API: public, in the main feed, the link as an article card with the one picture as thumbnail - several pictures go as a multi-image post and a video as itself, the link staying in the text; a post written with no link shows its media alone, or its text alone
+    // Posts API body: link as article card with thumbnail, or multi-image or video with the link in text
     /**
      * @param list<array{id: string, altText?: string}> $medias
      *
@@ -161,7 +161,7 @@ class LinkedInPublisher implements NetworkPublisherInterface, FirstCommentPublis
         return $body;
     }
 
-    // The commentary is "little text" for LinkedIn: these characters are its markup, and posted raw they cut the text or vanish. A hashtag is the one kept as markup, written the way LinkedIn links it - matched first, so the underscore inside one is escaped within it rather than ending it
+    // Escapes LinkedIn "little text" markup characters except hashtags, matched first to keep underscores
     private function commentary(string $text): string
     {
         return (string) preg_replace_callback(

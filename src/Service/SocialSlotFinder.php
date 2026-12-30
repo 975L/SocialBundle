@@ -13,7 +13,7 @@ namespace c975L\SocialBundle\Service;
 use c975L\SocialBundle\Entity\SocialSlot;
 use c975L\SocialBundle\Repository\SocialPostRepository;
 
-// The free moments of slots of the template week, or of any moments: those no other post holds, the ones held passed over and said with the post holding them - what a prolongation and the re-laying of drafts both plan on
+// Free slot moments with those held by other posts reported, used by prolongation and the re-laying of drafts
 class SocialSlotFinder
 {
     // How many times the slots are read again past minutes already held, before giving up on finding the count
@@ -25,7 +25,7 @@ class SocialSlotFinder
     ) {
     }
 
-    // The next $count free moments of the slots after $after, none past $until, the posts of $exceptIds - the ones being moved - holding nothing; and the minutes passed over with the title of the post holding them
+    // Next $count free slot moments after $after up to $until, ignoring $exceptIds and reporting skips
     /**
      * @param list<SocialSlot> $slots
      * @param list<int>        $exceptIds

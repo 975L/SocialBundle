@@ -20,7 +20,7 @@ use c975L\SocialBundle\Model\PostComment;
 use c975L\SocialBundle\Model\PostMedia;
 use c975L\UiBundle\Model\SocialContent;
 
-// Posts on the Instagram professional account connected by Instagram Login when there is one (see InstagramLoginClient), otherwise on the one linked to the site's Facebook Page, with the Page's own token. Instagram takes nothing without a picture or a video: one picture as a JPEG framed to 4:5 so the grid cuts next to nothing off it (see SocialImageExporter), one video as a reel with its cover taken past any fade-in, several as a carousel. A link in a caption is not clickable on Instagram: a template meant for it says so ("link in bio") rather than relying on the url
+// Posts media to Instagram, via Instagram Login or the linked Page, captions having no clickable links
 class InstagramPublisher implements NetworkPublisherInterface, StoryPublisherInterface, CommentCountPublisherInterface
 {
     // What a caption accepts
@@ -36,7 +36,7 @@ class InstagramPublisher implements NetworkPublisherInterface, StoryPublisherInt
     // The moment of a reel its cover is taken from, within the 3 s a reel lasts at least: its first frame is often black, a fade-in starting there
     private const int COVER_OFFSET = 2000;
 
-    // Instagram fetches and processes each media before it can be published: asked again this many times, this many seconds apart - a video taking minutes where a picture takes seconds (a sleep counting for nothing in PHP's time limit)
+    // Polls Instagram's media processing before publishing, sleep not counting in PHP's time limit
     private const int STATUS_ATTEMPTS = 10;
     private const int VIDEO_STATUS_ATTEMPTS = 100;
 
@@ -70,7 +70,7 @@ class InstagramPublisher implements NetworkPublisherInterface, StoryPublisherInt
         return self::MAX_LENGTH;
     }
 
-    // developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media: JPEG only, 8 MB, 4:5 to 1.91:1; a carousel of up to 10 pictures and videos mixed; a REELS video of 3 s to 15 min and 300 MB
+    // Instagram limits: JPEG 8 MB, 4:5 to 1.91:1, carousel of 10, REELS 3 s to 15 min and 300 MB
     public function getMediaRules(): MediaRules
     {
         return new MediaRules(
@@ -143,7 +143,7 @@ class InstagramPublisher implements NetworkPublisherInterface, StoryPublisherInt
         return new CommentCount((int) ($media['comments_count'] ?? 0), isset($media['permalink']) ? (string) $media['permalink'] : null);
     }
 
-    // The comments on the media, its replies left out - what instagram_business_manage_comments (instagram_manage_comments on a Page) opens, a connection made before refused. Meta's order not being documented, a page as long as it gives is sorted here
+    // Top-level comments, needing the manage comments permission older connections lack, sorted here
     public function latestComments(string $externalId, int $limit, ?string $postUrl = null): array
     {
         $comments = [];

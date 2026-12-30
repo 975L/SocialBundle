@@ -611,7 +611,7 @@ class SocialCalendarControllerTest extends TestCase
         $this->assertSame([0, 1], array_map(static fn (SocialMedia $media): int => $media->getPosition(), $this->rendered['medias']->getValues()));
     }
 
-    // A media is kept for a network the post goes to, or for every network again - one it does not go to ignored unless the media already had it - and the panel answered warns of what the networks would refuse
+    // A media is kept for posted networks or all, others ignored unless already set, with refusals warned
     public function testAMediaIsKeptForANetworkOfThePost(): void
     {
         $this->addMedias(1, 2, 3);

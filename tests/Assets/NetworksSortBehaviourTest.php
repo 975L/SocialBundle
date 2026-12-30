@@ -12,7 +12,7 @@ namespace c975L\SocialBundle\Tests\Assets;
 
 use PHPUnit\Framework\Attributes\Group;
 
-// assets/js/share-buttons-networks-sort.js dragged for real, in a browser that lays the list out: no hidden order field, the networks are saved in the order their checkboxes sit in the document, so what is checked is that the form leaves in the new order - getBoundingClientRect deciding it, which an emulated DOM answers zero to
+// Real-browser drag test, order being the DOM order of checkboxes, which an emulated DOM cannot measure
 #[Group('browser')]
 class NetworksSortBehaviourTest extends JsCase
 {

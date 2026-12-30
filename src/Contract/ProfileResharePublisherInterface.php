@@ -10,7 +10,7 @@
 
 namespace c975L\SocialBundle\Contract;
 
-// A network posting as a Page that shares the post again on the profile of the member who connected it, so the post reaches the member's own network too. Implemented beside NetworkPublisherInterface, the publication checking for it
+// A Page network that reshares the post on the connecting member's profile to reach their network too
 interface ProfileResharePublisherInterface
 {
     // Whether the posts go out as a Page, a profile having nothing to share again on itself

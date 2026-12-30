@@ -1,6 +1,6 @@
 {% extends '@EasyAdmin/page/content.html.twig' %}
 
-{# A series of drafts to generate (see SocialPostCrudController::generateSeries()) - EasyAdmin's form theme for the layout, UiBundle's putting Donovan under its text, a page of its own not getting the dashboard's. A field only one pace or one mode reads is shown with it alone (see assets/js/social-series.js) #}
+{# Series form using EasyAdmin and UiBundle themes, fields shown only for their pace or mode #}
 {% form_theme form with ['@EasyAdmin/crud/form_theme.html.twig', '@c975LUi/form/block_theme.html.twig'] %}
 
 {% block main %}

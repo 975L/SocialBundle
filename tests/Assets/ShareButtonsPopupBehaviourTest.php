@@ -12,8 +12,7 @@ namespace c975L\SocialBundle\Tests\Assets;
 
 use PHPUnit\Framework\Attributes\Group;
 
-// assets/js/share-buttons-popup.js, the one thing standing between a reader sharing a page and a reader leaving it
-// The two halves both have to hold: the navigation is refused, and a window is opened in its place. Either one alone is a bug - a refused navigation with no window is a share button that does nothing at all, and a window with no refusal takes the reader off the page they were reading
+// Tests the share popup refuses navigation and opens a window, both needed or the button is broken
 #[Group('browser')]
 class ShareButtonsPopupBehaviourTest extends JsCase
 {

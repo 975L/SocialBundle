@@ -55,7 +55,7 @@ class ShareButtonsSettingsCrudControllerTest extends TestCase
         return $translator;
     }
 
-    // AdminUrlGenerator is final (can't be stubbed), but every one of its own dependencies is an interface - building a real instance with those stubbed lets new() below exercise the exact same URL-generation code path the real app uses, instead of faking its return value
+    // AdminUrlGenerator is final, so a real one with stubbed interfaces exercises real url generation
     private function createAdminUrlGenerator(?AdminRouteGeneratorInterface $adminRouteGenerator = null): AdminUrlGenerator
     {
         $adminContextProvider = $this->createStub(AdminContextProviderInterface::class);
@@ -206,7 +206,7 @@ class ShareButtonsSettingsCrudControllerTest extends TestCase
         );
     }
 
-    // A plain Field/TextField gets silently rebuilt by EasyAdmin against a JSON column - HiddenField has no dedicated configurator, so setFormType() below fully takes over as intended (see the class-level comment on the controller)
+    // A plain Field is rebuilt by EasyAdmin on a JSON column, while HiddenField lets setFormType() take over
     public function testConfigureFieldsDataFieldUsesHiddenShareButtonsSettingsType(): void
     {
         $controller = $this->createController(null);
@@ -229,7 +229,7 @@ class ShareButtonsSettingsCrudControllerTest extends TestCase
         $this->assertFalse($previewField->getAsDto()->getFormTypeOption('mapped'));
     }
 
-    // Redirects to editing the existing singleton instead of letting a second "share_buttons_settings" Block be created (see the class-level comment on the controller); the no-existing-block branch delegates to parent::new(), which needs full EasyAdmin/container wiring (event dispatcher, security voter, form factory...) disproportionate to this pure-unit suite, so it's left untested here
+    // Redirects to the existing singleton, the parent::new() branch left untested as it needs full wiring
     public function testNewRedirectsToEditWhenSingletonAlreadyExists(): void
     {
         $existing = new Block();
@@ -239,7 +239,7 @@ class ShareButtonsSettingsCrudControllerTest extends TestCase
         $blockRepository = $this->createStub(BlockRepository::class);
         $blockRepository->method('findOneByKind')->willReturn($existing);
 
-        // AdminUrlGenerator itself folds crudControllerFqcn/crudAction into the resolved route name (dropping them from the query string), so the meaningful assertion for this controller's own logic is that it hands the right controller FQCN, action and entity ID through to that resolution step - not the exact final URL, which is EasyAdmin's concern
+        // Asserts controller, action and id passed to AdminUrlGenerator, not the url, which is EasyAdmin's concern
         $adminRouteGenerator = $this->createMock(AdminRouteGeneratorInterface::class);
         $adminRouteGenerator->expects($this->once())
             ->method('findRouteName')

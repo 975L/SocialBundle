@@ -26,7 +26,7 @@ use Symfony\Component\Validator\Validation;
 
 class SocialLinksTypeTest extends TypeTestCase
 {
-    // Pre-seeds a stub before TypeTestCase::setUp() runs, since it otherwise creates its own EventDispatcherInterface mock with no configured expectations - forms do dispatch events internally (PRE_SET_DATA...), which PHPUnit 13 now flags as "mock used without expectations"
+    // Pre-seeds a stub dispatcher, since TypeTestCase's mock without expectations is flagged by PHPUnit 13
     protected function setUp(): void
     {
         $this->dispatcher = $this->createStub(EventDispatcherInterface::class);
@@ -73,7 +73,7 @@ class SocialLinksTypeTest extends TypeTestCase
         );
     }
 
-    // No empty_data: an unchecked checkbox submits no value at all, indistinguishable from "never touched" - empty_data would force it back to true on every submit, making it impossible to actually uncheck it once saved
+    // No empty_data, which would recheck an unchecked box on every submit
     public function testDisplayLabelFieldIsOptionalCheckboxWithoutEmptyData(): void
     {
         $form = $this->factory->create(SocialLinksType::class);

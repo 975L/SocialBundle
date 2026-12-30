@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.50.1
+
+License headers and shorter comments
+
+- License header on every source file (30/12/2026)
+- Comments: shortened, one line each, in English (30/12/2026)
+
 ## v2.50.0
 
 YouTube: "made for kids" answered post by post

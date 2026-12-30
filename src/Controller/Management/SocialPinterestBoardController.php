@@ -21,7 +21,7 @@ use Symfony\Component\HttpFoundation\Response;
 
 use function Symfony\Component\Translation\t;
 
-// The board the pins go on, read from the connected account each time rather than held in the session as LinkedIn's Pages are (see SocialLinkedInPageController): the tokens are already stored, the board alone being left to pick. A single board is taken at once, none sends the owner to create one on Pinterest
+// Picks the pin board, read from the account each time, a single one taken at once and none sending to Pinterest
 class SocialPinterestBoardController extends AbstractController
 {
     // The dashboard prefixes the AdminRoute name with its own route name (see SocialConnectionsController::ROUTE)

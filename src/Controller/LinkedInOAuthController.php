@@ -23,7 +23,7 @@ use Symfony\Component\Routing\Generator\UrlGeneratorInterface;
 
 use function Symfony\Component\Translation\t;
 
-// The two routes of the LinkedIn connection, the same shape as the Meta one (see MetaOAuthController): the member consents, and the site keeps the token the posts on the member's profile, or on a Page they administer, are made with, and the refresh token LinkedIn hands a Page app. One callback for both, so the redirect url declared in the app stays the same
+// LinkedIn connect and callback routes, shared by profile and Page so the declared redirect url stays the same
 class LinkedInOAuthController extends AbstractController
 {
     use OAuthStateTrait;

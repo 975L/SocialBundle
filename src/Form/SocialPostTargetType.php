@@ -65,7 +65,7 @@ class SocialPostTargetType extends AbstractType
                 ]);
             }
 
-            // Offered on a network posting as a Page, the text the post is shared again with on the member's own profile - left empty, it is not. Still shown while a text is held, for one the network no longer takes to be emptied
+            // Reshare text for Page networks, empty meaning none, still shown when held so it can be cleared
             if ($this->socialPublisher->supportsReshare($target->getNetwork()) || null !== $target->getReshare()) {
                 $event->getForm()->add('reshare', TextareaType::class, [
                     'label' => t('label.social_post_reshare', [], 'social'),

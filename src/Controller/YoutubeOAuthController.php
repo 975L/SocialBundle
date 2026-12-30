@@ -22,7 +22,7 @@ use Symfony\Component\Routing\Generator\UrlGeneratorInterface;
 
 use function Symfony\Component\Translation\t;
 
-// The two routes of the YouTube connection, the same shape as the LinkedIn one (see LinkedInOAuthController): the channel's owner consents with the Google OAuth client the site already holds, and the site keeps the refresh token and which channel it reaches
+// YouTube connect and callback routes using the site's Google OAuth client, keeping the refresh token and channel
 class YoutubeOAuthController extends AbstractController
 {
     use OAuthStateTrait;

@@ -18,7 +18,7 @@ use Symfony\Contracts\HttpClient\Exception\ExceptionInterface;
 use Symfony\Contracts\HttpClient\HttpClientInterface;
 use Symfony\Contracts\HttpClient\ResponseInterface;
 
-// The other sites publishing on the same accounts, read from their calendar feeds (see SocialCalendarFeed) so one calendar shows them all: one site per entry of "social-calendar-shared-feeds", {"Name": "address of its feed"}. Each feed is asked for its own posts only, on the public network alone, all of them at once with a short timeout and kept a few minutes - a feed down, garbled or private leaves its site out and says so, never breaking the calendar
+// Reads other sites' calendar feeds with short timeout and cache, a broken one reported without failing
 class SocialSharedCalendar
 {
     // The config listing the other sites' feeds - their addresses being their keys, it is sensitive

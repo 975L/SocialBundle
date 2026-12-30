@@ -33,7 +33,7 @@ use Symfony\Contracts\Translation\TranslatorInterface;
 
 use function Symfony\Component\Translation\t;
 
-// Manages the site-wide "share_buttons_settings" singleton (networks + style used by share_buttons_default(), see ShareButtonsExtension), reusing UiBundle's generic Block/data JSON storage - no dedicated entity/table, no "ui.block" tag of its own (this singleton is never placed on a page or rendered via render_block() - same as "social_links" - see SocialLinksCrudController for the pattern this mirrors). Its pickable pointer, "share_buttons_display", is a separate block kind (see services.yaml) that lets editors drop these same settings into a specific page's block flow.
+// Edits the "share_buttons_settings" singleton in Block JSON, with no table, "share_buttons_display" pointing to it
 class ShareButtonsSettingsCrudController extends AbstractCrudController
 {
     private const string KIND = 'share_buttons_settings';
@@ -68,7 +68,7 @@ class ShareButtonsSettingsCrudController extends AbstractCrudController
         return Block::class;
     }
 
-    // Redirects to editing the existing singleton instead of letting a second "share_buttons_settings" Block be created - see SocialLinksCrudController::new() for why a duplicate row is a silent bug, not a hard error
+    // Redirects to editing the existing singleton, since a duplicate "share_buttons_settings" row fails silently
     #[\Override]
     public function new(AdminContext $context): KeyValueStore | Response
     {
@@ -151,7 +151,7 @@ class ShareButtonsSettingsCrudController extends AbstractCrudController
                 ->onlyOnIndex()
                 ->setValue('')
                 ->formatValue(static fn (mixed $value, Block $entity): string => implode(', ', $entity->getData()['networks'] ?? [])),
-            // Shows the same defaults the form and the Twig function fall back to (see ShareButtonsSettingsType/ShareButtonsExtension), a singleton still carrying the single "style" this pair replaced having none of the two saved
+            // Shows the form's defaults, as singletons still holding the old single "style" have neither value saved
             Field::new('shareButtonsStyle', t('label.style', [], 'social'))
                 ->onlyOnIndex()
                 ->setValue('')
@@ -170,7 +170,7 @@ class ShareButtonsSettingsCrudController extends AbstractCrudController
                 ->setFormType(ShareButtonsSettingsType::class)
                 ->onlyOnForms(),
 
-            // Live preview updated client-side (see assets/js/share-buttons-preview.js) as the style <select> and the "networks" checkboxes above change, or are drag-reordered (see assets/js/share-buttons-networks-sort.js). Field::setTemplatePath() is only honored on index/detail pages, never on New/Edit (EasyAdmin's CrudFormType always builds a real Symfony form field there instead) - ShareButtonsStylePreviewType + its form theme widget block render the actual preview markup. "mapped" => false: unlike onlyOnIndex() fields above, this one is onlyOnForms(), so EasyAdmin builds a real Symfony form field for it (CrudFormType::buildForm()) - setValue('') alone only overrides EasyAdmin's own display value, but Symfony's form data mapper still tries reading the (fake, non-existent) property off Block directly, crashing with "Can't get a way to read the property". Unmapping it skips that read entirely.
+            // Live preview through ShareButtonsStylePreviewType, unmapped since Block has no such property to read
             Field::new('shareButtonsStylePreview')
                 ->setLabel(t('label.style_preview', [], 'social'))
                 ->setValue('')

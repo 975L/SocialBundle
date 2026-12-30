@@ -62,7 +62,7 @@ class MenuProvider implements MenuProviderInterface
         ];
     }
 
-    // The networks the site connects to, gathered on one screen of tiles rather than one link each; the calendar - the posts, the series and the drafts reached from it - and the template week, screens of their own rather than lists of entities
+    // All network connections on one tile screen, with the calendar and template week as separate screens
     public function getLinks(): array
     {
         return [

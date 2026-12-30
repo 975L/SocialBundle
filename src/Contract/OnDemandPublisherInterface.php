@@ -10,7 +10,7 @@
 
 namespace c975L\SocialBundle\Contract;
 
-// A network ticked by hand only, post by post: left out of the drafts prepared from a content, of a new post and of the networks a series form ticks first - a Google listing, read by whoever looks the business up, taking a few posts that count rather than every one the site sends out
+// A network ticked by hand per post, left out of drafts and series defaults, such as a Google listing
 interface OnDemandPublisherInterface
 {
 }

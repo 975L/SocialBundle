@@ -36,7 +36,7 @@ use Psr\Log\LoggerInterface;
 use Symfony\Component\Lock\LockFactory;
 use Symfony\Component\Translation\TranslatableMessage;
 
-// The publication on the site's networks: prepares a post as a draft planned for a moment - one target per configured network, each with its own text - which the planned run sends once approved, or the screen's "Publish" at once. Every method answers the same report, keyed by network: ['status' => a SocialPostStatus value or "dry_run", 'message' => the post's id there or the network's refusal, 'payload' => what would be sent, on a dry run only]
+// Prepares and publishes posts per network, every method returning status, message and dry-run payload
 class SocialPublisher
 {
     public const string DRY_RUN = 'dry_run';
@@ -115,7 +115,7 @@ class SocialPublisher
         return array_keys($this->allNetworks());
     }
 
-    // The planned run, every quarter of an hour: every approved post whose moment has come, sent on all its approved networks, keyed "#<post id> <network>" - each result carrying its post's id and its network, the key being only what is printed
+    // Quarter-hourly run sending due approved posts, results keyed "#<post id> <network>"
     /** @return array<string, array<string, mixed>> */
     public function publishPlanned(bool $dryRun = false): array
     {
@@ -134,7 +134,7 @@ class SocialPublisher
         return $report;
     }
 
-    // One draft per moment, the next content with a picture each time, $sources narrowing them to some sources or groups of them (the keys of getSourceChoices()) - never sent until approved. Fewer when the contents run out, a dated source only passing over the moments without content, none while no network is connected
+    // Prepares one draft per moment from next contents with pictures, fewer when sources run out
     /**
      * @param list<\DateTimeImmutable> $moments
      * @param list<string>             $sources
@@ -214,7 +214,7 @@ class SocialPublisher
         }
     }
 
-    // The refusal email's "Send again", or the calendar panel's for $network alone: only the targets a network refused, a draft never reviewed staying a draft - null while a "Publish" of the same post is sending it
+    // Resends only refused targets, leaving drafts alone, null while a "Publish" of the post is sending
     /** @return ?array<string, array<string, mixed>> */
     public function retryFailed(SocialPost $post, ?string $network = null): ?array
     {
@@ -307,7 +307,7 @@ class SocialPublisher
         }
     }
 
-    // A post written on its screen, planned at $at and ticked on every network connected but those of videos alone, ticked once a video is added, and those ticked by hand only - one empty text each, written from the post's text once it is saved (see rewriteTargets())
+    // Manual post on every connected network except video-only and hand-ticked ones, texts written on save
     public function createManual(\DateTimeImmutable $at): SocialPost
     {
         $post = new SocialPost(SocialPost::SOURCE_MANUAL, bin2hex(random_bytes(8)), '', '', null, $at);
@@ -327,7 +327,7 @@ class SocialPublisher
         return array_any(iterator_to_array($this->sources, false), static fn (SocialContentSourceInterface $source): bool => $source instanceof DatedSocialContentSourceInterface && ([] === $scopes || isset($scopes[$source->getSourceType()])));
     }
 
-    // Whether the contents left among $sources can be counted: every source picked lists them, none choosing by date - a source handing out only its next content, or one per day, says nothing of how many are left
+    // Whether remaining contents can be counted, false if a source hands out one at a time or by date
     /** @param list<string> $sources */
     public function countsFreeContents(array $sources): bool
     {
@@ -339,7 +339,7 @@ class SocialPublisher
         );
     }
 
-    // A post planned at $at from the next content of $sources (see prepareDrafts()), with no network yet: its text and its networks are its caller's - null when no network is connected, the sources ran out or hold nothing for $at. $pictured false takes a content without a picture too, for a caller giving the post its own media
+    // Post from the next content with no network yet, null if none connected or nothing for $at
     /** @param list<string> $sources */
     public function createFromSources(\DateTimeImmutable $at, array $sources, bool $pictured = true): ?SocialPost
     {
@@ -368,7 +368,7 @@ class SocialPublisher
         return '' === $id ? null : $this->findContent($type, $id);
     }
 
-    // Whether a content is held by a post still to come outside a series - what an imported draft cannot take, the posts of its own file sharing it at will and a content gone out being posted again when a person chose it
+    // Whether a coming post outside a series holds the content, which an imported draft cannot take
     public function isHeldOutside(string $sourceType, string $sourceId, ?SocialSeries $series): bool
     {
         $now = new \DateTimeImmutable();
@@ -376,7 +376,7 @@ class SocialPublisher
         return array_any($this->postRepository->findBySourceIds($sourceType, [$sourceId]), static fn (SocialPost $post): bool => (null === $series || $post->getSeries() !== $series) && $post->getPlannedAt() > $now && !$post->hasGoneOut());
     }
 
-    // Whether a content is still free: held by no post, nor gone out within its source's repeat delay - $except, the post asking, not counting when it holds it itself. A source not installed here has nothing free
+    // Whether a content is held by no post nor sent within its repeat delay, excluding $except
     public function isFree(string $sourceType, string $sourceId, ?SocialPost $except = null): bool
     {
         if (null !== $except && $except->getSourceType() === $sourceType && $except->getSourceId() === $sourceId) {
@@ -392,7 +392,7 @@ class SocialPublisher
         return false;
     }
 
-    // The contents still free in each source, or in the ones named: up to $limit of each for a source that lists them, its next one alone for a source that only hands them out one by one - what a post written elsewhere is chosen among (see c975l:social:contents)
+    // Free contents per source up to $limit, only the next one for sources that hand them out singly
     /**
      * @param list<string> $sourceTypes
      *
@@ -465,7 +465,7 @@ class SocialPublisher
         return $source?->findContents($this->excludedIds($source), '' === $scope ? [] : [$scope], $limit) ?? [];
     }
 
-    // Another content drawn for the post in the group of the one it holds, or for its planned date from a dated source, its texts written again from it - one with a picture unless the post has its own medias, false when none is left there
+    // Redraws another content from the post's group or dated source and rewrites texts, false if none
     public function redraw(SocialPost $post): bool
     {
         $source = $this->browsableSourceOf($post);
@@ -478,7 +478,7 @@ class SocialPublisher
         return $this->switchContent($post, $this->askContent($source, $this->excludedIds($source), null === $scope ? [] : [$scope], $post->getPlannedAt(), $post->getMedias()->isEmpty()));
     }
 
-    // The content chosen for the post, only among those still free or the one it holds, read again for a picture or a title changed since, its texts written again from it - an id typed by hand, or taken meanwhile, changing nothing
+    // Sets a chosen free content and rewrites texts, ignoring ids that are typed by hand or taken
     public function changeContent(SocialPost $post, string $sourceId): bool
     {
         $source = $this->browsableSourceOf($post);
@@ -518,7 +518,7 @@ class SocialPublisher
         return true;
     }
 
-    // Writes a text for each network ticked on a post that had none, the way prepare() does - approved along with the rest of the post when it was; a post written on its screen gets its own text, cut to each network. A network not connected gets no text: it could not send it. A repost unticked comes back a repost, a video with its "made for kids" answer
+    // Writes texts for newly ticked connected networks, keeping approval, a re-added repost keeping its answers
     /** @param list<string> $networks */
     public function addTargets(SocialPost $post, array $networks): void
     {
@@ -574,7 +574,7 @@ class SocialPublisher
         $post = new SocialPost($sourceType, $content->sourceId, $content->title, $content->url, $content->imageUrl, $plannedAt)->setLocale($content->locale);
         $this->prepared = null;
 
-        // Every network on a dry run, the configured ones only otherwise: the dry run is what is read before any credential is plugged in. A content brings no video, so a network of videos alone is left out, and a network ticked by hand only is
+        // All networks on dry run, else configured ones, excluding video-only and hand-ticked networks
         $targets = $dryRun ? $this->allNetworks() : $this->byDefault($this->withoutVideoOnly($this->networksByName()));
         // Written by the site's AI in one call where it has one, the template writing whatever it left out - never on a dry run, which costs nothing and shows the template's text
         $written = $dryRun ? [] : $this->writer->write($content, array_map(static fn (NetworkPublisherInterface $network): int => $network->getMaxLength(), $targets));
@@ -600,7 +600,7 @@ class SocialPublisher
         return $report;
     }
 
-    // The next content, asked of the source that had a post least recently first, so a site with photos and stories alternates between them, a source with nothing for $at leaving the moment to the next one. At equal recency a dated source goes first, what it has being good for this date alone. $scopes narrows it to some sources (see scopesOf()); $pictured passes over the contents without a picture, no post going out without one
+    // Next content from the least recently used source, dated ones first on ties, pictureless skipped on request
     /**
      * @param array<string, list<string>> $scopes
      *
@@ -680,7 +680,7 @@ class SocialPublisher
         return $this->postRepository->findSourceIds($source->getSourceType(), $since);
     }
 
-    // The sources picked as the sources read them: the scope ids of each source type, an empty list for a whole source - none at all for every source. A whole source picked beside some of its groups takes it whole
+    // Chosen scope ids per source type, empty list meaning the whole source and none meaning all
     /**
      * @param list<string> $sources
      *
@@ -700,7 +700,7 @@ class SocialPublisher
         return $scopes;
     }
 
-    // The content as its source has it now, a post reviewed a day later going out with the image where it then is - the post's own copy for one read from a page, or whose source is no longer installed. Null once the source says the content is gone
+    // Content as its source has it now, else the post's copy for page-read ones, null if gone
     private function contentOf(SocialPost $post): ?SocialContent
     {
         foreach ($this->sources as $source) {
@@ -779,7 +779,7 @@ class SocialPublisher
         }
     }
 
-    // The content as the network gets it: in the post's language, which may have been corrected, and without its link when a first comment carries it, so the post goes out as its picture rather than a link card
+    // Content in the post's language, without link when a first comment carries it
     private function sentContent(NetworkPublisherInterface $network, SocialPostTarget $target, SocialContent $content): SocialContent
     {
         $commented = null !== $target->getComment() && $network instanceof FirstCommentPublisherInterface;

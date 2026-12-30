@@ -25,7 +25,7 @@ class ShareButtonsSettingsTypeTest extends TypeTestCase
     private const array SHAPES = ['wide', 'ellipse', 'circle'];
     private const array FILLS = ['solid', 'transparent', 'outline'];
 
-    // Pre-seeds a stub before TypeTestCase::setUp() runs, since it otherwise creates its own EventDispatcherInterface mock with no configured expectations - forms do dispatch events internally (PRE_SET_DATA...), which PHPUnit 13 now flags as "mock used without expectations"
+    // Pre-seeds a stub dispatcher, since TypeTestCase's mock without expectations is flagged by PHPUnit 13
     protected function setUp(): void
     {
         $this->dispatcher = $this->createStub(EventDispatcherInterface::class);
@@ -48,7 +48,7 @@ class ShareButtonsSettingsTypeTest extends TypeTestCase
         return [new PreloadedExtension([new ShareButtonsSettingsType($this->createShareButtonsService(), new BlockAnchorSlugger(new AsciiSlugger()))], [])];
     }
 
-    // Both fields are (re)built from scratch on PRE_SET_DATA (see the class-level comment for why), which the form factory always triggers once on creation - so they must already be present even before any explicit submit/setData call
+    // Fields are built on PRE_SET_DATA, fired on creation, so they exist before any submit
     public function testBuildFormAddsNetworksAndStyleFieldsOnCreation(): void
     {
         $form = $this->factory->create(ShareButtonsSettingsType::class);
@@ -124,7 +124,7 @@ class ShareButtonsSettingsTypeTest extends TypeTestCase
         );
     }
 
-    // Previously saved, checked networks come first (in their saved order), then every other network in the fixed order - without this, the sortable list would reset on every page load, discarding whatever order was last dragged and saved
+    // Saved checked networks come first in order, so the drag order survives reloads
     public function testNetworksChoicesPutSavedOrderFirstThenRemainingNetworksInFixedOrder(): void
     {
         $form = $this->factory->create(ShareButtonsSettingsType::class, ['networks' => ['linkedin', 'facebook'], 'shape' => 'circle', 'fill' => 'solid']);

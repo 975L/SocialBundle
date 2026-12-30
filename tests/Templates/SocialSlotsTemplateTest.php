@@ -17,7 +17,7 @@ use PHPUnit\Framework\TestCase;
 use Symfony\Component\Form\Extension\Core\Type\TextType;
 use Symfony\Component\Form\Forms;
 
-// The communication plan rendered for real: each slot one line under its day with its pace, its instructions kept for the editor, a clash flagged, the series off its slots offered to be laid again, the highlights and the tone
+// Renders the plan: slots by day with pace and instructions, clashes, off-slot series and highlights
 class SocialSlotsTemplateTest extends TestCase
 {
     // A slot of the week, its id given

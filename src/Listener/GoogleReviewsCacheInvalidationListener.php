@@ -22,7 +22,7 @@ use Doctrine\ORM\Event\PostUpdateEventArgs;
 use Doctrine\ORM\Events;
 use Symfony\Contracts\Cache\TagAwareCacheInterface;
 
-// The "google_reviews" block and the social links link to the Google listing, a setting their cached renders know nothing about: UiBundle's ReviewCacheInvalidationListener only empties the reviews' tag when a review changes, and the links' tag drops when their block is saved, so a listing url typed or corrected would otherwise wait for one of those to show
+// Empties caches showing the Google listing url, which no review change or block save would refresh
 #[AsDoctrineListener(event: Events::postPersist)]
 #[AsDoctrineListener(event: Events::postUpdate)]
 #[AsDoctrineListener(event: Events::postRemove)]

@@ -22,7 +22,7 @@ use Symfony\Contracts\HttpClient\Exception\ExceptionInterface;
 
 use function Symfony\Component\Translation\t;
 
-// The Bluesky connection: the two public documents the AT Protocol reads to know the site as a client - no app registered anywhere - then the same connect/callback pair as Meta's (see MetaOAuthController)
+// Bluesky connection: the two public AT Protocol client documents, then the same connect/callback pair as Meta
 class BlueskyOAuthController extends AbstractController
 {
     private const string SESSION_PENDING = 'social_bluesky_oauth_pending';

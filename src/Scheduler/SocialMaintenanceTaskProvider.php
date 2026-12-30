@@ -13,13 +13,13 @@ namespace c975L\SocialBundle\Scheduler;
 use c975L\ConfigBundle\Scheduler\MaintenanceTask;
 use c975L\ConfigBundle\Scheduler\MaintenanceTaskProviderInterface;
 
-// The command this bundle needs run on a cadence, declared here rather than added by hand to every site's MaintenanceSchedule - the readme called the sync "meant for cron" long before anything actually scheduled it
+// Declares the scheduled command here, not by hand in each site's MaintenanceSchedule
 class SocialMaintenanceTaskProvider implements MaintenanceTaskProviderInterface
 {
     public function getMaintenanceTasks(): array
     {
         return [
-            // The reviews, nightly: a platform's answer changes slowly, and the daily pass is what makes a new review, an edited one and a deleted one all show up on their own. Declared whatever the config says - a site with no source configured is stepped over by the command itself, and one that turns the reviews back on gets what came in meanwhile without having to schedule anything
+            // Nightly review sync, declared whatever the config, unconfigured sites being skipped by the command
             new MaintenanceTask('# #(2-5) * * *', 'c975l:social:reviews:sync'),
             // The approved posts whose moment has come, sent to the quarter of an hour - the calendar's grid being that fine
             new MaintenanceTask('*/15 * * * *', 'c975l:social:publish'),

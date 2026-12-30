@@ -27,7 +27,7 @@ use Symfony\Component\Console\Output\OutputInterface;
 use Symfony\Component\Console\Style\SymfonyStyle;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// Emails "email-to" the new comments on the posts of the last "social-comments-alert-days" days (0 reads nothing), one email per check whatever their number, each quoted so that one needing no answer is seen without opening the post
+// Emails new comments from the last "social-comments-alert-days" days (0 off), one email per check
 #[AsCommand(
     name: 'c975l:social:comments:check',
     description: 'Emails the new comments on the posts gone out lately',

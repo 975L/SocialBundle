@@ -20,7 +20,7 @@ use Symfony\Component\Console\Output\OutputInterface;
 use Symfony\Component\Console\Style\SymfonyStyle;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// TikTok's access token lasts 2 hours and its refresh token 180 days, a refresh handing a new one: refreshed every night, the connection never lapses, even on a site posting nothing for months. A refresh TikTok refuses is mailed to "email-to", the account having to connect again - the first night it fails and 3 days before the connection ends, the nights between only warning. Scheduled nightly (see SocialMaintenanceTaskProvider)
+// Refreshes TikTok tokens (2 h access, 180 days refresh) nightly, mailing refusals the first night and 3 days out
 #[AsCommand(
     name: 'c975l:social:tiktok:refresh',
     description: 'Renews the TikTok tokens before they expire',
@@ -76,7 +76,7 @@ class TikTokRefreshCommand extends Command
         return Command::SUCCESS;
     }
 
-    // The first failing night - the access token, renewed by the night before and lasting 2 hours, over for about 22 hours, the next night's run about 46, half a day of margin either way whatever the scheduler's jitter - or LAST_REMINDER days before the refresh token ends
+    // Mails on the first failing night (half-day margin on the 2 h access token) or LAST_REMINDER days before the refresh ends
     private function isMailDue(?\DateTimeImmutable $expiresAt): bool
     {
         $firstNight = null !== $expiresAt && $expiresAt > new \DateTimeImmutable('-34 hours');

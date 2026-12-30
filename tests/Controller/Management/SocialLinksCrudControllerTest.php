@@ -57,7 +57,7 @@ class SocialLinksCrudControllerTest extends TestCase
         return $translator;
     }
 
-    // AdminUrlGenerator is final (can't be stubbed), but every one of its own dependencies is an interface - building a real instance with those stubbed lets new() below exercise the exact same URL-generation code path the real app uses, instead of faking its return value
+    // AdminUrlGenerator is final, so a real one with stubbed interfaces exercises real url generation
     private function createAdminUrlGenerator(?AdminRouteGeneratorInterface $adminRouteGenerator = null): AdminUrlGenerator
     {
         $adminContextProvider = $this->createStub(AdminContextProviderInterface::class);
@@ -101,10 +101,10 @@ class SocialLinksCrudControllerTest extends TestCase
         );
     }
 
-    // configureFields() unconditionally reads getContext()->getEntity()->getInstance()->getData() to seed the preview field's options - EasyAdmin ships AdminContext::forTesting()/ CrudContext::forTesting() precisely to build a real context without a full container/kernel, wrapped here in a Psr\Container\ContainerInterface stub for AbstractController::getContext() to fetch it from
+    // configureFields() reads the entity, so real AdminContext::forTesting() contexts are wrapped in a stub
     private function setContextEntity(SocialLinksCrudController $controller, ?Block $entity): void
     {
-        // AdminContext::getEntity() throws if the CrudContext's EntityDto itself is null (it's meant to guard "no CRUD operation at all", not "no entity instance yet") - a real "new"/"edit" page always has an EntityDto, only its instance is null before createEntity() runs, so that's what a not-yet-saved singleton is modeled as here
+        // getEntity() throws if the EntityDto is null, so unsaved means a DTO with a null instance
         $entityDto = new EntityDto(Block::class, new ClassMetadata(Block::class), null, $entity);
         $adminContext = AdminContext::forTesting(crudContext: CrudContext::forTesting(entityDto: $entityDto));
 
@@ -194,7 +194,7 @@ class SocialLinksCrudControllerTest extends TestCase
         $this->assertFalse($dtos[0]->isSortable());
     }
 
-    // HiddenField, not Field/TextField: "data" is a Doctrine JSON column, a plain Field would get silently rebuilt into an ArrayField that crashes against SocialLinksType's options (see the class-level comment on the controller)
+    // HiddenField since a plain Field becomes an ArrayField crashing with SocialLinksType options
     public function testConfigureFieldsDataFieldUsesHiddenSocialLinksTypeWithCollectionJs(): void
     {
         $controller = $this->createController(null);
@@ -243,7 +243,7 @@ class SocialLinksCrudControllerTest extends TestCase
         $this->assertSame('colored', $options['icon_style']);
     }
 
-    // Redirects to editing the existing singleton instead of letting a second "social_links" Block be created (see the class-level comment on the controller); the no-existing-block branch delegates to parent::new(), which needs full EasyAdmin/container wiring (event dispatcher, security voter, form factory...) disproportionate to this pure-unit suite, so it's left untested here
+    // Redirects to the existing singleton, the parent::new() branch left untested as it needs full wiring
     public function testNewRedirectsToEditWhenSingletonAlreadyExists(): void
     {
         $existing = new Block();
@@ -253,7 +253,7 @@ class SocialLinksCrudControllerTest extends TestCase
         $blockRepository = $this->createStub(BlockRepository::class);
         $blockRepository->method('findOneByKind')->willReturn($existing);
 
-        // AdminUrlGenerator itself folds crudControllerFqcn/crudAction into the resolved route name (dropping them from the query string), so the meaningful assertion for this controller's own logic is that it hands the right controller FQCN, action and entity ID through to that resolution step - not the exact final URL, which is EasyAdmin's concern
+        // Asserts controller, action and id passed to AdminUrlGenerator, not the url, which is EasyAdmin's concern
         $adminRouteGenerator = $this->createMock(AdminRouteGeneratorInterface::class);
         $adminRouteGenerator->expects($this->once())
             ->method('findRouteName')

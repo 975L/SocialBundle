@@ -13,7 +13,7 @@ namespace c975L\SocialBundle\Service;
 use c975L\ConfigBundle\Service\ConfigServiceInterface;
 use Symfony\Contracts\HttpClient\HttpClientInterface;
 
-// The v4 host of the Google listing the site was connected to, shared by its reviews (GoogleBusinessProfileSource) and its posts (GoogleBusinessPublisher): the reviews and local posts endpoints were never moved to the split Business Profile APIs, and are only reachable once the Cloud project has been allowlisted
+// Google v4 host for reviews and posts, never moved to split APIs, requiring Cloud project allowlisting
 class GoogleBusinessClient
 {
     private const string API_BASE = 'https://mybusiness.googleapis.com/v4';

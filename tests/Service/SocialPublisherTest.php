@@ -59,7 +59,6 @@ class SocialPublisherTest extends TestCase
     /** @var array<string, array{excluded?: list<string>, since?: ?\DateTimeImmutable, scopes?: list<string>, networks?: list<string>}> */
     private array $asked = [];
 
-    /** @var list<string> */
     // The flushes the entity manager was asked
     private int $flushes = 0;
 

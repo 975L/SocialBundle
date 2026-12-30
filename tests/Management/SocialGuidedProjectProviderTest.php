@@ -75,7 +75,7 @@ class SocialGuidedProjectProviderTest extends TestCase
         }
     }
 
-    // Each project states the bar of the screens it walks - too low, GuidedProjectBuilder offers a parcours ending on a 403. The two connections list three roles, none implying another, all required by GuidedProjectBuilder
+    // Each project states its screens' role bar, too low offering a parcours ending on 403
     public function testEveryProjectDemandsTheRoleItsScreensDo(): void
     {
         $roles = [];

@@ -15,7 +15,7 @@ use c975L\UiBundle\Entity\Block;
 use c975L\UiBundle\Repository\BlockRepository;
 use Doctrine\ORM\EntityManagerInterface;
 
-// Shared import for a site-wide singleton Block - mirrors SingletonBlockExportProvider. Updates the existing row's "data" in place if this environment already has one (matched by kind, not id, so dev/prod ids never need to align), creates it otherwise - no whole-collection replace needed like PageImportProvider's Blocks, there's only ever one row per kind and it never carries medias/slots
+// Import matching the singleton by kind rather than id, updating "data" in place or creating it
 abstract class SingletonBlockImportProvider implements ImportProviderInterface
 {
     public function __construct(

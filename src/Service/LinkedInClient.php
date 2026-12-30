@@ -14,7 +14,7 @@ use c975L\ConfigBundle\Service\ConfigServiceInterface;
 use Symfony\Contracts\HttpClient\HttpClientInterface;
 use Symfony\Contracts\HttpClient\ResponseInterface;
 
-// Everything that talks to LinkedIn: the connection of the member whose profile, or whose Page, the posts go out on, then the calls LinkedInPublisher makes with the token it stores - one stubable seam, same shape as MetaGraphClient. A profile is reached through an app with the two self-serve products "Share on LinkedIn" and "Sign In with LinkedIn using OpenID Connect", a Page through an app with the "Community Management API" alone, which LinkedIn wants as the only product of its app. The token lasts 60 days: a Page app is handed a refresh token, a year long, that c975l:social:linkedin:refresh renews it from; a profile app none, its member connecting again
+// LinkedIn seam for profile or Page connection and publishing, Page apps requiring one product and refresh
 class LinkedInClient
 {
     use ConfigValuesTrait;
@@ -25,7 +25,7 @@ class LinkedInClient
 
     public const string API = 'https://api.linkedin.com';
 
-    // The version every call to the versioned API is pinned to, 202609 being the latest in October 2026 - each one lives a year at least, so it is bumped here, once a year (see learn.microsoft.com/linkedin/marketing/versioning)
+    // Versioned API pinned to 202609, each version living a year at least, so bump it yearly
     public const string VERSION = '202609';
 
     // Posting as the member, and reading who the member is
@@ -42,7 +42,7 @@ class LinkedInClient
 
     private const int REFRESH_LIFETIME = 31536000;
 
-    // LinkedIn processes an uploaded video before a post may carry it: asked again this many times, this many seconds apart - about five minutes in 30 calls, the development tier of the Community Management API counting every one of them in its daily quota
+    // Polls LinkedIn video processing for about five minutes, each call counting toward the daily quota
     private const int VIDEO_STATUS_ATTEMPTS = 30;
 
     // A post just created is not always found at once by the comments API, nor to be shared again
@@ -107,7 +107,7 @@ class LinkedInClient
         return null === $expiresAt || $expiresAt <= new \DateTimeImmutable(self::REFRESH_BEFORE);
     }
 
-    // Trades the refresh token for a new access token and stores it at once. The refresh token's end does not move: past it the member consents again, the last access token ending with it for the reminders to say so
+    // Refreshes and stores the access token at once; the refresh token end stays, past it consent is needed
     public function refresh(): void
     {
         $response = $this->httpClient->request('POST', self::TOKEN, [
@@ -278,7 +278,7 @@ class LinkedInClient
         return $names;
     }
 
-    // The configs a connection writes, all at once: the token, the member - whom isConnected() reads, a Page connected or not - and its end, the refresh token emptied when none came so an earlier one cannot outlive it, plus the Page picked when there is one
+    // Writes all connection configs at once, emptying the refresh token when none came so no old one survives
     /**
      * @param array{accessToken: string, memberId: string, expiresAt: \DateTimeImmutable, refreshToken?: string, refreshExpiresAt?: string} $connection
      * @param array{id: string, name: string}|null                                                                                          $organization
@@ -386,7 +386,7 @@ class LinkedInClient
         return $this->send('POST', '/rest/posts', $post, (string) $this->accessToken())->getHeaders(false)['x-restli-id'][0] ?? '';
     }
 
-    // Shares the post again as the member who connected the Page, on their own profile, $commentary above it - answering the reshare's urn. Asked again while LinkedIn does not find the post yet, the same as a comment
+    // Reshares as the member with $commentary, retrying while LinkedIn does not find the post yet
     public function createReshare(string $postUrn, string $commentary): string
     {
         $response = $this->whenFound(fn (): ResponseInterface => $this->send('POST', '/rest/posts', [
@@ -403,7 +403,7 @@ class LinkedInClient
         return $response->getHeaders(false)['x-restli-id'][0] ?? '';
     }
 
-    // Comments the post as its author, the member or the Page, answering the comment's id. The text is plain, links written out. Through the unversioned /v2 endpoint: the versioned /rest one asks a partner permission (Community Management API) that w_member_social alone does not give - whether /v2 takes a Page as actor is to be seen once LinkedIn grants a Page app
+    // Comments as author via unversioned /v2 since /rest needs a partner permission, Page actor unverified
     public function createComment(string $postUrn, string $text): string
     {
         $response = $this->whenFound(fn (): ResponseInterface => $this->send('POST', '/v2/socialActions/' . rawurlencode($postUrn) . '/comments', [

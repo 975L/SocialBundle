@@ -12,7 +12,7 @@ namespace c975L\SocialBundle\Service;
 
 use Symfony\Contracts\HttpClient\ResponseInterface;
 
-// A network explains a refusal in the body ("Board not found", "Not enough permissions", "quotaExceeded"), which is what the screen should show rather than a bare status code - each network putting the message at a place of its own
+// Shows the network's error message from its body rather than a bare status, found differently per network
 class ApiRefusal
 {
     // Throws when the response is a refusal, its message read at $messagePath (dot-separated), the status code carried as the exception's code

@@ -14,7 +14,7 @@ use c975L\SocialBundle\Entity\SocialPost;
 use Doctrine\ORM\EntityManagerInterface;
 use Symfony\Component\Translation\TranslatableMessage;
 
-// Several posts approved at once, each going out at its own moment: the list's selection and the calendar's series alike. One whose medias a network does not take is left as it is (see SocialMediaChecker), each caller saying why its own way
+// Approves several posts at once, leaving those with refused media, each caller explaining why
 class SocialPostApprover
 {
     public function __construct(

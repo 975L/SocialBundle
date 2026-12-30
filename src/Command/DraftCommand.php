@@ -19,7 +19,7 @@ use Symfony\Component\Console\Input\InputOption;
 use Symfony\Component\Console\Output\OutputInterface;
 use Symfony\Component\Console\Style\SymfonyStyle;
 
-// Makes drafts written elsewhere from a JSON file, as one series (see SocialDraftImporter) - a picture's path read from the file's folder. Nothing is sent: they wait on the calendar to be read and approved. Run again on the same file, a post given a "key" is updated rather than made twice
+// Imports drafts from JSON as one series, picture paths relative to it; "key" updates on rerun, nothing sent
 #[AsCommand(
     name: 'c975l:social:draft',
     description: 'Makes drafts from a JSON file, as one series waiting for approval',

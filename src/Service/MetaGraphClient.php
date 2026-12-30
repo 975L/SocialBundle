@@ -14,7 +14,7 @@ use c975L\ConfigBundle\Service\ConfigServiceInterface;
 use Symfony\Contracts\HttpClient\Exception\TransportExceptionInterface;
 use Symfony\Contracts\HttpClient\HttpClientInterface;
 
-// Everything that talks to Meta's Graph API: the connection of the site's Facebook Page (and the Instagram account linked to it), then the calls the two publishers make with the Page token it stores - one stubable seam, same shape as GoogleOAuthClient. The app is the site owner's own, created on developers.facebook.com and used by its admin alone: in development mode it needs neither App Review nor Business Verification
+// Meta Graph API seam using the owner's own app, needing no App Review or verification in development mode
 class MetaGraphClient
 {
     use ConfigValuesTrait;
@@ -58,7 +58,7 @@ class MetaGraphClient
         ]);
     }
 
-    // Trades the code the callback received for the Pages the account manages, each with its token - one that does not expire, being derived from a long-lived user token - and the Instagram account linked to it, if any
+    // Trades the code for the account's Pages with non-expiring tokens and linked Instagram accounts
     /** @return non-empty-list<array{pageId: string, name: string, pageToken: string, instagramId: ?string, instagram: ?string}> */
     public function connect(string $code, string $redirectUri): array
     {
@@ -113,7 +113,7 @@ class MetaGraphClient
             throw new \RuntimeException(sprintf('Meta could not be reached for %s.', $path));
         }
 
-        // Meta explains a refusal in the body ("Invalid OAuth access token", "(#10) ... permission"), which is what the screen should show rather than a bare status code - decoded rather than toArray(), so an HTML error page, whatever its status, ends as this refusal too
+        // Shows Meta's error message from the body, decoded so an HTML error page also becomes a refusal
         $data = json_decode($body, true);
         if (200 !== $status || !\is_array($data)) {
             throw new \RuntimeException(sprintf('Meta refused %s: %s', $path, $data['error']['message'] ?? $data['error_message'] ?? $status));
@@ -122,7 +122,7 @@ class MetaGraphClient
         return $data;
     }
 
-    // Sends Meta a video's bytes at the upload address a reel's first phase gave out - outside the Graph host, and authorized by the Page token in a header rather than a parameter. Sent rather than given by its address, so a robots.txt keeping Meta's crawlers away from the site never stops it
+    // Uploads video bytes with a header token, so robots.txt blocking Meta's crawlers never stops it
     public function uploadFile(string $uploadUrl, string $path, string $token): void
     {
         $file = fopen($path, 'r');

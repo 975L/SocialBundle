@@ -17,7 +17,7 @@ use Symfony\Component\Routing\Generator\UrlGeneratorInterface;
 use Symfony\Contracts\HttpClient\HttpClientInterface;
 use Symfony\Contracts\HttpClient\ResponseInterface;
 
-// The AT Protocol's OAuth, as a confidential client of the site's own: no app to register anywhere, the site publishing its metadata and public key itself (see BlueskyOAuthController). PAR, PKCE, private_key_jwt and DPoP are all mandatory there. The session - tokens and the DPoP key they are bound to - is kept in "social-bluesky-oauth-session", its refresh token lasting 180 days and renewed at every use
+// AT Protocol OAuth as confidential client with PAR, PKCE and DPoP, session kept for 180 days renewed on use
 class BlueskyOAuthClient
 {
     // Where an account is asked for when no handle is known: Bluesky's own entryway, which lets the owner pick the account on its page
@@ -145,7 +145,7 @@ class BlueskyOAuthClient
         return $this->siteUrlResolver->siteUrl() ?? throw new \RuntimeException('"site-url" is not set: Bluesky needs the site\'s address to connect it.');
     }
 
-    // Pushes the authorization request and answers the url to send the owner to, with what the callback needs kept in the session - the account the handle names, or the one picked on Bluesky's page when there is none
+    // Pushes the authorization request and returns the url, keeping what the callback needs in session
     /** @return array{url: string, pending: array<string, string>} */
     public function startAuthorization(?string $handle, string $state): array
     {
@@ -241,7 +241,7 @@ class BlueskyOAuthClient
     {
         $session = $this->freshSession($this->session() ?? throw new \RuntimeException('Bluesky is not connected.'));
 
-        // A blob sent without the server's nonce of the moment is refused while still uploading, which an older curl reports as a transport error and not as the 401 send() answers: a bodiless request reads the nonce first, every time - the one kept by a long-running process may have expired
+        // Fetches the nonce with a bodiless request first, as older curl reports a rejected upload as transport error
         if (isset($options['body'])) {
             $this->sendOnce('GET', $session['pds'] . '/xrpc/com.atproto.server.getSession', $session['dpopKey'], (string) $session['accessToken'], []);
         }
@@ -251,7 +251,7 @@ class BlueskyOAuthClient
         return $this->data($response, $method);
     }
 
-    // The session with a live access token, refreshed with its single-use refresh token when due - under a lock and from a fresh read, since a worker running for an hour would otherwise replay a refresh token a web request already spent, and the new pair written at once
+    // Refreshes under a lock from a fresh read, so a long worker cannot replay a spent single-use token
     /**
      * @param array<string, mixed> $session
      *
@@ -284,7 +284,7 @@ class BlueskyOAuthClient
         }) ?? throw new \RuntimeException('Bluesky is not connected.');
     }
 
-    // The session changed under the refresh lock and from a fresh read, so a pair refreshed meanwhile is never overwritten by the one read before - written only when the change gave something else, null once disconnected
+    // Updates the session under the refresh lock from a fresh read, writing only changes, null once disconnected
     /**
      * @param callable(array<string, mixed>): array<string, mixed> $change
      *

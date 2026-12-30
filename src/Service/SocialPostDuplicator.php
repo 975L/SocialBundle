@@ -16,7 +16,7 @@ use c975L\SocialBundle\Entity\SocialPostTarget;
 use c975L\SocialBundle\Namer\SocialMediaNamer;
 use c975L\SocialBundle\Repository\SocialPostRepository;
 
-// A post written again a day later, a draft of no series holding the same content, texts and medias - on the networks still connected only, with a reshare or a story where the network still offers it. An upload gets a file of its own, deleted with its own media; a file of the site's own stays a reference to it
+// Copies a post a day later as a draft, uploads getting own files and site files staying references
 class SocialPostDuplicator
 {
     // How many quarters of an hour from the copy's moment are looked at for a free one: a whole day
@@ -29,7 +29,7 @@ class SocialPostDuplicator
     ) {
     }
 
-    // The copy, not persisted - $networks the ones the site is connected to. Planned at the same time the day after, or tomorrow at that time when that day is already gone - the next quarter of an hour no other post holds when that minute is
+    // Unpersisted copy on connected networks, same time next day or tomorrow, skipping taken quarter hours
     /** @param list<string> $networks */
     public function duplicate(SocialPost $post, array $networks): SocialPost
     {

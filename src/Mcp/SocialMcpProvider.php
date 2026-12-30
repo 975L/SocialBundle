@@ -22,7 +22,7 @@ use Doctrine\ORM\EntityManagerInterface;
 use Mcp\Server\Exception\ToolCallException;
 use Psr\Clock\ClockInterface;
 
-// The posts of the social calendar on the site's MCP endpoint, for an account that edits them on the back office: listed, read, a draft written and its text corrected, approving and sending left to a human - a draft's medias picked through SocialMediaTools, the template week's tools joined from SocialSlotTools, the highlights' from SocialHighlightTools, the series' from SocialSeriesTools
+// Social calendar posts on the MCP endpoint: listed, read, drafted and edited, approval left to humans
 class SocialMcpProvider implements McpToolProviderInterface
 {
     // Days a list covers at most
@@ -196,7 +196,7 @@ class SocialMcpProvider implements McpToolProviderInterface
         }
     }
 
-    // A draft moved to another content of its source as its "Change the content" screen does: the one named among those still free or the one it holds read again, else one drawn again in its group - a post approved, written on its screen, read from a page or gone out refused, as is a content taken or none left
+    // Changes a draft's content like the screen, refused if approved, hand-written, page-read, sent or taken
     /**
      * @param int     $post    id of the post
      * @param ?string $content content chosen, "<source type>:<id>" as c975l:social:contents lists it or its id alone, none to draw one
@@ -225,7 +225,7 @@ class SocialMcpProvider implements McpToolProviderInterface
         return ['id' => $found->getId(), 'source' => $found->getSourceType() . ':' . $found->getSourceId(), 'title' => $found->getTitle(), 'state' => $found->getState()];
     }
 
-    // The content a post is written from held by it, as an imported draft's "source" is: refused when it is no content of the site or a post to come already holds it, its link the one given else the content's, its picture the content's
+    // Ties a draft to a content's link and picture, refused if unknown or held by a coming post
     private function holdSource(SocialPost $post, ?string $source, ?string $url = null): void
     {
         $source = trim((string) $source);

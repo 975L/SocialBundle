@@ -56,7 +56,7 @@ class BlueskyPublisher implements NetworkPublisherInterface, RepostPublisherInte
         return self::MAX_LENGTH;
     }
 
-    // Sources: atproto lexicons app.bsky.embed.images (maxLength 4, blob maxSize 2,000,000) and app.bsky.embed.video (video/mp4, maxSize 300,000,000), 600 s being the official client's limit (social-app constants.ts)
+    // Limits from atproto embed lexicons (4 images of 2,000,000 bytes, MP4 300,000,000) and 600 s in social-app
     public function getMediaRules(): MediaRules
     {
         return new MediaRules(
@@ -233,7 +233,7 @@ class BlueskyPublisher implements NetworkPublisherInterface, RepostPublisherInte
         return null === $width || null === $height || $width < 1 || $height < 1 ? null : ['width' => $width, 'height' => $height];
     }
 
-    // Links and hashtags made clickable: Bluesky shows a post's text as it is, the facets saying which bytes link where. preg_match_all's offsets being bytes too, they are the UTF-8 offsets the protocol wants, an accented title before the url included
+    // Makes links and hashtags facets, preg_match_all() byte offsets being the UTF-8 offsets wanted
     /** @return list<array<string, mixed>> */
     private function facets(string $text): array
     {

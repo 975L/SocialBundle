@@ -15,7 +15,7 @@ use Symfony\Component\Lock\LockFactory;
 use Symfony\Contracts\HttpClient\HttpClientInterface;
 use Symfony\Contracts\Service\ResetInterface;
 
-// Everything that talks to TikTok: the connection of the account the videos go out on, what that account may post right now, then the post and its processing - one stubable seam, same shape as PinterestClient. TikTok hands a refresh token: the access token lasts 2 hours, the refresh token 180 days, and each refresh hands a new one and kills the old, so the nightly c975l:social:tiktok:refresh keeps the connection alive. A sandbox is no other host: its own client key and secret are the whole difference
+// TikTok seam: 2 h access and 180-day single-use refresh tokens kept alive nightly, sandbox differs only by keys
 class TikTokClient implements ResetInterface
 {
     use ConfigValuesTrait;
@@ -115,7 +115,7 @@ class TikTokClient implements ResetInterface
         return $this->productionGuard->isProduction();
     }
 
-    // Trades the refresh token for new ones and stores them at once, the old one dying with the exchange: under a lock, the config read again behind it for the token another process just stored, $onlyIfOver leaving alone an access token it just renewed
+    // Refreshes under a lock rereading config, as the old token dies, $onlyIfOver keeping a fresh one
     public function refresh(bool $onlyIfOver = false): void
     {
         if (!$this->renewsHere()) {
@@ -141,7 +141,7 @@ class TikTokClient implements ResetInterface
         }
     }
 
-    // What the account may post right now: its name, the privacy levels it offers, the interactions it turned off, the longest video it takes - asked live, as TikTok requires of the screen a post is approved on, and again by $fresh just before each post
+    // Creator info asked live as TikTok requires, again with $fresh before each post
     /** @return array{nickname: string, privacy_options: list<string>, comment_disabled: bool, duet_disabled: bool, stitch_disabled: bool, max_duration: ?int} */
     public function creatorInfo(bool $fresh = false): array
     {

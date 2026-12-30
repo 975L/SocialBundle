@@ -12,7 +12,7 @@ namespace c975L\SocialBundle\Service;
 
 use c975L\ConfigBundle\Service\ConfigServiceInterface;
 
-// A story's picture, 9:16 at 1080 x 1920 as Meta recommends it, or a post's one drawn from the site's default image, 4:5 at 1080 x 1350 or the site's square. The API taking no text on a story, the post's title and the site's name are drawn in the picture, in the theme's fonts and colours and clear of what Instagram lays over the top and bottom of the screen: around the picture, or in a band across one already filling the canvas
+// Draws title and site name into 9:16 story or default-image picture, as the story API takes no text
 class SocialStoryComposer
 {
     // A post's height, 4:5 being the lowest ratio Instagram takes

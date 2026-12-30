@@ -13,7 +13,7 @@ namespace c975L\SocialBundle\Service;
 use c975L\ConfigBundle\Service\ConfigServiceInterface;
 use Symfony\Contracts\HttpClient\HttpClientInterface;
 
-// Everything that talks to Pinterest: the connection of the business account the pins go out on, the board they are pinned to, then the calls PinterestPublisher makes - one stubable seam, same shape as LinkedInClient. Pinterest hands a refresh token: the access token lasts 30 days, the refresh token 60, and each refresh hands both anew (asked as "continuous_refresh"), so the nightly c975l:social:pinterest:refresh keeps the connection alive for as long as it runs
+// Pinterest seam with 30-day access and 60-day refresh tokens, kept alive by the nightly refresh
 class PinterestClient
 {
     use ConfigValuesTrait;
@@ -183,7 +183,7 @@ class PinterestClient
         return (string) $created['id'];
     }
 
-    // Uploads a video for a pin and waits until Pinterest has processed it, answering its media id - from developers.pinterest.com, "Create boards and Pins": registered, sent to the storage named, then asked about
+    // Uploads a pin video, registering, sending to storage, then polling until processed
     public function uploadVideo(string $path): string
     {
         $upload = $this->request('POST', '/v5/media', ['media_type' => 'video']);

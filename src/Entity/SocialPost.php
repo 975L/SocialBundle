@@ -20,7 +20,7 @@ use Doctrine\DBAL\Types\Types;
 use Doctrine\ORM\Mapping as ORM;
 use Symfony\Component\Validator\Constraints as Assert;
 
-// One content posted, whatever the networks: what the scheduled run prepared, with one target per network it goes to (see SocialPostTarget). Its rows are what keeps a content from being offered again - whatever its targets became, a post prepared is a content taken. Title, url and image url are kept as they were when prepared: a post made from a page's Open Graph tags has no source to read them from again, and the list names each post by them
+// A content posted with one target per network, its rows preventing reuse, keeping title and urls as prepared
 #[ORM\Entity(repositoryClass: SocialPostRepository::class)]
 #[ORM\Table(name: 'social_post')]
 #[ORM\Index(name: 'social_post_source', columns: ['source_type', 'source_id'])]
@@ -246,7 +246,7 @@ class SocialPost implements \Stringable
         }
     }
 
-    // Ties the post to a content of any source, its own text kept - what an imported draft says it was written from, the content then reserved as a series' draft holds its own. Refused once it went out anywhere
+    // Ties the post to a content keeping its text, reserving it, refused once the post went out
     public function takeSource(string $sourceType, SocialContent $content): bool
     {
         if ($this->hasGoneOut()) {
@@ -258,7 +258,7 @@ class SocialPost implements \Stringable
         return $this->changeContent($content);
     }
 
-    // Unties the post from the content it held, back to a post written by hand whose title its text gives - what an imported draft no longer naming a source makes of it, the content freed as soon as it is saved. Refused once it went out anywhere
+    // Unties the content, making a hand-written post titled by its text, refused once it went out
     public function dropSource(): bool
     {
         if ($this->hasGoneOut()) {

@@ -24,7 +24,7 @@ class SocialMaintenanceTaskProviderTest extends TestCase
         $this->assertSame('# #(2-5) * * *', $tasks[0]->expression);
     }
 
-    // The planned posts are sent every quarter of an hour, the calendar's grid, the medias of the posts gone out purged nightly, the series coming to their end announced nightly, the LinkedIn and Bluesky reminders checked nightly, the Pinterest, TikTok, LinkedIn and Instagram tokens renewed nightly, and the drafts due told each morning
+    // Schedule: posts quarter-hourly, medias purge, announcements, reminders, token renewals and morning alerts
     public function testThePlannedPostsAreSentEveryQuarterAndTheMediasPurgedNightly(): void
     {
         $tasks = new SocialMaintenanceTaskProvider()->getMaintenanceTasks();

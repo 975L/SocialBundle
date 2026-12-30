@@ -12,7 +12,7 @@ namespace c975L\SocialBundle\Tests\Assets;
 
 use PHPUnit\Framework\TestCase;
 
-// The scaffolded social.css is a hand-maintained copy of the token defaults, so it drifts on its own. This bundle declares no :root of its own, every token being read with an inline fallback, so the sass is the only place those defaults exist - and the only thing this file can be checked against
+// Scaffolded social.css copies token defaults by hand, checked against sass, the only other source
 class ScaffoldThemeTest extends TestCase
 {
     // Set per network by the @each at the bottom of _share-buttons.scss, so one value in :root would paint every button alike (the scaffold's own header says as much)
@@ -41,14 +41,14 @@ class ScaffoldThemeTest extends TestCase
         '--social-share-btn-margin',
     ];
 
-    // UiBundle's own page rhythm, read here so the social links block steps like every other block of the page - offered by its themes/ui.css, not restated here (the scaffold's header: only what is SocialBundle's own)
+    // UiBundle's page rhythm read here so social links step like other blocks, not restated
     private const array UI_OWNED = [
         '--section-space-tight',
         // The gap between two review cards, the same in the Google reviews block as in UiBundle's own lists
         '--review-list-gap',
     ];
 
-    // Bootstrap's own tokens, read by sass/management.scss on the back-office screens EasyAdmin draws with Bootstrap: they follow the dashboard's light and dark themes, not the site's, so a site has nothing to set there
+    // Bootstrap tokens used on back-office screens follow dashboard themes, so sites set nothing
     /** @return list<string> */
     private function backOfficeTokens(): array
     {
@@ -117,13 +117,8 @@ class ScaffoldThemeTest extends TestCase
         ));
     }
 
-    /**
-     * Every "var(--x, …)" the bundle reads, mapped to its distinct fallbacks - the fallback being where such
-     * a token's default lives. Nested ones are left out of the values, a per-variant token being skipped by
-     * test B anyway.
-     *
-     * @return array<string, string[]>
-     */
+    // Collects every "var(--x, …)" read with its distinct fallbacks, nested ones left out
+    /** @return array<string, string[]> */
     private function tokensReadFromSass(): array
     {
         $tokens = [];
@@ -134,7 +129,7 @@ class ScaffoldThemeTest extends TestCase
                 continue;
             }
 
-            // The silhouettes are not part of the site's look: they draw this bundle's block kinds at thumbnail size, through EasyAdmin's own --bs-* variables where the back-office shows them, and a site has nothing to retune there
+            // Silhouettes only draw block thumbnails with EasyAdmin's --bs-* variables, nothing to retune
             if ('block-thumbs.scss' === $file->getFilename()) {
                 continue;
             }
@@ -159,11 +154,8 @@ class ScaffoldThemeTest extends TestCase
         return $tokens;
     }
 
-    /**
-     * The tokens the scaffold offers, every one of them commented out - which is what test C enforces.
-     *
-     * @return array<string, string>
-     */
+    // The tokens the scaffold offers, every one of them commented out - which is what test C enforces.
+    /** @return array<string, string> */
     private function scaffoldTokens(): array
     {
         preg_match_all('#/\* (--[a-z0-9-]+):\s*(.+?);\s*\*/#', $this->scaffoldSource(), $matches, PREG_SET_ORDER);

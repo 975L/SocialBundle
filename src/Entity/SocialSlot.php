@@ -17,7 +17,7 @@ use Symfony\Bridge\Doctrine\Validator\Constraints\UniqueEntity;
 use Symfony\Component\Validator\Constraints as Assert;
 use Symfony\Component\Validator\Context\ExecutionContextInterface;
 
-// A slot of the site's template week: a day and a time posts go out at, every week, one week in two, or once a month by rank or by date. A series pointing to slots is prolonged on them rather than at the time of its last post, and an imported draft naming one by its key takes its time (see SocialSlotCalendar)
+// A template week slot (day, time, frequency) that series prolong on and imported drafts name by key
 #[ORM\Entity(repositoryClass: SocialSlotRepository::class)]
 #[ORM\Table(name: 'social_slot')]
 #[UniqueEntity(fields: ['slotKey'], ignoreNull: true)]

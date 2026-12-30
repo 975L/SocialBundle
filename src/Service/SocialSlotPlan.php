@@ -19,7 +19,7 @@ use c975L\SocialBundle\Repository\SocialSlotRepository;
 use Psr\Clock\ClockInterface;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// The plan of the coming days up to a day, read before the month's drafts are approved: every moment of the template week with the post holding it or left empty, the posts off the slots as well, how many go out each day, what a network would refuse in each post and whether it lacks a picture, for each series drawing from the contents on the slots how many slots it still has to fill against the contents left, and the highlights of the period, flagged when their day has no post
+// Plan up to a day: slots and posts, daily counts, network refusals, missing pictures, series and highlights
 class SocialSlotPlan
 {
     // The most moments of the slots read, a busy week over three months
@@ -117,7 +117,7 @@ class SocialSlotPlan
         ];
     }
 
-    // The series drawing from the contents on the slots: the slots they still have to fill, the contents left (up to FREE_LIMIT, null when a source picked hands them out one by one or by date) and whether they run out
+    // Series drawing from contents on slots, with slots left to fill, contents left and whether they run out
     /**
      * @param list<SocialSlot> $slots
      * @param array<int, int>  $empty

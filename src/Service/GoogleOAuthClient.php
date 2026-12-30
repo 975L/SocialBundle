@@ -16,7 +16,7 @@ use Symfony\Contracts\Cache\ItemInterface;
 use Symfony\Contracts\HttpClient\Exception\TransportExceptionInterface;
 use Symfony\Contracts\HttpClient\HttpClientInterface;
 
-// The OAuth half of the Google connections, kept apart from GoogleBusinessProfileSource so what talks to Google's token endpoint is one stubable seam - same shape as ConfigBundle's own AiCrawlerListClient. The Business Profile is its default; YoutubeClient passes its own scopes and refresh token slug, a Google token only covering the scopes granted in its consent
+// Google OAuth seam, stubable, with Business Profile by default and YouTube passing its scopes and slug
 class GoogleOAuthClient
 {
     public const string AUTHORIZATION_ENDPOINT = 'https://accounts.google.com/o/oauth2/v2/auth';

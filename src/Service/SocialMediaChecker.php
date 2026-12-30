@@ -17,7 +17,7 @@ use Symfony\Component\Translation\TranslatableMessage;
 
 use function Symfony\Component\Translation\t;
 
-// Whether a post's pictures and videos suit each network it goes to, read off that network's own rules (see NetworkPublisherInterface::getMediaRules()), and the choices a network asks post by post are made (see PostOptionsPublisherInterface): said when the post is saved, and refusing its approval. A picture is not checked for its type or its shape, every network getting it as it takes it (a JPEG, framed for Instagram, see SocialImageExporter); a limit a network does not document is not checked either
+// Checks media against each network's rules and post choices, on save and approval, skipping undocumented limits
 class SocialMediaChecker
 {
     public function __construct(
@@ -66,7 +66,7 @@ class SocialMediaChecker
         $videos = \count(array_filter($medias, static fn (SocialMedia $media): bool => $media->isVideo()));
         $images = \count($medias) - $videos;
 
-        // A network made of videos alone, where neither a picture nor the content's one stands in, says that alone; elsewhere a post prepared from a content goes out with that content's picture when it has none of its own, a post with neither needing one
+        // Video-only networks say so alone, elsewhere the content picture stands in when the post has none
         $problems = [];
         if ($rules->videoRequired && 0 === $videos) {
             $problems[] = t('label.social_media_video_required', [], 'social');

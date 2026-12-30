@@ -12,8 +12,7 @@ namespace c975L\SocialBundle\Tests\Assets;
 
 use PHPUnit\Framework\Attributes\Group;
 
-// assets/js/share-buttons-preview.js run over the settings form and the preview beside it
-// A preview is only worth anything if it shows what the site will actually show, and every one of the ways it could quietly stop doing so is a matter of state rather than of code: a variant class left stacked under the one just picked, a button hidden by a checkbox nobody unticked, an order read from the page it was rendered with rather than from the list as it now stands
+// Tests the share preview against state errors like stacked classes, hidden buttons or stale order
 #[Group('browser')]
 class ShareButtonsPreviewBehaviourTest extends JsCase
 {

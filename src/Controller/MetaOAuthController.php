@@ -22,7 +22,7 @@ use Symfony\Component\Routing\Generator\UrlGeneratorInterface;
 
 use function Symfony\Component\Translation\t;
 
-// The two routes of the Meta connection, the same shape as the Google one (see GoogleOAuthController): the owner consents once, and the site keeps the Page token the posts on Facebook and Instagram are made with - the Page itself stored by SocialMetaPageController, where an account managing several picks the site's own
+// Meta connect and callback routes, keeping the Page token, the Page stored by SocialMetaPageController
 class MetaOAuthController extends AbstractController
 {
     use OAuthStateTrait;

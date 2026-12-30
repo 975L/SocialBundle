@@ -12,7 +12,7 @@ namespace c975L\SocialBundle\Contract;
 
 use c975L\SocialBundle\Model\ReviewData;
 
-// Implement to feed reviews from a platform (Google Business Profile, and whatever a site adds next) into the shared Review entity - auto-discovered by interface, no tag needed, see c975LSocialBundle::build()
+// Feeds a platform's reviews into the shared Review entity, auto-discovered by interface with no tag
 interface ReviewsSourceInterface
 {
     // The name rows imported here are stored under, in Review::source - a sync only ever touches its own

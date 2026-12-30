@@ -18,7 +18,7 @@ use Symfony\Component\Console\Input\InputOption;
 use Symfony\Component\Console\Output\OutputInterface;
 use Symfony\Component\Console\Style\SymfonyStyle;
 
-// Imports the reviews every configured source exposes, "--source=google" restricting the run to that one. Meant for cron rather than for a page render: platform quotas are counted per call, and a site must keep serving its reviews while they are down
+// Imports reviews from sources ("--source=google" for one), via cron since quotas are per call and pages must not wait
 #[AsCommand(
     name: 'c975l:social:reviews:sync',
     description: 'Imports the reviews of every configured source',

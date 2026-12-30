@@ -29,7 +29,7 @@ use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\Response;
 use Symfony\Component\Translation\TranslatableMessage;
 
-// The communication plan of the site: its template week, the slots laid by day and time, those meeting another one at the same minute flagged, its highlights of the year and its tone, a slot or a highlight edited or added below them; a series' drafts laid again on its slots once one moved
+// The communication plan: template week with conflicts flagged, yearly highlights, tone, and series drafts laid again on moved slots
 class SocialSlotsController extends AbstractController
 {
     // The dashboard prefixes the AdminRoute name with its own route name (see SocialConnectionsController::ROUTE)

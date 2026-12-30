@@ -57,7 +57,7 @@ use Symfony\Contracts\Translation\TranslatorInterface;
 
 use function Symfony\Component\Translation\t;
 
-// Where the posts prepared for the networks are read, corrected and sent - each network's text on its own, "Publish" sending every one not out yet. Every post is planned for a moment, where the calendar shows it; approved, it goes out then. A post is written here ("New", or a double click on the calendar) or prepared from a page; deleting one is cancelling it
+// Screen to read, fix and send each network's posts, approved ones going out when planned, deleting cancels
 class SocialPostCrudController extends AbstractCrudController
 {
     // The one token "Publish" and the two ways of preparing a post are checked against

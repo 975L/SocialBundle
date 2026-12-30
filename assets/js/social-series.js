@@ -8,7 +8,7 @@
 
 import { Controller } from "@hotwired/stimulus";
 
-// The series form (see management/social_series.html.twig): a field only one pace or one mode reads - "field:value,value" in data-social-series-when - shown with it alone, the others hidden but still sent
+// Shows series form fields only for their pace or mode, hidden ones still being sent
 export default class extends Controller {
     connect() {
         this.toggle();

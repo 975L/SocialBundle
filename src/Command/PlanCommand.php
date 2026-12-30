@@ -18,7 +18,7 @@ use Symfony\Component\Console\Input\InputOption;
 use Symfony\Component\Console\Output\OutputInterface;
 use Symfony\Component\Console\Style\SymfonyStyle;
 
-// The plan of the coming days up to a date (SocialSlotPlan): each moment of the template week with its post or left empty, the posts off the slots, how many go out each day and what a network would refuse, then the series drawing from the contents and whether they run out - read only, for the monthly check before the drafts are approved
+// Read-only plan of coming days to check slots, per-day volume, network refusals and series running out
 #[AsCommand(
     name: 'c975l:social:plan',
     description: 'Shows the coming moments of the template week up to a date, each with its post or left empty, and the highlights left without a post',

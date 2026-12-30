@@ -14,7 +14,7 @@ use c975L\ConfigBundle\Service\ConfigServiceInterface;
 use c975L\UiBundle\Contract\SameAsProviderInterface;
 use c975L\UiBundle\Repository\BlockRepository;
 
-// Hands UiBundle's "contact_details" graph the profiles this bundle already owns - the site-wide social links, and the Google listing the reviews are imported from. Each is a page naming the same business, which is what "sameAs" publishes; neither has any business being retyped into the contact block
+// Gives UiBundle's "contact_details" sameAs the social links and Google listing this bundle already owns
 class SameAsProvider implements SameAsProviderInterface
 {
     private const string KIND = 'social_links';

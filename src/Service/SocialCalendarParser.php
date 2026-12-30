@@ -10,7 +10,7 @@
 
 namespace c975L\SocialBundle\Service;
 
-// Reads back what SocialCalendarFeed writes, and nothing more: no time zone but UTC, no recurrence, no attendee. An event another feed shared (X-SOCIAL-SHARED) is skipped, so two sites listing each other never send each other's posts back
+// Reads only what SocialCalendarFeed writes, skipping X-SOCIAL-SHARED events so sites never echo each other
 class SocialCalendarParser
 {
     // The feed's events, in the order written - an event lacking its UID or a moment read is left out

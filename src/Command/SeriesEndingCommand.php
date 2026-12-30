@@ -25,7 +25,7 @@ use Symfony\Component\Console\Output\OutputInterface;
 use Symfony\Component\Console\Style\SymfonyStyle;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// Announces by email, to "email-to", the series whose last post comes within "social-series-ending-days" (0 announces nothing) - once per ending, a prolonged series announced again when its new end comes near. Scheduled nightly (see SocialMaintenanceTaskProvider)
+// Emails "email-to" series ending within "social-series-ending-days" (0 off), once per ending and again if prolonged
 #[AsCommand(
     name: 'c975l:social:series:ending',
     description: 'Emails the social series coming to their end',
@@ -95,7 +95,7 @@ class SeriesEndingCommand extends Command
         return Command::SUCCESS;
     }
 
-    // The series, its last moment and where to go on - its page, "Prolonger la série" at the top, or for imported drafts the calendar's week holding the last one - absolute, a console having no request to take the host from
+    // Links to the series page or the calendar week of its last post, absolute since a console has no request host
     private function line(SocialSeries $series, \DateTimeImmutable $lastPlannedAt): string
     {
         $url = SocialSeriesGenerator::MODE_IMPORT === $series->getMode()

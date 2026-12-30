@@ -78,7 +78,7 @@ class SocialSharedCalendarTest extends TestCase
         $this->assertSame([], $calendar->getEvents(new \DateTimeImmutable('2026-11-01'), new \DateTimeImmutable('2026-12-01')));
     }
 
-    // A feed down, an address turned down, an answer that is no calendar, an entry without an address or giving this site's own feed: each said by its name - never its address, which holds its key - never thrown, the others still read
+    // Feed failures are reported by name, never the secret address, without throwing or blocking others
     public function testAFeedUnreadIsSaidAndTheOthersStillRead(): void
     {
         $feeds = [

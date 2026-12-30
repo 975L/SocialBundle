@@ -14,7 +14,7 @@ use c975L\SocialBundle\Model\PostComment;
 use Symfony\Contracts\HttpClient\HttpClientInterface;
 use Symfony\Contracts\HttpClient\ResponseInterface;
 
-// Everything that talks to YouTube: the connection of the channel the videos go out on, then the upload YoutubePublisher makes - one stubable seam, same shape as LinkedInClient. The OAuth is GoogleOAuthClient's, the one the Business Profile already uses (same Google Cloud project, YouTube Data API v3 enabled in it), but the refresh token is its own: a Google token only covers the scopes granted in its consent, and the channel may belong to another Google account than the listing
+// YouTube seam using the Google OAuth client but its own refresh token, per scopes and account
 class YoutubeClient
 {
     public const string API = 'https://www.googleapis.com/youtube/v3';
@@ -50,7 +50,7 @@ class YoutubeClient
         return $this->googleOAuthClient->getAuthorizationUrl($redirectUri, $state, self::SCOPES);
     }
 
-    // Trades the code the callback received for the refresh token, then asks which channel consented - Google's chooser lists a person's channels and brand accounts alike, so the channel is what proves the right one was picked
+    // Trades the code for a refresh token and asks which channel consented, as Google lists all channels
     /** @return array{refreshToken: string, channelId: string, channelTitle: string} */
     public function connect(string $code, string $redirectUri): array
     {
@@ -74,7 +74,7 @@ class YoutubeClient
         return $this->googleOAuthClient->getAccessToken(self::REFRESH_TOKEN);
     }
 
-    // Uploads a video in one resumable session - announced with its metadata, then its bytes streamed from disk rather than read into memory - answering what YouTube made of it: its id, and the privacy it actually got, the channel's own settings able to keep it private whatever was asked
+    // Resumable upload streamed from disk, returning the id and the privacy actually granted
     /**
      * @param array<string, mixed> $metadata the "snippet" and "status" parts of the video resource
      *

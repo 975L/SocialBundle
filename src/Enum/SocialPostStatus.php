@@ -13,7 +13,7 @@ namespace c975L\SocialBundle\Enum;
 use Symfony\Contracts\Translation\TranslatableInterface;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// Where one network's version of a post stands. No "cancelled": cancelling is deleting. "Approved" is what lets a post go out at its planned moment (see SocialPublisher::publishPlanned()). Translatable so EasyAdmin offers the cases translated with no choice list to keep in step (same as UiBundle's ReviewStatus)
+// State of a network's post version, deleting meaning cancel, "Approved" allowing it to go out, translatable
 enum SocialPostStatus: string implements TranslatableInterface
 {
     // Waiting for someone to read it and press "Publish", on a network set to review

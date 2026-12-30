@@ -20,7 +20,7 @@ use Symfony\Component\Console\Output\OutputInterface;
 use Symfony\Component\Console\Style\SymfonyStyle;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// The LinkedIn token ends on its own after 60 days, on a profile app always, on a Page app when its renewal stopped or its refresh token nears its end: "email-to" is told 14 days ahead, then 3, while reconnecting is one click - the health check only saying so on its own screen. Scheduled nightly (see SocialMaintenanceTaskProvider), one email on each of those days
+// Warns "email-to" 14 and 3 days before a LinkedIn token ends, since reconnecting takes one click
 #[AsCommand(
     name: 'c975l:social:linkedin:reminder',
     description: 'Emails a reminder to connect LinkedIn again before its token expires',

@@ -31,7 +31,7 @@ use Twig\Node\TextNode;
 
 class ShareButtonsExtensionTest extends TestCase
 {
-    // Real in-memory tag-aware pool (not a stub): storeSerialized stays at its default (true), same as the production filesystem-backed pool, so a test would catch a Block that doesn't actually survive a cache round-trip
+    // Real tag-aware in-memory pool with serialization like production, catching Blocks lost on round-trip
     private function createCache(): TagAwareCacheInterface
     {
         return new TagAwareAdapter(new ArrayAdapter());
@@ -43,7 +43,7 @@ class ShareButtonsExtensionTest extends TestCase
         array &$calls,
         array $shareUrlsByNetwork = [],
     ): ShareButtonsServiceInterface {
-        // Shapes come from the real service rather than being restated here: a pure lookup the extension only reads through, and a copy of it would let this suite keep passing against a list the bundle no longer has
+        // Uses the real service's shapes, as a copy would keep passing against removed ones
         $real = new ShareButtonsService();
 
         $service = $this->createStub(ShareButtonsServiceInterface::class);
@@ -155,7 +155,7 @@ class ShareButtonsExtensionTest extends TestCase
         $this->assertSame('/management/?crudAction=edit&entityId=42', $extension->getEditUrl());
     }
 
-    // Nothing to edit until the singleton is saved, and the band is rendered from its defaults all the same: the screen creating it is the one an editor is sent to, rather than an edit form for a row with no id
+    // An unsaved singleton renders defaults and sends the editor to the creating screen, not an id-less edit
     public function testGetEditUrlPointsAtTheCreationScreenWhenNoSettingsAreSavedYet(): void
     {
         $adminUrlGenerator = $this->createMock(AdminUrlGeneratorInterface::class);
@@ -171,7 +171,7 @@ class ShareButtonsExtensionTest extends TestCase
         $this->assertSame('/management/?crudAction=new', $extension->getEditUrl());
     }
 
-    // EasyAdmin reads the dashboard an admin URL is mounted under from a cache map only written when the route collection is regenerated, so it can be missing on a perfectly working site (a wiped cache pool, fresh compiled routes) - the band's hover button then simply isn't offered, where a thrown error would take the whole public page down for the editor
+    // A stale admin route cache drops the hover button instead of throwing and breaking the public page
     public function testGetEditUrlReturnsNullWhenTheAdminUrlCannotBeGenerated(): void
     {
         $adminUrlGenerator = $this->createStub(AdminUrlGeneratorInterface::class);
@@ -542,7 +542,7 @@ class ShareButtonsExtensionTest extends TestCase
         $this->assertSame('partage-12', $context['id']);
     }
 
-    // A "share_buttons_display" block with no anchor passes an empty string, which must not fall back to the site-wide anchor: both bands can appear on the same page, and they would then carry the very same id
+    // Empty anchor must not fall back to the site-wide one, or two bands would share an id
     public function testRenderDefaultShareButtonsDoesNotFallBackToTheSettingsAnchorWhenAnEmptyIdIsGiven(): void
     {
         $calls = [];

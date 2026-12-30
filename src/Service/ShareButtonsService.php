@@ -38,7 +38,7 @@ class ShareButtonsService implements ShareButtonsServiceInterface
     // Matches the ".social-share--shape-{shape}" variants styled in sass/_share-buttons.scss - the button's box and corners only, "wide" and "ellipse" rendering 65x50 against the other three's 50x50
     private const array SHAPES = ['wide', 'ellipse', 'square', 'rounded', 'circle'];
 
-    // Matches the ".social-share--fill-{fill}" variants there too - what paints the box, independently of its shape. "solid" is the per-network brand color, and carries no rule of its own: it IS the base styling every button gets
+    // Matches ".social-share--fill-{fill}" variants, "solid" being the base style with no rule of its own
     private const array FILLS = ['solid', 'transparent', 'outline', 'minimal'];
 
     public function getMainNetworks(): array

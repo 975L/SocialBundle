@@ -24,7 +24,7 @@ use Twig\TwigFunction;
 
 class SocialLinkExtensionTest extends TestCase
 {
-    // Real in-memory tag-aware pool (not a stub): storeSerialized stays at its default (true), same as the production filesystem-backed pool, so a test would catch a Block that doesn't actually survive a cache round-trip
+    // Real tag-aware in-memory pool with serialization like production, catching Blocks lost on round-trip
     private function createCache(): TagAwareCacheInterface
     {
         return new TagAwareAdapter(new ArrayAdapter());

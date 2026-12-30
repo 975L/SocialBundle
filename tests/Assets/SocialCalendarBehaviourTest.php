@@ -12,7 +12,7 @@ namespace c975L\SocialBundle\Tests\Assets;
 
 use PHPUnit\Framework\Attributes\Group;
 
-// assets/js/social-calendar.js dragged with a real pointer over a calendar the browser really lays out, where a card lands being hit-tested under the pointer. The reload following a save is cancelled through the "saved" event, or it would take the document this suite shares out from under it
+// Real pointer drag test on the calendar, cancelling the reload via "saved" to keep the shared page
 #[Group('browser')]
 class SocialCalendarBehaviourTest extends JsCase
 {
@@ -414,7 +414,7 @@ class SocialCalendarBehaviourTest extends JsCase
         $this->assertTrue($sent['held'], 'The button was not held while every draft was approved.');
     }
 
-    // On a series' page, a post approved from its panel names the next draft to open once reloaded, across the days, the approved ones in between skipped - not when taken back to a draft, nor approved from its card, nor on the calendar
+    // Approving from a series panel opens the next draft, not on withdrawal, card approval or calendar
     public function testAPostApprovedOnTheSeriesPageOpensTheNextDraft(): void
     {
         $next = $this->calendar(
@@ -604,8 +604,7 @@ class SocialCalendarBehaviourTest extends JsCase
             $preamble . $probe,
             [
                 'css' => self::CSS,
-                // The move route answered by the scenario, which is also what keeps this test off the network
-                // EasyAdmin's modal answered at once: its message kept, its confirming button clicked unless the scenario says no (see _social_calendar_dialogs.html.twig)
+                // Scenario answers the move route offline, auto-confirming EasyAdmin's modal unless told no
                 'before' => 'window.__said = [];
                     window.__answer = true;
                     window.bootstrap = { Modal: { getOrCreateInstance: (modal) => ({ show: () => {

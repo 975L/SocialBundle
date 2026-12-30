@@ -25,7 +25,7 @@ use Mcp\Server\Exception\ToolCallException;
 use Symfony\Component\Form\FormFactoryInterface;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// What goes out to the networks is an administrator's, as the screens' buttons are: a post approved for its moment or taken back, sent at once, deleted; the site-wide links to the site's own accounts and its share buttons written through their blocks' own forms
+// Network publishing and site-wide social links and share buttons are restricted to administrators
 class SocialAdminTools
 {
     // The singleton blocks of the site's accounts and of its share buttons, as their screens name them, with the form each screen writes them through

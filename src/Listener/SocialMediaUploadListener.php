@@ -17,7 +17,7 @@ use Symfony\Component\HttpFoundation\File\File;
 use Vich\UploaderBundle\Event\Event;
 use Vich\UploaderBundle\Event\Events;
 
-// A media uploaded for a post becomes the one file every network takes: a picture turned upright, downscaled and written as a JPEG before Vich stores it, then measured; a video kept as it is, measured by ffprobe where the host has it. A file of the site's own, only referenced, is never deleted from here
+// Uploaded pictures are turned, downscaled and written as JPEG, videos kept, referenced files never deleted
 class SocialMediaUploadListener
 {
     public function __construct(

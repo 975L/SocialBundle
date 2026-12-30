@@ -27,7 +27,7 @@ use Symfony\Component\OptionsResolver\OptionsResolver;
 
 use function Symfony\Component\Translation\t;
 
-// A slot of the template week (see SocialSlot): its name, its pace and what the pace needs, the quarter of an hour it goes out at, the key an import names it by, the series prolonged on it and its instructions
+// A template week slot: name, pace, time, import key, series prolonged on it and instructions
 class SocialSlotType extends AbstractType
 {
     public function buildForm(FormBuilderInterface $builder, array $options): void

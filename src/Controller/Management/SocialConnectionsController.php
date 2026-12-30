@@ -27,7 +27,7 @@ use Symfony\Component\Translation\TranslatableMessage;
 
 use function Symfony\Component\Translation\t;
 
-// One screen for every network the site connects to, connected or not: what each connection is for, where it stands, the accounts it reaches - each opened on its network - and the button that makes or remakes it - the connected accounts being what turns the publication on (see SocialPublisher::isEnabled())
+// One screen of all networks, connected or not, with state, accounts and connect buttons that enable publishing
 class SocialConnectionsController extends AbstractController
 {
     // The dashboard prefixes the AdminRoute name with its own route name (see GalleryMediaUploadController::UPLOAD_ROUTE)
@@ -116,7 +116,7 @@ class SocialConnectionsController extends AbstractController
         ];
     }
 
-    // An Instagram account connected by itself, for one Meta refuses to link to a Page - its token renewing itself nightly, and taking over from the Page's account once there. A fallback most sites never need: its tile only shows once its keys are set, or while an account is connected, the posts still going to it
+    // Separate Instagram connection for accounts Meta cannot link to a Page, its tile shown only if set or connected
     /** @return array<string, mixed> */
     private function instagram(): array
     {
@@ -132,7 +132,7 @@ class SocialConnectionsController extends AbstractController
         ];
     }
 
-    // The member's own profile or a Page they administer, from two buttons of the same route - the Page linked once connected, its token lasting 60 days either way, the date it ends shown, the reconnection being the owner's to make
+    // LinkedIn profile or Page connected from two buttons, token lasting 60 days with the end date shown
     /** @return array<string, mixed> */
     private function linkedIn(): array
     {

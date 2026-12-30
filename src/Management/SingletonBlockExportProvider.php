@@ -13,7 +13,7 @@ namespace c975L\SocialBundle\Management;
 use c975L\ConfigBundle\Management\ExportProviderInterface;
 use c975L\UiBundle\Repository\BlockRepository;
 
-// Shared export for a site-wide singleton Block - a single row matched by a fixed "kind", never attached to any Page/Menu (see SocialLinksCrudController/ShareButtonsSettingsCrudController), so PageExportProvider/MenuExportProvider's own Block walk never reaches it. Concrete subclasses only name the kind - neither singleton carries medias, so only "data" needs round-tripping
+// Export for singleton Blocks matched by "kind", which Page and Menu walks never reach, only "data"
 abstract class SingletonBlockExportProvider implements ExportProviderInterface
 {
     public function __construct(

@@ -17,7 +17,7 @@ use c975L\SocialBundle\Entity\SocialSeries;
 use PHPUnit\Framework\TestCase;
 use Twig\Environment;
 
-// The calendar rendered for real, EasyAdmin's components included: a filter, a macro call or a component prop that does not exist only shows once the template runs, which a test reading its source would never see
+// Renders the real calendar with EasyAdmin components, as missing filters or props only fail at run
 class SocialCalendarTemplateTest extends TestCase
 {
     // The kernel's Twig (see TemplateTestKernel::twig())
@@ -217,7 +217,7 @@ class SocialCalendarTemplateTest extends TestCase
         $this->assertStringContainsString('data-post-id="9" data-at="' . new \DateTimeImmutable('2026-10-04 19:00')->format('c') . '"', $html);
     }
 
-    // Another site's post is only read: greyed, its site's name on it, a link opening it there - nothing dragging it, opening the panel or writing a post on a double click. One with no link is no link. A feed unread is said in small
+    // Other sites' posts are read-only greyed links with no drag or panel, unread feeds noted
     public function testAnotherSitesPostIsReadOnly(): void
     {
         $at = new \DateTimeImmutable('2026-10-04 10:00');

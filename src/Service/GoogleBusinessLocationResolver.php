@@ -25,7 +25,7 @@ class GoogleBusinessLocationResolver
     ) {
     }
 
-    // The first listing of the first account, which is what a site owning one listing has. An owner holding several edits the two configs by hand afterwards - a picker for a case most sites never meet would be a screen built for nobody
+    // Takes the first listing of the first account; owners of several edit the two configs by hand
     /**
      * @return array{accountId: string, locationId: string}
      */

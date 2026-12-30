@@ -14,7 +14,7 @@ use c975L\ConfigBundle\Service\HtmlDocument;
 use c975L\UiBundle\Model\SocialContent;
 use Symfony\Contracts\HttpClient\HttpClientInterface;
 
-// Makes a content of any page from its Open Graph tags - the way to post what no bundle hands over as a source, a page of this site or of another one. Its title, description and image are what the page already shows when it is shared by hand
+// Makes a content from any page's Open Graph tags, for pages no bundle provides as a source
 class SocialPageReader
 {
     public function __construct(
@@ -22,7 +22,7 @@ class SocialPageReader
     ) {
     }
 
-    // Throws when the address could not be a post's link, when the page does not answer, or carries no title at all: a post with nothing to say is not worth preparing. The page chooses its own address and image only when a post may hold them, the requested address standing otherwise and no image at all - a relative one is not resolved
+    // Throws on unusable address, no response or no title; page url and image used only if acceptable
     public function read(string $url): SocialContent
     {
         if (!PublicWeb::isAddress($url)) {

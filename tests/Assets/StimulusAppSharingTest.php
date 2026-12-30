@@ -12,7 +12,7 @@ namespace c975L\SocialBundle\Tests\Assets;
 
 use PHPUnit\Framework\TestCase;
 
-// One Stimulus application per page: startStimulusApp() also registers whatever the consuming app's controllers.json enables, so barrels each starting their own built the live controller once per barrel and a Live Component answered as many times
+// One Stimulus app per page, else each barrel registers the live controller again and answers repeatedly
 class StimulusAppSharingTest extends TestCase
 {
     public function testEveryBarrelJoinsTheSharedApplication(): void

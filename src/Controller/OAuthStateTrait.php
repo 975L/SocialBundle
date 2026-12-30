@@ -16,7 +16,7 @@ use Symfony\Component\HttpFoundation\Request;
 
 use function Symfony\Component\Translation\t;
 
-// The state an OAuth consent carries out and back, held in the session under the controller's SESSION_STATE: without it the callback would accept a code obtained by anyone who can make the editor's browser follow a link - and the callback's common path, from that code to the connection it brings
+// Session state sent with OAuth consent, without which a followed link could plant an attacker's code
 trait OAuthStateTrait
 {
     // A new state, held until the callback
@@ -37,7 +37,7 @@ trait OAuthStateTrait
         return \is_string($expected) && $expected === $request->query->get('state') && \is_string($code) && '' !== $code ? $code : null;
     }
 
-    // The connection the callback's code is traded for, fetched before anything is written so a failure on a reconnection leaves the working connection as it was - back to "Connexions" with the refusal or the network's own message otherwise
+    // Trades the code before writing anything, so a failed reconnection keeps the working connection
     /**
      * @template T of array
      *

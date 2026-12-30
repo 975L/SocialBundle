@@ -23,7 +23,7 @@ use Symfony\Component\Routing\Generator\UrlGeneratorInterface;
 
 use function Symfony\Component\Translation\t;
 
-// The two routes of the Pinterest connection, the same shape as the LinkedIn one (see LinkedInOAuthController): the business account consents, the site keeps its tokens, then the board the pins go on is picked - at once when there is a single one, on "Choisir le tableau Pinterest" otherwise
+// Pinterest connect and callback routes, then the board is picked, at once when there is only one
 class PinterestOAuthController extends AbstractController
 {
     use OAuthStateTrait;

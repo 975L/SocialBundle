@@ -24,7 +24,7 @@ use EasyCorp\Bundle\EasyAdminBundle\Config\Action;
 use EasyCorp\Bundle\EasyAdminBundle\Router\AdminUrlGeneratorInterface;
 use Symfony\Component\Routing\Generator\UrlGeneratorInterface;
 
-// This bundle's guided projects, running the 4000 block GuidedProjectProviderInterface reserves them - the same docblock stating every other bundle's, so a range is read there rather than recopied here. Only the opening step of each carries an url: from there the parcours walks the screen the user has been sent to, highlighting the button or the field they are meant to use next - one they click themselves, which brings the panel back on that very step (see ConfigBundle's assets/js/guided-project.js)
+// Guided projects in the reserved 4000 block, each step pointing at the next control to use
 class SocialGuidedProjectProvider extends AbstractGuidedProjectProvider
 {
     protected const string TRANSLATION_DOMAIN = 'social';
@@ -38,7 +38,7 @@ class SocialGuidedProjectProvider extends AbstractGuidedProjectProvider
 
     public function getGuidedProjects(): array
     {
-        // Every parcours whatever the site uses, the screens they walk being always in the sidebar. Google's split in two: connecting the listing is the agency's own job (the Google keys are restricted configs, see the readme on one Cloud application shared across client sites), reading the reviews the site's editor - and likewise Meta's
+        // All parcours whatever the site uses, Google and Meta split by agency connection and editor reading
         return [
             $this->socialLinksProject(),
             $this->shareButtonsProject(),
@@ -77,10 +77,10 @@ class SocialGuidedProjectProvider extends AbstractGuidedProjectProvider
         ];
     }
 
-    // The only parcours whose first move happens outside the site: the Google side is left to the "afficher-avis-google" help procedure, which is text and can carry links to Google's own pages, where a step's description is inserted as plain text and could not
+    // Starts outside the site, the Google side left to a help procedure that can hold external links
     private function googleConnectProject(): array
     {
-        // The bar its own screens state, and the only project of this bundle not stopping at site-role-editor: the two OAuth keys of step two are "restricted" configs, which ConfigCrudController hides from every user below this role (see its createIndexQueryBuilder()). A literal, exactly as ConfigBundle states it on its own restricted actions - no config holds it. Joined by site-role-admin for step one and site-role-editor for step three, see restrictedConfigRoles()
+        // Requires a higher role since step two's OAuth keys are "restricted" configs hidden from lower ones
         return [
             ...self::project('social_google', 4030, $this->restrictedConfigRoles(), [
                 // Opens on ConfigBundle's own screen rather than on one of this bundle's: the two keys the connection needs are configs, and this is where the user will be working once Google has answered
@@ -90,7 +90,7 @@ class SocialGuidedProjectProvider extends AbstractGuidedProjectProvider
                 $this->connectionsStep(),
                 // The tile's own button, matched on the route it links to
                 ['key' => 'connect', 'highlight' => 'a[href*="/social/google/connect"]'],
-                // No highlight: consenting leaves the site entirely and comes back through the callback's own redirect, so there is no screen left for the panel to walk - and what follows happens on its own, nightly (see SocialMaintenanceTaskProvider)
+                // No highlight, as consenting leaves the site and the rest happens on its own nightly
                 ['key' => 'sync'],
                 // No highlight: the listing is ticked on a post's own screen, by hand only (see GoogleBusinessPublisher)
                 ['key' => 'posts'],
@@ -109,7 +109,7 @@ class SocialGuidedProjectProvider extends AbstractGuidedProjectProvider
             ...self::project('social_google', 4040, $this->configService->get('site-role-editor'), [
                 // UiBundle's screen, not one of this bundle's: the reviews are its entity, whatever platform brought them in
                 ['key' => 'reviews', 'url' => $this->indexUrl(ReviewCrudController::class)],
-                // EasyAdmin's own edit action, renamed after the one thing the page behind it is for (see ReviewCrudController::configureActions()) - it keeps its action-edit class whatever the icon and the label become
+                // EasyAdmin edit action renamed for its purpose, keeping its action-edit class
                 ['key' => 'reply', 'highlight' => '.action-edit'],
                 // UiBundle's "displayed" switch, the one way to take an imported review off the site - its column named by EasyAdmin after the property
                 ['key' => 'hide', 'highlight' => 'tr[data-id] td[data-column="displayed"]'],
@@ -216,7 +216,7 @@ class SocialGuidedProjectProvider extends AbstractGuidedProjectProvider
         ];
     }
 
-    // Meta's parcours without its first half: no app to create nor key to paste, the site being its own OAuth client (see BlueskyOAuthClient) - so it opens on the connections screen, the handle left to an optional last step
+    // Meta's parcours without app or keys, opening on connections with the handle as an optional last step
     private function blueskyConnectProject(): array
     {
         // site-role-admin for the configs screen, site-role-editor for the connections screen - neither implying the other, both required
@@ -236,7 +236,7 @@ class SocialGuidedProjectProvider extends AbstractGuidedProjectProvider
         ];
     }
 
-    // LinkedIn's parcours again, for YouTube: no app of its own, the Google OAuth client the reviews use being enabled for the YouTube API and given a second redirect address, then consenting fills the refresh token and the channel
+    // LinkedIn's parcours for YouTube, reusing the Google OAuth client with the API and a second redirect
     private function youtubeConnectProject(): array
     {
         // The Google client's keys and the "made for kids" setting are configs, with the same three roles as Google's (see googleConnectProject())
@@ -253,7 +253,7 @@ class SocialGuidedProjectProvider extends AbstractGuidedProjectProvider
         ];
     }
 
-    // Meta's parcours again, for LinkedIn: the app is created on linkedin.com/developers, its two keys are restricted configs, then consenting fills the token and the member, and the Page when it is a Page app - for 60 days on a profile, a Page app's token renewing itself for a year
+    // Meta's parcours for LinkedIn with restricted keys, a profile token lasting 60 days, a Page's a year
     private function linkedinConnectProject(): array
     {
         // The two keys are restricted configs, with the same three roles as Google's (see googleConnectProject())
@@ -381,13 +381,12 @@ class SocialGuidedProjectProvider extends AbstractGuidedProjectProvider
     // One list of links for the whole site, rendered wherever the block is put - not one per page
     private function socialLinksProject(): array
     {
-        // The role the screen itself demands (see SocialLinksCrudController's setEntityPermission/setPermission), not the dashboard's own: the two are separate roles, neither implying the other, so an admin without it would otherwise be offered a parcours whose very first step answers 403
+        // Uses the CRUD's own role, not the dashboard's, else an admin would get a parcours answering 403
         return self::project('social_links', 4010, $this->configService->get('site-role-editor'), [
             ['key' => 'open', 'url' => $this->indexUrl(SocialLinksCrudController::class)],
             // Both at once: the list is a singleton, so the index offers "create" until it exists and "edit" ever after - whichever is on screen is the one to click
             ['key' => 'edit', 'highlight' => '.action-new, .action-edit'],
-            // The four steps below follow SocialLinksType's own field order, so the panel walks down the form instead of sending the user back up it - the list of links being the last field rendered, it is also the last one pointed at
-            // The <trix-editor> the field's own textarea is replaced by, not its id: TrixEditorType renders that textarea "d-none" (see UiBundle's block_theme.html.twig), so #Block_data_intro would point at something nobody sees. It's the form's only rich-text field
+            // Steps follow the form's field order, targeting <trix-editor> since its textarea is "d-none"
             ['key' => 'intro', 'highlight' => 'trix-editor'],
             ['key' => 'icon_style', 'highlight' => '[data-social-links-icon-style-select]'],
             ['key' => 'display_label', 'highlight' => '[data-social-links-display-label-checkbox]'],
