@@ -1,5 +1,15 @@
 [
     {
+        "date": "2026-12-30",
+        "description": [
+            {
+                "en": "Social networks: importing the posts of a new month no longer takes back to drafts those of the month before that you had already approved.",
+                "fr": "Réseaux sociaux : importer les posts d'un nouveau mois ne remet plus en brouillon ceux du mois précédent que vous aviez déjà approuvés.",
+                "es": "Redes sociales: importar las publicaciones de un nuevo mes ya no devuelve a borrador las del mes anterior que usted ya había aprobado."
+            }
+        ]
+    },
+    {
         "date": "2026-12-28",
         "description": [
             {

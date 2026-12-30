@@ -1,5 +1,13 @@
 # Changelog
 
+## v2.50.2
+
+Imported drafts: a new file leaves the other months' posts approved
+
+- Fixed the import of a series' next file taking back the approved posts of the former one (30/12/2026)
+- Only the posts between the first and last moments of the file are withdrawn when their key left it (30/12/2026)
+- Added a note naming the approved posts to come that are outside the file's period and not in it (30/12/2026)
+
 ## v2.50.1
 
 License headers and shorter comments

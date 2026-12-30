@@ -694,6 +694,27 @@ class SocialDraftImporterTest extends TestCase
         $this->assertSame(['linkedin', 'bluesky'], $series->getNetworks());
     }
 
+    // A file of the same series for another period withdraws only the posts between its first and last moments, the approved ones before and after being kept and said
+    public function testAFileLeavesThePostsOutsideItsPeriodApproved(): void
+    {
+        $post = static fn (string $key, int $days): array => ['key' => $key, 'at' => new \DateTimeImmutable(sprintf('+%d days', $days))->format('Y-m-d') . ' 09:30', 'networks' => ['linkedin'], 'text' => 'Idea ' . $key];
+        $first = $this->importer();
+        $old = $first->import('T', $first->read(['title' => 'T', 'posts' => [$post('before', 5), $post('between', 15), $post('after', 25), $post('draft', 26)]], $this->dir)['drafts'])['created'];
+        foreach (\array_slice($old, 0, 3) as $approved) {
+            $approved->approve();
+        }
+
+        $importer = $this->importer($this->importedSeries(), null, $old);
+        $read = $importer->read(['title' => 'T', 'posts' => [$post('new-1', 10), $post('new-2', 20)]], $this->dir);
+        $this->assertSame([], $read['errors']);
+        $this->assertCount(2, $read['notes']);
+        $this->assertStringContainsString('Posts "between" are no longer in the file', $read['notes'][0]);
+        $this->assertStringContainsString('Approved posts "before", "after" are not in the file', $read['notes'][1]);
+
+        $this->assertCount(2, $importer->import('T', $read['drafts'])['created']);
+        $this->assertSame([true, false, true, false], array_map(static fn (SocialPost $post): bool => $post->isApproved(), $old));
+    }
+
     // A draft naming a content without "media" takes the content's picture, shown on its card as it goes out
     public function testADraftWithoutMediaTakesTheContentsPicture(): void
     {

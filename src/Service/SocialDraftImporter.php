@@ -78,7 +78,7 @@ class SocialDraftImporter
         $errors = [...$errors, ...$this->fileErrors($all), ...$this->takenErrors($all, $found)];
         $drafts = array_values(array_filter($all, static fn (array $draft): bool => null !== $draft['at']));
 
-        return ['errors' => $errors, 'notes' => $this->notes($series, array_values(array_filter(array_column($all, 'key'))), $seriesPosts), 'drafts' => [] === $errors ? $drafts : []];
+        return ['errors' => $errors, 'notes' => $this->notes($series, $all, $seriesPosts), 'drafts' => [] === $errors ? $drafts : []];
     }
 
     // Flags duplicate keys (sources may repeat) and unkeyed posts beside keyed ones, recreated each import
@@ -113,40 +113,61 @@ class SocialDraftImporter
 
     // Warns of an existing series title a keyless file ignores and of posts whose key left the file
     /**
-     * @param list<string>     $keys
-     * @param list<SocialPost> $seriesPosts
+     * @param list<array{at: ?\DateTimeImmutable, key: ?string, ...}> $drafts
+     * @param list<SocialPost>                                        $seriesPosts
      *
      * @return list<string>
      */
-    private function notes(?SocialSeries $series, array $keys, array $seriesPosts): array
+    private function notes(?SocialSeries $series, array $drafts, array $seriesPosts): array
     {
         if (null === $series) {
             return [];
         }
-        if ([] === $keys) {
+        if ([] === array_filter(array_column($drafts, 'key'))) {
             return [sprintf('A series "%s" was already imported: the file, giving no post a "key", is imported as a new series. Give the posts a key to update them instead.', $series->getTitle())];
         }
 
-        $orphans = array_map(static fn (SocialPost $post): string => (string) $post->getImportKey(), $this->orphans($seriesPosts, $keys));
+        [$withdrawn, $kept] = $this->orphans($seriesPosts, $drafts);
+        $keys = static fn (array $posts): string => implode('", "', array_map(static fn (SocialPost $post): string => (string) $post->getImportKey(), $posts));
+        $notes = [];
+        if ([] !== $withdrawn) {
+            $notes[] = sprintf('Posts "%s" are no longer in the file: taken back to drafts, delete them on the calendar if they should not go.', $keys($withdrawn));
+        }
+        if ([] !== $kept) {
+            $notes[] = sprintf('Approved posts "%s" are not in the file, before or after its period: left as they are, delete them on the calendar if they should not go.', $keys($kept));
+        }
 
-        return [] === $orphans ? [] : [sprintf('Posts "%s" are no longer in the file: taken back to drafts, delete them on the calendar if they should not go.', implode('", "', $orphans))];
+        return $notes;
     }
 
-    // The posts of the series still to come, not gone out anywhere, whose key the file no longer gives
+    // The posts still to come whose key left the file: those within its period, to withdraw, then the approved ones outside it, left to another file of the series
     /**
-     * @param list<SocialPost> $seriesPosts
-     * @param list<string>     $keys
+     * @param list<SocialPost>                                        $seriesPosts
+     * @param list<array{at: ?\DateTimeImmutable, key: ?string, ...}> $drafts
      *
-     * @return list<SocialPost>
+     * @return array{list<SocialPost>, list<SocialPost>}
      */
-    private function orphans(array $seriesPosts, array $keys): array
+    private function orphans(array $seriesPosts, array $drafts): array
     {
-        $now = new \DateTimeImmutable();
+        $moments = array_filter(array_column($drafts, 'at'));
+        if ([] === $moments) {
+            return [[], []];
+        }
 
-        return array_values(array_filter($seriesPosts, static fn (SocialPost $post): bool => null !== $post->getImportKey()
+        $keys = array_column($drafts, 'key');
+        $now = new \DateTimeImmutable();
+        $first = min($moments);
+        $last = max($moments);
+        $missing = array_filter($seriesPosts, static fn (SocialPost $post): bool => null !== $post->getImportKey()
             && !\in_array($post->getImportKey(), $keys, true)
             && $post->getPlannedAt() > $now
-            && !$post->hasGoneOut()));
+            && !$post->hasGoneOut());
+        $within = static fn (SocialPost $post): bool => $post->getPlannedAt() >= $first && $post->getPlannedAt() <= $last;
+
+        return [
+            array_values(array_filter($missing, $within)),
+            array_values(array_filter($missing, static fn (SocialPost $post): bool => !$within($post) && $post->isApproved())),
+        ];
     }
 
     // A post naming a slot of the template week ("slot": its key) on a day ("at": YYYY-MM-DD), given the slot's time that day - the post as it is without a slot, and what is wrong with the slot or the day
@@ -458,7 +479,7 @@ class SocialDraftImporter
 
         // A series taken up again: the posts whose key left the file wait for a reading again, and its page counts what it now holds
         if ([] !== $seriesPosts) {
-            foreach ($this->orphans($seriesPosts, $keys) as $orphan) {
+            foreach ($this->orphans($seriesPosts, $drafts)[0] as $orphan) {
                 $orphan->unapprove();
             }
             $series->setImported(\count($seriesPosts) + \count($result['created']), array_values(array_unique([...$series->getNetworks(), ...$networks])));
