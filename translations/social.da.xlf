@@ -1,0 +1,2815 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="da" datatype="plaintext" original="social.fr.xlf">
+        <body>
+            <trans-unit id="H7R6pn9">
+                <source>block.google_reviews</source>
+                <target>Google-anmeldelser</target>
+            </trans-unit>
+            <trans-unit id="Zc6TsoF">
+                <source>block.google_reviews_description</source>
+                <target>Karrusel med de anmeldelser, der er importeret fra Google-profilen, med deres gennemsnitlige bedømmelse</target>
+            </trans-unit>
+            <trans-unit id="7SpI0nW">
+                <source>block.share_buttons_display</source>
+                <target>Deleknapper</target>
+            </trans-unit>
+            <trans-unit id="5psnf9R">
+                <source>block.share_buttons_display_description</source>
+                <target>Indsætter deleknapperne fra dashboardet</target>
+            </trans-unit>
+            <trans-unit id="frNa1k9">
+                <source>block.social_links</source>
+                <target>Sociale medier</target>
+            </trans-unit>
+            <trans-unit id="LV_GO1c">
+                <source>block.social_links_description</source>
+                <target>Ikoner for sociale medier, hver med link til en URL efter eget valg</target>
+            </trans-unit>
+            <trans-unit id="Xdf5gBw">
+                <source>block.social_links_display</source>
+                <target>Sociale medier</target>
+            </trans-unit>
+            <trans-unit id="v3cHlpZ">
+                <source>block.social_links_display_description</source>
+                <target>Indsætter de sociale medier fra dashboardet, uden at linkene angives igen</target>
+            </trans-unit>
+            <trans-unit id="hc2yGuH">
+                <source>description.guided_project_social_bluesky_connect</source>
+                <target>Forbind webstedet med din Bluesky-konto, uden at oprette en app eller indtaste en adgangskode. Gøres én gang og derefter igen, hvis adgangen trækkes tilbage, eller hvis feltet melder om forældede tilladelser.</target>
+            </trans-unit>
+            <trans-unit id="DmlLCtb">
+                <source>description.guided_project_social_calendar</source>
+                <target>Se hvert opslag på sin dato og sit klokkeslæt, og flyt det ved at trække det.</target>
+            </trans-unit>
+            <trans-unit id="iWPxVLo">
+                <source>description.guided_project_social_comments_alert</source>
+                <target>Få en e-mail, når dine opslag har fået nye kommentarer, dér hvor netværkene ikke selv sender nogen.</target>
+            </trans-unit>
+            <trans-unit id="Z4mtym8">
+                <source>description.guided_project_social_google_connect</source>
+                <target>Bureauets del: adgangen hos Google, de to nøgler og samtykket. Gøres én gang og derefter den dag, tokenet tilbagekaldes.</target>
+            </trans-unit>
+            <trans-unit id="VNxe2Mo">
+                <source>description.guided_project_social_google_reviews</source>
+                <target>Læs det, Google har hentet hjem, svar på det, skjul en anmeldelse, og sæt blokken med anmeldelser på en side.</target>
+            </trans-unit>
+            <trans-unit id="yD3qstr">
+                <source>description.guided_project_social_instagram_connect</source>
+                <target>Bureauets del, til en konto, som Meta nægter at knytte til en side: Meta-appens Instagram-opsætning, dens to nøgler og samtykket. Gøres én gang: derefter fornyes adgangen hver nat.</target>
+            </trans-unit>
+            <trans-unit id="1Qxr9lg">
+                <source>description.guided_project_social_linkedin_connect</source>
+                <target>Bureauets del: LinkedIn-appen, dens to nøgler og samtykket. Gøres én gang: på en side fornyes adgangen derefter af sig selv i et år; på en profil skal du tilslutte igen hver 60. dag.</target>
+            </trans-unit>
+            <trans-unit id="FrDtWdT">
+                <source>description.guided_project_social_links</source>
+                <target>Én liste for hele webstedet, vist overalt, hvor blokken ”Sociale medier” er sat ind</target>
+            </trans-unit>
+            <trans-unit id="WjNRnbT">
+                <source>description.guided_project_social_meta_connect</source>
+                <target>Bureauets del: Meta-appen, dens to nøgler og samtykket. Gøres én gang og derefter igen, hvis adgangen trækkes tilbage.</target>
+            </trans-unit>
+            <trans-unit id="Vd8mLw7">
+                <source>description.guided_project_social_pinterest_connect</source>
+                <target>Bureauets del: Pinterest-appen, dens to nøgler, samtykket og opslagstavlen. Gøres én gang: derefter fornyes adgangen af sig selv hver nat.</target>
+            </trans-unit>
+            <trans-unit id="osYKEjU">
+                <source>description.guided_project_social_posts</source>
+                <target>Dine opslag til de sociale medier: generér en serie, eller forbered ét, læs dets tekster og medier igennem, og godkend eller send det.</target>
+            </trans-unit>
+            <trans-unit id="eIR76HP">
+                <source>description.guided_project_social_series</source>
+                <target>Flere kladder på én gang i en fast rytme: vælg rytmen, hvor teksterne og mediet kommer fra, og generér kladderne, som du så læser igennem.</target>
+            </trans-unit>
+            <trans-unit id="GjyFwm5">
+                <source>description.guided_project_social_share_buttons</source>
+                <target>Vælg de netværk, dine besøgende tilbydes, deres rækkefølge og deres udseende</target>
+            </trans-unit>
+            <trans-unit id="vXJnSyN">
+                <source>description.guided_project_social_slots</source>
+                <target>Læg webstedets tidspunkter ud over en uge med hver sin instruks, knyt serierne til dem, notér årets højdepunkter, og flyt kladderne med, når et tidspunkt flyttes.</target>
+            </trans-unit>
+            <trans-unit id="ot1_rRx">
+                <source>description.guided_project_social_tiktok_connect</source>
+                <target>Bureauets del: TikTok-appen, dens to nøgler og samtykket. Gøres én gang: derefter fornyes adgangen af sig selv hver nat.</target>
+            </trans-unit>
+            <trans-unit id="IsHF91L">
+                <source>description.guided_project_social_youtube_connect</source>
+                <target>Bureauets del: Google OAuth-klienten åbnet for YouTube og derefter kanalens samtykke. Gøres én gang.</target>
+            </trans-unit>
+            <trans-unit id="0CvXFm7">
+                <source>description.guided_step_social_bluesky_connect</source>
+                <target>Klik på ”Tilslut” (eller ”Tilslut igen”) i feltet ”Bluesky”, og giv så adgang på Bluesky. Webstedet gemmer selv sessionen.</target>
+            </trans-unit>
+            <trans-unit id="opsSET4">
+                <source>description.guided_step_social_bluesky_handle</source>
+                <target>Valgfrit, i konfigurationen: søg efter ”social-bluesky-handle”, og skriv kontoens id, for eksempel eksempel.bsky.social, så den næste tilslutning foreslår den med det samme. Er feltet tomt, vælges kontoen på Blueskys side.</target>
+            </trans-unit>
+            <trans-unit id="pX_uYzK">
+                <source>description.guided_step_social_bluesky_outdated</source>
+                <target>Hvis feltet ”Bluesky” melder om forældede tilladelser (en e-mail minder også om det), eller hvis webstedet skal dele opslag igen, en tilladelse, der kun bedes om ved en ny tilslutning, så gentag tilslutningstrinnet med ”Tilslut igen”.</target>
+            </trans-unit>
+            <trans-unit id="L8sqUEj">
+                <source>description.guided_step_social_calendar_drafts</source>
+                <target>”Kladder til godkendelse” viser alle kommende opslag til og med den 5. i næste måned, på tværs af serier, dag for dag: læs dem igennem, og godkend så de valgte eller dem alle på én gang.</target>
+            </trans-unit>
+            <trans-unit id="6i891bK">
+                <source>description.guided_step_social_calendar_feed</source>
+                <target>Fold ”Abonner fra en kalender” ud, og opret den hemmelige adresse: indsat i Outlook, Evolution eller Google Kalender viser den de planlagte opslag dér. Fornyes den, holder den gamle op med at virke. Udgiver flere websteder på de samme konti? Indsæt deres adresser i ”Kalender: delte websteder” på ét af dem: så viser dets kalender og dets feed det hele.</target>
+            </trans-unit>
+            <trans-unit id="y3lKM_7">
+                <source>description.guided_step_social_calendar_move</source>
+                <target>Træk et opslag til et kommende tidspunkt i ugen eller på dagen, eller til en kommende dag i måneden, hvor det beholder sit klokkeslæt: så er det planlagt dér, og dets godkendelse ændres ikke.</target>
+            </trans-unit>
+            <trans-unit id="H0wxayG">
+                <source>description.guided_step_social_calendar_networks</source>
+                <target>Panelet sætter flueben ved de tilsluttede netværk, opslaget sendes ud på: sæt eller fjern flueben, og klik på ”Gem netværkene”; et netværk med flueben får sin tekst. Når opslaget først er sendt ud et sted, kan dets netværk ikke ændres.</target>
+            </trans-unit>
+            <trans-unit id="QikFj7G">
+                <source>description.guided_step_social_calendar_new</source>
+                <target>”Nyt opslag” åbner et opslag, du kan skrive, planlagt til næste kvarter. Et dobbeltklik på et kommende tidspunkt i ugen eller på dagen, eller på en dag i måneden, åbner det direkte på det tidspunkt.</target>
+            </trans-unit>
+            <trans-unit id="17dUjo3">
+                <source>description.guided_step_social_calendar_open</source>
+                <target>Ugens opslag: dem, der er sendt ud, og alle de kommende på deres dato og klokkeslæt, i rødt til godkendelse, i grønt når de er godkendt. ”Dag” viser en enkelt dag, ”Måned” hele måneden; klik på en dags dato for at åbne den. De viste timer indstilles i konfigurationen.</target>
+            </trans-unit>
+            <trans-unit id="UA0SeWu">
+                <source>description.guided_step_social_calendar_panel</source>
+                <target>Klik på et opslag: dets panel ændrer dato og klokkeslæt, godkender det eller gør det til kladde igen, godkender hele dets serie på én gang eller åbner den, så opslagene kan læses side om side, går til det forrige eller næste opslag med pilene, flytter eller fjerner dets medier, reserverer et medie til ét netværk, forstørrer dem eller afspiller videoerne med et klik, tilføjer medier fra webstedet eller ved at lægge filer i det, skifter indholdet, sender straks igen til et netværk, der har afvist det, duplikerer det til dagen efter eller sletter det.</target>
+            </trans-unit>
+            <trans-unit id="DKossy4">
+                <source>description.guided_step_social_calendar_texts</source>
+                <target>Panelet viser teksten til hvert netværk: ret den på stedet, og klik på ”Gem teksterne”; en tekst, der allerede er udgivet, kan kun læses. ”Fuld skærm” åbner hele opslaget med dets fælles tekst og omformulering.</target>
+            </trans-unit>
+            <trans-unit id="uqOW6UK">
+                <source>description.guided_step_social_comments_days</source>
+                <target>Søg i konfigurationen efter ”social-comments-alert-days”, og skriv det antal dage, et opslag skal overvåges. Ved 0 overvåges intet.</target>
+            </trans-unit>
+            <trans-unit id="LxI8f0T">
+                <source>description.guided_step_social_comments_email</source>
+                <target>Hver tredje time læser webstedet kommentarerne på Bluesky, Instagram og YouTube og skriver én samlet e-mail til ”email-to”, som citerer hver ny kommentar med dens adresse, så du kan svare på den eller slette den, og med adressen på dens opslag. LinkedIn og Facebook giver allerede selv besked.</target>
+            </trans-unit>
+            <trans-unit id="hLyq6N2">
+                <source>description.guided_step_social_connections_open</source>
+                <target>Skærmen ”Forbindelser” i menuen ”Sociale medier” i sidepanelet: hvert netværk har sit felt med status, de konti, det når (åbnes på netværket med ét klik), og knappen ”Tilslut”.</target>
+            </trans-unit>
+            <trans-unit id="Q2.88W1">
+                <source>description.guided_step_social_google_connect</source>
+                <target>Klik på ”Tilslut” i feltet ”Google-profil”, og giv så adgang med den Google-konto, der ejer profilen. Webstedet gemmer selv tokenet, kontoen og profilen.</target>
+            </trans-unit>
+            <trans-unit id="XzEU5fT">
+                <source>description.guided_step_social_google_credentials</source>
+                <target>Søg efter ”social-google-oauth-client-id” og ”social-google-oauth-client-secret” på listen, og indsæt de to værdier fra Google Cloud-konsollen. Hemmeligheden vises kun med knappen ”Vis følsomme data”. Tokenet, kontoen og profilen udfyldes af sig selv i næste trin.</target>
+            </trans-unit>
+            <trans-unit id="RJQ_vuA">
+                <source>description.guided_step_social_google_display</source>
+                <target>Tilføj blokken ”Google-anmeldelser” på den ønskede side: en karrusel med de viste anmeldelser, deres gennemsnitlige bedømmelse og linket til Google-profilen. Er der ingen anmeldelser at vise, vises den ikke. Knappen ”skjul” i dens bjælke fjerner den fra siden.</target>
+            </trans-unit>
+            <trans-unit id="a8hhPTh">
+                <source>description.guided_step_social_google_hide</source>
+                <target>Kontakten Vist i rækken skjuler anmeldelsen på webstedet eller viser den igen med ét klik. En skjult anmeldelse forbliver skjult: nattens import udgiver den ikke igen. Blokken minder om, at anmeldelserne kommer fra Google, og linker til alle de andre.</target>
+            </trans-unit>
+            <trans-unit id="ae2tGGD">
+                <source>description.guided_step_social_google_posts</source>
+                <target>Google-profilen er blandt et opslags netværk, men får aldrig flueben af sig selv: sæt det ved de opslag, der betyder noget (en nyhed, et tilbud, en begivenhed), omkring ét om ugen. Teksten sendes ud uden link, og en knap ”Læs mere” fører til siden.</target>
+            </trans-unit>
+            <trans-unit id="6xgYazB">
+                <source>description.guided_step_social_google_prerequisites</source>
+                <target>Denne første del foregår hos Google og tager 7 til 10 arbejdsdage: adgang til Business Profile-API’et og derefter udgivelse af OAuth-appen. Hjælpevejledningen ”Vis Google-anmeldelser af din virksomhed” giver linkene og den nøjagtige rækkefølge. Kom tilbage hertil, når adgangen er givet.</target>
+            </trans-unit>
+            <trans-unit id="cFM7OuY">
+                <source>description.guided_step_social_google_reply</source>
+                <target>Knappen med pilen åbner det offentlige svar, som sendes til Google, så snart det gemmes. Anmeldelsens tekst og bedømmelse tilhører forfatteren: de kan hverken ændres eller slettes. En anmeldelse, der er misbrug, rapporteres til Google.</target>
+            </trans-unit>
+            <trans-unit id="pu1hp1o">
+                <source>description.guided_step_social_google_reviews</source>
+                <target>Alle webstedets anmeldelser, uanset platform. Dem fra Google kommer af sig selv hver nat: listen er tom, så længe den første synkronisering ikke er kørt.</target>
+            </trans-unit>
+            <trans-unit id="r_RYin.">
+                <source>description.guided_step_social_google_sync</source>
+                <target>Anmeldelserne kommer af sig selv hver nat, da opgaven ”c975l:social:reviews:sync” er planlagt af bundlet. Tilbage er en valgfri nøgle, ”social-google-listing-url”: profilens offentlige adresse, som også bruges i webstedets strukturerede data.</target>
+            </trans-unit>
+            <trans-unit id="QOWDZgK">
+                <source>description.guided_step_social_instagram_connect</source>
+                <target>Klik på ”Tilslut” i feltet ”Instagram uden side”, log ind med den konto, der udgiver, og giv adgang. Webstedet gemmer selv tokenet og kontoen og udgiver dér fremover.</target>
+            </trans-unit>
+            <trans-unit id="2ldAs97">
+                <source>description.guided_step_social_instagram_credentials</source>
+                <target>Søg efter ”social-instagram-app-id” og ”social-instagram-app-secret” på listen, og indsæt Instagram-appens id og hemmelige nøgle. Den hemmelige nøgle vises kun med knappen ”Vis følsomme data”. Feltet ”Instagram uden side” vises først under ”Forbindelser”, når begge nøgler er udfyldt. Tokenet og kontoen udfyldes i næste trin.</target>
+            </trans-unit>
+            <trans-unit id="sP4YKFK">
+                <source>description.guided_step_social_instagram_prerequisites</source>
+                <target>Denne del foregår på developers.facebook.com, i Meta-appen, under ”API-konfiguration med Instagram-login”: tilføj tilladelserne instagram_business_basic, instagram_business_content_publish og instagram_business_manage_comments, angiv webstedets adresse efterfulgt af ”/social/instagram/callback” som omdirigerings-URI, invitér så kontoen som Instagram-tester, og accepter invitationen i Instagrams indstillinger under ”Apps og websteder”. Kom tilbage hertil med Instagram-appens id og hemmelige nøgle.</target>
+            </trans-unit>
+            <trans-unit id="2BLT8wV">
+                <source>description.guided_step_social_linkedin_connect</source>
+                <target>Klik på ”Tilslut en profil” i feltet ”LinkedIn”, eller på ”Tilslut en side” med en app til sider, og giv så adgang med den LinkedIn-konto, det drejer sig om. Webstedet gemmer selv tokenet, medlemmet og eventuelt siden, som vælges på næste skærm, når kontoen administrerer flere.</target>
+            </trans-unit>
+            <trans-unit id="w.Eq8PT">
+                <source>description.guided_step_social_linkedin_credentials</source>
+                <target>Søg efter ”social-linkedin-client-id” og ”social-linkedin-client-secret” på listen, og indsæt appens to værdier. Hemmeligheden vises kun med knappen ”Vis følsomme data”. Tokenet og kontoen udfyldes af sig selv i næste trin.</target>
+            </trans-unit>
+            <trans-unit id="h8ze_vb">
+                <source>description.guided_step_social_linkedin_prerequisites</source>
+                <target>Denne del foregår på linkedin.com/developers: opret en app, der er knyttet til en LinkedIn-side, du administrerer, tilføj produkterne ”Share on LinkedIn” og ”Sign In with LinkedIn using OpenID Connect”, og angiv webstedets adresse efterfulgt af ”/social/linkedin/callback” som omdirigeringsadresse. Vil du udgive på en side i stedet for på en profil, så opret en særskilt app kun med produktet ”Community Management API”, som LinkedIn giver efter at have gennemgået ansøgningen. Kom tilbage hertil med appens id og hemmelige nøgle.</target>
+            </trans-unit>
+            <trans-unit id="vgXH0gX">
+                <source>description.guided_step_social_links_display_label</source>
+                <target>Uden flueben læses navnet stadig af skærmlæsere: det forsvinder fra skærmen, aldrig fra tilgængeligheden.</target>
+            </trans-unit>
+            <trans-unit id="TOBz.H3">
+                <source>description.guided_step_social_links_edit</source>
+                <target>Opret den, hvis den ikke findes endnu, ellers åbn den: der er kun én for hele webstedet.</target>
+            </trans-unit>
+            <trans-unit id="ajiJRR8">
+                <source>description.guided_step_social_links_entries</source>
+                <target>Én linje pr. netværk: dets ikon, adressen på din side dér og en etiket, hvis du vil erstatte netværkets egen. Træk en linje i dens håndtag for at ændre rækkefølgen.</target>
+            </trans-unit>
+            <trans-unit id="CbQbxws">
+                <source>description.guided_step_social_links_icon_style</source>
+                <target>Kun ikon, farvet cirkel i netværkets farver, ring, der fyldes ud, når musen holdes over, eller kun tekst uden ikon. Forhåndsvisningen lige nedenunder viser resultatet.</target>
+            </trans-unit>
+            <trans-unit id="XKnrijD">
+                <source>description.guided_step_social_links_intro</source>
+                <target>Valgfrit: en linje over ikonerne, der opfordrer til at følge dig. Er den tom, vises der slet ingenting.</target>
+            </trans-unit>
+            <trans-unit id="IiZiN6F">
+                <source>description.guided_step_social_links_open</source>
+                <target>Dine sociale medier er ikke sideindhold: de indtastes én gang her, og webstedet bruger dem overalt.</target>
+            </trans-unit>
+            <trans-unit id="qTr5m1O">
+                <source>description.guided_step_social_links_place</source>
+                <target>Tilføj blokken ”Sociale medier” på en side eller i sidefoden: den viser denne liste, uanset hvor den står.</target>
+            </trans-unit>
+            <trans-unit id="a4QkcYj">
+                <source>description.guided_step_social_meta_connect</source>
+                <target>Klik på ”Tilslut” i feltet ”Facebook og Instagram”, og giv så adgang med den Facebook-konto, der administrerer siden, med flueben ved siden og dens Instagram-konto under ”Rediger adgang”. Administrerer kontoen flere sider, spørger webstedet bagefter, hvilken der skal vælges. Det gemmer selv siden, dens token og Instagram-kontoen, som derefter vises i feltet med deres navn.</target>
+            </trans-unit>
+            <trans-unit id="0xEpiaR">
+                <source>description.guided_step_social_meta_credentials</source>
+                <target>Søg efter ”social-meta-app-id” og ”social-meta-app-secret” på listen, og indsæt appens to værdier. Hemmeligheden vises kun med knappen ”Vis følsomme data”. Tokenet og Instagram-kontoen udfyldes af sig selv i næste trin.</target>
+            </trans-unit>
+            <trans-unit id="JCFGCmV">
+                <source>description.guided_step_social_meta_prerequisites</source>
+                <target>Denne del foregår på developers.facebook.com: opret en app, tilføj Facebook-login med webstedets adresse efterfulgt af ”/social/meta/callback” som omdirigeringsadresse, og lad den være i udviklingstilstand. Siden skal være knyttet til den professionelle Instagram-konto. Kom tilbage hertil med appens id og hemmelige nøgle.</target>
+            </trans-unit>
+            <trans-unit id="r5uBYQS">
+                <source>description.guided_step_social_pinterest_board</source>
+                <target>Klik på ”Vælg denne opslagstavle” på den skærm, der åbner efter godkendelsen, under den, dine pins skal på. Er der kun én offentlig opslagstavle, vælges den automatisk. Er der ingen, så opret først en på Pinterest. Vil du skifte senere, fører knappen ”Vælg Pinterest-opslagstavlen” i feltet hertil igen.</target>
+            </trans-unit>
+            <trans-unit id="OBOzS8E">
+                <source>description.guided_step_social_pinterest_connect</source>
+                <target>Klik på ”Tilslut” i feltet ”Pinterest”, og giv så adgang med den virksomhedskonto, der sætter pins op. Webstedet gemmer selv tokens og kontoen og vælger så opslagstavlen, hvis der kun er én.</target>
+            </trans-unit>
+            <trans-unit id="R_0tjWV">
+                <source>description.guided_step_social_pinterest_credentials</source>
+                <target>Søg efter ”social-pinterest-client-id” og ”social-pinterest-client-secret” på listen, og indsæt App ID og App secret key. Hemmeligheden vises kun med knappen ”Vis følsomme data”. Tokens, kontoen og opslagstavlen udfyldes af sig selv i de næste trin.</target>
+            </trans-unit>
+            <trans-unit id="08tI43H">
+                <source>description.guided_step_social_pinterest_prerequisites</source>
+                <target>Denne del foregår på developers.pinterest.com med en virksomhedskonto på Pinterest: opret en app, og angiv webstedets adresse efterfulgt af ”/social/pinterest/callback” som omdirigeringsadresse. Med prøveadgang er det kun pins fra den konto, der ejer appen, der kommer igennem, og de er kun synlige for den; Standard-adgangen søges derefter med en demonstrationsvideo. Kom tilbage hertil med App ID og App secret key.</target>
+            </trans-unit>
+            <trans-unit id="2_2asy8">
+                <source>description.guided_step_social_posts_approve</source>
+                <target>Tilbage på kalenderen åbner du opslaget igen: ”Godkend” i dets panel overlader det til dets planlagte dato: det sendes ud af sig selv i stedet for med det samme. ”Kladder til godkendelse” godkender flere sammen. Du får en påmindelse om en kladde på e-mail hver morgen, fra to dage før og indtil den er godkendt.</target>
+            </trans-unit>
+            <trans-unit id="cJ_J6x4">
+                <source>description.guided_step_social_posts_change_content</source>
+                <target>For et opslag, der er forberedt fra webstedet, tager ”Skift indholdet” et andet foto: trukket på ny i det samme galleri eller valgt blandt dem, der stadig er ledige. Teksterne skrives om til det.</target>
+            </trans-unit>
+            <trans-unit id="hq1t6co">
+                <source>description.guided_step_social_posts_edit</source>
+                <target>Klik på et opslag og derefter på ”Fuld skærm” i dets panel: én tekst pr. netværk, hver begrænset til den længde, netværket accepterer, under de fotos eller den video, der sendes med.</target>
+            </trans-unit>
+            <trans-unit id="xXIWC.O">
+                <source>description.guided_step_social_posts_open</source>
+                <target>Hvert opslag har sin plads i kalenderen, på sin dato og sit klokkeslæt. Kladderne, i rødt, venter på, at du læser dem igennem og godkender dem.</target>
+            </trans-unit>
+            <trans-unit id="hc6ecvb">
+                <source>description.guided_step_social_posts_prepare</source>
+                <target>”Fra en adresse” forbereder en kladde ud fra en hvilken som helst side, på dette websted eller et andet, ud fra dens Open Graph-tags, på den valgte dato.</target>
+            </trans-unit>
+            <trans-unit id="SvQRq5R">
+                <source>description.guided_step_social_posts_publish</source>
+                <target>”Udgiv” i opslagets panel sender det med det samme til hvert netværk, der endnu ikke har fået det. Et netværk, der afviser, beholder sin fejlmeddelelse, og ”Udgiv” prøver det igen.</target>
+            </trans-unit>
+            <trans-unit id="QWFdKJe">
+                <source>description.guided_step_social_posts_series</source>
+                <target>Forbered flere kladder på én gang, hver dag, uge eller måned: samme tekst, tekster skrevet af AI ud fra en instruks eller webstedets næste indhold. De læses derefter igennem og godkendes, én for én eller sammen.</target>
+            </trans-unit>
+            <trans-unit id="6zlzogz">
+                <source>description.guided_step_social_posts_youtube_options</source>
+                <target>YouTube spørger for hver video, om den er lavet til børn. På skærmen for et opslag, der sendes til YouTube, følger blokken ”YouTube-valg” webstedets indstilling, medmindre der svares her: en børnekanal kan på den måde henvende sig til forældre i en video. En video, der henvender sig til børn, forbliver ”lavet til børn”.</target>
+            </trans-unit>
+            <trans-unit id="OFmbv9e">
+                <source>description.guided_step_social_series_approve_picked</source>
+                <target>Alle kladder har flueben fra start: fjern det ved dem, der fortsat skal være kladder, så godkender ”Godkend de valgte” de andre sammen, hver til sit tidspunkt. ”Vælg alle” sætter eller fjerner alle flueben.</target>
+            </trans-unit>
+            <trans-unit id="hdT6lTG">
+                <source>description.guided_step_social_series_delete</source>
+                <target>”Slet serien” øverst på dens side annullerer de opslag, der endnu ikke er sendt ud, og beholder dem, der er, uden for serien, efter bekræftelse.</target>
+            </trans-unit>
+            <trans-unit id="T.dB46C">
+                <source>description.guided_step_social_series_ended</source>
+                <target>En færdig serie forlader listen over igangværende serier: ”Afsluttede serier”, foldet sammen på en series side, beholder den med dens slutdato, så den kan læses igen, forlænges eller slettes.</target>
+            </trans-unit>
+            <trans-unit id="Sr07Dp3">
+                <source>description.guided_step_social_series_frequency</source>
+                <target>En kladde hver N. dag (1 hver dag, 2 hver anden dag, 7 hver uge), på bestemte ugedage eller hver måned, fra det valgte tidspunkt.</target>
+            </trans-unit>
+            <trans-unit id="lAe7DDv">
+                <source>description.guided_step_social_series_generate</source>
+                <target>Kladderne oprettes, og kalenderen åbner på den første: læs dem igennem, og godkend dem så én for én, eller alle på én gang med ”Godkend serien” i panelet for en af dem.</target>
+            </trans-unit>
+            <trans-unit id="3sBXLnS">
+                <source>description.guided_step_social_series_mode</source>
+                <target>Samme tekst til dem alle, tekster skrevet af AI ud fra en instruks eller webstedets næste indhold, hvert med sin egen tekst.</target>
+            </trans-unit>
+            <trans-unit id="9.bO7zc">
+                <source>description.guided_step_social_series_open</source>
+                <target>Serieskærmen, som ”Generér en serie” også åbner fra kalenderen: hvor mange kladder, fra hvornår, på hvilke netværk.</target>
+            </trans-unit>
+            <trans-unit id="bP6r1Lp">
+                <source>description.guided_step_social_series_open_panel</source>
+                <target>Klik på et opslags billede eller titel: kalenderens panel åbner på seriens side, dets pile går til det forrige eller næste opslag, og ”Godkend” åbner straks den næste kladde til gennemlæsning. Det, der ændres dér, ses med det samme på dets kort.</target>
+            </trans-unit>
+            <trans-unit id="YQtvut9">
+                <source>description.guided_step_social_series_prolong</source>
+                <target>En e-mail giver besked, når serien nærmer sig sin afslutning. ”Forlæng serien” øverst på dens side (”Se serien” i panelet for et af dens opslag) eller på et opslags skærm opretter lige så mange i forlængelse, i samme rytme - fra i dag for en serie, der sluttede for et stykke tid siden, aldrig i fortiden.</target>
+            </trans-unit>
+            <trans-unit id="1LrVmDy">
+                <source>description.guided_step_social_series_review</source>
+                <target>”Serier” øverst i kalenderen, eller ”Se serien” i panelet for et af dens opslag, viser alle dens kommende opslag side om side: godkend dem én for én, slå et netværk til eller fra på dets mærke, afspil en video med ét klik. Et opslag uden billede gør opmærksom på det. Filtrene skiller dem til godkendelse fra de godkendte.</target>
+            </trans-unit>
+            <trans-unit id="i3T88kV">
+                <source>description.guided_step_social_share_buttons_anchor</source>
+                <target>Valgfrit: et kort id (”deling”), så et menupunkt kan pege direkte på banneret. Uden anker kan det stadig nås ved at rulle ned ad siden.</target>
+            </trans-unit>
+            <trans-unit id="qRGp6fm">
+                <source>description.guided_step_social_share_buttons_check</source>
+                <target>Åbn en hvilken som helst udgivet side: knapperne er der med det udseende, du lige har givet dem. Hold musen over banneret, så fører en knap dig direkte tilbage hertil.</target>
+            </trans-unit>
+            <trans-unit id="XoOi0Jd">
+                <source>description.guided_step_social_share_buttons_display_intro</source>
+                <target>Linjen ”del denne side” over knapperne: teksten er webstedets, her indstilles kun, om den vises.</target>
+            </trans-unit>
+            <trans-unit id="dcxhtln">
+                <source>description.guided_step_social_share_buttons_edit</source>
+                <target>Opret dem, hvis de ikke findes endnu, ellers åbn dem: der er kun ét sæt for hele webstedet.</target>
+            </trans-unit>
+            <trans-unit id="k0_UuQi">
+                <source>description.guided_step_social_share_buttons_fill</source>
+                <target>Forhåndsvisningen lige nedenunder opdateres ved hver ændring, allerede før du gemmer.</target>
+            </trans-unit>
+            <trans-unit id="XwJ3XNI">
+                <source>description.guided_step_social_share_buttons_networks</source>
+                <target>Sæt flueben ved dem, du vil have, og træk dem: listens rækkefølge er den viste rækkefølge.</target>
+            </trans-unit>
+            <trans-unit id="LxtX23p">
+                <source>description.guided_step_social_share_buttons_open</source>
+                <target>Deleknapperne vises på dine sider: her indstilles, hvilke der er, og hvordan de ser ud. Hvis en advarsel siger, at de er slået fra, så slå dem til igen først.</target>
+            </trans-unit>
+            <trans-unit id="bRoisnG">
+                <source>description.guided_step_social_share_buttons_shape</source>
+                <target>Bred, firkantet eller rund knap: det er den plads, knapperne fylder under dine sider.</target>
+            </trans-unit>
+            <trans-unit id="w9By57C">
+                <source>description.guided_step_social_slots_highlights</source>
+                <target>Fold ”Højdepunkter” ud, og klik på ”Tilføj et højdepunkt”. Et højdepunkt er en dato, der betyder noget, én gang eller hvert år, med det, der skal udgives: planen for de kommende dage gør opmærksom på det, så længe det ikke har noget opslag.</target>
+            </trans-unit>
+            <trans-unit id="H2E3UgN">
+                <source>description.guided_step_social_slots_instructions</source>
+                <target>Instruksen siger, hvad der sendes ud på tidspunktet, hvor indholdet kommer fra, og hvordan det laves: det er den, man læser igen, før måneden planlægges.</target>
+            </trans-unit>
+            <trans-unit id="Yaw_48M">
+                <source>description.guided_step_social_slots_new</source>
+                <target>Klik på ”Nyt tidspunkt”, og giv det et navn, en hyppighed (hver uge, hver anden uge, én gang om måneden på en bestemt ugedag eller dato) og et klokkeslæt i hele kvarter.</target>
+            </trans-unit>
+            <trans-unit id="sJEZ3fW">
+                <source>description.guided_step_social_slots_open</source>
+                <target>Hvert tidspunkt står under sin dag ved sit klokkeslæt; et tidspunkt, der falder på samme minut som et andet, vises med rødt.</target>
+            </trans-unit>
+            <trans-unit id="lzMAB3p">
+                <source>description.guided_step_social_slots_relay</source>
+                <target>Når et tidspunkt er flyttet, lægger ”Flyt kladderne tilbage på tidspunkterne” seriens kommende kladder tilbage på dens tidspunkter; et godkendt opslag flyttes ikke.</target>
+            </trans-unit>
+            <trans-unit id="uUlopHU">
+                <source>description.guided_step_social_slots_series</source>
+                <target>En serie, der er knyttet til sine tidspunkter, forlænges på dem. Ved en importeret fil giver du hellere tidspunktet en nøgle: filen nævner den sammen med datoen alene.</target>
+            </trans-unit>
+            <trans-unit id="UmUOu7_">
+                <source>description.guided_step_social_tiktok_connect</source>
+                <target>Klik på ”Tilslut” i feltet ”TikTok”, og giv så adgang med den konto, der udgiver. Webstedet gemmer selv tokens og kontoens navn.</target>
+            </trans-unit>
+            <trans-unit id="X4u3z5G">
+                <source>description.guided_step_social_tiktok_credentials</source>
+                <target>Søg efter ”social-tiktok-client-key” og ”social-tiktok-client-secret” på listen, og indsæt Client key og Client secret, dem fra sandkassen, så længe appen ikke er gennemgået. Hemmeligheden vises kun med knappen ”Vis følsomme data”. Tokens og kontoen udfyldes af sig selv i næste trin.</target>
+            </trans-unit>
+            <trans-unit id="0Gnq4vD">
+                <source>description.guided_step_social_tiktok_options</source>
+                <target>TikTok beder om sine valg opslag for opslag: på skærmen for et opslag, der sendes til TikTok, angiver blokken ”TikTok-valg” kontoen, hvem der kan se videoen, de tilladte interaktioner, oplysningen om kommercielt indhold og samtykket. Opslaget kan ikke godkendes uden dem. Videoen skal hentes fra et domæne, der er verificeret i appen.</target>
+            </trans-unit>
+            <trans-unit id="253geAg">
+                <source>description.guided_step_social_tiktok_prerequisites</source>
+                <target>Denne del foregår på developers.tiktok.com: opret en app med produkterne Login Kit og Content Posting API (direkte udgivelse slået til), angiv webstedets adresse efterfulgt af ”/social/tiktok/callback” som omdirigeringsadresse, og verificér webstedets domæne, hvorfra TikTok henter videoerne. Så længe TikTok ikke har gennemgået appen, foregår alt i dens sandkasse: den konto, der udgiver, tilføjes dér som testbruger og gøres privat, og dens videoer forbliver private. Kom tilbage hertil med nøglen og hemmeligheden.</target>
+            </trans-unit>
+            <trans-unit id="2LBFP3E">
+                <source>description.guided_step_social_youtube_connect</source>
+                <target>Klik på ”Tilslut” i feltet ”YouTube”, vælg den konto, der ejer kanalen (en brandkanal vælges på Googles liste), og giv så adgang. Feltet viser derefter kanalens navn: tjek, at det er den rigtige.</target>
+            </trans-unit>
+            <trans-unit id="WMePrm1">
+                <source>description.guided_step_social_youtube_credentials</source>
+                <target>Er det ikke allerede gjort for Google-profilen, så indsæt klientens to værdier i ”social-google-oauth-client-id” og ”social-google-oauth-client-secret”. Sæt flueben ved ”social-youtube-made-for-kids” til en børnekanal. Tokenet og kanalen udfyldes af sig selv i næste trin.</target>
+            </trans-unit>
+            <trans-unit id="7jaXTbn">
+                <source>description.guided_step_social_youtube_prerequisites</source>
+                <target>Denne del foregår på console.cloud.google.com, i Google OAuth-klientens projekt (det for Google-profilen eller et nyt): slå ”YouTube Data API v3” til, føj scopes youtube.upload, youtube.readonly og youtube.force-ssl til samtykkeskærmen, og sæt den ”I produktion”, og angiv så webstedets adresse efterfulgt af ”/social/youtube/callback” i OAuth-klienten.</target>
+            </trans-unit>
+            <trans-unit id="yuPeBS_">
+                <source>description.social_drafts_due</source>
+                <target>En kladde sendes ikke ud: godkend den, før dens tid kommer. Den første: ”%title%”, den %time%.</target>
+            </trans-unit>
+            <trans-unit id="SPQyqak">
+                <source>email.social_bluesky_reminder_body</source>
+                <target>Bluesky kræver nu tilladelser, som webstedets forbindelse ikke har fået (til at sende videoer, for eksempel): de opslag, der har brug for dem, afvises dér. Klik på ”Tilslut igen” i Bluesky-feltet under ”Forbindelser”, og accepter det nye samtykke:</target>
+            </trans-unit>
+            <trans-unit id="StIQtBJ">
+                <source>email.social_bluesky_reminder_subject</source>
+                <target>Tilslut Bluesky igen</target>
+            </trans-unit>
+            <trans-unit id="08Si0qd">
+                <source>email.social_comments_body</source>
+                <target>Nye kommentarer venter på et svar. Adressen på en kommentar åbner den, så du kan svare på den eller slette den, og knappen åbner dens opslag:</target>
+            </trans-unit>
+            <trans-unit id="eJCBQmL">
+                <source>email.social_comments_quote</source>
+                <target>”%text%”</target>
+            </trans-unit>
+            <trans-unit id="9p8rLGp">
+                <source>email.social_comments_subject</source>
+                <target>%count% ny(e) kommentar(er) til dine opslag</target>
+            </trans-unit>
+            <trans-unit id="D.UQAAl">
+                <source>email.social_comments_unread</source>
+                <target>Teksten er ikke læst: tilslut dette netværk igen under ”Forbindelser”, så den bliver citeret her:</target>
+            </trans-unit>
+            <trans-unit id="h2bpfmG">
+                <source>email.social_drafts_reminder_body</source>
+                <target>Disse opslag er planlagt inden i overmorgen, men venter stadig på din godkendelse på de nævnte netværk: en kladde sendes aldrig ud. Linket ved hvert af dem åbner dets panel i kalenderen:</target>
+            </trans-unit>
+            <trans-unit id="V15sv54">
+                <source>email.social_drafts_reminder_subject</source>
+                <target>%count% opslag i kladde til godkendelse inden i overmorgen</target>
+            </trans-unit>
+            <trans-unit id="jdGTNCS">
+                <source>email.social_instagram_refresh_failed_body</source>
+                <target>Instagram har nægtet at forny webstedets adgang (%error%). Intet sendes længere ud dér, når tokenet er udløbet, så længe kontoen ikke er tilsluttet igen fra ”Forbindelser”:</target>
+            </trans-unit>
+            <trans-unit id="2Eb1h7d">
+                <source>email.social_instagram_refresh_failed_subject</source>
+                <target>Tilslut Instagram igen</target>
+            </trans-unit>
+            <trans-unit id="fcDzyeM">
+                <source>email.social_linkedin_reminder_body</source>
+                <target>Webstedets adgang til LinkedIn slutter den %date%. Efter den dato sendes intet mere ud dér. Klik i LinkedIn-feltet under ”Forbindelser” på ”Tilslut en profil” eller på ”Tilslut en side”, alt efter hvilken konto webstedet udgiver på:</target>
+            </trans-unit>
+            <trans-unit id="D5AHhy9">
+                <source>email.social_linkedin_reminder_subject</source>
+                <target>Tilslut LinkedIn igen inden den %date%</target>
+            </trans-unit>
+            <trans-unit id="qmfkMYq">
+                <source>email.social_pinterest_refresh_failed_body</source>
+                <target>Pinterest har nægtet at forny webstedets adgang (%error%). Der sættes ikke flere pins op, så længe kontoen ikke er tilsluttet igen fra ”Forbindelser”:</target>
+            </trans-unit>
+            <trans-unit id="Z4dMkeM">
+                <source>email.social_pinterest_refresh_failed_subject</source>
+                <target>Tilslut Pinterest igen</target>
+            </trans-unit>
+            <trans-unit id="Zcn3ppA">
+                <source>email.social_post_comment_failed</source>
+                <target>opslaget er sendt ud, men dets første kommentar blev afvist (%error%): kun kommentaren sendes igen</target>
+            </trans-unit>
+            <trans-unit id="nVJ6Jbx">
+                <source>email.social_post_failed_body</source>
+                <target>Et netværk har afvist disse opslag, da tiden kom. Åbn linket for at se årsagen og sende opslaget igen eller rette det først:</target>
+            </trans-unit>
+            <trans-unit id="fKPJ625">
+                <source>email.social_post_failed_subject</source>
+                <target>%count% opslag afvist af et netværk</target>
+            </trans-unit>
+            <trans-unit id="cEP13_X">
+                <source>email.social_post_reshare_failed</source>
+                <target>opslaget er sendt ud, men delingen på din profil blev afvist (%error%): kun delingen sendes igen</target>
+            </trans-unit>
+            <trans-unit id="VNA_ep4">
+                <source>email.social_post_story_failed</source>
+                <target>opslaget er sendt ud, men dets story blev afvist (%error%): kun storyen sendes igen</target>
+            </trans-unit>
+            <trans-unit id="fFRxt4W">
+                <source>email.social_series_ending_body</source>
+                <target>Disse serier når snart deres sidste opslag. Linket for hver af dem åbner dens side, hvor ”Forlæng serien” fortsætter med de samme indstillinger:</target>
+            </trans-unit>
+            <trans-unit id="cV8_CqX">
+                <source>email.social_series_ending_import</source>
+                <target>importerede kladder: forbered de næste</target>
+            </trans-unit>
+            <trans-unit id="KWHHNzs">
+                <source>email.social_series_ending_subject</source>
+                <target>%count% serie(r) af opslag slutter snart</target>
+            </trans-unit>
+            <trans-unit id="Coi_ugY">
+                <source>email.social_tiktok_refresh_failed_body</source>
+                <target>TikTok har nægtet at forny webstedets adgang (%error%). Der udgives ikke mere på TikTok, så længe kontoen ikke er tilsluttet igen fra ”Forbindelser”:</target>
+            </trans-unit>
+            <trans-unit id="9z3Zlp2">
+                <source>email.social_tiktok_refresh_failed_subject</source>
+                <target>Tilslut TikTok igen</target>
+            </trans-unit>
+            <trans-unit id="0h0NDdA">
+                <source>flash.bluesky_connected</source>
+                <target>Bluesky-kontoen er tilsluttet.</target>
+            </trans-unit>
+            <trans-unit id="10Bz8lS">
+                <source>flash.bluesky_refused</source>
+                <target>Tilslutningen til Bluesky blev afbrudt: start den igen fra dashboardet.</target>
+            </trans-unit>
+            <trans-unit id="JaWFl_W">
+                <source>flash.bluesky_unreachable</source>
+                <target>Blueskys servere kunne ikke nås: prøv igen senere.</target>
+            </trans-unit>
+            <trans-unit id="4_w_WZC">
+                <source>flash.bluesky_wrong_host</source>
+                <target>Bluesky kan kun tilsluttes fra %url%, den adresse, det kender webstedet på.</target>
+            </trans-unit>
+            <trans-unit id="AUZjEja">
+                <source>flash.instagram_connected</source>
+                <target>Instagram er tilsluttet med kontoen %name%.</target>
+            </trans-unit>
+            <trans-unit id="8TQgf3S">
+                <source>flash.instagram_not_configured</source>
+                <target>Udfyld først id’et og den hemmelige nøgle for din Instagram-app i konfigurationen.</target>
+            </trans-unit>
+            <trans-unit id="Pcga9Dd">
+                <source>flash.instagram_refused</source>
+                <target>Tilslutningen til Instagram blev afvist eller afbrudt.</target>
+            </trans-unit>
+            <trans-unit id="ZAt717E">
+                <source>flash.linkedin_connected</source>
+                <target>LinkedIn-profilen er tilsluttet for %name%, indtil den %date%.</target>
+            </trans-unit>
+            <trans-unit id="JwEE9Ar">
+                <source>flash.linkedin_no_page</source>
+                <target>LinkedIn-kontoen for %name% administrerer ingen side: intet er ændret.</target>
+            </trans-unit>
+            <trans-unit id="r5XMty8">
+                <source>flash.linkedin_not_configured</source>
+                <target>Udfyld først id’et og hemmeligheden for din LinkedIn-app i konfigurationen.</target>
+            </trans-unit>
+            <trans-unit id="O5Ratfy">
+                <source>flash.linkedin_page_connected</source>
+                <target>LinkedIn-siden %name% er tilsluttet, indtil den %date%.</target>
+            </trans-unit>
+            <trans-unit id="8bBT9e3">
+                <source>flash.linkedin_page_invalid</source>
+                <target>Valget kunne ikke gemmes: genindlæs siden, og vælg igen.</target>
+            </trans-unit>
+            <trans-unit id="kYVRLNI">
+                <source>flash.linkedin_refused</source>
+                <target>Tilslutningen til LinkedIn blev afvist eller afbrudt.</target>
+            </trans-unit>
+            <trans-unit id="yx.oG_O">
+                <source>flash.linkedin_wrong_app</source>
+                <target>Den konfigurerede LinkedIn-app tillader ikke denne type forbindelse: brug den anden knap eller den app, der er beregnet til den.</target>
+            </trans-unit>
+            <trans-unit id="iOFL8AK">
+                <source>flash.meta_connected</source>
+                <target>Facebook-siden og Instagram-kontoen er tilsluttet.</target>
+            </trans-unit>
+            <trans-unit id="YHOn7V4">
+                <source>flash.meta_connected_without_instagram</source>
+                <target>Facebook-siden er tilsluttet. Ingen professionel Instagram-konto er knyttet til denne side.</target>
+            </trans-unit>
+            <trans-unit id="im1osly">
+                <source>flash.meta_not_configured</source>
+                <target>Udfyld først id’et og den hemmelige nøgle for din Meta-app i konfigurationen.</target>
+            </trans-unit>
+            <trans-unit id="VUEJdjL">
+                <source>flash.meta_page_invalid</source>
+                <target>Valget kunne ikke gemmes: genindlæs siden, og vælg igen.</target>
+            </trans-unit>
+            <trans-unit id="XAjNZmW">
+                <source>flash.meta_refused</source>
+                <target>Tilslutningen til Meta blev afvist eller afbrudt.</target>
+            </trans-unit>
+            <trans-unit id="UFJQCAs">
+                <source>flash.pinterest_board_invalid</source>
+                <target>Opslagstavlen kunne ikke vælges: genindlæs siden, og prøv igen.</target>
+            </trans-unit>
+            <trans-unit id="MMzQZm4">
+                <source>flash.pinterest_board_picked</source>
+                <target>Dine pins sættes op på opslagstavlen ”%name%”.</target>
+            </trans-unit>
+            <trans-unit id="jiRwSLU">
+                <source>flash.pinterest_connected</source>
+                <target>Pinterest er tilsluttet med kontoen %name%.</target>
+            </trans-unit>
+            <trans-unit id="R3wxs8E">
+                <source>flash.pinterest_no_board</source>
+                <target>Denne Pinterest-konto har ingen offentlig opslagstavle: opret en på Pinterest, og vælg den så her.</target>
+            </trans-unit>
+            <trans-unit id="aKOIwUl">
+                <source>flash.pinterest_not_configured</source>
+                <target>Udfyld først id’et og hemmeligheden for din Pinterest-app i konfigurationen.</target>
+            </trans-unit>
+            <trans-unit id="SEFk2aH">
+                <source>flash.pinterest_refused</source>
+                <target>Tilslutningen til Pinterest blev afvist eller afbrudt.</target>
+            </trans-unit>
+            <trans-unit id="sgZ4.jB">
+                <source>flash.social_calendar_feed_created</source>
+                <target>Ny abonnementsadresse oprettet: den gamle virker ikke længere.</target>
+            </trans-unit>
+            <trans-unit id="iZFVnLR">
+                <source>flash.social_content_changed</source>
+                <target>Opslaget er knyttet til et andet indhold, og det gamle er frigivet.</target>
+            </trans-unit>
+            <trans-unit id="XKmpGCm">
+                <source>flash.social_content_unchanged</source>
+                <target>Intet andet ledigt indhold: opslaget beholder sit.</target>
+            </trans-unit>
+            <trans-unit id="j31Wjl1">
+                <source>flash.social_highlight_deleted</source>
+                <target>Højdepunktet er slettet.</target>
+            </trans-unit>
+            <trans-unit id="dGPaQBa">
+                <source>flash.social_highlight_saved</source>
+                <target>Højdepunktet er gemt.</target>
+            </trans-unit>
+            <trans-unit id="IAy1Rxc">
+                <source>flash.social_media_picked</source>
+                <target>%count% mediefil(er) tilføjet.</target>
+            </trans-unit>
+            <trans-unit id="87Pcbcr">
+                <source>flash.social_post_draft</source>
+                <target>Forberedt til %network%, afventer din gennemlæsning.</target>
+            </trans-unit>
+            <trans-unit id="k5cHJcN">
+                <source>flash.social_post_failed</source>
+                <target>%network% har afvist opslaget: %error%</target>
+            </trans-unit>
+            <trans-unit id="oa5njhM">
+                <source>flash.social_post_gone_out</source>
+                <target>Dette opslag er allerede sendt ud: det bliver stående som spor af det, der blev sendt.</target>
+            </trans-unit>
+            <trans-unit id="14WGC.k">
+                <source>flash.social_post_nothing</source>
+                <target>Intet at forberede: intet netværk er konfigureret, eller der er ikke mere indhold at udgive.</target>
+            </trans-unit>
+            <trans-unit id="WiyMFq7">
+                <source>flash.social_post_published</source>
+                <target>Udgivet på %network%.</target>
+            </trans-unit>
+            <trans-unit id="CfxlZSK">
+                <source>flash.social_post_publishing</source>
+                <target>Dette opslag er allerede ved at blive sendt: vent, til det er færdigt.</target>
+            </trans-unit>
+            <trans-unit id="1ZZu95h">
+                <source>flash.social_series_delete_sending</source>
+                <target>Et opslag i serien er ved at blive sendt: prøv igen om et øjeblik.</target>
+            </trans-unit>
+            <trans-unit id="rf6o3Oc">
+                <source>flash.social_series_deleted</source>
+                <target>Serien ”%title%” er slettet: %cancelled% opslag annulleret, %kept% beholdt.</target>
+            </trans-unit>
+            <trans-unit id="BmODYyf">
+                <source>flash.social_series_generated</source>
+                <target>%count% kladde(r) oprettet, skal læses igennem og godkendes.</target>
+            </trans-unit>
+            <trans-unit id="wGkF9zA">
+                <source>flash.social_series_none</source>
+                <target>Ingen igangværende serie: opret en med ”Generér en serie”.</target>
+            </trans-unit>
+            <trans-unit id="sHVtxBx">
+                <source>flash.social_series_skipped</source>
+                <target>Oversprungne tidspunkter, allerede optaget af et andet opslag: %moments%.</target>
+            </trans-unit>
+            <trans-unit id="zXemgpG">
+                <source>flash.social_slot_deleted</source>
+                <target>Tidspunktet er slettet.</target>
+            </trans-unit>
+            <trans-unit id="Dwd77pE">
+                <source>flash.social_slot_relayed</source>
+                <target>%count% kladde(r) tilpasset seriens tidspunkter.</target>
+            </trans-unit>
+            <trans-unit id="RH00bQq">
+                <source>flash.social_slot_saved</source>
+                <target>Tidspunktet er gemt.</target>
+            </trans-unit>
+            <trans-unit id="K4CZlG4">
+                <source>flash.tiktok_connected</source>
+                <target>TikTok er tilsluttet med kontoen %name%.</target>
+            </trans-unit>
+            <trans-unit id="D4sXXDX">
+                <source>flash.tiktok_not_configured</source>
+                <target>Udfyld først nøglen og hemmeligheden for din TikTok-app i konfigurationen.</target>
+            </trans-unit>
+            <trans-unit id="a4J.l97">
+                <source>flash.tiktok_refused</source>
+                <target>Tilslutningen til TikTok blev afvist eller afbrudt.</target>
+            </trans-unit>
+            <trans-unit id="cjgig6f">
+                <source>flash.youtube_connected</source>
+                <target>YouTube-kanalen ”%name%” er tilsluttet.</target>
+            </trans-unit>
+            <trans-unit id="zdX6Mym">
+                <source>flash.youtube_not_configured</source>
+                <target>Udfyld først Google OAuth-klientens id og hemmelighed i konfigurationen.</target>
+            </trans-unit>
+            <trans-unit id="CQahOw1">
+                <source>flash.youtube_refused</source>
+                <target>Tilslutningen til YouTube blev afvist eller afbrudt.</target>
+            </trans-unit>
+            <trans-unit id="r8RnTTk">
+                <source>help.social_calendar_drop</source>
+                <target>De tilføjes efter opslagets medier. JPEG, PNG, WebP, GIF, MP4 eller MOV.</target>
+            </trans-unit>
+            <trans-unit id="MtGVTQR">
+                <source>help.social_calendar_feed</source>
+                <target>Kopiér denne adresse til din kalender: i Evolution Ny og så Kalender ”På nettet”; i Google Kalender Andre kalendere og så ”Fra webadresse” (vises derefter også på Android); i Outlook Tilføj kalender og så ”Abonner fra internettet”. Kun læsning, opdateres af kalenderen i dens eget tempo. Hold den hemmelig: fornyes den, holder den gamle op med at virke. Vil du have én fælles kalender for flere websteder, så indsæt adressen fra hvert af dem i ”Kalender: delte websteder” på det websted, der samler dem.</target>
+            </trans-unit>
+            <trans-unit id="hs5kZPn">
+                <source>help.social_calendar_feed_none</source>
+                <target>Opret en hemmelig adresse for at se opslagene i din kalender, kun til læsning.</target>
+            </trans-unit>
+            <trans-unit id="8ZHKXrI">
+                <source>help.social_calendar_medias</source>
+                <target>Træk et medie hen over et andet for at ændre rækkefølgen.</target>
+            </trans-unit>
+            <trans-unit id="ab2SmZ5">
+                <source>help.social_calendar_plan</source>
+                <target>Vælg dato og klokkeslæt (i hele kvarter), og klik så på Planlæg igen.</target>
+            </trans-unit>
+            <trans-unit id="g2.GYCB">
+                <source>help.social_highlight_instructions</source>
+                <target>Hvad der skal udgives den dag, på hvilke netværk og ud fra hvilket indhold.</target>
+            </trans-unit>
+            <trans-unit id="DK6lXje">
+                <source>help.social_media_network</source>
+                <target>Er mediet reserveret til dette netværk, erstatter det dér de medier, der gælder alle netværk; de andre netværk får det ikke.</target>
+            </trans-unit>
+            <trans-unit id="TRKXywk">
+                <source>help.social_media_reference</source>
+                <target>En af webstedets filer (mediebibliotek, galleri): den ændres dér, hvor den er lagt, og slettes aldrig sammen med opslaget.</target>
+            </trans-unit>
+            <trans-unit id="pIwpMTT">
+                <source>help.social_post_comment</source>
+                <target>Skrives lige efter opslaget i dit navn. Er feltet udfyldt, sendes opslaget ud uden sit linkkort: skriv linket her efter en kort sætning.</target>
+            </trans-unit>
+            <trans-unit id="eLp064i">
+                <source>help.social_post_locale</source>
+                <target>Det sprog, opslaget er skrevet på. Bluesky placerer det under dette sprog; er feltet tomt, bruges webstedets.</target>
+            </trans-unit>
+            <trans-unit id="MzBnBYd">
+                <source>help.social_post_medias</source>
+                <target>I den rækkefølge, de sendes i. Et foto gemmes som JPEG, det eneste format, alle netværk accepterer. ”Tilføj fra webstedet” henter et foto eller en video fra mediebiblioteket, eller fra galleriet når webstedet har et. Uden foto eller video sendes et opslag, der er forberedt ud fra et indhold, med det indholds billede. Reglerne for hvert netværk med flueben tjekkes, når der gemmes, og godkendelsen afvises, så længe et netværk ikke accepterer medierne. Et medie, der er reserveret til ét netværk, erstatter de andre dér: et enkelt billede til det ene, en karrusel til det andet.</target>
+            </trans-unit>
+            <trans-unit id="6dpEFVs">
+                <source>help.social_post_planned_at</source>
+                <target>Datoen og klokkeslættet, hvor opslaget sendes ud, når det er godkendt, i hele kvarter.</target>
+            </trans-unit>
+            <trans-unit id="SXWNZZj">
+                <source>help.social_post_reshare</source>
+                <target>Opslaget sendes ud på siden og deles derefter på din profil med denne tekst over. Er feltet tomt, deles det ikke.</target>
+            </trans-unit>
+            <trans-unit id="PoY.WA0">
+                <source>help.social_post_send_on</source>
+                <target>Fjern fluebenet ved et netværk for ikke at udgive opslaget dér; sæt det ved et for at skrive en tekst til det, som vises, næste gang opslaget åbnes. Et nedtonet netværk er ikke tilsluttet: se ”Forbindelser”.</target>
+            </trans-unit>
+            <trans-unit id="UvEM6_l">
+                <source>help.social_post_story</source>
+                <target>Lige efter opslaget sendes det også ud som story, synlig i 24 timer, uden link til opslaget, da API’et ikke tillader det: dets video, hvis det har en (lodret, højst 60 sek.), ellers dets første billede eller indholdets, i 9:16 (1080 × 1920) på webstedets baggrund, med dets titel og webstedets navn i temaets skrifttyper. Webstedets standardbillede sendes ikke ud som story, og et billede, der allerede fylder skærmen, får disse tekster i et banner.</target>
+            </trans-unit>
+            <trans-unit id="BPzQBuz">
+                <source>help.social_post_text</source>
+                <target>Opslagets tekst, omformuleret eller oversat med Donovan. Hvert netværk får en kopi, afkortet til dets længde, som derefter kan rettes for hvert netværk; ændres denne tekst, skrives de alle om.</target>
+            </trans-unit>
+            <trans-unit id="6EH5xQL">
+                <source>help.social_series_interval</source>
+                <target>I dage, til ”Hver N. dag”: 1 hver dag, 2 hver anden dag, 7 hver uge.</target>
+            </trans-unit>
+            <trans-unit id="OixUWN1">
+                <source>help.social_series_media</source>
+                <target>Valgfri: vedhæftes hvert opslag, der skrives her, og gemmes kun én gang, i stedet for fotoene fra indholdet med flueben.</target>
+            </trans-unit>
+            <trans-unit id="a1xocww">
+                <source>help.social_series_sources</source>
+                <target>Med webstedets indhold tages det hele på skift, hvis der ikke er sat noget flueben. Med en tekst eller AI får hvert opslag et tilfældigt foto blandt dem med flueben, reserveret indtil det udgives, og det kan ændres på opslagets skærm. Indhold, der er knyttet til en dato, kommer kun ud den dag, og en dag uden indhold springes over. Indhold uden billede springes også over, medmindre serien har sit eget medie.</target>
+            </trans-unit>
+            <trans-unit id="J69dshv">
+                <source>help.social_series_story</source>
+                <target>Hvert opslag i serien og dens forlængelser sendes også ud som story på Facebook og Instagram: dets video, ellers dets billede.</target>
+            </trans-unit>
+            <trans-unit id="4h1xjIz">
+                <source>help.social_series_text</source>
+                <target>Teksten til hvert opslag eller, med AI, hvad de handler om: AI skriver en forskellig version til hvert af dem, i længden for det korteste netværk med flueben. Ikke nødvendig ved webstedets indhold.</target>
+            </trans-unit>
+            <trans-unit id="ID5.WEL">
+                <source>help.social_slot_instructions</source>
+                <target>Hvad der sendes ud på dette tidspunkt, hvor indholdet kommer fra, og hvordan det laves.</target>
+            </trans-unit>
+            <trans-unit id="pg.lFOS">
+                <source>help.social_slot_key</source>
+                <target>Det navn, en importeret fil angiver ("slot"), med små bogstaver, tal og bindestreger.</target>
+            </trans-unit>
+            <trans-unit id="4akQ51G">
+                <source>help.social_slot_month_day</source>
+                <target>Til ”én gang om måneden på en fast dato”: den sidste dag i måneden, når den er kortere.</target>
+            </trans-unit>
+            <trans-unit id="Vo194QS">
+                <source>help.social_slot_rank</source>
+                <target>Til ”én gang om måneden på en bestemt ugedag”: den 1., 2., 3., 4. eller sidste af den valgte ugedag i måneden.</target>
+            </trans-unit>
+            <trans-unit id="gkhKT6j">
+                <source>help.social_slot_series</source>
+                <target>Serien forlænges på sine tidspunkter i stedet for på klokkeslættet for dens sidste opslag.</target>
+            </trans-unit>
+            <trans-unit id="DJg9Zl7">
+                <source>help.social_slot_starts_on</source>
+                <target>Til ”hver anden uge”: en dag i den første uge, hvor tidspunktet falder.</target>
+            </trans-unit>
+            <trans-unit id="cp157Z.">
+                <source>help.social_slot_weekday</source>
+                <target>Bruges ikke ved en fast dato i måneden.</target>
+            </trans-unit>
+            <trans-unit id="I8AKzzK">
+                <source>help.social_tiktok_account</source>
+                <target>Udgives på TikTok-kontoen %name%.</target>
+            </trans-unit>
+            <trans-unit id="A798mEK">
+                <source>help.social_tiktok_brand_content</source>
+                <target>Du reklamerer for et andet brand eller en tredjepart. Videoen mærkes ”Betalt partnerskab” og kan ikke være privat: den skifter til ”Alle” om nødvendigt.</target>
+            </trans-unit>
+            <trans-unit id="Chxpur_">
+                <source>help.social_tiktok_brand_organic</source>
+                <target>Du reklamerer for dig selv eller din egen virksomhed. Videoen mærkes ”Reklameindhold”.</target>
+            </trans-unit>
+            <trans-unit id="aPHYhn1">
+                <source>help.social_tiktok_commercial</source>
+                <target>Angiv, om videoen reklamerer for dig selv, for en tredjepart eller for begge dele.</target>
+            </trans-unit>
+            <trans-unit id="Z23.ypc">
+                <source>help.social_tiktok_interaction_disabled</source>
+                <target>Slået fra i TikTok-kontoens indstillinger.</target>
+            </trans-unit>
+            <trans-unit id="Em2VFga">
+                <source>help.social_tiktok_processing</source>
+                <target>Når videoen er sendt, behandler TikTok den i nogle minutter: den vises måske ikke med det samme på profilen.</target>
+            </trans-unit>
+            <trans-unit id="eqiNMyu">
+                <source>help.social_youtube_kids</source>
+                <target>”Nej” for en video, der henvender sig til forældre (app, bøger, bag kulisserne): den beholder kommentarer og notifikationer. En video, der henvender sig til børn, skal blive på ”Ja”, det kræver YouTube.</target>
+            </trans-unit>
+            <trans-unit id="PmT6SQr">
+                <source>label.anchor</source>
+                <target>Anker</target>
+            </trans-unit>
+            <trans-unit id="ufovuez">
+                <source>label.anchor_help</source>
+                <target>Kort id, så et menupunkt kan linke til dette banner (f.eks. ”deling”). Uden anker kan det ikke nås fra en menu.</target>
+            </trans-unit>
+            <trans-unit id="tKFuD86">
+                <source>label.category_navigation</source>
+                <target>Navigation</target>
+            </trans-unit>
+            <trans-unit id="h7bW5vi">
+                <source>label.connection_connect</source>
+                <target>Tilslut</target>
+            </trans-unit>
+            <trans-unit id="gzBt7O4">
+                <source>label.connection_connect_page</source>
+                <target>Tilslut en side</target>
+            </trans-unit>
+            <trans-unit id="DBPgQhx">
+                <source>label.connection_connect_profile</source>
+                <target>Tilslut en profil</target>
+            </trans-unit>
+            <trans-unit id="aIBoIFC">
+                <source>label.connection_connected</source>
+                <target>Tilsluttet</target>
+            </trans-unit>
+            <trans-unit id="vlvWStb">
+                <source>label.connection_expires</source>
+                <target>Gælder indtil den %date%.</target>
+            </trans-unit>
+            <trans-unit id="eYUcNRk">
+                <source>label.connection_instagram_missing</source>
+                <target>Ingen professionel Instagram-konto er knyttet til Facebook-siden: kun Facebook får opslagene.</target>
+            </trans-unit>
+            <trans-unit id="UxBN9pJ">
+                <source>label.connection_not_configured</source>
+                <target>Appen skal konfigureres</target>
+            </trans-unit>
+            <trans-unit id="ovlfB2H">
+                <source>label.connection_not_connected</source>
+                <target>Ikke tilsluttet</target>
+            </trans-unit>
+            <trans-unit id="JOD96Pj">
+                <source>label.connection_pinterest_board_missing</source>
+                <target>Ingen opslagstavle valgt: der sættes ingen pins op, så længe der ikke er en.</target>
+            </trans-unit>
+            <trans-unit id="B8XG1pX">
+                <source>label.connection_reconnect</source>
+                <target>Tilslut igen</target>
+            </trans-unit>
+            <trans-unit id="bc8ME_G">
+                <source>label.connection_scope_outdated</source>
+                <target>Forbindelsen er fra før de nuværende tilladelser (herunder videoer): tilslut igen, så alt kan sendes ud dér.</target>
+            </trans-unit>
+            <trans-unit id="JQ_3soN">
+                <source>label.connection_wrong_host</source>
+                <target>Bluesky kender kun webstedet på dets adresse: tilslut det fra %url%.</target>
+            </trans-unit>
+            <trans-unit id="QVohPpC">
+                <source>label.copy_link</source>
+                <target>Kopiér linket</target>
+            </trans-unit>
+            <trans-unit id="cnGpTz.">
+                <source>label.display_label</source>
+                <target>Vis etiketten</target>
+            </trans-unit>
+            <trans-unit id="rw_F3pR">
+                <source>label.display_share_intro</source>
+                <target>Vis opfordringsteksten</target>
+            </trans-unit>
+            <trans-unit id="K89VtQk">
+                <source>label.display_share_intro_help</source>
+                <target>Linje, der vises over knapperne - se forhåndsvisningen nedenfor.</target>
+            </trans-unit>
+            <trans-unit id="ShygsJr">
+                <source>label.fill</source>
+                <target>Udfyldning</target>
+            </trans-unit>
+            <trans-unit id="5qL7rY1">
+                <source>label.fill_help</source>
+                <target>”Gennemsigtig” har ingen egen farve: den ses kun på et banner, der er farvet via --social-share-background</target>
+            </trans-unit>
+            <trans-unit id="aCKBcFm">
+                <source>label.fill_minimal</source>
+                <target>Minimalistisk</target>
+            </trans-unit>
+            <trans-unit id="qgzorvj">
+                <source>label.fill_outline</source>
+                <target>Omrids</target>
+            </trans-unit>
+            <trans-unit id="jF.QrcU">
+                <source>label.fill_solid</source>
+                <target>Brandets farve</target>
+            </trans-unit>
+            <trans-unit id="p42povi">
+                <source>label.fill_transparent</source>
+                <target>Gennemsigtig</target>
+            </trans-unit>
+            <trans-unit id="2Lwfwsw">
+                <source>label.gallery_showcase_google_reviews</source>
+                <target>Google-anmeldelser</target>
+            </trans-unit>
+            <trans-unit id="EtUmQgH">
+                <source>label.gallery_showcase_google_reviews_description</source>
+                <target>Anmeldelserne fra Google-profilen i en karrusel med deres gennemsnitlige bedømmelse og deres kilde.</target>
+            </trans-unit>
+            <trans-unit id="hZcDv5c">
+                <source>label.gallery_showcase_google_reviews_sample_1</source>
+                <target>Varm velkomst og omhyggeligt arbejde, jeg anbefaler det uden tøven.</target>
+            </trans-unit>
+            <trans-unit id="4rcDWYJ">
+                <source>label.gallery_showcase_google_reviews_sample_2</source>
+                <target>Hurtigt, klare priser, og resultatet er perfekt.</target>
+            </trans-unit>
+            <trans-unit id="BZjPMO7">
+                <source>label.gallery_showcase_google_reviews_sample_3</source>
+                <target>Rigtig god service, lidt ventetid på at få en aftale.</target>
+            </trans-unit>
+            <trans-unit id="iWUyO.e">
+                <source>label.gallery_showcase_google_reviews_sample_4</source>
+                <target>Altid gode råd, man kommer trygt tilbage.</target>
+            </trans-unit>
+            <trans-unit id="QI77jSF">
+                <source>label.gallery_showcase_share_buttons</source>
+                <target>Deleknapper</target>
+            </trans-unit>
+            <trans-unit id="1oW5S0c">
+                <source>label.gallery_showcase_share_buttons_description</source>
+                <target>Tilgængelige stilarter for deleknapperne.</target>
+            </trans-unit>
+            <trans-unit id="nhQVvug">
+                <source>label.gallery_showcase_social_links</source>
+                <target>Sociale medier</target>
+            </trans-unit>
+            <trans-unit id="nECqDP1">
+                <source>label.gallery_showcase_social_links_description</source>
+                <target>Tilgængelige stilarter for linkene til de sociale medier.</target>
+            </trans-unit>
+            <trans-unit id="uPwqG0b">
+                <source>label.google_reviews_average</source>
+                <target>Gennemsnitlig bedømmelse: %average% ud af 5, baseret på %count% anmeldelse|Gennemsnitlig bedømmelse: %average% ud af 5, baseret på %count% anmeldelser</target>
+            </trans-unit>
+            <trans-unit id="RfNflLq">
+                <source>label.google_reviews_count</source>
+                <target>%count% anmeldelse|%count% anmeldelser</target>
+            </trans-unit>
+            <trans-unit id="sFFqrHJ">
+                <source>label.google_reviews_duration</source>
+                <target>Sekunder mellem to skift</target>
+            </trans-unit>
+            <trans-unit id=".Q7GrOI">
+                <source>label.google_reviews_duration_help</source>
+                <target>0 for at skifte manuelt med pilene.</target>
+            </trans-unit>
+            <trans-unit id="IhVUFIX">
+                <source>label.google_reviews_limit</source>
+                <target>Antal anmeldelser</target>
+            </trans-unit>
+            <trans-unit id=".Qlrbbe">
+                <source>label.google_reviews_limit_help</source>
+                <target>De nyeste først. Er feltet tomt, vises alle de anmeldelser, der er markeret som vist.</target>
+            </trans-unit>
+            <trans-unit id="qSa3Ka2">
+                <source>label.google_reviews_see_all</source>
+                <target>Se alle anmeldelserne på Google</target>
+            </trans-unit>
+            <trans-unit id="1zdyp5b">
+                <source>label.google_reviews_slider</source>
+                <target>Google-anmeldelser</target>
+            </trans-unit>
+            <trans-unit id="REMQqyu">
+                <source>label.google_reviews_source</source>
+                <target>Anmeldelser fra vores Google-profil.</target>
+            </trans-unit>
+            <trans-unit id="wgImOkz">
+                <source>label.google_reviews_title</source>
+                <target>Titel</target>
+            </trans-unit>
+            <trans-unit id="tf7xOaW">
+                <source>label.guided_project_social_bluesky_connect</source>
+                <target>Tilslut Bluesky-kontoen</target>
+            </trans-unit>
+            <trans-unit id="4Y81vK8">
+                <source>label.guided_project_social_calendar</source>
+                <target>Planlæg dine opslag i kalenderen</target>
+            </trans-unit>
+            <trans-unit id="lSKhzC_">
+                <source>label.guided_project_social_comments_alert</source>
+                <target>Få besked om kommentarer</target>
+            </trans-unit>
+            <trans-unit id="viNLaDg">
+                <source>label.guided_project_social_google_connect</source>
+                <target>Tilslut virksomhedens Google-profil</target>
+            </trans-unit>
+            <trans-unit id="9gMwOTb">
+                <source>label.guided_project_social_google_reviews</source>
+                <target>Læs og vis Google-anmeldelserne</target>
+            </trans-unit>
+            <trans-unit id="VIajr34">
+                <source>label.guided_project_social_instagram_connect</source>
+                <target>Tilslut Instagram uden side</target>
+            </trans-unit>
+            <trans-unit id="M.lArB1">
+                <source>label.guided_project_social_linkedin_connect</source>
+                <target>Tilslut LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="__S_HiT">
+                <source>label.guided_project_social_links</source>
+                <target>Indsæt linkene til dine sociale medier</target>
+            </trans-unit>
+            <trans-unit id="vmn9fNr">
+                <source>label.guided_project_social_meta_connect</source>
+                <target>Tilslut Facebook-siden og Instagram</target>
+            </trans-unit>
+            <trans-unit id="gd7_sA.">
+                <source>label.guided_project_social_pinterest_connect</source>
+                <target>Tilslut Pinterest</target>
+            </trans-unit>
+            <trans-unit id="Wh.sgxE">
+                <source>label.guided_project_social_posts</source>
+                <target>Læs igennem og udgiv på dine sociale medier</target>
+            </trans-unit>
+            <trans-unit id="xnZAeX8">
+                <source>label.guided_project_social_series</source>
+                <target>Generér en serie af opslag</target>
+            </trans-unit>
+            <trans-unit id="QAWYjtj">
+                <source>label.guided_project_social_share_buttons</source>
+                <target>Indstil deleknapperne</target>
+            </trans-unit>
+            <trans-unit id="FWLJ19H">
+                <source>label.guided_project_social_slots</source>
+                <target>Hold styr på kommunikationsplanen</target>
+            </trans-unit>
+            <trans-unit id="K_sxbNO">
+                <source>label.guided_project_social_tiktok_connect</source>
+                <target>Tilslut TikTok</target>
+            </trans-unit>
+            <trans-unit id="iENBvgq">
+                <source>label.guided_project_social_youtube_connect</source>
+                <target>Tilslut YouTube-kanalen</target>
+            </trans-unit>
+            <trans-unit id="FCqhtF4">
+                <source>label.guided_step_social_bluesky_connect</source>
+                <target>Start tilslutningen</target>
+            </trans-unit>
+            <trans-unit id="WAKi3s4">
+                <source>label.guided_step_social_bluesky_handle</source>
+                <target>Angiv kontoen</target>
+            </trans-unit>
+            <trans-unit id="AU4DMuj">
+                <source>label.guided_step_social_bluesky_outdated</source>
+                <target>Tilslut igen om nødvendigt</target>
+            </trans-unit>
+            <trans-unit id="lfXvHb6">
+                <source>label.guided_step_social_calendar_drafts</source>
+                <target>Godkend det hele på én gang</target>
+            </trans-unit>
+            <trans-unit id="TL21sYA">
+                <source>label.guided_step_social_calendar_feed</source>
+                <target>Abonner fra en kalender</target>
+            </trans-unit>
+            <trans-unit id="CF6D8_T">
+                <source>label.guided_step_social_calendar_move</source>
+                <target>Flyt et opslag</target>
+            </trans-unit>
+            <trans-unit id="vTQDiCm">
+                <source>label.guided_step_social_calendar_networks</source>
+                <target>Vælg netværkene</target>
+            </trans-unit>
+            <trans-unit id="k.rSJli">
+                <source>label.guided_step_social_calendar_new</source>
+                <target>Skriv et opslag</target>
+            </trans-unit>
+            <trans-unit id="a8cneSW">
+                <source>label.guided_step_social_calendar_open</source>
+                <target>Åbn kalenderen</target>
+            </trans-unit>
+            <trans-unit id="9fHDZ.c">
+                <source>label.guided_step_social_calendar_panel</source>
+                <target>Åbn et opslag</target>
+            </trans-unit>
+            <trans-unit id="7.d72qh">
+                <source>label.guided_step_social_calendar_texts</source>
+                <target>Ret teksterne</target>
+            </trans-unit>
+            <trans-unit id="cDFiImd">
+                <source>label.guided_step_social_comments_days</source>
+                <target>Indstil overvågningens varighed</target>
+            </trans-unit>
+            <trans-unit id="VxEP_J1">
+                <source>label.guided_step_social_comments_email</source>
+                <target>Læs e-mailen</target>
+            </trans-unit>
+            <trans-unit id="tVdTpfQ">
+                <source>label.guided_step_social_connections_open</source>
+                <target>Åbn forbindelserne</target>
+            </trans-unit>
+            <trans-unit id="WWlxIlv">
+                <source>label.guided_step_social_google_connect</source>
+                <target>Start tilslutningen</target>
+            </trans-unit>
+            <trans-unit id="mAuOzTf">
+                <source>label.guided_step_social_google_credentials</source>
+                <target>Udfyld de to OAuth-nøgler</target>
+            </trans-unit>
+            <trans-unit id="jO4qa1.">
+                <source>label.guided_step_social_google_display</source>
+                <target>Vis anmeldelserne på en side</target>
+            </trans-unit>
+            <trans-unit id="zE1MrrB">
+                <source>label.guided_step_social_google_hide</source>
+                <target>Skjul en anmeldelse</target>
+            </trans-unit>
+            <trans-unit id="drgfQ6H">
+                <source>label.guided_step_social_google_posts</source>
+                <target>Udgiv på profilen, opslag for opslag</target>
+            </trans-unit>
+            <trans-unit id="ilGA6aD">
+                <source>label.guided_step_social_google_prerequisites</source>
+                <target>Forbered adgangen hos Google</target>
+            </trans-unit>
+            <trans-unit id="cZJLDf8">
+                <source>label.guided_step_social_google_reply</source>
+                <target>Svar på en anmeldelse</target>
+            </trans-unit>
+            <trans-unit id="SupTUqT">
+                <source>label.guided_step_social_google_reviews</source>
+                <target>Læs de importerede anmeldelser</target>
+            </trans-unit>
+            <trans-unit id="oqWYK8u">
+                <source>label.guided_step_social_google_sync</source>
+                <target>Lad synkroniseringen klare resten</target>
+            </trans-unit>
+            <trans-unit id="m2ayELo">
+                <source>label.guided_step_social_instagram_connect</source>
+                <target>Giv kontoen adgang</target>
+            </trans-unit>
+            <trans-unit id=".CR3q_I">
+                <source>label.guided_step_social_instagram_credentials</source>
+                <target>Indtast de to nøgler</target>
+            </trans-unit>
+            <trans-unit id="Ja1bSVB">
+                <source>label.guided_step_social_instagram_prerequisites</source>
+                <target>Indstil Instagram i Meta-appen</target>
+            </trans-unit>
+            <trans-unit id="Qr2OOFV">
+                <source>label.guided_step_social_linkedin_connect</source>
+                <target>Start tilslutningen</target>
+            </trans-unit>
+            <trans-unit id="vKAjE7P">
+                <source>label.guided_step_social_linkedin_credentials</source>
+                <target>Udfyld appens to nøgler</target>
+            </trans-unit>
+            <trans-unit id="n1.S19b">
+                <source>label.guided_step_social_linkedin_prerequisites</source>
+                <target>Opret LinkedIn-appen</target>
+            </trans-unit>
+            <trans-unit id="xNJPblz">
+                <source>label.guided_step_social_links_display_label</source>
+                <target>Vis netværkets navn eller ej</target>
+            </trans-unit>
+            <trans-unit id="PjuQ1t4">
+                <source>label.guided_step_social_links_edit</source>
+                <target>Åbn listen</target>
+            </trans-unit>
+            <trans-unit id="bVVoZ2.">
+                <source>label.guided_step_social_links_entries</source>
+                <target>Tilføj et netværk</target>
+            </trans-unit>
+            <trans-unit id="3ATLUxM">
+                <source>label.guided_step_social_links_icon_style</source>
+                <target>Vælg ikonernes stil</target>
+            </trans-unit>
+            <trans-unit id="Hvrgr.T">
+                <source>label.guided_step_social_links_intro</source>
+                <target>Tilføj en indledende linje</target>
+            </trans-unit>
+            <trans-unit id="X38SgbN">
+                <source>label.guided_step_social_links_open</source>
+                <target>Åbn de sociale links</target>
+            </trans-unit>
+            <trans-unit id="pHgHpAK">
+                <source>label.guided_step_social_links_place</source>
+                <target>Sæt dem ind på webstedet</target>
+            </trans-unit>
+            <trans-unit id="VwEvHxL">
+                <source>label.guided_step_social_links_save</source>
+                <target>Gem</target>
+            </trans-unit>
+            <trans-unit id="hkmOdgD">
+                <source>label.guided_step_social_meta_connect</source>
+                <target>Start tilslutningen</target>
+            </trans-unit>
+            <trans-unit id="Ahhq3XF">
+                <source>label.guided_step_social_meta_credentials</source>
+                <target>Udfyld appens to nøgler</target>
+            </trans-unit>
+            <trans-unit id="BzznW61">
+                <source>label.guided_step_social_meta_prerequisites</source>
+                <target>Opret Meta-appen</target>
+            </trans-unit>
+            <trans-unit id="3zgWo9F">
+                <source>label.guided_step_social_pinterest_board</source>
+                <target>Vælg opslagstavlen</target>
+            </trans-unit>
+            <trans-unit id="Jgkpl7L">
+                <source>label.guided_step_social_pinterest_connect</source>
+                <target>Start tilslutningen</target>
+            </trans-unit>
+            <trans-unit id="Em24tUV">
+                <source>label.guided_step_social_pinterest_credentials</source>
+                <target>Udfyld appens to nøgler</target>
+            </trans-unit>
+            <trans-unit id="VXe0gNo">
+                <source>label.guided_step_social_pinterest_prerequisites</source>
+                <target>Opret Pinterest-appen</target>
+            </trans-unit>
+            <trans-unit id="bIP872E">
+                <source>label.guided_step_social_posts_approve</source>
+                <target>Godkend</target>
+            </trans-unit>
+            <trans-unit id="XkyAGQR">
+                <source>label.guided_step_social_posts_change_content</source>
+                <target>Skift indholdet</target>
+            </trans-unit>
+            <trans-unit id="cC4fId_">
+                <source>label.guided_step_social_posts_comment</source>
+                <target>Tilføj en første kommentar</target>
+            </trans-unit>
+            <trans-unit id="9zRMIWa">
+                <source>label.guided_step_social_posts_edit</source>
+                <target>Læs teksterne igennem</target>
+            </trans-unit>
+            <trans-unit id="fvKKV3M">
+                <source>label.guided_step_social_posts_medias</source>
+                <target>Tilføj fotos eller en video</target>
+            </trans-unit>
+            <trans-unit id="P_m5tZm">
+                <source>label.guided_step_social_posts_networks</source>
+                <target>Vælg netværkene</target>
+            </trans-unit>
+            <trans-unit id="WTphy6s">
+                <source>label.guided_step_social_posts_open</source>
+                <target>Åbn kalenderen</target>
+            </trans-unit>
+            <trans-unit id="P0gG9kM">
+                <source>label.guided_step_social_posts_planned_at</source>
+                <target>Vælg datoen</target>
+            </trans-unit>
+            <trans-unit id="2IN5mPN">
+                <source>label.guided_step_social_posts_prepare</source>
+                <target>Forbered fra en adresse</target>
+            </trans-unit>
+            <trans-unit id="SPmUXau">
+                <source>label.guided_step_social_posts_publish</source>
+                <target>Udgiv</target>
+            </trans-unit>
+            <trans-unit id="P5REh5X">
+                <source>label.guided_step_social_posts_reshare</source>
+                <target>Del på din profil</target>
+            </trans-unit>
+            <trans-unit id="M9j6s0Y">
+                <source>label.guided_step_social_posts_save</source>
+                <target>Gem</target>
+            </trans-unit>
+            <trans-unit id="IhPZtGG">
+                <source>label.guided_step_social_posts_series</source>
+                <target>Generér en serie</target>
+            </trans-unit>
+            <trans-unit id="8rAjvT7">
+                <source>label.guided_step_social_posts_story</source>
+                <target>Udgiv også som story</target>
+            </trans-unit>
+            <trans-unit id="JFghIOt">
+                <source>label.guided_step_social_posts_youtube_options</source>
+                <target>Angiv, om YouTube-videoen er til børn</target>
+            </trans-unit>
+            <trans-unit id="OSuwsuF">
+                <source>label.guided_step_social_series_approve_picked</source>
+                <target>Godkend de valgte</target>
+            </trans-unit>
+            <trans-unit id="zOe8TYJ">
+                <source>label.guided_step_social_series_delete</source>
+                <target>Slet serien</target>
+            </trans-unit>
+            <trans-unit id="KrkNKln">
+                <source>label.guided_step_social_series_ended</source>
+                <target>Find en afsluttet serie</target>
+            </trans-unit>
+            <trans-unit id="auA9NI7">
+                <source>label.guided_step_social_series_frequency</source>
+                <target>Vælg rytmen</target>
+            </trans-unit>
+            <trans-unit id="2T0pkTO">
+                <source>label.guided_step_social_series_generate</source>
+                <target>Generér kladderne</target>
+            </trans-unit>
+            <trans-unit id="7D1JXLf">
+                <source>label.guided_step_social_series_media</source>
+                <target>Tilføj et foto eller en video</target>
+            </trans-unit>
+            <trans-unit id="_PTnfm9">
+                <source>label.guided_step_social_series_mode</source>
+                <target>Vælg teksterne</target>
+            </trans-unit>
+            <trans-unit id="MrMnSQv">
+                <source>label.guided_step_social_series_open</source>
+                <target>Åbn genereringen</target>
+            </trans-unit>
+            <trans-unit id="K1iVkKH">
+                <source>label.guided_step_social_series_open_panel</source>
+                <target>Åbn et opslag i serien</target>
+            </trans-unit>
+            <trans-unit id="T2cR_XR">
+                <source>label.guided_step_social_series_prolong</source>
+                <target>Forlæng serien</target>
+            </trans-unit>
+            <trans-unit id="hccR_22">
+                <source>label.guided_step_social_series_review</source>
+                <target>Læs serien igennem</target>
+            </trans-unit>
+            <trans-unit id="G5A1L8U">
+                <source>label.guided_step_social_series_text</source>
+                <target>Skriv teksten</target>
+            </trans-unit>
+            <trans-unit id="GHatm_S">
+                <source>label.guided_step_social_share_buttons_anchor</source>
+                <target>Navngiv banneret</target>
+            </trans-unit>
+            <trans-unit id="eSKLNGw">
+                <source>label.guided_step_social_share_buttons_check</source>
+                <target>Tjek på en side</target>
+            </trans-unit>
+            <trans-unit id="Vk569UO">
+                <source>label.guided_step_social_share_buttons_display_intro</source>
+                <target>Vis opfordringslinjen eller ej</target>
+            </trans-unit>
+            <trans-unit id="mMv1zf_">
+                <source>label.guided_step_social_share_buttons_edit</source>
+                <target>Åbn indstillingerne</target>
+            </trans-unit>
+            <trans-unit id="pTxyhi3">
+                <source>label.guided_step_social_share_buttons_fill</source>
+                <target>Vælg udfyldningen</target>
+            </trans-unit>
+            <trans-unit id="88vw93b">
+                <source>label.guided_step_social_share_buttons_networks</source>
+                <target>Vælg netværkene</target>
+            </trans-unit>
+            <trans-unit id="WKTLxCm">
+                <source>label.guided_step_social_share_buttons_open</source>
+                <target>Åbn deleindstillingerne</target>
+            </trans-unit>
+            <trans-unit id="YIUIIz9">
+                <source>label.guided_step_social_share_buttons_save</source>
+                <target>Gem</target>
+            </trans-unit>
+            <trans-unit id="YskjhFu">
+                <source>label.guided_step_social_share_buttons_shape</source>
+                <target>Vælg formen</target>
+            </trans-unit>
+            <trans-unit id="xWe8GeB">
+                <source>label.guided_step_social_slots_highlights</source>
+                <target>Tilføj et højdepunkt</target>
+            </trans-unit>
+            <trans-unit id="EFL00Z1">
+                <source>label.guided_step_social_slots_instructions</source>
+                <target>Skriv instruksen</target>
+            </trans-unit>
+            <trans-unit id="gQpCmqi">
+                <source>label.guided_step_social_slots_new</source>
+                <target>Tilføj et tidspunkt</target>
+            </trans-unit>
+            <trans-unit id="hf7HiQU">
+                <source>label.guided_step_social_slots_open</source>
+                <target>Åbn kommunikationsplanen</target>
+            </trans-unit>
+            <trans-unit id="FgWbhhH">
+                <source>label.guided_step_social_slots_relay</source>
+                <target>Flyt kladderne tilbage på tidspunkterne</target>
+            </trans-unit>
+            <trans-unit id="A1NoepV">
+                <source>label.guided_step_social_slots_series</source>
+                <target>Tilknyt en serie</target>
+            </trans-unit>
+            <trans-unit id="a5R1HzE">
+                <source>label.guided_step_social_tiktok_connect</source>
+                <target>Start tilslutningen</target>
+            </trans-unit>
+            <trans-unit id="2jIg5Ds">
+                <source>label.guided_step_social_tiktok_credentials</source>
+                <target>Udfyld appens to nøgler</target>
+            </trans-unit>
+            <trans-unit id="h_KwCrF">
+                <source>label.guided_step_social_tiktok_options</source>
+                <target>Træf TikTok-valgene for hvert opslag</target>
+            </trans-unit>
+            <trans-unit id="v9cLa_x">
+                <source>label.guided_step_social_tiktok_prerequisites</source>
+                <target>Opret TikTok-appen</target>
+            </trans-unit>
+            <trans-unit id="DYt2MRn">
+                <source>label.guided_step_social_youtube_connect</source>
+                <target>Start tilslutningen</target>
+            </trans-unit>
+            <trans-unit id="ZjuJYl5">
+                <source>label.guided_step_social_youtube_credentials</source>
+                <target>Udfyld klienten og børneindstillingen</target>
+            </trans-unit>
+            <trans-unit id=".diy02V">
+                <source>label.guided_step_social_youtube_prerequisites</source>
+                <target>Åbn Google-klienten for YouTube</target>
+            </trans-unit>
+            <trans-unit id="lqEFtzf">
+                <source>label.icon</source>
+                <target>Ikon</target>
+            </trans-unit>
+            <trans-unit id="6oOiQbB">
+                <source>label.icon_style</source>
+                <target>Ikonernes stil</target>
+            </trans-unit>
+            <trans-unit id="JYZqOsl">
+                <source>label.icon_style_colored</source>
+                <target>Farvet version</target>
+            </trans-unit>
+            <trans-unit id="M_AiKSK">
+                <source>label.icon_style_minimal</source>
+                <target>Minimalistisk (neutralt ikon)</target>
+            </trans-unit>
+            <trans-unit id="eu0IPxW">
+                <source>label.icon_style_outline</source>
+                <target>Omrids</target>
+            </trans-unit>
+            <trans-unit id="eTKzqbN">
+                <source>label.icon_style_text</source>
+                <target>Kun tekst</target>
+            </trans-unit>
+            <trans-unit id="KowqnWD">
+                <source>label.info_bluesky_connect</source>
+                <target>Forbinder webstedet med din Bluesky-konto: du giver adgang på Bluesky uden at oprette en app eller indtaste en adgangskode. Gøres én gang og derefter igen, hvis adgangen trækkes tilbage.</target>
+            </trans-unit>
+            <trans-unit id="stDBjT.">
+                <source>label.info_google_connect</source>
+                <target>Giver webstedet lov til at læse anmeldelserne på din Google-profil, svare på dem og udgive de opslag dér, hvor du sætter flueben ved den.</target>
+            </trans-unit>
+            <trans-unit id="8MsrPrS">
+                <source>label.info_google_not_configured</source>
+                <target>Udfyld først Google OAuth-klientens id og hemmelighed i konfigurationen (”social-google-oauth-client-id” og ”social-google-oauth-client-secret”).</target>
+            </trans-unit>
+            <trans-unit id="jhpef3t">
+                <source>label.info_instagram_connect</source>
+                <target>Forbinder webstedet med en professionel Instagram-konto uden Facebook-side, til en konto, som Meta nægter at knytte til en side. Når den er tilsluttet, erstatter den kontoen, der er knyttet til siden. Tokenet fornyes hver nat.</target>
+            </trans-unit>
+            <trans-unit id="0cTMFAS">
+                <source>label.info_linkedin_connect</source>
+                <target>Forbinder webstedet med din personlige LinkedIn-profil eller med en side, som du administrerer, via en særskilt app. På en side fornyes adgangen af sig selv i et år; på en profil varer den 60 dage: tilslut igen, før den udløber.</target>
+            </trans-unit>
+            <trans-unit id="95gY_Ya">
+                <source>label.info_linkedin_not_configured</source>
+                <target>Udfyld først LinkedIn-appens id og hemmelighed i konfigurationen (”social-linkedin-client-id” og ”social-linkedin-client-secret”).</target>
+            </trans-unit>
+            <trans-unit id="QtqwtAv">
+                <source>label.info_meta_connect</source>
+                <target>Forbinder webstedet med din Facebook-side og den tilhørende professionelle Instagram-konto: gøres én gang og derefter igen, hvis adgangen trækkes tilbage. Har Instagram-kontoen skiftet navn, så tilslut igen for at opdatere linket.</target>
+            </trans-unit>
+            <trans-unit id="to_3wK2">
+                <source>label.info_meta_not_configured</source>
+                <target>Udfyld først Meta-appens id og hemmelighed i konfigurationen (”social-meta-app-id” og ”social-meta-app-secret”).</target>
+            </trans-unit>
+            <trans-unit id="C_Ulqfe">
+                <source>label.info_no_connected_network</source>
+                <target>Intet netværk er tilsluttet endnu: intet udgives, før et er det.</target>
+            </trans-unit>
+            <trans-unit id="QGfKhEv">
+                <source>label.info_pinterest_connect</source>
+                <target>Forbinder webstedet med en virksomhedskonto på Pinterest: hvert opslag bliver til en pin med sit billede eller sin video og sit link på den valgte opslagstavle. Tokens fornyes af sig selv hver nat.</target>
+            </trans-unit>
+            <trans-unit id="tu1qmPl">
+                <source>label.info_pinterest_not_configured</source>
+                <target>Udfyld først Pinterest-appens id og hemmelighed i konfigurationen (”social-pinterest-client-id” og ”social-pinterest-client-secret”).</target>
+            </trans-unit>
+            <trans-unit id="lZ1hyGi">
+                <source>label.info_share_buttons_disabled</source>
+                <target>Deleknapperne er slået fra for hele webstedet: ingen side viser dem, så disse indstillinger har ingen virkning lige nu.</target>
+            </trans-unit>
+            <trans-unit id="AuLTjz5">
+                <source>label.info_share_buttons_settings</source>
+                <target>Standardnetværk og -stil for deleknapperne - kun ét sæt, der kan tilsidesættes på en side via blokken "share_buttons_display". Rediger de aktive netværk, deres rækkefølge og visningsstilen.</target>
+            </trans-unit>
+            <trans-unit id="k1q7HYe">
+                <source>label.info_social_calendar</source>
+                <target>Opslagskalenderen: det, der er sendt ud, og hvert kommende opslag på sin dato og sit klokkeslæt. Klik på et opslag for at åbne det, godkende det eller udgive det med det samme; knapperne øverst opretter et, forbereder et fra en adresse, genererer en serie, åbner serierne eller kladderne til godkendelse.</target>
+            </trans-unit>
+            <trans-unit id="G03WcyU">
+                <source>label.info_social_connections</source>
+                <target>De netværk, webstedet er forbundet med. Når de er tilsluttet, får de de opslag, der forberedes i ”Kalender”, uden at andet skal slås til. Google giver adgang til anmeldelserne på din virksomhedsprofil.</target>
+            </trans-unit>
+            <trans-unit id="CJ1xpE7">
+                <source>label.info_social_content_change</source>
+                <target>”%title%”: træk et andet indhold tilfældigt i den samme kategori, eller vælg et blandt dem, der hverken er reserveret eller udgivet. Det gamle frigives.</target>
+            </trans-unit>
+            <trans-unit id="Rj7wVTQ">
+                <source>label.info_social_drafts_review</source>
+                <target>Alle kommende opslag til og med den valgte dag, på tværs af serier, dag for dag: hvert opslag læses igennem, får flueben ved sine netværk og godkendes så alene, sammen med de valgte eller med dem alle.</target>
+            </trans-unit>
+            <trans-unit id="UuyJ_zq">
+                <source>label.info_social_highlights</source>
+                <target>De datoer, der betyder noget for webstedet, én gang eller hvert år: planen for de kommende dage gør opmærksom på dem, der ikke har noget opslag.</target>
+            </trans-unit>
+            <trans-unit id="lvU0n1T">
+                <source>label.info_social_linkedin_page</source>
+                <target>Denne LinkedIn-konto administrerer flere sider: vælg den, webstedet skal udgive på.</target>
+            </trans-unit>
+            <trans-unit id="RKLGNte">
+                <source>label.info_social_links</source>
+                <target>Sociale links, der vises i sidefoden - kun ét sæt links. Rediger listen for at tilføje, fjerne eller flytte et socialt medie.</target>
+            </trans-unit>
+            <trans-unit id="LYuSraW">
+                <source>label.info_social_media_pick</source>
+                <target>Sæt flueben ved de fotos eller videoer fra webstedet, der skal føjes til ”%title%” efter dets medier. Et foto kopieres som JPEG til opslaget, en video forbliver webstedets. Gem først opslaget: dets ikke-gemte ændringer kommer ikke med.</target>
+            </trans-unit>
+            <trans-unit id="eZ5rH.c">
+                <source>label.info_social_meta_page</source>
+                <target>Denne Facebook-konto administrerer flere sider: vælg den, webstedet skal udgive på. Instagram-kontoen er den, Meta knytter til siden; vil du skifte den, så ret tilknytningen i Meta Business Suite, og tilslut igen.</target>
+            </trans-unit>
+            <trans-unit id="O2FzWfg">
+                <source>label.info_social_pinterest_board</source>
+                <target>Kontoen %name% har flere offentlige opslagstavler: vælg den, hvor webstedet skal sætte pins op.</target>
+            </trans-unit>
+            <trans-unit id="td4VA3T">
+                <source>label.info_social_post_prepare_url</source>
+                <target>Adressen på en side, på dette websted eller et andet: dens titel, resumé og delebillede bliver til et opslag, som skal læses igennem, før det udgives.</target>
+            </trans-unit>
+            <trans-unit id="68T_uBv">
+                <source>label.info_social_series</source>
+                <target>Forbereder en serie kladder på én gang med faste mellemrum. De vises med rødt i kalenderen: læs dem igennem, ret dem, og godkend dem så én for én eller sammen fra seriens side. Når serien er sendt ud, så generér en ny.</target>
+            </trans-unit>
+            <trans-unit id="eC05Jip">
+                <source>label.info_social_series_delete</source>
+                <target>”%title%”: %cancelled% opslag, der ikke er sendt ud endnu, slettes, %kept%, der allerede er sendt ud, beholdes uden for serien. Sletningen er permanent.</target>
+            </trans-unit>
+            <trans-unit id="UQgKT5o">
+                <source>label.info_social_series_prolong</source>
+                <target>”%title%”: %count% kladde(r) mere med de samme indstillinger efter det sidste opslag den %date%.</target>
+            </trans-unit>
+            <trans-unit id="6QJC8SM">
+                <source>label.info_social_series_review</source>
+                <target>En series kommende opslag side om side: hvert opslag læses igennem, får flueben ved sine netværk og godkendes så alene eller sammen med de andre.</target>
+            </trans-unit>
+            <trans-unit id="TwS1CzI">
+                <source>label.info_social_slots</source>
+                <target>Ugens tidspunkter for opslag. Klik på et tidspunkt for at åbne det.</target>
+            </trans-unit>
+            <trans-unit id="WjZtbyj">
+                <source>label.info_tiktok_connect</source>
+                <target>Forbinder webstedet med en TikTok-konto: videoen i hvert opslag udgives dér med dets tekst som billedtekst og med de valg, TikTok beder om på opslagets skærm. Tokens fornyes af sig selv hver nat.</target>
+            </trans-unit>
+            <trans-unit id="Q9cY5V4">
+                <source>label.info_tiktok_not_configured</source>
+                <target>Udfyld først TikTok-appens nøgle og hemmelighed i konfigurationen (”social-tiktok-client-key” og ”social-tiktok-client-secret”).</target>
+            </trans-unit>
+            <trans-unit id="E9Dv0_T">
+                <source>label.info_youtube_connect</source>
+                <target>Forbinder webstedet med en YouTube-kanal: et opslag med en video sendes dertil, som Short når videoen er lodret og varer under tre minutter.</target>
+            </trans-unit>
+            <trans-unit id="04m7CjR">
+                <source>label.info_youtube_not_configured</source>
+                <target>Udfyld først Google OAuth-klientens id og hemmelighed i konfigurationen (”social-google-oauth-client-id” og ”social-google-oauth-client-secret”), den samme klient som til Google-profilen.</target>
+            </trans-unit>
+            <trans-unit id="YtqDGiK">
+                <source>label.intro</source>
+                <target>Introduktionstekst</target>
+            </trans-unit>
+            <trans-unit id="4f9lXsG">
+                <source>label.intro_help</source>
+                <target>Vises centreret over ikonerne. Er feltet tomt, vises ingenting.</target>
+            </trans-unit>
+            <trans-unit id="y.9x3G.">
+                <source>label.label</source>
+                <target>Etiket</target>
+            </trans-unit>
+            <trans-unit id="FBmE4L8">
+                <source>label.link_copied</source>
+                <target>Linket er kopieret</target>
+            </trans-unit>
+            <trans-unit id="qW0z.EV">
+                <source>label.network</source>
+                <target>Netværk</target>
+            </trans-unit>
+            <trans-unit id="duvrD74">
+                <source>label.network_bluesky</source>
+                <target>Bluesky</target>
+            </trans-unit>
+            <trans-unit id="D77Jgwt">
+                <source>label.network_google</source>
+                <target>Google-profil</target>
+            </trans-unit>
+            <trans-unit id="CUspUFH">
+                <source>label.network_instagram</source>
+                <target>Instagram uden side</target>
+            </trans-unit>
+            <trans-unit id="aMSshQf">
+                <source>label.network_linkedin</source>
+                <target>LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="BgAx0DX">
+                <source>label.network_meta</source>
+                <target>Facebook og Instagram</target>
+            </trans-unit>
+            <trans-unit id="MnnG0dN">
+                <source>label.network_not_connected</source>
+                <target>%network% (ikke tilsluttet)</target>
+            </trans-unit>
+            <trans-unit id="o71OlA1">
+                <source>label.network_off</source>
+                <target>ikke tilsluttet</target>
+            </trans-unit>
+            <trans-unit id="tvLY2Yw">
+                <source>label.network_pinterest</source>
+                <target>Pinterest</target>
+            </trans-unit>
+            <trans-unit id="SBF0gXI">
+                <source>label.network_tiktok</source>
+                <target>TikTok</target>
+            </trans-unit>
+            <trans-unit id="ROhCU6T">
+                <source>label.network_youtube</source>
+                <target>YouTube</target>
+            </trans-unit>
+            <trans-unit id="NFkKnJC">
+                <source>label.networks</source>
+                <target>Netværk</target>
+            </trans-unit>
+            <trans-unit id="Fa3jTj1">
+                <source>label.preview</source>
+                <target>Forhåndsvisning</target>
+            </trans-unit>
+            <trans-unit id="TRS_z2w">
+                <source>label.shape</source>
+                <target>Form</target>
+            </trans-unit>
+            <trans-unit id="SUMjBUS">
+                <source>label.shape_circle</source>
+                <target>Cirkel</target>
+            </trans-unit>
+            <trans-unit id="29fwXaP">
+                <source>label.shape_ellipse</source>
+                <target>Ellipse</target>
+            </trans-unit>
+            <trans-unit id="OKH2tFU">
+                <source>label.shape_rounded</source>
+                <target>Afrundet</target>
+            </trans-unit>
+            <trans-unit id="5MAcXvo">
+                <source>label.shape_square</source>
+                <target>Firkantet</target>
+            </trans-unit>
+            <trans-unit id=".NVRNIf">
+                <source>label.shape_wide</source>
+                <target>Bred</target>
+            </trans-unit>
+            <trans-unit id="evThGHm">
+                <source>label.share_buttons_enable</source>
+                <target>Slå dem til</target>
+            </trans-unit>
+            <trans-unit id="QGQ5OoP">
+                <source>label.share_buttons_settings</source>
+                <target>Deleknapper</target>
+            </trans-unit>
+            <trans-unit id="HxmLC3v">
+                <source>label.share_intro</source>
+                <target>Kunne du lide denne side? Så del den!</target>
+            </trans-unit>
+            <trans-unit id="YKoIXTJ">
+                <source>label.share_on</source>
+                <target>Del på %network%</target>
+            </trans-unit>
+            <trans-unit id="ihLkvSa">
+                <source>label.social</source>
+                <target>Sociale medier</target>
+            </trans-unit>
+            <trans-unit id="sEl8agd">
+                <source>label.social_calendar</source>
+                <target>Kalender</target>
+            </trans-unit>
+            <trans-unit id="s2WL6hD">
+                <source>label.social_calendar_approve_series</source>
+                <target>Godkend serien (%count%)</target>
+            </trans-unit>
+            <trans-unit id="bSspzgN">
+                <source>label.social_calendar_close</source>
+                <target>Luk</target>
+            </trans-unit>
+            <trans-unit id="7W.yGmo">
+                <source>label.social_calendar_day</source>
+                <target>Dag</target>
+            </trans-unit>
+            <trans-unit id="sUdZ_OX">
+                <source>label.social_calendar_delete</source>
+                <target>Slet</target>
+            </trans-unit>
+            <trans-unit id="hYDcRDD">
+                <source>label.social_calendar_delete_confirm</source>
+                <target>Vil du slette dette opslag? Det bliver ikke sendt ud.</target>
+            </trans-unit>
+            <trans-unit id="Cc91PTx">
+                <source>label.social_calendar_dialog_cancel</source>
+                <target>Annuller</target>
+            </trans-unit>
+            <trans-unit id="N.h9cl0">
+                <source>label.social_calendar_dialog_close</source>
+                <target>OK</target>
+            </trans-unit>
+            <trans-unit id="k7nV2Ju">
+                <source>label.social_calendar_dialog_confirm</source>
+                <target>Bekræft</target>
+            </trans-unit>
+            <trans-unit id="l0Dqa_D">
+                <source>label.social_calendar_drag_hint</source>
+                <target>Dobbeltklik på et kommende tidspunkt, eller på en dag i månedsvisningen, for at skrive et opslag dér; træk et opslag til et andet tidspunkt eller en anden dag for at flytte det, dets godkendelse ændres ikke.</target>
+            </trans-unit>
+            <trans-unit id="6NlEPFx">
+                <source>label.social_calendar_drop</source>
+                <target>Slip billeder eller videoer her, eller klik for at vælge dem</target>
+            </trans-unit>
+            <trans-unit id="Pf81mFx">
+                <source>label.social_calendar_duplicate</source>
+                <target>Duplikér</target>
+            </trans-unit>
+            <trans-unit id="6zf3y2m">
+                <source>label.social_calendar_edit_texts</source>
+                <target>Fuld skærm</target>
+            </trans-unit>
+            <trans-unit id="mGq6bLy">
+                <source>label.social_calendar_feed</source>
+                <target>Abonner fra en kalender (Outlook, Evolution, Google Kalender)</target>
+            </trans-unit>
+            <trans-unit id="xkmGyUz">
+                <source>label.social_calendar_feed_create</source>
+                <target>Opret adressen</target>
+            </trans-unit>
+            <trans-unit id="hK45uK1">
+                <source>label.social_calendar_feed_renew</source>
+                <target>Forny adressen</target>
+            </trans-unit>
+            <trans-unit id="9jS6kqH">
+                <source>label.social_calendar_has_video</source>
+                <target>Der følger en video med</target>
+            </trans-unit>
+            <trans-unit id="GP4H_YZ">
+                <source>label.social_calendar_media_play</source>
+                <target>Afspil videoen</target>
+            </trans-unit>
+            <trans-unit id="ok5Kn2u">
+                <source>label.social_calendar_media_remove</source>
+                <target>Fjern dette medie</target>
+            </trans-unit>
+            <trans-unit id="8DF.bv2">
+                <source>label.social_calendar_media_remove_confirm</source>
+                <target>Vil du fjerne dette medie fra opslaget?</target>
+            </trans-unit>
+            <trans-unit id="I.gKrUL">
+                <source>label.social_calendar_media_zoom</source>
+                <target>Se i stort format</target>
+            </trans-unit>
+            <trans-unit id="quz2fN2">
+                <source>label.social_calendar_month</source>
+                <target>Måned</target>
+            </trans-unit>
+            <trans-unit id="o6LGnzr">
+                <source>label.social_calendar_move_failed</source>
+                <target>Flytningen blev ikke gemt. Siden genindlæses.</target>
+            </trans-unit>
+            <trans-unit id="kH3__25">
+                <source>label.social_calendar_new</source>
+                <target>Nyt opslag</target>
+            </trans-unit>
+            <trans-unit id="NUU5AmN">
+                <source>label.social_calendar_next</source>
+                <target>Næste</target>
+            </trans-unit>
+            <trans-unit id="7xBlqmM">
+                <source>label.social_calendar_open_failed</source>
+                <target>Opslaget kunne ikke åbnes: det er måske blevet slettet i mellemtiden.</target>
+            </trans-unit>
+            <trans-unit id="cr3425p">
+                <source>label.social_calendar_options_pending</source>
+                <target>Træf valgene for %network% på opslagets skærm</target>
+            </trans-unit>
+            <trans-unit id="m2MIvc9">
+                <source>label.social_calendar_panel_next</source>
+                <target>Næste opslag i serien</target>
+            </trans-unit>
+            <trans-unit id="tHvvxwV">
+                <source>label.social_calendar_panel_previous</source>
+                <target>Forrige opslag i serien</target>
+            </trans-unit>
+            <trans-unit id="oZ_OaKV">
+                <source>label.social_calendar_plan</source>
+                <target>Planlæg igen</target>
+            </trans-unit>
+            <trans-unit id="mVWRLZ8">
+                <source>label.social_calendar_plan_at</source>
+                <target>Opslaget er planlagt til den</target>
+            </trans-unit>
+            <trans-unit id="x_A7kw0">
+                <source>label.social_calendar_previous</source>
+                <target>Forrige</target>
+            </trans-unit>
+            <trans-unit id="S_ODLRf">
+                <source>label.social_calendar_retry</source>
+                <target>Udgiv igen på %network%</target>
+            </trans-unit>
+            <trans-unit id="ceizl1c">
+                <source>label.social_calendar_retry_comment</source>
+                <target>Send kommentaren igen på %network%</target>
+            </trans-unit>
+            <trans-unit id="rQdsc_U">
+                <source>label.social_calendar_retry_failed</source>
+                <target>Opslaget kunne ikke sendes igen.</target>
+            </trans-unit>
+            <trans-unit id="3xEccVy">
+                <source>label.social_calendar_retry_nothing</source>
+                <target>Intet at sende igen på dette netværk: genindlæs siden.</target>
+            </trans-unit>
+            <trans-unit id="IlTsjzj">
+                <source>label.social_calendar_retry_reshare</source>
+                <target>Send delingen igen på %network%</target>
+            </trans-unit>
+            <trans-unit id="rVjecu_">
+                <source>label.social_calendar_retry_story</source>
+                <target>Send storyen igen på %network%</target>
+            </trans-unit>
+            <trans-unit id="Tbz6Hmi">
+                <source>label.social_calendar_save_networks</source>
+                <target>Gem netværkene</target>
+            </trans-unit>
+            <trans-unit id="D8RSkan">
+                <source>label.social_calendar_save_texts</source>
+                <target>Gem teksterne</target>
+            </trans-unit>
+            <trans-unit id="Oh3g0mi">
+                <source>label.social_calendar_series_view</source>
+                <target>Se serien</target>
+            </trans-unit>
+            <trans-unit id="fjAINU5">
+                <source>label.social_calendar_shared_failed</source>
+                <target>%count% delt(e) kalender(e) ikke læst</target>
+            </trans-unit>
+            <trans-unit id="Gtmv2ay">
+                <source>label.social_calendar_shared_invalid</source>
+                <target>Feedet kan ikke læses: %site%</target>
+            </trans-unit>
+            <trans-unit id="Yhxhwl0">
+                <source>label.social_calendar_shared_malformed</source>
+                <target>Posten ”%site%” har ingen gyldig feedadresse</target>
+            </trans-unit>
+            <trans-unit id="hr3egGJ">
+                <source>label.social_calendar_shared_refused</source>
+                <target>Kalenderen fra %site%: adressen er afvist, indsæt den igen fra dens websted</target>
+            </trans-unit>
+            <trans-unit id="1SxQDNO">
+                <source>label.social_calendar_shared_unreachable</source>
+                <target>Kalenderen fra %site% kan ikke nås</target>
+            </trans-unit>
+            <trans-unit id="q59uuo1">
+                <source>label.social_calendar_state_approved</source>
+                <target>Godkendt</target>
+            </trans-unit>
+            <trans-unit id="XoPg4k5">
+                <source>label.social_calendar_state_draft</source>
+                <target>Til godkendelse</target>
+            </trans-unit>
+            <trans-unit id="T6Xt2Wg">
+                <source>label.social_calendar_state_failed</source>
+                <target>Mislykket</target>
+            </trans-unit>
+            <trans-unit id="gifHQBY">
+                <source>label.social_calendar_state_failed_on</source>
+                <target>Mislykket: %networks%</target>
+            </trans-unit>
+            <trans-unit id="1FWwu6R">
+                <source>label.social_calendar_state_published</source>
+                <target>Udgivet</target>
+            </trans-unit>
+            <trans-unit id="yJ1wHuh">
+                <source>label.social_calendar_text_empty</source>
+                <target>teksten må ikke være tom.</target>
+            </trans-unit>
+            <trans-unit id=".wi1q9a">
+                <source>label.social_calendar_text_refused</source>
+                <target>%network%: %reason%</target>
+            </trans-unit>
+            <trans-unit id="Ai8R5VZ">
+                <source>label.social_calendar_texts_failed</source>
+                <target>Teksterne blev ikke gemt.</target>
+            </trans-unit>
+            <trans-unit id="PBdq0dl">
+                <source>label.social_calendar_texts_saved</source>
+                <target>Teksterne er gemt.</target>
+            </trans-unit>
+            <trans-unit id="zGk8.GX">
+                <source>label.social_calendar_today</source>
+                <target>I dag</target>
+            </trans-unit>
+            <trans-unit id="6sKyWv4">
+                <source>label.social_calendar_upload_refused</source>
+                <target>%name%: filen er hverken et billede eller en video, der accepteres, eller den er ikke nået helt frem. Intet er tilføjet.</target>
+            </trans-unit>
+            <trans-unit id="X6hDpRL">
+                <source>label.social_calendar_uploading</source>
+                <target>Sender…</target>
+            </trans-unit>
+            <trans-unit id="9cqH5Ke">
+                <source>label.social_calendar_week</source>
+                <target>Uge</target>
+            </trans-unit>
+            <trans-unit id="J4QK2iR">
+                <source>label.social_connections</source>
+                <target>Forbindelser</target>
+            </trans-unit>
+            <trans-unit id="FPjmrw6">
+                <source>label.social_content_all_scopes</source>
+                <target>Alle kategorier</target>
+            </trans-unit>
+            <trans-unit id="hFURYrF">
+                <source>label.social_content_change</source>
+                <target>Skift indholdet</target>
+            </trans-unit>
+            <trans-unit id="2RhuuI2">
+                <source>label.social_content_choose</source>
+                <target>Tag dette</target>
+            </trans-unit>
+            <trans-unit id="uLb8Dsy">
+                <source>label.social_content_none</source>
+                <target>Intet ledigt indhold her.</target>
+            </trans-unit>
+            <trans-unit id=".AP7YxM">
+                <source>label.social_content_redraw</source>
+                <target>Træk et andet</target>
+            </trans-unit>
+            <trans-unit id="CPMj.aO">
+                <source>label.social_drafts_due</source>
+                <target>%count% opslag med et netværk, der stadig er kladde, inden for 24 timer</target>
+            </trans-unit>
+            <trans-unit id="yjMBwsH">
+                <source>label.social_drafts_review</source>
+                <target>Kladder til godkendelse</target>
+            </trans-unit>
+            <trans-unit id="0fwXRbF">
+                <source>label.social_drafts_review_approve_all</source>
+                <target>Godkend alle (%count%)</target>
+            </trans-unit>
+            <trans-unit id="FJUYCpZ">
+                <source>label.social_drafts_review_approve_all_confirm</source>
+                <target>Vil du godkende periodens %count% kladde(r), hver til sit tidspunkt?</target>
+            </trans-unit>
+            <trans-unit id="DM20_Gv">
+                <source>label.social_drafts_review_empty</source>
+                <target>Ingen kommende opslag i denne periode.</target>
+            </trans-unit>
+            <trans-unit id="U0MrjEY">
+                <source>label.social_drafts_review_menu</source>
+                <target>Kladder til godkendelse</target>
+            </trans-unit>
+            <trans-unit id="4x1kfEJ">
+                <source>label.social_drafts_review_period</source>
+                <target>Fra den %from% til den %until%: %to_approve% til godkendelse, %approved% godkendt</target>
+            </trans-unit>
+            <trans-unit id="XGCvNAR">
+                <source>label.social_drafts_review_until</source>
+                <target>Til og med den</target>
+            </trans-unit>
+            <trans-unit id="FVl8DfW">
+                <source>label.social_drafts_review_until_submit</source>
+                <target>Vis</target>
+            </trans-unit>
+            <trans-unit id="Uh22XWf">
+                <source>label.social_highlight_day</source>
+                <target>Dag</target>
+            </trans-unit>
+            <trans-unit id="M0PKvaS">
+                <source>label.social_highlight_edit</source>
+                <target>Rediger højdepunktet</target>
+            </trans-unit>
+            <trans-unit id="BFfb7um">
+                <source>label.social_highlight_instructions</source>
+                <target>Opgave</target>
+            </trans-unit>
+            <trans-unit id="eLPze79">
+                <source>label.social_highlight_new</source>
+                <target>Tilføj et højdepunkt</target>
+            </trans-unit>
+            <trans-unit id="YrmUdSx">
+                <source>label.social_highlight_title</source>
+                <target>Titel</target>
+            </trans-unit>
+            <trans-unit id="MgRvbn5">
+                <source>label.social_highlight_yearly</source>
+                <target>Hvert år</target>
+            </trans-unit>
+            <trans-unit id="wuRGyoM">
+                <source>label.social_highlights</source>
+                <target>Højdepunkter</target>
+            </trans-unit>
+            <trans-unit id="Mo2pr83">
+                <source>label.social_highlights_none</source>
+                <target>Ingen højdepunkter endnu.</target>
+            </trans-unit>
+            <trans-unit id="hqYGPbp">
+                <source>label.social_linkedin_page</source>
+                <target>Vælg LinkedIn-siden</target>
+            </trans-unit>
+            <trans-unit id="XCvVrcB">
+                <source>label.social_linkedin_page_current</source>
+                <target>Nuværende side</target>
+            </trans-unit>
+            <trans-unit id="MBLODuu">
+                <source>label.social_linkedin_page_pick</source>
+                <target>Vælg denne side</target>
+            </trans-unit>
+            <trans-unit id="Eyn1gXP">
+                <source>label.social_links</source>
+                <target>Sociale medier</target>
+            </trans-unit>
+            <trans-unit id="WW4VPUW">
+                <source>label.social_links_none</source>
+                <target>Ingen links endnu</target>
+            </trans-unit>
+            <trans-unit id="w1pJ779">
+                <source>label.social_media_alt</source>
+                <target>Beskrivelse (alternativ tekst)</target>
+            </trans-unit>
+            <trans-unit id="Z_lnag3">
+                <source>label.social_media_file</source>
+                <target>Fil</target>
+            </trans-unit>
+            <trans-unit id="CbaMOYf">
+                <source>label.social_media_image_too_big</source>
+                <target>et foto fylder over %max% MB</target>
+            </trans-unit>
+            <trans-unit id="bJsgnXw">
+                <source>label.social_media_network</source>
+                <target>Netværk</target>
+            </trans-unit>
+            <trans-unit id="DDIce8Y">
+                <source>label.social_media_network_all</source>
+                <target>Alle netværk</target>
+            </trans-unit>
+            <trans-unit id="LLCgoW3">
+                <source>label.social_media_network_unticked</source>
+                <target>ikke længere valgt</target>
+            </trans-unit>
+            <trans-unit id="f6SQAxN">
+                <source>label.social_media_no_mix</source>
+                <target>fotos og video kan ikke være i samme opslag</target>
+            </trans-unit>
+            <trans-unit id="yL9PkO5">
+                <source>label.social_media_no_video</source>
+                <target>ingen video</target>
+            </trans-unit>
+            <trans-unit id="jAaAgEa">
+                <source>label.social_media_one_video</source>
+                <target>kun én video pr. opslag</target>
+            </trans-unit>
+            <trans-unit id="dEEIWOF">
+                <source>label.social_media_pick</source>
+                <target>Tilføj fra webstedet</target>
+            </trans-unit>
+            <trans-unit id="feTTKlo">
+                <source>label.social_media_pick_none</source>
+                <target>Ingen mediefiler.</target>
+            </trans-unit>
+            <trans-unit id="t3sCURf">
+                <source>label.social_media_pick_search</source>
+                <target>Søg efter titel</target>
+            </trans-unit>
+            <trans-unit id="4iYsdqL">
+                <source>label.social_media_pick_submit</source>
+                <target>Føj til opslaget</target>
+            </trans-unit>
+            <trans-unit id="wtfHnvu">
+                <source>label.social_media_position</source>
+                <target>Rækkefølge</target>
+            </trans-unit>
+            <trans-unit id="R0yQQrM">
+                <source>label.social_media_required</source>
+                <target>et foto eller en video er obligatorisk</target>
+            </trans-unit>
+            <trans-unit id="QH5X4ep">
+                <source>label.social_media_too_many</source>
+                <target>højst %max% fotos</target>
+            </trans-unit>
+            <trans-unit id="RuMGVAu">
+                <source>label.social_media_video_required</source>
+                <target>Dette netværk tager kun videoer: føj en til opslaget.</target>
+            </trans-unit>
+            <trans-unit id="kXejKxZ">
+                <source>label.social_media_video_too_big</source>
+                <target>videoen fylder over %max% MB</target>
+            </trans-unit>
+            <trans-unit id="U70TJeB">
+                <source>label.social_media_video_too_long</source>
+                <target>videoen varer over %max% min.</target>
+            </trans-unit>
+            <trans-unit id="aFKhq.k">
+                <source>label.social_media_video_too_short</source>
+                <target>videoen varer under %min% sek.</target>
+            </trans-unit>
+            <trans-unit id="Ehl11pZ">
+                <source>label.social_media_video_type</source>
+                <target>videoer accepteres kun som %types%</target>
+            </trans-unit>
+            <trans-unit id="kbi4aVg">
+                <source>label.social_meta_page</source>
+                <target>Vælg siden</target>
+            </trans-unit>
+            <trans-unit id="ywnN0CZ">
+                <source>label.social_meta_page_current</source>
+                <target>Nuværende side</target>
+            </trans-unit>
+            <trans-unit id="Q9Z8sF0">
+                <source>label.social_meta_page_instagram_linked</source>
+                <target>Professionel Instagram-konto tilknyttet</target>
+            </trans-unit>
+            <trans-unit id="O.QWmc1">
+                <source>label.social_meta_page_pick</source>
+                <target>Vælg denne side</target>
+            </trans-unit>
+            <trans-unit id="L3B3.jU">
+                <source>label.social_pinterest_board</source>
+                <target>Vælg Pinterest-opslagstavlen</target>
+            </trans-unit>
+            <trans-unit id="Ic7_UrU">
+                <source>label.social_pinterest_board_current</source>
+                <target>Nuværende opslagstavle</target>
+            </trans-unit>
+            <trans-unit id="iLpaHNv">
+                <source>label.social_pinterest_board_pick</source>
+                <target>Vælg denne opslagstavle</target>
+            </trans-unit>
+            <trans-unit id="z6GkQvQ">
+                <source>label.social_plan_tone</source>
+                <target>Tone</target>
+            </trans-unit>
+            <trans-unit id="yn8Otuj">
+                <source>label.social_plan_tone_none</source>
+                <target>Ingen tone defineret: den indstilles i webstedets konfiguration (social-ai-guidelines).</target>
+            </trans-unit>
+            <trans-unit id="tiqhi.Y">
+                <source>label.social_post</source>
+                <target>Opslag</target>
+            </trans-unit>
+            <trans-unit id="cCYS3xz">
+                <source>label.social_post_approve</source>
+                <target>Godkend</target>
+            </trans-unit>
+            <trans-unit id="1K_xpba">
+                <source>label.social_post_comment</source>
+                <target>Første kommentar</target>
+            </trans-unit>
+            <trans-unit id="BDnUgUx">
+                <source>label.social_post_created_at</source>
+                <target>Forberedt den</target>
+            </trans-unit>
+            <trans-unit id="SKEd7Fa">
+                <source>label.social_post_failed_help</source>
+                <target>Afvist af netværket: %error%</target>
+            </trans-unit>
+            <trans-unit id="2vvsd7Y">
+                <source>label.social_post_locale</source>
+                <target>Sprog</target>
+            </trans-unit>
+            <trans-unit id="3pF3BRH">
+                <source>label.social_post_medias</source>
+                <target>Fotos og videoer</target>
+            </trans-unit>
+            <trans-unit id="kXR9uwq">
+                <source>label.social_post_minute_held</source>
+                <target>Dette tidspunkt er allerede optaget af ”%title%”: to opslag sendes aldrig ud i samme minut.</target>
+            </trans-unit>
+            <trans-unit id="6O9YNYV">
+                <source>label.social_post_networks</source>
+                <target>Netværk</target>
+            </trans-unit>
+            <trans-unit id=".4ENbZd">
+                <source>label.social_post_planned_at</source>
+                <target>Planlagt til den</target>
+            </trans-unit>
+            <trans-unit id="1wEVf6X">
+                <source>label.social_post_prepare</source>
+                <target>Forbered</target>
+            </trans-unit>
+            <trans-unit id="Ajfb2GE">
+                <source>label.social_post_prepare_url</source>
+                <target>Fra en adresse</target>
+            </trans-unit>
+            <trans-unit id="0b4w2zz">
+                <source>label.social_post_publish</source>
+                <target>Udgiv</target>
+            </trans-unit>
+            <trans-unit id="dW0chIk">
+                <source>label.social_post_repost_help</source>
+                <target>Deler opslaget fra %account% med linket til dette opslag: denne tekst sendes aldrig.</target>
+            </trans-unit>
+            <trans-unit id="pvdNhMC">
+                <source>label.social_post_reshare</source>
+                <target>Del på min profil</target>
+            </trans-unit>
+            <trans-unit id="k5F77xT">
+                <source>label.social_post_retry</source>
+                <target>Send opslaget igen</target>
+            </trans-unit>
+            <trans-unit id="kOWAu6X">
+                <source>label.social_post_retry_edit</source>
+                <target>Åbn for at rette</target>
+            </trans-unit>
+            <trans-unit id="Xl5hMfH">
+                <source>label.social_post_retry_none</source>
+                <target>Intet netværk har afvist det: intet at sende igen.</target>
+            </trans-unit>
+            <trans-unit id="mOYoCdT">
+                <source>label.social_post_retry_submit</source>
+                <target>Send igen nu</target>
+            </trans-unit>
+            <trans-unit id="bFuD5Vi">
+                <source>label.social_post_send_on</source>
+                <target>Udgiv på</target>
+            </trans-unit>
+            <trans-unit id="3sXk__W">
+                <source>label.social_post_status_approved</source>
+                <target>Godkendt</target>
+            </trans-unit>
+            <trans-unit id="NEMzvnD">
+                <source>label.social_post_status_draft</source>
+                <target>Kladde</target>
+            </trans-unit>
+            <trans-unit id="tucv7yH">
+                <source>label.social_post_status_failed</source>
+                <target>Mislykket</target>
+            </trans-unit>
+            <trans-unit id="1TUVASP">
+                <source>label.social_post_status_published</source>
+                <target>Udgivet</target>
+            </trans-unit>
+            <trans-unit id="LOFdBAg">
+                <source>label.social_post_story</source>
+                <target>Også som story</target>
+            </trans-unit>
+            <trans-unit id="dlGt4a2">
+                <source>label.social_post_text</source>
+                <target>Tekst</target>
+            </trans-unit>
+            <trans-unit id="HcZTdf9">
+                <source>label.social_post_text_help</source>
+                <target>Højst %max% tegn.</target>
+            </trans-unit>
+            <trans-unit id="bn7.hzs">
+                <source>label.social_post_title</source>
+                <target>Indhold</target>
+            </trans-unit>
+            <trans-unit id="3.CrzT8">
+                <source>label.social_post_unapprove</source>
+                <target>Gør til kladde igen</target>
+            </trans-unit>
+            <trans-unit id="L40zOCk">
+                <source>label.social_post_url</source>
+                <target>Adresse</target>
+            </trans-unit>
+            <trans-unit id="ie73Hib">
+                <source>label.social_posts</source>
+                <target>Opslag</target>
+            </trans-unit>
+            <trans-unit id="BOri2_L">
+                <source>label.social_sample_review_answered_author</source>
+                <target>Nadia Berthomieu</target>
+            </trans-unit>
+            <trans-unit id="lnVv1gI">
+                <source>label.social_sample_review_answered_comment</source>
+                <target>Fundet ved et tilfælde, da vi gik forbi, og vi er rigtig glade for, at vi stoppede op. De tog sig tid til at forklare uden at presse os til at købe.</target>
+            </trans-unit>
+            <trans-unit id="Bbw1Ga1">
+                <source>label.social_sample_review_answered_reply</source>
+                <target>Tak, Nadia, vi glæder os til at se jer igen. Kig forbi, når I har lyst, også uden at købe noget.</target>
+            </trans-unit>
+            <trans-unit id="gAkADpU">
+                <source>label.social_sample_review_waiting_author</source>
+                <target>Thierry Combaz</target>
+            </trans-unit>
+            <trans-unit id="LlZoHrF">
+                <source>label.social_sample_review_waiting_comment</source>
+                <target>Arbejdet er grundigt, det er der intet at udsætte på. Til gengæld er det besværligt at parkere foran om lørdagen.</target>
+            </trans-unit>
+            <trans-unit id="xyJjbQD">
+                <source>label.social_series_all_sources</source>
+                <target>Webstedets indhold</target>
+            </trans-unit>
+            <trans-unit id="_olmR8R">
+                <source>label.social_series_count</source>
+                <target>Antal opslag</target>
+            </trans-unit>
+            <trans-unit id="P.6OKDc">
+                <source>label.social_series_delete</source>
+                <target>Slet serien</target>
+            </trans-unit>
+            <trans-unit id="NMEQBct">
+                <source>label.social_series_frequency</source>
+                <target>Rytme</target>
+            </trans-unit>
+            <trans-unit id="oCTC_nE">
+                <source>label.social_series_frequency_days</source>
+                <target>Hver N. dag</target>
+            </trans-unit>
+            <trans-unit id="rNFxPxN">
+                <source>label.social_series_frequency_month</source>
+                <target>Hver måned</target>
+            </trans-unit>
+            <trans-unit id="OA845Cz">
+                <source>label.social_series_frequency_weekdays</source>
+                <target>Bestemte ugedage</target>
+            </trans-unit>
+            <trans-unit id="LZyHW4t">
+                <source>label.social_series_generate</source>
+                <target>Generér en serie</target>
+            </trans-unit>
+            <trans-unit id="D1GuluD">
+                <source>label.social_series_interval</source>
+                <target>Hver</target>
+            </trans-unit>
+            <trans-unit id="7rBrUdC">
+                <source>label.social_series_media</source>
+                <target>Foto eller video</target>
+            </trans-unit>
+            <trans-unit id="Iq_6JNH">
+                <source>label.social_series_mode</source>
+                <target>Tekster</target>
+            </trans-unit>
+            <trans-unit id="W_3Bcge">
+                <source>label.social_series_mode_ai</source>
+                <target>Skrevet af AI ud fra en instruks</target>
+            </trans-unit>
+            <trans-unit id="HFEEXZa">
+                <source>label.social_series_mode_source</source>
+                <target>Webstedets næste indhold (galleri, sider…)</target>
+            </trans-unit>
+            <trans-unit id="Sm7UvXD">
+                <source>label.social_series_mode_text</source>
+                <target>Samme tekst til dem alle</target>
+            </trans-unit>
+            <trans-unit id="UI867RG">
+                <source>label.social_series_prolong</source>
+                <target>Forlæng serien</target>
+            </trans-unit>
+            <trans-unit id="hCTzTyg">
+                <source>label.social_series_review_all</source>
+                <target>Alle (%count%)</target>
+            </trans-unit>
+            <trans-unit id="T.CHxdk">
+                <source>label.social_series_review_approve_picked</source>
+                <target>Godkend de valgte</target>
+            </trans-unit>
+            <trans-unit id="faaOpFd">
+                <source>label.social_series_review_approved</source>
+                <target>Godkendt (%count%)</target>
+            </trans-unit>
+            <trans-unit id="KlrVFwi">
+                <source>label.social_series_review_approved_button</source>
+                <target>Godkendt</target>
+            </trans-unit>
+            <trans-unit id="YJGoSRF">
+                <source>label.social_series_review_empty</source>
+                <target>Ingen kommende opslag i denne serie.</target>
+            </trans-unit>
+            <trans-unit id="tJaYuhR">
+                <source>label.social_series_review_ended</source>
+                <target>Afsluttede serier (%count%)</target>
+            </trans-unit>
+            <trans-unit id="d35TKuO">
+                <source>label.social_series_review_ended_at</source>
+                <target>sluttede den %date%</target>
+            </trans-unit>
+            <trans-unit id="kVjSgHZ">
+                <source>label.social_series_review_last</source>
+                <target>Sidste opslag den %date%</target>
+            </trans-unit>
+            <trans-unit id="B075NnB">
+                <source>label.social_series_review_menu</source>
+                <target>Serier</target>
+            </trans-unit>
+            <trans-unit id="Uhp7wZ6">
+                <source>label.social_series_review_no_image</source>
+                <target>Uden billede</target>
+            </trans-unit>
+            <trans-unit id="5ej7CCE">
+                <source>label.social_series_review_others</source>
+                <target>Igangværende serier</target>
+            </trans-unit>
+            <trans-unit id="mNaPyds">
+                <source>label.social_series_review_pick</source>
+                <target>Vælg ”%title%”</target>
+            </trans-unit>
+            <trans-unit id="vQDK.B_">
+                <source>label.social_series_review_pick_all</source>
+                <target>Vælg alle</target>
+            </trans-unit>
+            <trans-unit id="Rfyxs7q">
+                <source>label.social_series_review_repost</source>
+                <target>Deling af opslag fra %account%</target>
+            </trans-unit>
+            <trans-unit id="ZZMxgeB">
+                <source>label.social_series_review_skipped</source>
+                <target>%count% opslag var ikke længere kommende kladder: de er ladt uændrede.</target>
+            </trans-unit>
+            <trans-unit id="jgSzGJ0">
+                <source>label.social_series_review_text</source>
+                <target>Seriens tekst, brugt på hvert opslag</target>
+            </trans-unit>
+            <trans-unit id="c6beyQV">
+                <source>label.social_series_review_to_approve</source>
+                <target>Til godkendelse (%count%)</target>
+            </trans-unit>
+            <trans-unit id="qCi9qFI">
+                <source>label.social_series_sources</source>
+                <target>Indhold</target>
+            </trans-unit>
+            <trans-unit id="IfcRk0.">
+                <source>label.social_series_start</source>
+                <target>Første opslag</target>
+            </trans-unit>
+            <trans-unit id="qsVRukQ">
+                <source>label.social_series_story</source>
+                <target>Også som story</target>
+            </trans-unit>
+            <trans-unit id="UKWcsrC">
+                <source>label.social_series_submit</source>
+                <target>Generér kladderne</target>
+            </trans-unit>
+            <trans-unit id="i7_9dBk">
+                <source>label.social_series_text</source>
+                <target>Tekst eller instruks</target>
+            </trans-unit>
+            <trans-unit id="tZ0rqIs">
+                <source>label.social_series_text_required</source>
+                <target>Skriv teksten eller instruksen.</target>
+            </trans-unit>
+            <trans-unit id="q8ovzU6">
+                <source>label.social_series_weekday_1</source>
+                <target>mandag</target>
+            </trans-unit>
+            <trans-unit id="SWNLeBx">
+                <source>label.social_series_weekday_2</source>
+                <target>tirsdag</target>
+            </trans-unit>
+            <trans-unit id="bt1UcVO">
+                <source>label.social_series_weekday_3</source>
+                <target>onsdag</target>
+            </trans-unit>
+            <trans-unit id=".htUwlJ">
+                <source>label.social_series_weekday_4</source>
+                <target>torsdag</target>
+            </trans-unit>
+            <trans-unit id="mSnumel">
+                <source>label.social_series_weekday_5</source>
+                <target>fredag</target>
+            </trans-unit>
+            <trans-unit id="eoBgU68">
+                <source>label.social_series_weekday_6</source>
+                <target>lørdag</target>
+            </trans-unit>
+            <trans-unit id="OCRQTTx">
+                <source>label.social_series_weekday_7</source>
+                <target>søndag</target>
+            </trans-unit>
+            <trans-unit id="ax51BiJ">
+                <source>label.social_series_weekdays</source>
+                <target>Dage</target>
+            </trans-unit>
+            <trans-unit id="6prrGwu">
+                <source>label.social_series_weekdays_required</source>
+                <target>Sæt flueben ved mindst én ugedag.</target>
+            </trans-unit>
+            <trans-unit id="vTSiaj4">
+                <source>label.social_slot_clash</source>
+                <target>Samme minut som: %slots%</target>
+            </trans-unit>
+            <trans-unit id="tIiuu1x">
+                <source>label.social_slot_edit</source>
+                <target>Rediger tidspunktet</target>
+            </trans-unit>
+            <trans-unit id="EM5JfCR">
+                <source>label.social_slot_instructions</source>
+                <target>Opgave</target>
+            </trans-unit>
+            <trans-unit id="EgHh_wY">
+                <source>label.social_slot_key</source>
+                <target>Nøgle til importer</target>
+            </trans-unit>
+            <trans-unit id="0sfUu_U">
+                <source>label.social_slot_label</source>
+                <target>Tidspunktets navn</target>
+            </trans-unit>
+            <trans-unit id="c1ew3Vg">
+                <source>label.social_slot_missing</source>
+                <target>Dette felt kræves af den valgte hyppighed.</target>
+            </trans-unit>
+            <trans-unit id="DbfLLYb">
+                <source>label.social_slot_month_day</source>
+                <target>Dag i måneden</target>
+            </trans-unit>
+            <trans-unit id="zeuWXNa">
+                <source>label.social_slot_month_day_short</source>
+                <target>den %day%. i måneden</target>
+            </trans-unit>
+            <trans-unit id="K3LNbJD">
+                <source>label.social_slot_new</source>
+                <target>Nyt tidspunkt</target>
+            </trans-unit>
+            <trans-unit id="FDeiXkb">
+                <source>label.social_slot_pace</source>
+                <target>Hyppighed</target>
+            </trans-unit>
+            <trans-unit id="gtCl62r">
+                <source>label.social_slot_pace_fortnight</source>
+                <target>Hver anden uge</target>
+            </trans-unit>
+            <trans-unit id="dDaQZPV">
+                <source>label.social_slot_pace_month_day</source>
+                <target>Én gang om måneden på en fast dato</target>
+            </trans-unit>
+            <trans-unit id="gZUmcel">
+                <source>label.social_slot_pace_month_rank</source>
+                <target>Én gang om måneden på en bestemt ugedag</target>
+            </trans-unit>
+            <trans-unit id="RaGID0E">
+                <source>label.social_slot_pace_week</source>
+                <target>Hver uge</target>
+            </trans-unit>
+            <trans-unit id="cJ8I9kO">
+                <source>label.social_slot_rank</source>
+                <target>Nummer i måneden</target>
+            </trans-unit>
+            <trans-unit id="WOG4hXo">
+                <source>label.social_slot_rank_1</source>
+                <target>1.</target>
+            </trans-unit>
+            <trans-unit id="D5algYP">
+                <source>label.social_slot_rank_2</source>
+                <target>2.</target>
+            </trans-unit>
+            <trans-unit id="D5aUYmt">
+                <source>label.social_slot_rank_3</source>
+                <target>3.</target>
+            </trans-unit>
+            <trans-unit id="Q7NTxkM">
+                <source>label.social_slot_rank_4</source>
+                <target>4.</target>
+            </trans-unit>
+            <trans-unit id="5x5ZV7K">
+                <source>label.social_slot_rank_last</source>
+                <target>Sidste</target>
+            </trans-unit>
+            <trans-unit id="Ezf3G30">
+                <source>label.social_slot_series</source>
+                <target>Serie, der forlænges på dette tidspunkt</target>
+            </trans-unit>
+            <trans-unit id="OnesdLu">
+                <source>label.social_slot_starts_on</source>
+                <target>Første uge</target>
+            </trans-unit>
+            <trans-unit id="ufaZLKK">
+                <source>label.social_slot_time</source>
+                <target>Klokkeslæt</target>
+            </trans-unit>
+            <trans-unit id="AKl_Ij9">
+                <source>label.social_slot_weekday</source>
+                <target>Dag</target>
+            </trans-unit>
+            <trans-unit id="y57XJtU">
+                <source>label.social_slots</source>
+                <target>Kommunikationsplan</target>
+            </trans-unit>
+            <trans-unit id="GD6uz0h">
+                <source>label.social_slots_none</source>
+                <target>Ingen tidspunkter endnu: tilføj det første med formularen.</target>
+            </trans-unit>
+            <trans-unit id="auiEfOB">
+                <source>label.social_slots_off</source>
+                <target>%count% kladde(r) uden for tidspunkterne</target>
+            </trans-unit>
+            <trans-unit id="zJXlNFv">
+                <source>label.social_slots_on</source>
+                <target>Kladder på deres tidspunkter</target>
+            </trans-unit>
+            <trans-unit id="caT4.08">
+                <source>label.social_slots_relay</source>
+                <target>Flyt kladderne tilbage på tidspunkterne</target>
+            </trans-unit>
+            <trans-unit id="eO1TOZd">
+                <source>label.social_slots_series</source>
+                <target>Serier, der forlænges på tidspunkterne</target>
+            </trans-unit>
+            <trans-unit id="OHJ769G">
+                <source>label.social_tiktok_brand_content</source>
+                <target>Brandet indhold</target>
+            </trans-unit>
+            <trans-unit id="PZCutA0">
+                <source>label.social_tiktok_brand_organic</source>
+                <target>Dit brand</target>
+            </trans-unit>
+            <trans-unit id="u4DoElc">
+                <source>label.social_tiktok_branded_private</source>
+                <target>Brandet indhold kan ikke være privat på TikTok.</target>
+            </trans-unit>
+            <trans-unit id="Pk9awg.">
+                <source>label.social_tiktok_cannot_post</source>
+                <target>TikTok tillader ikke udgivelse på denne konto lige nu: %error%</target>
+            </trans-unit>
+            <trans-unit id="TQSdAwx">
+                <source>label.social_tiktok_comment</source>
+                <target>Tillad kommentarer</target>
+            </trans-unit>
+            <trans-unit id="RXOUwnj">
+                <source>label.social_tiktok_commercial</source>
+                <target>Oplys om kommercielt indhold</target>
+            </trans-unit>
+            <trans-unit id="8bqQfDZ">
+                <source>label.social_tiktok_commercial_required</source>
+                <target>Angiv ”Dit brand”, ”Brandet indhold” eller begge dele, eller fjern fluebenet ved oplysningen om kommercielt indhold.</target>
+            </trans-unit>
+            <trans-unit id="2PtEV.F">
+                <source>label.social_tiktok_consent</source>
+                <target>Ved at udgive accepterer jeg TikToks &lt;a href="%music%" target="_blank" rel="noopener noreferrer"&gt;Music Usage Confirmation&lt;/a&gt; og, for brandet indhold, dets &lt;a href="%branded%" target="_blank" rel="noopener noreferrer"&gt;Branded Content Policy&lt;/a&gt;.</target>
+            </trans-unit>
+            <trans-unit id="ymVqNgY">
+                <source>label.social_tiktok_consent_required</source>
+                <target>Sæt flueben ved TikTok-samtykket.</target>
+            </trans-unit>
+            <trans-unit id="ErsI2fh">
+                <source>label.social_tiktok_duet</source>
+                <target>Tillad duetter</target>
+            </trans-unit>
+            <trans-unit id="BHTiLZZ">
+                <source>label.social_tiktok_options</source>
+                <target>TikTok-valg</target>
+            </trans-unit>
+            <trans-unit id="Bni75m3">
+                <source>label.social_tiktok_privacy</source>
+                <target>Hvem kan se videoen</target>
+            </trans-unit>
+            <trans-unit id="WmyP1L3">
+                <source>label.social_tiktok_privacy_follower_of_creator</source>
+                <target>Følgere</target>
+            </trans-unit>
+            <trans-unit id="xNEDPdU">
+                <source>label.social_tiktok_privacy_mutual_follow_friends</source>
+                <target>Venner</target>
+            </trans-unit>
+            <trans-unit id="6tBajV6">
+                <source>label.social_tiktok_privacy_pick</source>
+                <target>Vælg…</target>
+            </trans-unit>
+            <trans-unit id="JwGpP59">
+                <source>label.social_tiktok_privacy_public_to_everyone</source>
+                <target>Alle</target>
+            </trans-unit>
+            <trans-unit id="SEvvsxi">
+                <source>label.social_tiktok_privacy_required</source>
+                <target>Vælg, hvem der kan se videoen på TikTok.</target>
+            </trans-unit>
+            <trans-unit id="lqqTDCI">
+                <source>label.social_tiktok_privacy_self_only</source>
+                <target>Kun mig</target>
+            </trans-unit>
+            <trans-unit id="Uyi0lAE">
+                <source>label.social_tiktok_privacy_unavailable</source>
+                <target>TikTok-kontoen tilbyder ikke længere denne synlighed: vælg en anden.</target>
+            </trans-unit>
+            <trans-unit id="IeKT3He">
+                <source>label.social_tiktok_stitch</source>
+                <target>Tillad Stitch</target>
+            </trans-unit>
+            <trans-unit id="8gwiHSV">
+                <source>label.social_tiktok_video_too_long</source>
+                <target>Denne TikTok-konto tager videoer på højst %max% sekunder.</target>
+            </trans-unit>
+            <trans-unit id="jSl6lvB">
+                <source>label.social_youtube_kids</source>
+                <target>Video lavet til børn</target>
+            </trans-unit>
+            <trans-unit id="nxxT0SP">
+                <source>label.social_youtube_kids_default_no</source>
+                <target>Webstedets indstilling: nej</target>
+            </trans-unit>
+            <trans-unit id="EGasBmz">
+                <source>label.social_youtube_kids_default_yes</source>
+                <target>Webstedets indstilling: ja</target>
+            </trans-unit>
+            <trans-unit id="yfl7BhB">
+                <source>label.social_youtube_kids_no</source>
+                <target>Nej, den henvender sig til voksne</target>
+            </trans-unit>
+            <trans-unit id="Q71O6VX">
+                <source>label.social_youtube_kids_yes</source>
+                <target>Ja, den henvender sig til børn</target>
+            </trans-unit>
+            <trans-unit id="YcB96RE">
+                <source>label.social_youtube_options</source>
+                <target>YouTube-valg</target>
+            </trans-unit>
+            <trans-unit id="XWMpUxP">
+                <source>label.style</source>
+                <target>Stil</target>
+            </trans-unit>
+            <trans-unit id="kOYnrgC">
+                <source>label.style_preview</source>
+                <target>Forhåndsvisning</target>
+            </trans-unit>
+            <trans-unit id="mcQ1Bzu">
+                <source>label.url</source>
+                <target>URL</target>
+            </trans-unit>
+            <trans-unit id="rau13w0">
+                <source>review.google_authorization_refused</source>
+                <target>Google-tilladelsen blev afvist.</target>
+            </trans-unit>
+            <trans-unit id="R5rv6GX">
+                <source>review.google_connected</source>
+                <target>Webstedet er tilsluttet Google: anmeldelserne importeres ved næste synkronisering.</target>
+            </trans-unit>
+            <trans-unit id="TQ449uD">
+                <source>review.google_not_configured</source>
+                <target>Udfyld først Google OAuth-klientens id og hemmelighed.</target>
+            </trans-unit>
+            <trans-unit id="Vbjyj2g">
+                <source>review.google_state_mismatch</source>
+                <target>Tilslutningen til Google blev afbrudt: start den igen fra dashboardet.</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

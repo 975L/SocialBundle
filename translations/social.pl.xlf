@@ -1,0 +1,2815 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="pl" datatype="plaintext" original="social.fr.xlf">
+        <body>
+            <trans-unit id="H7R6pn9">
+                <source>block.google_reviews</source>
+                <target>Opinie Google</target>
+            </trans-unit>
+            <trans-unit id="Zc6TsoF">
+                <source>block.google_reviews_description</source>
+                <target>Karuzela opinii zaimportowanych z wizytówki Google, z ich średnią oceną</target>
+            </trans-unit>
+            <trans-unit id="7SpI0nW">
+                <source>block.share_buttons_display</source>
+                <target>Przyciski udostępniania</target>
+            </trans-unit>
+            <trans-unit id="5psnf9R">
+                <source>block.share_buttons_display_description</source>
+                <target>Wstawia przyciski udostępniania z pulpitu</target>
+            </trans-unit>
+            <trans-unit id="frNa1k9">
+                <source>block.social_links</source>
+                <target>Sieci społecznościowe</target>
+            </trans-unit>
+            <trans-unit id="LV_GO1c">
+                <source>block.social_links_description</source>
+                <target>Ikony sieci społecznościowych, każda z wybranym adresem URL</target>
+            </trans-unit>
+            <trans-unit id="Xdf5gBw">
+                <source>block.social_links_display</source>
+                <target>Sieci społecznościowe</target>
+            </trans-unit>
+            <trans-unit id="v3cHlpZ">
+                <source>block.social_links_display_description</source>
+                <target>Wstawia sieci społecznościowe z pulpitu, bez zmiany linków</target>
+            </trans-unit>
+            <trans-unit id="hc2yGuH">
+                <source>description.guided_project_social_bluesky_connect</source>
+                <target>Połączenie witryny z kontem Bluesky, bez tworzenia aplikacji i bez wpisywania hasła. Wykonuje się raz, a potem ponownie, jeśli dostęp zostanie cofnięty lub kafelek zgłosi nieaktualne uprawnienia.</target>
+            </trans-unit>
+            <trans-unit id="DmlLCtb">
+                <source>description.guided_project_social_calendar</source>
+                <target>Podgląd każdego wpisu z jego datą i godziną oraz przenoszenie go metodą przeciągnij i upuść.</target>
+            </trans-unit>
+            <trans-unit id="iWPxVLo">
+                <source>description.guided_project_social_comments_alert</source>
+                <target>Otrzymywanie e-maila, gdy pod wpisami pojawią się nowe komentarze, tam gdzie sieci same go nie wysyłają.</target>
+            </trans-unit>
+            <trans-unit id="Z4mtym8">
+                <source>description.guided_project_social_google_connect</source>
+                <target>Część dla agencji: dostęp w Google, dwa klucze i zgoda. Wykonuje się raz, a potem w dniu, w którym token zostanie unieważniony.</target>
+            </trans-unit>
+            <trans-unit id="VNxe2Mo">
+                <source>description.guided_project_social_google_reviews</source>
+                <target>Czytanie tego, co przysłał Google, odpowiadanie, ukrywanie opinii i umieszczanie bloku opinii na stronie.</target>
+            </trans-unit>
+            <trans-unit id="yD3qstr">
+                <source>description.guided_project_social_instagram_connect</source>
+                <target>Część dla agencji, dla konta, którego Meta nie pozwala powiązać ze stroną: ustawienie Instagram w aplikacji Meta, jego dwa klucze i zgoda. Wykonuje się raz: potem dostęp odnawia się co noc.</target>
+            </trans-unit>
+            <trans-unit id="1Qxr9lg">
+                <source>description.guided_project_social_linkedin_connect</source>
+                <target>Część dla agencji: aplikacja LinkedIn, jej dwa klucze i zgoda. Wykonuje się raz: dla strony dostęp odnawia się potem sam przez rok; dla profilu trzeba łączyć się ponownie co 60 dni.</target>
+            </trans-unit>
+            <trans-unit id="FrDtWdT">
+                <source>description.guided_project_social_links</source>
+                <target>Jedna lista dla całej witryny, wyświetlana wszędzie, gdzie umieszczono blok „Sieci społecznościowe”</target>
+            </trans-unit>
+            <trans-unit id="WjNRnbT">
+                <source>description.guided_project_social_meta_connect</source>
+                <target>Część dla agencji: aplikacja Meta, jej dwa klucze i zgoda. Wykonuje się raz, a potem ponownie, jeśli dostęp zostanie cofnięty.</target>
+            </trans-unit>
+            <trans-unit id="Vd8mLw7">
+                <source>description.guided_project_social_pinterest_connect</source>
+                <target>Część dla agencji: aplikacja Pinterest, jej dwa klucze, zgoda i tablica. Wykonuje się raz: potem dostęp odnawia się sam co noc.</target>
+            </trans-unit>
+            <trans-unit id="osYKEjU">
+                <source>description.guided_project_social_posts</source>
+                <target>Wpisy do sieci społecznościowych: wygenerowanie serii lub przygotowanie jednego wpisu, sprawdzenie tekstów i multimediów, a potem zatwierdzenie lub wysłanie.</target>
+            </trans-unit>
+            <trans-unit id="eIR76HP">
+                <source>description.guided_project_social_series</source>
+                <target>Kilka szkiców naraz, w regularnym rytmie: wybór rytmu, źródła tekstów i multimediów, a potem wygenerowanie szkiców do sprawdzenia.</target>
+            </trans-unit>
+            <trans-unit id="GjyFwm5">
+                <source>description.guided_project_social_share_buttons</source>
+                <target>Wybór sieci proponowanych odwiedzającym, ich kolejności i wyglądu</target>
+            </trans-unit>
+            <trans-unit id="vXJnSyN">
+                <source>description.guided_project_social_slots</source>
+                <target>Rozmieszczenie terminów witryny w tygodniu wraz z ich wskazówkami, przypisanie do nich serii, zapisanie ważnych dat w roku i przesuwanie szkiców, gdy termin się zmienia.</target>
+            </trans-unit>
+            <trans-unit id="ot1_rRx">
+                <source>description.guided_project_social_tiktok_connect</source>
+                <target>Część dla agencji: aplikacja TikTok, jej dwa klucze i zgoda. Wykonuje się raz: potem dostęp odnawia się sam co noc.</target>
+            </trans-unit>
+            <trans-unit id="IsHF91L">
+                <source>description.guided_project_social_youtube_connect</source>
+                <target>Część dla agencji: klient OAuth Google otwarty na YouTube, a potem zgoda właściciela kanału. Wykonuje się raz.</target>
+            </trans-unit>
+            <trans-unit id="0CvXFm7">
+                <source>description.guided_step_social_bluesky_connect</source>
+                <target>Kliknij „Połącz” (lub „Połącz ponownie”) na kafelku „Bluesky”, a potem zezwól na dostęp w Bluesky. Witryna sama zapisuje sesję.</target>
+            </trans-unit>
+            <trans-unit id="opsSET4">
+                <source>description.guided_step_social_bluesky_handle</source>
+                <target>Opcjonalnie, w konfiguracji: wyszukaj „social-bluesky-handle” i wpisz identyfikator konta, na przykład example.bsky.social, aby następne połączenie od razu go proponowało. Gdy pole jest puste, konto wybiera się na stronie Bluesky.</target>
+            </trans-unit>
+            <trans-unit id="pX_uYzK">
+                <source>description.guided_step_social_bluesky_outdated</source>
+                <target>Jeśli kafelek „Bluesky” zgłasza nieaktualne uprawnienia (przypomina o tym także e-mail) albo jeśli witryna ma ponownie udostępniać wpisy, a o to uprawnienie prosi się tylko przy nowym połączeniu, powtórz krok łączenia przyciskiem „Połącz ponownie”.</target>
+            </trans-unit>
+            <trans-unit id="L8sqUEj">
+                <source>description.guided_step_social_calendar_drafts</source>
+                <target>„Szkice do zatwierdzenia” to lista wszystkich nadchodzących wpisów do 5. dnia następnego miesiąca, ze wszystkich serii, dzień po dniu: sprawdź je, a potem zatwierdź zaznaczone lub wszystkie naraz.</target>
+            </trans-unit>
+            <trans-unit id="6i891bK">
+                <source>description.guided_step_social_calendar_feed</source>
+                <target>Rozwiń „Subskrybuj z kalendarza” i utwórz tajny adres: wklejony do programu Outlook, Evolution lub Kalendarza Google pokazuje tam zaplanowane wpisy. Odnowienie adresu wyłącza poprzedni. Kilka witryn publikuje na tych samych kontach? Wklej ich adresy do ustawienia „Kalendarz: współdzielone witryny” w jednej z nich: jej kalendarz i kanał pokażą wtedy wszystko.</target>
+            </trans-unit>
+            <trans-unit id="y3lKM_7">
+                <source>description.guided_step_social_calendar_move</source>
+                <target>Przeciągnij wpis na przyszłą godzinę tygodnia lub dnia albo na przyszły dzień miesiąca, gdzie zachowuje swoją godzinę: zostaje tam zaplanowany, a jego zatwierdzenie się nie zmienia.</target>
+            </trans-unit>
+            <trans-unit id="H0wxayG">
+                <source>description.guided_step_social_calendar_networks</source>
+                <target>W panelu zaznaczone są połączone sieci, do których trafi wpis: zaznacz je lub odznacz, a potem kliknij „Zapisz sieci”; zaznaczona sieć otrzymuje swój tekst. Gdy wpis trafi już do którejś sieci, wybór sieci się nie zmienia.</target>
+            </trans-unit>
+            <trans-unit id="QikFj7G">
+                <source>description.guided_step_social_calendar_new</source>
+                <target>„Nowy wpis” otwiera wpis do napisania, zaplanowany na najbliższy kwadrans. Dwukrotne kliknięcie przyszłej godziny tygodnia lub dnia albo dnia miesiąca otwiera go od razu w tym momencie.</target>
+            </trans-unit>
+            <trans-unit id="17dUjo3">
+                <source>description.guided_step_social_calendar_open</source>
+                <target>Tydzień wpisów: te już wysłane i wszystkie nadchodzące, z datą i godziną, na czerwono do zatwierdzenia, na zielono zatwierdzone. „Dzień” pokazuje jeden dzień, „Miesiąc” cały miesiąc; kliknij datę dnia, aby go otworzyć. Wyświetlane godziny ustawia się w konfiguracji.</target>
+            </trans-unit>
+            <trans-unit id="UA0SeWu">
+                <source>description.guided_step_social_calendar_panel</source>
+                <target>Kliknij wpis: w jego panelu można zmienić datę i godzinę, zatwierdzić go lub przywrócić jako szkic, zatwierdzić za jednym razem całą jego serię lub otworzyć ją, by przejrzeć jej wpisy obok siebie, przejść strzałkami do poprzedniego lub następnego wpisu, zmienić kolejność multimediów lub je usunąć, przypisać któreś do jednej sieci, powiększyć je lub odtworzyć filmy jednym kliknięciem, dodać nowe z witryny lub przeciągając pliki, zmienić zawartość, od razu ponowić wysyłkę do sieci, która odmówiła, zduplikować wpis na następny dzień lub go usunąć.</target>
+            </trans-unit>
+            <trans-unit id="DKossy4">
+                <source>description.guided_step_social_calendar_texts</source>
+                <target>Panel pokazuje tekst dla każdej sieci: popraw go na miejscu, a potem kliknij „Zapisz teksty”; tekst już opublikowany można tylko czytać. „Pełny ekran” otwiera cały wpis, z jego wspólnym tekstem i przeredagowaniem.</target>
+            </trans-unit>
+            <trans-unit id="uqOW6UK">
+                <source>description.guided_step_social_comments_days</source>
+                <target>W konfiguracji wyszukaj „social-comments-alert-days” i wpisz liczbę dni, przez które wpis jest obserwowany. Przy 0 nic nie jest obserwowane.</target>
+            </trans-unit>
+            <trans-unit id="LxI8f0T">
+                <source>description.guided_step_social_comments_email</source>
+                <target>Co trzy godziny witryna czyta komentarze w Bluesky, na Instagramie i YouTube i wysyła na adres „email-to” jeden e-mail, który przytacza każdy nowy komentarz wraz z jego adresem, aby na niego odpowiedzieć lub go usunąć, oraz adresem jego wpisu. LinkedIn i Facebook same już powiadamiają.</target>
+            </trans-unit>
+            <trans-unit id="hLyq6N2">
+                <source>description.guided_step_social_connections_open</source>
+                <target>Ekran „Połączenia” w menu „Społeczności” na pasku bocznym: każda sieć ma tam swój kafelek ze stanem, kontami, do których dociera (jedno kliknięcie otwiera je w sieci), i przyciskiem „Połącz”.</target>
+            </trans-unit>
+            <trans-unit id="Q2.88W1">
+                <source>description.guided_step_social_google_connect</source>
+                <target>Kliknij „Połącz” na kafelku „Wizytówka Google”, a potem zezwól na dostęp z konta Google, które jest właścicielem wizytówki. Witryna sama zapisuje token, konto i wizytówkę.</target>
+            </trans-unit>
+            <trans-unit id="XzEU5fT">
+                <source>description.guided_step_social_google_credentials</source>
+                <target>Wyszukaj na liście „social-google-oauth-client-id” i „social-google-oauth-client-secret” i wklej tam dwie wartości skopiowane z konsoli Google Cloud. Sekret jest widoczny dopiero po kliknięciu przycisku „Pokaż dane wrażliwe”. Token, konto i wizytówka wypełnią się same w następnym kroku.</target>
+            </trans-unit>
+            <trans-unit id="RJQ_vuA">
+                <source>description.guided_step_social_google_display</source>
+                <target>Na wybranej stronie dodaj blok „Opinie Google”: karuzelę wyświetlanych opinii z ich średnią oceną i linkiem do wizytówki Google. Gdy nie ma opinii do pokazania, blok się nie pojawia. Przycisk ukrywania na jego pasku usuwa go ze strony.</target>
+            </trans-unit>
+            <trans-unit id="a8hhPTh">
+                <source>description.guided_step_social_google_hide</source>
+                <target>Przełącznik „Wyświetlane” w wierszu ukrywa opinię w witrynie lub pokazuje ją ponownie jednym kliknięciem. Ukryta opinia pozostaje ukryta: nocny import nie opublikuje jej ponownie. Blok przypomina, że opinie pochodzą z Google, i odsyła do wszystkich pozostałych.</target>
+            </trans-unit>
+            <trans-unit id="ae2tGGD">
+                <source>description.guided_step_social_google_posts</source>
+                <target>Wizytówka Google jest jedną z sieci wpisu, ale nigdy nie jest zaznaczona automatycznie: zaznacz ją przy wpisach, które się liczą (nowość, oferta, wydarzenie), mniej więcej raz w tygodniu. Tekst jest wysyłany bez linku, a do strony prowadzi przycisk „Dowiedz się więcej”.</target>
+            </trans-unit>
+            <trans-unit id="6xgYazB">
+                <source>description.guided_step_social_google_prerequisites</source>
+                <target>Ta pierwsza część odbywa się w Google i trwa od 7 do 10 dni roboczych: dostęp do API Business Profile, a potem publikacja aplikacji OAuth. Instrukcja pomocy „Wyświetlanie opinii Google o firmie” podaje linki i dokładną kolejność. Wróć tutaj po uzyskaniu dostępu.</target>
+            </trans-unit>
+            <trans-unit id="cFM7OuY">
+                <source>description.guided_step_social_google_reply</source>
+                <target>Przycisk w kształcie strzałki otwiera publiczną odpowiedź, która trafia do Google zaraz po zapisaniu. Tekst i ocena opinii należą do jej autora: nie można ich zmienić ani usunąć. Opinię stanowiącą nadużycie zgłasza się do Google.</target>
+            </trans-unit>
+            <trans-unit id="pu1hp1o">
+                <source>description.guided_step_social_google_reviews</source>
+                <target>Wszystkie opinie witryny, niezależnie od platformy. Opinie z Google przychodzą same co noc: lista pozostaje pusta do pierwszej synchronizacji.</target>
+            </trans-unit>
+            <trans-unit id="r_RYin.">
+                <source>description.guided_step_social_google_sync</source>
+                <target>Opinie przychodzą same co noc, ponieważ zadanie „c975l:social:reviews:sync” jest zaplanowane przez pakiet. Pozostaje opcjonalny klucz „social-google-listing-url”: publiczny adres wizytówki, używany w danych strukturalnych witryny.</target>
+            </trans-unit>
+            <trans-unit id="QOWDZgK">
+                <source>description.guided_step_social_instagram_connect</source>
+                <target>Kliknij „Połącz” na kafelku „Instagram bez strony”, a potem zaloguj się na konto, które publikuje, i zezwól na dostęp. Witryna sama zapisuje token i konto i od tej pory tam publikuje.</target>
+            </trans-unit>
+            <trans-unit id="2ldAs97">
+                <source>description.guided_step_social_instagram_credentials</source>
+                <target>Wyszukaj na liście „social-instagram-app-id” i „social-instagram-app-secret” i wklej identyfikator oraz tajny klucz aplikacji Instagram. Tajny klucz jest widoczny dopiero po kliknięciu przycisku „Pokaż dane wrażliwe”. Kafelek „Instagram bez strony” pojawia się na ekranie „Połączenia” dopiero po wypełnieniu obu kluczy. Token i konto wypełnią się w następnym kroku.</target>
+            </trans-unit>
+            <trans-unit id="sP4YKFK">
+                <source>description.guided_step_social_instagram_prerequisites</source>
+                <target>Ta część odbywa się na developers.facebook.com, w aplikacji Meta, w sekcji „Konfiguracja API z logowaniem przez Instagram”: dodaj uprawnienia instagram_business_basic, instagram_business_content_publish i instagram_business_manage_comments, podaj jako adres przekierowania adres witryny z dopiskiem „/social/instagram/callback”, a potem zaproś konto jako testera Instagrama i przyjmij zaproszenie w ustawieniach Instagrama „Aplikacje i witryny internetowe”. Wróć tutaj z identyfikatorem i tajnym kluczem aplikacji Instagram.</target>
+            </trans-unit>
+            <trans-unit id="2BLT8wV">
+                <source>description.guided_step_social_linkedin_connect</source>
+                <target>Kliknij „Połącz profil” na kafelku „LinkedIn” lub „Połącz stronę” w przypadku aplikacji strony, a potem zezwól na dostęp z właściwego konta LinkedIn. Witryna sama zapisuje token, użytkownika i w razie potrzeby stronę, którą wybiera się na następnym ekranie, gdy konto zarządza kilkoma.</target>
+            </trans-unit>
+            <trans-unit id="w.Eq8PT">
+                <source>description.guided_step_social_linkedin_credentials</source>
+                <target>Wyszukaj na liście „social-linkedin-client-id” i „social-linkedin-client-secret” i wklej tam dwie wartości z aplikacji. Sekret jest widoczny dopiero po kliknięciu przycisku „Pokaż dane wrażliwe”. Token i konto wypełnią się same w następnym kroku.</target>
+            </trans-unit>
+            <trans-unit id="h8ze_vb">
+                <source>description.guided_step_social_linkedin_prerequisites</source>
+                <target>Ta część odbywa się na linkedin.com/developers: utwórz aplikację powiązaną ze stroną LinkedIn, którą zarządzasz, dodaj do niej produkty „Share on LinkedIn” i „Sign In with LinkedIn using OpenID Connect” i podaj jako adres przekierowania adres witryny z dopiskiem „/social/linkedin/callback”. Aby publikować na stronie, a nie na profilu, utwórz osobną aplikację z samym produktem „Community Management API”, który LinkedIn przyznaje po rozpatrzeniu wniosku. Wróć tutaj z identyfikatorem i tajnym kluczem aplikacji.</target>
+            </trans-unit>
+            <trans-unit id="vgXH0gX">
+                <source>description.guided_step_social_links_display_label</source>
+                <target>Po odznaczeniu nazwa jest nadal odczytywana przez czytniki ekranu: znika z ekranu, ale nigdy z dostępności.</target>
+            </trans-unit>
+            <trans-unit id="TOBz.H3">
+                <source>description.guided_step_social_links_edit</source>
+                <target>Utwórz ją, jeśli jeszcze nie istnieje, w przeciwnym razie ją otwórz: jest tylko jedna dla całej witryny.</target>
+            </trans-unit>
+            <trans-unit id="ajiJRR8">
+                <source>description.guided_step_social_links_entries</source>
+                <target>Jeden wiersz na sieć: jej ikona, adres Twojej strony w tej sieci i etykieta, jeśli chcesz zastąpić nazwę sieci. Przeciągnij wiersz za uchwyt, aby zmienić kolejność wyświetlania.</target>
+            </trans-unit>
+            <trans-unit id="CbQbxws">
+                <source>description.guided_step_social_links_icon_style</source>
+                <target>Sama ikona, kolorowe kółko w barwach sieci, pierścień wypełniający się po najechaniu lub sam tekst bez ikony. Podgląd tuż poniżej pokazuje efekt.</target>
+            </trans-unit>
+            <trans-unit id="XKnrijD">
+                <source>description.guided_step_social_links_intro</source>
+                <target>Opcjonalnie: wiersz nad ikonami, zachęcający do obserwowania. Gdy jest pusty, nic się nie wyświetla.</target>
+            </trans-unit>
+            <trans-unit id="IiZiN6F">
+                <source>description.guided_step_social_links_open</source>
+                <target>Sieci społecznościowe nie są zawartością strony: wpisuje się je raz tutaj, a witryna używa ich wszędzie.</target>
+            </trans-unit>
+            <trans-unit id="qTr5m1O">
+                <source>description.guided_step_social_links_place</source>
+                <target>Dodaj blok „Sieci społecznościowe” na stronie lub w stopce: wyświetla on tę listę wszędzie, gdzie się znajduje.</target>
+            </trans-unit>
+            <trans-unit id="a4QkcYj">
+                <source>description.guided_step_social_meta_connect</source>
+                <target>Kliknij „Połącz” na kafelku „Facebook i Instagram”, a potem zezwól na dostęp z konta Facebook, które zarządza stroną, zaznaczając stronę i jej konto Instagram w sekcji „Edytuj dostęp”. Jeśli konto zarządza kilkoma stronami, witryna zapyta potem, którą wybrać. Sama zapisuje stronę, jej token i konto Instagram, które są potem wyświetlane na kafelku pod swoimi nazwami.</target>
+            </trans-unit>
+            <trans-unit id="0xEpiaR">
+                <source>description.guided_step_social_meta_credentials</source>
+                <target>Wyszukaj na liście „social-meta-app-id” i „social-meta-app-secret” i wklej tam dwie wartości z aplikacji. Sekret jest widoczny dopiero po kliknięciu przycisku „Pokaż dane wrażliwe”. Token i konto Instagram wypełnią się same w następnym kroku.</target>
+            </trans-unit>
+            <trans-unit id="JCFGCmV">
+                <source>description.guided_step_social_meta_prerequisites</source>
+                <target>Ta część odbywa się na developers.facebook.com: utwórz aplikację, dodaj do niej logowanie przez Facebooka z adresem przekierowania złożonym z adresu witryny i dopisku „/social/meta/callback” i pozostaw ją w trybie deweloperskim. Strona musi być powiązana z profesjonalnym kontem Instagram. Wróć tutaj z identyfikatorem i tajnym kluczem aplikacji.</target>
+            </trans-unit>
+            <trans-unit id="r5uBYQS">
+                <source>description.guided_step_social_pinterest_board</source>
+                <target>Na ekranie, który otwiera się po udzieleniu zgody, kliknij „Wybierz tę tablicę” pod tablicą, na którą mają trafiać piny. Jeśli jest tylko jedna publiczna tablica, zostaje wybrana automatycznie. Jeśli nie ma żadnej, utwórz ją najpierw na Pintereście. Aby później zmienić tablicę, kliknij na kafelku „Wybierz tablicę Pinterest”: ten przycisk prowadzi z powrotem tutaj.</target>
+            </trans-unit>
+            <trans-unit id="OBOzS8E">
+                <source>description.guided_step_social_pinterest_connect</source>
+                <target>Kliknij „Połącz” na kafelku „Pinterest”, a potem zezwól na dostęp z konta firmowego, które przypina. Witryna sama zapisuje tokeny i konto, a potem wybiera tablicę, jeśli jest tylko jedna.</target>
+            </trans-unit>
+            <trans-unit id="R_0tjWV">
+                <source>description.guided_step_social_pinterest_credentials</source>
+                <target>Wyszukaj na liście „social-pinterest-client-id” i „social-pinterest-client-secret” i wklej App ID oraz App secret key. Sekret jest widoczny dopiero po kliknięciu przycisku „Pokaż dane wrażliwe”. Tokeny, konto i tablica wypełnią się same w następnych krokach.</target>
+            </trans-unit>
+            <trans-unit id="08tI43H">
+                <source>description.guided_step_social_pinterest_prerequisites</source>
+                <target>Ta część odbywa się na developers.pinterest.com, z firmowego konta Pinterest: utwórz aplikację i podaj w niej jako adres przekierowania adres witryny z dopiskiem „/social/pinterest/callback”. Przy dostępie próbnym przechodzą tylko piny konta będącego właścicielem aplikacji, widoczne wyłącznie dla niego; o dostęp Standard występuje się potem, dołączając film demonstracyjny. Wróć tutaj z App ID i App secret key.</target>
+            </trans-unit>
+            <trans-unit id="2_2asy8">
+                <source>description.guided_step_social_posts_approve</source>
+                <target>Po powrocie do kalendarza otwórz ponownie wpis: „Zatwierdź” w jego panelu przekazuje go do wysyłki w zaplanowanym terminie: zostanie wysłany sam, a nie od razu. „Szkice do zatwierdzenia” pozwalają zatwierdzić kilka naraz. O szkicu przypomina e-mail każdego ranka, od dwóch dni wcześniej aż do zatwierdzenia.</target>
+            </trans-unit>
+            <trans-unit id="cJ_J6x4">
+                <source>description.guided_step_social_posts_change_content</source>
+                <target>W przypadku wpisu przygotowanego z witryny „Zmień zawartość” bierze inne zdjęcie: wylosowane ponownie z tej samej galerii lub wybrane spośród jeszcze wolnych. Teksty wpisu są pisane dla niego na nowo.</target>
+            </trans-unit>
+            <trans-unit id="hq1t6co">
+                <source>description.guided_step_social_posts_edit</source>
+                <target>Kliknij wpis, a potem „Pełny ekran” w jego panelu: jeden tekst na sieć, każdy ograniczony do długości, którą ta sieć przyjmuje, pod zdjęciami lub filmem, które zostaną z nim wysłane.</target>
+            </trans-unit>
+            <trans-unit id="xXIWC.O">
+                <source>description.guided_step_social_posts_open</source>
+                <target>Każdy wpis ma swoje miejsce w kalendarzu, z datą i godziną. Szkice, na czerwono, czekają na sprawdzenie, a potem na zatwierdzenie.</target>
+            </trans-unit>
+            <trans-unit id="hc6ecvb">
+                <source>description.guided_step_social_posts_prepare</source>
+                <target>„Z adresu URL” przygotowuje szkic z dowolnej strony, tej witryny lub innej, na podstawie jej znaczników Open Graph, na wybraną datę.</target>
+            </trans-unit>
+            <trans-unit id="SvQRq5R">
+                <source>description.guided_step_social_posts_publish</source>
+                <target>„Opublikuj” w panelu wpisu wysyła go od razu do każdej sieci, która go jeszcze nie otrzymała. Przy sieci, która odmówi, pozostaje komunikat błędu, a „Opublikuj” ponawia próbę.</target>
+            </trans-unit>
+            <trans-unit id="QWFdKJe">
+                <source>description.guided_step_social_posts_series</source>
+                <target>Przygotowuje kilka szkiców naraz, na każdy dzień, tydzień lub miesiąc: ten sam tekst, teksty napisane przez AI na podstawie wskazówki lub kolejne treści witryny. Potem sprawdza się je i zatwierdza, pojedynczo lub razem.</target>
+            </trans-unit>
+            <trans-unit id="6zlzogz">
+                <source>description.guided_step_social_posts_youtube_options</source>
+                <target>YouTube pyta przy każdym filmie, czy jest przeznaczony dla dzieci. Na ekranie wpisu wysyłanego na YouTube blok „Wybór YouTube” stosuje ustawienie witryny, chyba że podasz tu inną odpowiedź: kanał dla dzieci może dzięki temu zwrócić się w filmie do rodziców. Film skierowany do dzieci pozostaje „przeznaczony dla dzieci”.</target>
+            </trans-unit>
+            <trans-unit id="OFmbv9e">
+                <source>description.guided_step_social_series_approve_picked</source>
+                <target>Na początku zaznaczone są wszystkie szkice: odznacz te, które mają pozostać szkicami, a potem „Zatwierdź zaznaczone” zatwierdzi razem pozostałe, każdy na jego termin. „Zaznacz wszystko” zaznacza je lub odznacza wszystkie.</target>
+            </trans-unit>
+            <trans-unit id="hdT6lTG">
+                <source>description.guided_step_social_series_delete</source>
+                <target>„Usuń serię” u góry jej strony anuluje, po potwierdzeniu, jeszcze niewysłane wpisy i zachowuje już wysłane, poza serią.</target>
+            </trans-unit>
+            <trans-unit id="T.dB46C">
+                <source>description.guided_step_social_series_ended</source>
+                <target>Zakończona seria znika z listy bieżących serii: zwinięta sekcja „Zakończone serie” na stronie serii przechowuje ją z datą zakończenia, aby można było ją przejrzeć, przedłużyć lub usunąć.</target>
+            </trans-unit>
+            <trans-unit id="Sr07Dp3">
+                <source>description.guided_step_social_series_frequency</source>
+                <target>Szkic co N dni (1 codziennie, 2 co drugi dzień, 7 co tydzień), w wybrane dni tygodnia lub co miesiąc, od wybranego momentu.</target>
+            </trans-unit>
+            <trans-unit id="lAe7DDv">
+                <source>description.guided_step_social_series_generate</source>
+                <target>Szkice zostają utworzone, a kalendarz otwiera się na pierwszym z nich: sprawdź je, a potem zatwierdź pojedynczo lub wszystkie naraz przyciskiem „Zatwierdź serię” w panelu jednego z nich.</target>
+            </trans-unit>
+            <trans-unit id="3sBXLnS">
+                <source>description.guided_step_social_series_mode</source>
+                <target>Ten sam tekst dla wszystkich, teksty napisane przez AI na podstawie wskazówki lub kolejne treści witryny, każda z własnym tekstem.</target>
+            </trans-unit>
+            <trans-unit id="9.bO7zc">
+                <source>description.guided_step_social_series_open</source>
+                <target>Ekran serii, który otwiera też „Wygeneruj serię” w kalendarzu: ile szkiców, od kiedy i w jakich sieciach.</target>
+            </trans-unit>
+            <trans-unit id="bP6r1Lp">
+                <source>description.guided_step_social_series_open_panel</source>
+                <target>Kliknij obraz lub tytuł wpisu: panel kalendarza otwiera się na stronie serii, jego strzałki prowadzą do poprzedniego lub następnego wpisu, a „Zatwierdź” od razu otwiera kolejny szkic do sprawdzenia. Zmiany wprowadzone w panelu od razu widać na karcie wpisu.</target>
+            </trans-unit>
+            <trans-unit id="YQtvut9">
+                <source>description.guided_step_social_series_prolong</source>
+                <target>Gdy seria zbliża się do końca, przychodzi e-mail. „Przedłuż serię” u góry jej strony („Zobacz serię” w panelu jednego z jej wpisów) lub na ekranie wpisu tworzy kolejnych tyle samo, w tym samym rytmie - od dzisiaj w przypadku serii zakończonej już jakiś czas temu, nigdy w przeszłości.</target>
+            </trans-unit>
+            <trans-unit id="1LrVmDy">
+                <source>description.guided_step_social_series_review</source>
+                <target>„Serie” u góry kalendarza lub „Zobacz serię” w panelu jednego z jej wpisów pokazuje wszystkie nadchodzące wpisy obok siebie: zatwierdzaj je pojedynczo, zaznaczaj lub odznaczaj sieć na jej plakietce, odtwarzaj film jednym kliknięciem. Wpis bez obrazu jest oznaczony. Filtry oddzielają wpisy do zatwierdzenia od zatwierdzonych.</target>
+            </trans-unit>
+            <trans-unit id="i3T88kV">
+                <source>description.guided_step_social_share_buttons_anchor</source>
+                <target>Opcjonalnie: krótki identyfikator („udostepnianie”), aby pozycja menu mogła prowadzić bezpośrednio do paska. Bez kotwicy można do niego dotrzeć, przewijając stronę.</target>
+            </trans-unit>
+            <trans-unit id="qRGp6fm">
+                <source>description.guided_step_social_share_buttons_check</source>
+                <target>Otwórz dowolną opublikowaną stronę: przyciski są na niej, z nadanym właśnie wyglądem. Po najechaniu na pasek pojawia się przycisk, który prowadzi z powrotem prosto tutaj.</target>
+            </trans-unit>
+            <trans-unit id="XoOi0Jd">
+                <source>description.guided_step_social_share_buttons_display_intro</source>
+                <target>Wiersz „udostępnij tę stronę” nad przyciskami: jego tekst pochodzi z witryny, tutaj ustawia się tylko jego wyświetlanie.</target>
+            </trans-unit>
+            <trans-unit id="dcxhtln">
+                <source>description.guided_step_social_share_buttons_edit</source>
+                <target>Utwórz je, jeśli jeszcze nie istnieją, w przeciwnym razie je otwórz: jest tylko jeden zestaw dla całej witryny.</target>
+            </trans-unit>
+            <trans-unit id="k0_UuQi">
+                <source>description.guided_step_social_share_buttons_fill</source>
+                <target>Podgląd tuż poniżej aktualizuje się przy każdej zmianie, jeszcze przed zapisaniem.</target>
+            </trans-unit>
+            <trans-unit id="XwJ3XNI">
+                <source>description.guided_step_social_share_buttons_networks</source>
+                <target>Zaznacz wybrane sieci i przeciągaj je: kolejność na liście to kolejność wyświetlania.</target>
+            </trans-unit>
+            <trans-unit id="LxtX23p">
+                <source>description.guided_step_social_share_buttons_open</source>
+                <target>Przyciski udostępniania są wyświetlane na stronach: tutaj ustawia się, które i jak wyglądają. Jeśli ostrzeżenie informuje, że są wyłączone, najpierw włącz je ponownie.</target>
+            </trans-unit>
+            <trans-unit id="bRoisnG">
+                <source>description.guided_step_social_share_buttons_shape</source>
+                <target>Przycisk szeroki, kwadratowy lub okrągły: od tego zależy, ile miejsca przyciski zajmują pod stronami.</target>
+            </trans-unit>
+            <trans-unit id="w9By57C">
+                <source>description.guided_step_social_slots_highlights</source>
+                <target>Rozwiń „Ważne daty”, a potem kliknij „Dodaj ważną datę”. Ważna data to dzień, który się liczy, jednorazowo lub co roku, wraz z tym, co trzeba opublikować: plan nadchodzących dni przypomina o niej, dopóki nie ma wpisu.</target>
+            </trans-unit>
+            <trans-unit id="H2E3UgN">
+                <source>description.guided_step_social_slots_instructions</source>
+                <target>Wskazówka mówi, co jest publikowane w tym terminie, skąd pochodzi treść i jak jest przygotowana: to ją czyta się przed zaplanowaniem miesiąca.</target>
+            </trans-unit>
+            <trans-unit id="Yaw_48M">
+                <source>description.guided_step_social_slots_new</source>
+                <target>Kliknij „Nowy termin”, a potem podaj jego nazwę, częstotliwość (co tydzień, co dwa tygodnie, raz w miesiącu w wybrany z kolei dzień tygodnia lub o stałej dacie) i godzinę z dokładnością do kwadransa.</target>
+            </trans-unit>
+            <trans-unit id="sJEZ3fW">
+                <source>description.guided_step_social_slots_open</source>
+                <target>Każdy termin znajduje się pod swoim dniem, o swojej godzinie; termin przypadający na tę samą minutę co inny jest oznaczony na czerwono.</target>
+            </trans-unit>
+            <trans-unit id="lzMAB3p">
+                <source>description.guided_step_social_slots_relay</source>
+                <target>Po przesunięciu terminu „Dopasuj szkice” przenosi nadchodzące szkice serii na jej terminy; zatwierdzony wpis się nie przesuwa.</target>
+            </trans-unit>
+            <trans-unit id="uUlopHU">
+                <source>description.guided_step_social_slots_series</source>
+                <target>Seria przypisana do terminów jest na nich przedłużana. W przypadku importowanego pliku nadaj raczej terminowi klucz: plik podaje go wraz z samą datą.</target>
+            </trans-unit>
+            <trans-unit id="UmUOu7_">
+                <source>description.guided_step_social_tiktok_connect</source>
+                <target>Kliknij „Połącz” na kafelku „TikTok”, a potem zezwól na dostęp z konta, które publikuje. Witryna sama zapisuje tokeny i nazwę konta.</target>
+            </trans-unit>
+            <trans-unit id="X4u3z5G">
+                <source>description.guided_step_social_tiktok_credentials</source>
+                <target>Wyszukaj na liście „social-tiktok-client-key” i „social-tiktok-client-secret” i wklej Client key oraz Client secret, te z piaskownicy, dopóki aplikacja nie przejdzie kontroli. Sekret jest widoczny dopiero po kliknięciu przycisku „Pokaż dane wrażliwe”. Tokeny i konto wypełnią się same w następnym kroku.</target>
+            </trans-unit>
+            <trans-unit id="0Gnq4vD">
+                <source>description.guided_step_social_tiktok_options</source>
+                <target>TikTok wymaga wyboru opcji osobno dla każdego wpisu: na ekranie wpisu wysyłanego do TikToka blok „Wybór TikTok” pokazuje konto, to, kto może zobaczyć film, dozwolone interakcje, ujawnienie treści komercyjnej i zgodę. Bez nich wpisu nie da się zatwierdzić. Film musi być udostępniany z domeny zweryfikowanej w aplikacji.</target>
+            </trans-unit>
+            <trans-unit id="253geAg">
+                <source>description.guided_step_social_tiktok_prerequisites</source>
+                <target>Ta część odbywa się na developers.tiktok.com: utwórz aplikację z produktami Login Kit i Content Posting API (z włączoną publikacją bezpośrednią), podaj w niej jako adres przekierowania adres witryny z dopiskiem „/social/tiktok/callback” i zweryfikuj domenę witryny, z której TikTok pobiera filmy. Dopóki TikTok nie skontroluje aplikacji, wszystko odbywa się w jego piaskownicy: konto, które publikuje, jest w niej dodane jako użytkownik testowy i ustawione jako prywatne, a jego filmy pozostają prywatne. Wróć tutaj z kluczem i sekretem.</target>
+            </trans-unit>
+            <trans-unit id="2LBFP3E">
+                <source>description.guided_step_social_youtube_connect</source>
+                <target>Kliknij „Połącz” na kafelku „YouTube”, wybierz konto, do którego należy kanał (kanał marki wybiera się z listy Google), a potem zezwól na dostęp. Kafelek pokazuje następnie nazwę kanału: sprawdź, czy to właściwy.</target>
+            </trans-unit>
+            <trans-unit id="WMePrm1">
+                <source>description.guided_step_social_youtube_credentials</source>
+                <target>Jeśli nie zrobiono tego już dla wizytówki Google, wklej dwie wartości klienta do „social-google-oauth-client-id” i „social-google-oauth-client-secret”. Zaznacz „social-youtube-made-for-kids” w przypadku kanału dla dzieci. Token i kanał wypełnią się same w następnym kroku.</target>
+            </trans-unit>
+            <trans-unit id="7jaXTbn">
+                <source>description.guided_step_social_youtube_prerequisites</source>
+                <target>Ta część odbywa się na console.cloud.google.com, w projekcie klienta OAuth Google (tym od wizytówki Google lub nowym): włącz „YouTube Data API v3”, dodaj zakresy youtube.upload, youtube.readonly i youtube.force-ssl do ekranu zgody i przełącz go na „W produkcji”, a potem podaj w kliencie OAuth adres witryny z dopiskiem „/social/youtube/callback”.</target>
+            </trans-unit>
+            <trans-unit id="yuPeBS_">
+                <source>description.social_drafts_due</source>
+                <target>Szkic nie zostanie wysłany: zatwierdź go przed jego godziną. Pierwszy: „%title%”, %time%.</target>
+            </trans-unit>
+            <trans-unit id="SPQyqak">
+                <source>email.social_bluesky_reminder_body</source>
+                <target>Bluesky wymaga teraz uprawnień, których połączenie witryny nie otrzymało (na przykład do wysyłania filmów): wpisy, które ich potrzebują, są tam odrzucane. Kliknij „Połącz ponownie” na kafelku Bluesky ekranu „Połączenia” i zaakceptuj nową zgodę:</target>
+            </trans-unit>
+            <trans-unit id="StIQtBJ">
+                <source>email.social_bluesky_reminder_subject</source>
+                <target>Połącz ponownie Bluesky</target>
+            </trans-unit>
+            <trans-unit id="08Si0qd">
+                <source>email.social_comments_body</source>
+                <target>Nowe komentarze czekają na odpowiedź. Adres komentarza otwiera go, aby można było odpowiedzieć lub go usunąć, a przycisk otwiera jego wpis:</target>
+            </trans-unit>
+            <trans-unit id="eJCBQmL">
+                <source>email.social_comments_quote</source>
+                <target>„%text%”</target>
+            </trans-unit>
+            <trans-unit id="9p8rLGp">
+                <source>email.social_comments_subject</source>
+                <target>Nowe komentarze pod wpisami: %count%</target>
+            </trans-unit>
+            <trans-unit id="D.UQAAl">
+                <source>email.social_comments_unread</source>
+                <target>Tekst nieodczytany: połącz tę sieć ponownie na ekranie „Połączenia”, aby był tu cytowany:</target>
+            </trans-unit>
+            <trans-unit id="h2bpfmG">
+                <source>email.social_drafts_reminder_body</source>
+                <target>Te wpisy są zaplanowane do pojutrza, ale nadal czekają na zatwierdzenie dla wskazanych sieci: szkic nigdy nie jest wysyłany. Link przy każdym z nich otwiera jego panel w kalendarzu:</target>
+            </trans-unit>
+            <trans-unit id="V15sv54">
+                <source>email.social_drafts_reminder_subject</source>
+                <target>Szkice wpisów do zatwierdzenia do pojutrza: %count%</target>
+            </trans-unit>
+            <trans-unit id="jdGTNCS">
+                <source>email.social_instagram_refresh_failed_body</source>
+                <target>Instagram odmówił odnowienia dostępu witryny (%error%). Po wygaśnięciu tokena nic już tam nie trafi, dopóki konto nie zostanie ponownie połączone na ekranie „Połączenia”:</target>
+            </trans-unit>
+            <trans-unit id="2Eb1h7d">
+                <source>email.social_instagram_refresh_failed_subject</source>
+                <target>Połącz ponownie Instagram</target>
+            </trans-unit>
+            <trans-unit id="fcDzyeM">
+                <source>email.social_linkedin_reminder_body</source>
+                <target>Dostęp witryny do LinkedIn kończy się %date%. Po tej dacie nic już tam nie trafi. Na kafelku LinkedIn ekranu „Połączenia” kliknij „Połącz profil” lub „Połącz stronę”, zależnie od konta, na którym publikuje witryna:</target>
+            </trans-unit>
+            <trans-unit id="D5AHhy9">
+                <source>email.social_linkedin_reminder_subject</source>
+                <target>Połącz ponownie LinkedIn przed %date%</target>
+            </trans-unit>
+            <trans-unit id="qmfkMYq">
+                <source>email.social_pinterest_refresh_failed_body</source>
+                <target>Pinterest odmówił odnowienia dostępu witryny (%error%). Nic nie zostanie przypięte, dopóki konto nie zostanie ponownie połączone na ekranie „Połączenia”:</target>
+            </trans-unit>
+            <trans-unit id="Z4dMkeM">
+                <source>email.social_pinterest_refresh_failed_subject</source>
+                <target>Połącz ponownie Pinterest</target>
+            </trans-unit>
+            <trans-unit id="Zcn3ppA">
+                <source>email.social_post_comment_failed</source>
+                <target>wpis został wysłany, ale jego pierwszy komentarz odrzucono (%error%): ponownie zostanie wysłany tylko komentarz</target>
+            </trans-unit>
+            <trans-unit id="nVJ6Jbx">
+                <source>email.social_post_failed_body</source>
+                <target>Sieć odrzuciła te wpisy w chwili wysyłki. Otwórz link, aby zobaczyć powód i ponowić wysyłkę lub najpierw poprawić wpis:</target>
+            </trans-unit>
+            <trans-unit id="fKPJ625">
+                <source>email.social_post_failed_subject</source>
+                <target>Wpisy odrzucone przez sieć: %count%</target>
+            </trans-unit>
+            <trans-unit id="cEP13_X">
+                <source>email.social_post_reshare_failed</source>
+                <target>wpis został wysłany, ale jego ponowne udostępnienie na profilu odrzucono (%error%): ponowione zostanie tylko udostępnienie</target>
+            </trans-unit>
+            <trans-unit id="VNA_ep4">
+                <source>email.social_post_story_failed</source>
+                <target>wpis został wysłany, ale jego relację odrzucono (%error%): ponownie zostanie wysłana tylko relacja</target>
+            </trans-unit>
+            <trans-unit id="fFRxt4W">
+                <source>email.social_series_ending_body</source>
+                <target>Te serie zbliżają się do ostatniego wpisu. Link przy każdej otwiera jej stronę, na której „Przedłuż serię” kontynuuje ją z tymi samymi ustawieniami:</target>
+            </trans-unit>
+            <trans-unit id="cV8_CqX">
+                <source>email.social_series_ending_import</source>
+                <target>zaimportowane szkice: przygotuj następne</target>
+            </trans-unit>
+            <trans-unit id="KWHHNzs">
+                <source>email.social_series_ending_subject</source>
+                <target>Serie wpisów, które wkrótce się skończą: %count%</target>
+            </trans-unit>
+            <trans-unit id="Coi_ugY">
+                <source>email.social_tiktok_refresh_failed_body</source>
+                <target>TikTok odmówił odnowienia dostępu witryny (%error%). Nic nie zostanie opublikowane w TikToku, dopóki konto nie zostanie ponownie połączone na ekranie „Połączenia”:</target>
+            </trans-unit>
+            <trans-unit id="9z3Zlp2">
+                <source>email.social_tiktok_refresh_failed_subject</source>
+                <target>Połącz ponownie TikTok</target>
+            </trans-unit>
+            <trans-unit id="0h0NDdA">
+                <source>flash.bluesky_connected</source>
+                <target>Konto Bluesky zostało połączone.</target>
+            </trans-unit>
+            <trans-unit id="10Bz8lS">
+                <source>flash.bluesky_refused</source>
+                <target>Łączenie z Bluesky zostało przerwane: rozpocznij je ponownie z pulpitu.</target>
+            </trans-unit>
+            <trans-unit id="JaWFl_W">
+                <source>flash.bluesky_unreachable</source>
+                <target>Nie udało się połączyć z serwerami Bluesky: spróbuj ponownie później.</target>
+            </trans-unit>
+            <trans-unit id="4_w_WZC">
+                <source>flash.bluesky_wrong_host</source>
+                <target>Bluesky można połączyć tylko z %url%, adresu, pod którym zna witrynę.</target>
+            </trans-unit>
+            <trans-unit id="AUZjEja">
+                <source>flash.instagram_connected</source>
+                <target>Instagram jest połączony z kontem %name%.</target>
+            </trans-unit>
+            <trans-unit id="8TQgf3S">
+                <source>flash.instagram_not_configured</source>
+                <target>Najpierw podaj w konfiguracji identyfikator i tajny klucz aplikacji Instagram.</target>
+            </trans-unit>
+            <trans-unit id="Pcga9Dd">
+                <source>flash.instagram_refused</source>
+                <target>Połączenie z Instagramem zostało odrzucone lub przerwane.</target>
+            </trans-unit>
+            <trans-unit id="ZAt717E">
+                <source>flash.linkedin_connected</source>
+                <target>Profil LinkedIn został połączony: %name%, ważne do %date%.</target>
+            </trans-unit>
+            <trans-unit id="JwEE9Ar">
+                <source>flash.linkedin_no_page</source>
+                <target>Konto LinkedIn %name% nie zarządza żadną stroną: nic nie zostało zmienione.</target>
+            </trans-unit>
+            <trans-unit id="r5XMty8">
+                <source>flash.linkedin_not_configured</source>
+                <target>Najpierw podaj w konfiguracji identyfikator i sekret aplikacji LinkedIn.</target>
+            </trans-unit>
+            <trans-unit id="O5Ratfy">
+                <source>flash.linkedin_page_connected</source>
+                <target>Strona LinkedIn %name% została połączona, ważne do %date%.</target>
+            </trans-unit>
+            <trans-unit id="8bBT9e3">
+                <source>flash.linkedin_page_invalid</source>
+                <target>Nie udało się zapisać tego wyboru: odśwież stronę i wybierz ponownie.</target>
+            </trans-unit>
+            <trans-unit id="kYVRLNI">
+                <source>flash.linkedin_refused</source>
+                <target>Połączenie z LinkedIn zostało odrzucone lub przerwane.</target>
+            </trans-unit>
+            <trans-unit id="yx.oG_O">
+                <source>flash.linkedin_wrong_app</source>
+                <target>Skonfigurowana aplikacja LinkedIn nie pozwala na ten rodzaj połączenia: użyj drugiego przycisku lub przeznaczonej do niego aplikacji.</target>
+            </trans-unit>
+            <trans-unit id="iOFL8AK">
+                <source>flash.meta_connected</source>
+                <target>Strona na Facebooku i konto Instagram zostały połączone.</target>
+            </trans-unit>
+            <trans-unit id="YHOn7V4">
+                <source>flash.meta_connected_without_instagram</source>
+                <target>Strona na Facebooku została połączona. Z tą stroną nie jest powiązane żadne profesjonalne konto Instagram.</target>
+            </trans-unit>
+            <trans-unit id="im1osly">
+                <source>flash.meta_not_configured</source>
+                <target>Najpierw podaj w konfiguracji identyfikator i tajny klucz aplikacji Meta.</target>
+            </trans-unit>
+            <trans-unit id="VUEJdjL">
+                <source>flash.meta_page_invalid</source>
+                <target>Nie udało się zapisać tego wyboru: odśwież stronę i wybierz ponownie.</target>
+            </trans-unit>
+            <trans-unit id="XAjNZmW">
+                <source>flash.meta_refused</source>
+                <target>Połączenie z Meta zostało odrzucone lub przerwane.</target>
+            </trans-unit>
+            <trans-unit id="UFJQCAs">
+                <source>flash.pinterest_board_invalid</source>
+                <target>Nie udało się wybrać tej tablicy: odśwież stronę i spróbuj ponownie.</target>
+            </trans-unit>
+            <trans-unit id="MMzQZm4">
+                <source>flash.pinterest_board_picked</source>
+                <target>Piny będą trafiać na tablicę „%name%”.</target>
+            </trans-unit>
+            <trans-unit id="jiRwSLU">
+                <source>flash.pinterest_connected</source>
+                <target>Pinterest jest połączony z kontem %name%.</target>
+            </trans-unit>
+            <trans-unit id="R3wxs8E">
+                <source>flash.pinterest_no_board</source>
+                <target>To konto Pinterest nie ma żadnej publicznej tablicy: utwórz ją na Pintereście, a potem wybierz tutaj.</target>
+            </trans-unit>
+            <trans-unit id="aKOIwUl">
+                <source>flash.pinterest_not_configured</source>
+                <target>Najpierw podaj w konfiguracji identyfikator i sekret aplikacji Pinterest.</target>
+            </trans-unit>
+            <trans-unit id="SEFk2aH">
+                <source>flash.pinterest_refused</source>
+                <target>Połączenie z Pinterestem zostało odrzucone lub przerwane.</target>
+            </trans-unit>
+            <trans-unit id="sgZ4.jB">
+                <source>flash.social_calendar_feed_created</source>
+                <target>Utworzono nowy adres subskrypcji: poprzedni już nie działa.</target>
+            </trans-unit>
+            <trans-unit id="iZFVnLR">
+                <source>flash.social_content_changed</source>
+                <target>Wpis jest teraz powiązany z inną zawartością, a poprzednia została zwolniona.</target>
+            </trans-unit>
+            <trans-unit id="XKmpGCm">
+                <source>flash.social_content_unchanged</source>
+                <target>Brak innej wolnej zawartości: wpis zachowuje swoją.</target>
+            </trans-unit>
+            <trans-unit id="j31Wjl1">
+                <source>flash.social_highlight_deleted</source>
+                <target>Usunięto ważną datę.</target>
+            </trans-unit>
+            <trans-unit id="dGPaQBa">
+                <source>flash.social_highlight_saved</source>
+                <target>Zapisano ważną datę.</target>
+            </trans-unit>
+            <trans-unit id="IAy1Rxc">
+                <source>flash.social_media_picked</source>
+                <target>Dodane multimedia: %count%.</target>
+            </trans-unit>
+            <trans-unit id="87Pcbcr">
+                <source>flash.social_post_draft</source>
+                <target>Przygotowano dla sieci %network%, czeka na sprawdzenie.</target>
+            </trans-unit>
+            <trans-unit id="k5cHJcN">
+                <source>flash.social_post_failed</source>
+                <target>%network%: wpis został odrzucony: %error%</target>
+            </trans-unit>
+            <trans-unit id="oa5njhM">
+                <source>flash.social_post_gone_out</source>
+                <target>Ten wpis został już wysłany: pozostaje jako ślad tego, co opublikowano.</target>
+            </trans-unit>
+            <trans-unit id="14WGC.k">
+                <source>flash.social_post_nothing</source>
+                <target>Nie ma nic do przygotowania: brak skonfigurowanej sieci lub brak zawartości do opublikowania.</target>
+            </trans-unit>
+            <trans-unit id="WiyMFq7">
+                <source>flash.social_post_published</source>
+                <target>Opublikowano w sieci %network%.</target>
+            </trans-unit>
+            <trans-unit id="CfxlZSK">
+                <source>flash.social_post_publishing</source>
+                <target>Ten wpis jest właśnie wysyłany: poczekaj, aż wysyłka się zakończy.</target>
+            </trans-unit>
+            <trans-unit id="1ZZu95h">
+                <source>flash.social_series_delete_sending</source>
+                <target>Jeden z wpisów serii jest właśnie wysyłany: spróbuj ponownie za chwilę.</target>
+            </trans-unit>
+            <trans-unit id="rf6o3Oc">
+                <source>flash.social_series_deleted</source>
+                <target>Seria „%title%” została usunięta. Anulowane wpisy: %cancelled%, zachowane: %kept%.</target>
+            </trans-unit>
+            <trans-unit id="BmODYyf">
+                <source>flash.social_series_generated</source>
+                <target>Utworzone szkice, do sprawdzenia i zatwierdzenia: %count%.</target>
+            </trans-unit>
+            <trans-unit id="wGkF9zA">
+                <source>flash.social_series_none</source>
+                <target>Brak bieżących serii: utwórz serię przyciskiem „Wygeneruj serię”.</target>
+            </trans-unit>
+            <trans-unit id="sHVtxBx">
+                <source>flash.social_series_skipped</source>
+                <target>Pominięte terminy, zajęte już przez inny wpis: %moments%.</target>
+            </trans-unit>
+            <trans-unit id="zXemgpG">
+                <source>flash.social_slot_deleted</source>
+                <target>Usunięto termin.</target>
+            </trans-unit>
+            <trans-unit id="Dwd77pE">
+                <source>flash.social_slot_relayed</source>
+                <target>Szkice dopasowane do terminów serii: %count%.</target>
+            </trans-unit>
+            <trans-unit id="RH00bQq">
+                <source>flash.social_slot_saved</source>
+                <target>Zapisano termin.</target>
+            </trans-unit>
+            <trans-unit id="K4CZlG4">
+                <source>flash.tiktok_connected</source>
+                <target>TikTok jest połączony z kontem %name%.</target>
+            </trans-unit>
+            <trans-unit id="D4sXXDX">
+                <source>flash.tiktok_not_configured</source>
+                <target>Najpierw podaj w konfiguracji klucz i sekret aplikacji TikTok.</target>
+            </trans-unit>
+            <trans-unit id="a4J.l97">
+                <source>flash.tiktok_refused</source>
+                <target>Połączenie z TikTokiem zostało odrzucone lub przerwane.</target>
+            </trans-unit>
+            <trans-unit id="cjgig6f">
+                <source>flash.youtube_connected</source>
+                <target>Kanał YouTube „%name%” został połączony.</target>
+            </trans-unit>
+            <trans-unit id="zdX6Mym">
+                <source>flash.youtube_not_configured</source>
+                <target>Najpierw podaj w konfiguracji identyfikator i sekret klienta OAuth Google.</target>
+            </trans-unit>
+            <trans-unit id="CQahOw1">
+                <source>flash.youtube_refused</source>
+                <target>Połączenie z YouTube zostało odrzucone lub przerwane.</target>
+            </trans-unit>
+            <trans-unit id="r8RnTTk">
+                <source>help.social_calendar_drop</source>
+                <target>Są dodawane po multimediach wpisu. JPEG, PNG, WebP, GIF, MP4 lub MOV.</target>
+            </trans-unit>
+            <trans-unit id="MtGVTQR">
+                <source>help.social_calendar_feed</source>
+                <target>Skopiuj ten adres do swojego kalendarza: Evolution, „Nowy”, a potem kalendarz „W sieci”; Kalendarz Google, „Inne kalendarze”, a potem „Z adresu URL” (widoczny potem na Androidzie); Outlook, „Dodaj kalendarz”, a potem „Subskrybuj z Internetu”. Tylko do odczytu, aktualizowany przez kalendarz we własnym rytmie. Zachowaj adres w tajemnicy: jego odnowienie wyłącza poprzedni. Aby mieć jeden kalendarz dla kilku witryn, wklej adres każdej z nich do ustawienia „Kalendarz: współdzielone witryny” w witrynie, która je łączy.</target>
+            </trans-unit>
+            <trans-unit id="hs5kZPn">
+                <source>help.social_calendar_feed_none</source>
+                <target>Utwórz tajny adres, aby widzieć wpisy w swoim kalendarzu, tylko do odczytu.</target>
+            </trans-unit>
+            <trans-unit id="8ZHKXrI">
+                <source>help.social_calendar_medias</source>
+                <target>Przeciągnij jeden element multimedialny na drugi, aby zmienić ich kolejność.</target>
+            </trans-unit>
+            <trans-unit id="ab2SmZ5">
+                <source>help.social_calendar_plan</source>
+                <target>Wybierz datę i godzinę (z dokładnością do kwadransa), a potem kliknij Zmień termin.</target>
+            </trans-unit>
+            <trans-unit id="g2.GYCB">
+                <source>help.social_highlight_instructions</source>
+                <target>Co opublikować tego dnia, w jakich sieciach i na podstawie jakiej zawartości.</target>
+            </trans-unit>
+            <trans-unit id="DK6lXje">
+                <source>help.social_media_network</source>
+                <target>Przypisany do tej sieci, zastępuje w niej multimedia przeznaczone dla wszystkich sieci; pozostałe sieci go nie otrzymują.</target>
+            </trans-unit>
+            <trans-unit id="TRKXywk">
+                <source>help.social_media_reference</source>
+                <target>Plik witryny (biblioteka multimediów, galeria): zmienia się go tam, gdzie jest przechowywany, i nigdy nie jest usuwany razem z wpisem.</target>
+            </trans-unit>
+            <trans-unit id="pIwpMTT">
+                <source>help.social_post_comment</source>
+                <target>Publikowany tuż po wpisie, w Twoim imieniu. Gdy jest wypełniony, wpis jest wysyłany bez karty linku: umieść link tutaj, po krótkim zdaniu.</target>
+            </trans-unit>
+            <trans-unit id="eLp064i">
+                <source>help.social_post_locale</source>
+                <target>Język, w którym napisano wpis. Bluesky klasyfikuje go w tym języku; puste oznacza język witryny.</target>
+            </trans-unit>
+            <trans-unit id="MzBnBYd">
+                <source>help.social_post_medias</source>
+                <target>W kolejności wysyłania. Zdjęcie jest zapisywane jako JPEG, jedyny format przyjmowany przez wszystkie sieci. „Dodaj z witryny” pobiera zdjęcie lub film z biblioteki multimediów albo z galerii, jeśli witryna ją ma. Bez zdjęcia i filmu wpis przygotowany z zawartości jest wysyłany z jej obrazem. Zasady każdej zaznaczonej sieci są sprawdzane przy zapisywaniu, a zatwierdzenie nie jest możliwe, dopóki któraś sieć nie przyjmuje multimediów. Element przypisany do jednej sieci zastępuje w niej pozostałe: jeden obraz dla jednej, karuzela dla drugiej.</target>
+            </trans-unit>
+            <trans-unit id="6dpEFVs">
+                <source>help.social_post_planned_at</source>
+                <target>Data i godzina, o której wpis zostanie wysłany po zatwierdzeniu, z dokładnością do kwadransa.</target>
+            </trans-unit>
+            <trans-unit id="SXWNZZj">
+                <source>help.social_post_reshare</source>
+                <target>Wpis jest wysyłany na stronę, a potem ponownie udostępniany na Twoim profilu z tym tekstem powyżej. Puste = bez udostępniania.</target>
+            </trans-unit>
+            <trans-unit id="PoY.WA0">
+                <source>help.social_post_send_on</source>
+                <target>Odznacz sieć, aby nie publikować w niej tego wpisu; zaznacz ją, aby napisać dla niej tekst, który pojawi się przy następnym otwarciu. Wyszarzona sieć nie jest połączona: zobacz „Połączenia”.</target>
+            </trans-unit>
+            <trans-unit id="UvEM6_l">
+                <source>help.social_post_story</source>
+                <target>Tuż po opublikowaniu wpis jest też wysyłany jako relacja, widoczna przez 24 godziny, bez linku do wpisu, ponieważ API nie pozwala go dodać: jego film, jeśli go ma (pionowy, najwyżej 60 s), w przeciwnym razie jego pierwszy obraz lub obraz zawartości, w formacie 9:16 (1080 × 1920) na tle witryny, z tytułem wpisu i nazwą witryny w czcionkach motywu. Domyślny obraz witryny nie jest wysyłany jako relacja, a na obrazie wypełniającym cały ekran te teksty znajdują się na pasku.</target>
+            </trans-unit>
+            <trans-unit id="BPzQBuz">
+                <source>help.social_post_text</source>
+                <target>Tekst wpisu, przeredagowany lub przetłumaczony przez Donovana. Każda sieć otrzymuje jego kopię skróconą do swojej długości, którą można potem zmienić osobno dla każdej sieci; zmiana tego tekstu zapisuje wszystkie kopie od nowa.</target>
+            </trans-unit>
+            <trans-unit id="6EH5xQL">
+                <source>help.social_series_interval</source>
+                <target>W dniach, dla opcji „Co N dni”: 1 codziennie, 2 co drugi dzień, 7 co tydzień.</target>
+            </trans-unit>
+            <trans-unit id="OixUWN1">
+                <source>help.social_series_media</source>
+                <target>Opcjonalne: dołączane do każdego utworzonego tu wpisu, zapisywane tylko raz, zamiast zdjęć zaznaczonych zawartości.</target>
+            </trans-unit>
+            <trans-unit id="a1xocww">
+                <source>help.social_series_sources</source>
+                <target>Przy treściach witryny brak zaznaczenia oznacza wszystkie, po kolei. Przy tekście lub AI każdy wpis bierze losowe zdjęcie z zaznaczonych, zarezerwowane do czasu publikacji i możliwe do zmiany na jego karcie. Zawartość związana z datą ukazuje się tylko tego dnia, a dzień bez zawartości jest pomijany. Pomijana jest też zawartość bez obrazu, chyba że seria ma własne multimedia.</target>
+            </trans-unit>
+            <trans-unit id="J69dshv">
+                <source>help.social_series_story</source>
+                <target>Każdy wpis serii i jej przedłużeń jest też wysyłany jako relacja na Facebooku i Instagramie: jego film, a w przypadku braku filmu jego obraz.</target>
+            </trans-unit>
+            <trans-unit id="4h1xjIz">
+                <source>help.social_series_text</source>
+                <target>Tekst każdego wpisu lub, w przypadku AI, temat wpisów: AI pisze dla każdego inną wersję, o długości przyjmowanej przez zaznaczoną sieć z najkrótszym limitem. Niepotrzebne przy treściach witryny.</target>
+            </trans-unit>
+            <trans-unit id="ID5.WEL">
+                <source>help.social_slot_instructions</source>
+                <target>Co jest publikowane w tym terminie, skąd pochodzi treść i jak jest przygotowana.</target>
+            </trans-unit>
+            <trans-unit id="pg.lFOS">
+                <source>help.social_slot_key</source>
+                <target>Nazwa używana przez importowany plik („slot”), małe litery, cyfry i łączniki.</target>
+            </trans-unit>
+            <trans-unit id="4akQ51G">
+                <source>help.social_slot_month_day</source>
+                <target>Dla opcji „raz w miesiącu, o stałej dacie”: ostatni dzień miesiąca, gdy miesiąc jest krótszy.</target>
+            </trans-unit>
+            <trans-unit id="Vo194QS">
+                <source>help.social_slot_rank</source>
+                <target>Dla opcji „raz w miesiącu, w wybrany z kolei dzień”: 1., 2., 3., 4. lub ostatni wybrany dzień tygodnia w miesiącu.</target>
+            </trans-unit>
+            <trans-unit id="gkhKT6j">
+                <source>help.social_slot_series</source>
+                <target>Seria jest przedłużana na jej terminach, a nie o godzinie jej ostatniego wpisu.</target>
+            </trans-unit>
+            <trans-unit id="DJg9Zl7">
+                <source>help.social_slot_starts_on</source>
+                <target>Dla opcji „co dwa tygodnie”: dzień pierwszego tygodnia, w którym przypada termin.</target>
+            </trans-unit>
+            <trans-unit id="cp157Z.">
+                <source>help.social_slot_weekday</source>
+                <target>Nieużywane przy stałej dacie miesiąca.</target>
+            </trans-unit>
+            <trans-unit id="I8AKzzK">
+                <source>help.social_tiktok_account</source>
+                <target>Opublikowano na koncie TikTok %name%.</target>
+            </trans-unit>
+            <trans-unit id="A798mEK">
+                <source>help.social_tiktok_brand_content</source>
+                <target>Promujesz inną markę lub osobę trzecią. Film zostanie oznaczony jako „Płatna współpraca” i nie może być prywatny: w razie potrzeby zostanie przełączony na „Wszyscy”.</target>
+            </trans-unit>
+            <trans-unit id="Chxpur_">
+                <source>help.social_tiktok_brand_organic</source>
+                <target>Promujesz siebie lub własną firmę. Film zostanie oznaczony jako „Treść promocyjna”.</target>
+            </trans-unit>
+            <trans-unit id="aPHYhn1">
+                <source>help.social_tiktok_commercial</source>
+                <target>Wskaż, czy ten film promuje Ciebie, osobę trzecią, czy jedno i drugie.</target>
+            </trans-unit>
+            <trans-unit id="Z23.ypc">
+                <source>help.social_tiktok_interaction_disabled</source>
+                <target>Wyłączone w ustawieniach konta TikTok.</target>
+            </trans-unit>
+            <trans-unit id="Em2VFga">
+                <source>help.social_tiktok_processing</source>
+                <target>Po wysłaniu TikTok przetwarza film przez kilka minut: może się on nie pojawić od razu na profilu.</target>
+            </trans-unit>
+            <trans-unit id="eqiNMyu">
+                <source>help.social_youtube_kids</source>
+                <target>„Nie” dla filmu skierowanego do rodziców (aplikacja, książki, kulisy): zachowuje on komentarze i powiadomienia. Film skierowany do dzieci musi mieć ustawienie „Tak”, tego wymaga YouTube.</target>
+            </trans-unit>
+            <trans-unit id="PmT6SQr">
+                <source>label.anchor</source>
+                <target>Kotwica</target>
+            </trans-unit>
+            <trans-unit id="ufovuez">
+                <source>label.anchor_help</source>
+                <target>Krótki identyfikator do powiązania pozycji menu z tym paskiem (np. „udostepnianie”). Bez kotwicy nie można do niego prowadzić z menu.</target>
+            </trans-unit>
+            <trans-unit id="tKFuD86">
+                <source>label.category_navigation</source>
+                <target>Nawigacja</target>
+            </trans-unit>
+            <trans-unit id="h7bW5vi">
+                <source>label.connection_connect</source>
+                <target>Połącz</target>
+            </trans-unit>
+            <trans-unit id="gzBt7O4">
+                <source>label.connection_connect_page</source>
+                <target>Połącz stronę</target>
+            </trans-unit>
+            <trans-unit id="DBPgQhx">
+                <source>label.connection_connect_profile</source>
+                <target>Połącz profil</target>
+            </trans-unit>
+            <trans-unit id="aIBoIFC">
+                <source>label.connection_connected</source>
+                <target>Połączono</target>
+            </trans-unit>
+            <trans-unit id="vlvWStb">
+                <source>label.connection_expires</source>
+                <target>Ważne do %date%.</target>
+            </trans-unit>
+            <trans-unit id="eYUcNRk">
+                <source>label.connection_instagram_missing</source>
+                <target>Ze stroną na Facebooku nie jest powiązane żadne profesjonalne konto Instagram: wpisy otrzyma tylko Facebook.</target>
+            </trans-unit>
+            <trans-unit id="UxBN9pJ">
+                <source>label.connection_not_configured</source>
+                <target>Aplikacja do skonfigurowania</target>
+            </trans-unit>
+            <trans-unit id="ovlfB2H">
+                <source>label.connection_not_connected</source>
+                <target>Brak połączenia</target>
+            </trans-unit>
+            <trans-unit id="JOD96Pj">
+                <source>label.connection_pinterest_board_missing</source>
+                <target>Nie wybrano tablicy: dopóki jej nie ma, nic nie jest przypinane.</target>
+            </trans-unit>
+            <trans-unit id="B8XG1pX">
+                <source>label.connection_reconnect</source>
+                <target>Połącz ponownie</target>
+            </trans-unit>
+            <trans-unit id="bc8ME_G">
+                <source>label.connection_scope_outdated</source>
+                <target>Połączenie pochodzi sprzed obecnych uprawnień (w tym do filmów): połącz ponownie, aby wszystko mogło tam trafiać.</target>
+            </trans-unit>
+            <trans-unit id="JQ_3soN">
+                <source>label.connection_wrong_host</source>
+                <target>Bluesky zna witrynę tylko pod jej adresem: połącz je z %url%.</target>
+            </trans-unit>
+            <trans-unit id="QVohPpC">
+                <source>label.copy_link</source>
+                <target>Kopiuj link</target>
+            </trans-unit>
+            <trans-unit id="cnGpTz.">
+                <source>label.display_label</source>
+                <target>Wyświetl etykietę</target>
+            </trans-unit>
+            <trans-unit id="rw_F3pR">
+                <source>label.display_share_intro</source>
+                <target>Wyświetl tekst zachęty</target>
+            </trans-unit>
+            <trans-unit id="K89VtQk">
+                <source>label.display_share_intro_help</source>
+                <target>Wiersz wyświetlany nad przyciskami - zobacz podgląd poniżej.</target>
+            </trans-unit>
+            <trans-unit id="ShygsJr">
+                <source>label.fill</source>
+                <target>Wypełnienie</target>
+            </trans-unit>
+            <trans-unit id="5qL7rY1">
+                <source>label.fill_help</source>
+                <target>„Przezroczyste” nie ma własnego koloru: widać je tylko na pasku pokolorowanym przez --social-share-background</target>
+            </trans-unit>
+            <trans-unit id="aCKBcFm">
+                <source>label.fill_minimal</source>
+                <target>Minimalistyczne</target>
+            </trans-unit>
+            <trans-unit id="qgzorvj">
+                <source>label.fill_outline</source>
+                <target>Kontur</target>
+            </trans-unit>
+            <trans-unit id="jF.QrcU">
+                <source>label.fill_solid</source>
+                <target>Kolor marki</target>
+            </trans-unit>
+            <trans-unit id="p42povi">
+                <source>label.fill_transparent</source>
+                <target>Przezroczyste</target>
+            </trans-unit>
+            <trans-unit id="2Lwfwsw">
+                <source>label.gallery_showcase_google_reviews</source>
+                <target>Opinie Google</target>
+            </trans-unit>
+            <trans-unit id="EtUmQgH">
+                <source>label.gallery_showcase_google_reviews_description</source>
+                <target>Opinie z wizytówki Google w karuzeli, z ich średnią oceną i pochodzeniem.</target>
+            </trans-unit>
+            <trans-unit id="hZcDv5c">
+                <source>label.gallery_showcase_google_reviews_sample_1</source>
+                <target>Ciepłe przyjęcie i staranna praca, polecam bez wahania.</target>
+            </trans-unit>
+            <trans-unit id="4rcDWYJ">
+                <source>label.gallery_showcase_google_reviews_sample_2</source>
+                <target>Szybko, jasne ceny, a efekt jest doskonały.</target>
+            </trans-unit>
+            <trans-unit id="BZjPMO7">
+                <source>label.gallery_showcase_google_reviews_sample_3</source>
+                <target>Bardzo dobra obsługa, chwila czekania na wizytę.</target>
+            </trans-unit>
+            <trans-unit id="iWUyO.e">
+                <source>label.gallery_showcase_google_reviews_sample_4</source>
+                <target>Zawsze dobra rada, wracam tu z zamkniętymi oczami.</target>
+            </trans-unit>
+            <trans-unit id="QI77jSF">
+                <source>label.gallery_showcase_share_buttons</source>
+                <target>Przyciski udostępniania</target>
+            </trans-unit>
+            <trans-unit id="1oW5S0c">
+                <source>label.gallery_showcase_share_buttons_description</source>
+                <target>Dostępne style przycisków udostępniania.</target>
+            </trans-unit>
+            <trans-unit id="nhQVvug">
+                <source>label.gallery_showcase_social_links</source>
+                <target>Sieci społecznościowe</target>
+            </trans-unit>
+            <trans-unit id="nECqDP1">
+                <source>label.gallery_showcase_social_links_description</source>
+                <target>Dostępne style linków do sieci społecznościowych.</target>
+            </trans-unit>
+            <trans-unit id="uPwqG0b">
+                <source>label.google_reviews_average</source>
+                <target>Średnia ocena: %average% na 5, na podstawie %count% opinii|Średnia ocena: %average% na 5, na podstawie %count% opinii|Średnia ocena: %average% na 5, na podstawie %count% opinii</target>
+            </trans-unit>
+            <trans-unit id="RfNflLq">
+                <source>label.google_reviews_count</source>
+                <target>%count% opinia|%count% opinie|%count% opinii</target>
+            </trans-unit>
+            <trans-unit id="sFFqrHJ">
+                <source>label.google_reviews_duration</source>
+                <target>Sekundy między dwoma przewinięciami</target>
+            </trans-unit>
+            <trans-unit id=".Q7GrOI">
+                <source>label.google_reviews_duration_help</source>
+                <target>0 = przewijanie ręczne, strzałkami.</target>
+            </trans-unit>
+            <trans-unit id="IhVUFIX">
+                <source>label.google_reviews_limit</source>
+                <target>Liczba opinii</target>
+            </trans-unit>
+            <trans-unit id=".Qlrbbe">
+                <source>label.google_reviews_limit_help</source>
+                <target>Najpierw najnowsze. Gdy pole jest puste, pokazywane są wszystkie wyświetlane opinie.</target>
+            </trans-unit>
+            <trans-unit id="qSa3Ka2">
+                <source>label.google_reviews_see_all</source>
+                <target>Zobacz wszystkie opinie w Google</target>
+            </trans-unit>
+            <trans-unit id="1zdyp5b">
+                <source>label.google_reviews_slider</source>
+                <target>Opinie Google</target>
+            </trans-unit>
+            <trans-unit id="REMQqyu">
+                <source>label.google_reviews_source</source>
+                <target>Opinie pochodzą z naszej wizytówki Google.</target>
+            </trans-unit>
+            <trans-unit id="wgImOkz">
+                <source>label.google_reviews_title</source>
+                <target>Tytuł</target>
+            </trans-unit>
+            <trans-unit id="tf7xOaW">
+                <source>label.guided_project_social_bluesky_connect</source>
+                <target>Połącz konto Bluesky</target>
+            </trans-unit>
+            <trans-unit id="4Y81vK8">
+                <source>label.guided_project_social_calendar</source>
+                <target>Zaplanuj wpisy w kalendarzu</target>
+            </trans-unit>
+            <trans-unit id="lSKhzC_">
+                <source>label.guided_project_social_comments_alert</source>
+                <target>Otrzymuj powiadomienia o komentarzach</target>
+            </trans-unit>
+            <trans-unit id="viNLaDg">
+                <source>label.guided_project_social_google_connect</source>
+                <target>Połącz wizytówkę Google firmy</target>
+            </trans-unit>
+            <trans-unit id="9gMwOTb">
+                <source>label.guided_project_social_google_reviews</source>
+                <target>Przeglądaj i wyświetlaj opinie Google</target>
+            </trans-unit>
+            <trans-unit id="VIajr34">
+                <source>label.guided_project_social_instagram_connect</source>
+                <target>Połącz Instagram bez strony</target>
+            </trans-unit>
+            <trans-unit id="M.lArB1">
+                <source>label.guided_project_social_linkedin_connect</source>
+                <target>Połącz LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="__S_HiT">
+                <source>label.guided_project_social_links</source>
+                <target>Dodaj linki do swoich sieci społecznościowych</target>
+            </trans-unit>
+            <trans-unit id="vmn9fNr">
+                <source>label.guided_project_social_meta_connect</source>
+                <target>Połącz stronę na Facebooku i Instagram</target>
+            </trans-unit>
+            <trans-unit id="gd7_sA.">
+                <source>label.guided_project_social_pinterest_connect</source>
+                <target>Połącz Pinterest</target>
+            </trans-unit>
+            <trans-unit id="Wh.sgxE">
+                <source>label.guided_project_social_posts</source>
+                <target>Sprawdź i opublikuj wpisy w sieciach społecznościowych</target>
+            </trans-unit>
+            <trans-unit id="xnZAeX8">
+                <source>label.guided_project_social_series</source>
+                <target>Wygeneruj serię wpisów</target>
+            </trans-unit>
+            <trans-unit id="QAWYjtj">
+                <source>label.guided_project_social_share_buttons</source>
+                <target>Ustaw przyciski udostępniania</target>
+            </trans-unit>
+            <trans-unit id="FWLJ19H">
+                <source>label.guided_project_social_slots</source>
+                <target>Prowadź plan komunikacji</target>
+            </trans-unit>
+            <trans-unit id="K_sxbNO">
+                <source>label.guided_project_social_tiktok_connect</source>
+                <target>Połącz TikTok</target>
+            </trans-unit>
+            <trans-unit id="iENBvgq">
+                <source>label.guided_project_social_youtube_connect</source>
+                <target>Połącz kanał YouTube</target>
+            </trans-unit>
+            <trans-unit id="FCqhtF4">
+                <source>label.guided_step_social_bluesky_connect</source>
+                <target>Rozpocznij łączenie</target>
+            </trans-unit>
+            <trans-unit id="WAKi3s4">
+                <source>label.guided_step_social_bluesky_handle</source>
+                <target>Wskaż konto</target>
+            </trans-unit>
+            <trans-unit id="AU4DMuj">
+                <source>label.guided_step_social_bluesky_outdated</source>
+                <target>Połącz ponownie w razie potrzeby</target>
+            </trans-unit>
+            <trans-unit id="lfXvHb6">
+                <source>label.guided_step_social_calendar_drafts</source>
+                <target>Zatwierdź wszystko naraz</target>
+            </trans-unit>
+            <trans-unit id="TL21sYA">
+                <source>label.guided_step_social_calendar_feed</source>
+                <target>Subskrybuj z kalendarza</target>
+            </trans-unit>
+            <trans-unit id="CF6D8_T">
+                <source>label.guided_step_social_calendar_move</source>
+                <target>Przenieś wpis</target>
+            </trans-unit>
+            <trans-unit id="vTQDiCm">
+                <source>label.guided_step_social_calendar_networks</source>
+                <target>Wybierz sieci</target>
+            </trans-unit>
+            <trans-unit id="k.rSJli">
+                <source>label.guided_step_social_calendar_new</source>
+                <target>Napisz wpis</target>
+            </trans-unit>
+            <trans-unit id="a8cneSW">
+                <source>label.guided_step_social_calendar_open</source>
+                <target>Otwórz kalendarz</target>
+            </trans-unit>
+            <trans-unit id="9fHDZ.c">
+                <source>label.guided_step_social_calendar_panel</source>
+                <target>Otwórz wpis</target>
+            </trans-unit>
+            <trans-unit id="7.d72qh">
+                <source>label.guided_step_social_calendar_texts</source>
+                <target>Popraw teksty</target>
+            </trans-unit>
+            <trans-unit id="cDFiImd">
+                <source>label.guided_step_social_comments_days</source>
+                <target>Ustaw czas obserwowania</target>
+            </trans-unit>
+            <trans-unit id="VxEP_J1">
+                <source>label.guided_step_social_comments_email</source>
+                <target>Przeczytaj e-mail</target>
+            </trans-unit>
+            <trans-unit id="tVdTpfQ">
+                <source>label.guided_step_social_connections_open</source>
+                <target>Otwórz połączenia</target>
+            </trans-unit>
+            <trans-unit id="WWlxIlv">
+                <source>label.guided_step_social_google_connect</source>
+                <target>Rozpocznij łączenie</target>
+            </trans-unit>
+            <trans-unit id="mAuOzTf">
+                <source>label.guided_step_social_google_credentials</source>
+                <target>Wpisz dwa klucze OAuth</target>
+            </trans-unit>
+            <trans-unit id="jO4qa1.">
+                <source>label.guided_step_social_google_display</source>
+                <target>Wyświetl opinie na stronie</target>
+            </trans-unit>
+            <trans-unit id="zE1MrrB">
+                <source>label.guided_step_social_google_hide</source>
+                <target>Ukryj opinię</target>
+            </trans-unit>
+            <trans-unit id="drgfQ6H">
+                <source>label.guided_step_social_google_posts</source>
+                <target>Publikuj w wizytówce, wpis po wpisie</target>
+            </trans-unit>
+            <trans-unit id="ilGA6aD">
+                <source>label.guided_step_social_google_prerequisites</source>
+                <target>Przygotuj dostęp w Google</target>
+            </trans-unit>
+            <trans-unit id="cZJLDf8">
+                <source>label.guided_step_social_google_reply</source>
+                <target>Odpowiedz na opinię</target>
+            </trans-unit>
+            <trans-unit id="SupTUqT">
+                <source>label.guided_step_social_google_reviews</source>
+                <target>Przejrzyj zaimportowane opinie</target>
+            </trans-unit>
+            <trans-unit id="oqWYK8u">
+                <source>label.guided_step_social_google_sync</source>
+                <target>Pozwól synchronizacji zrobić resztę</target>
+            </trans-unit>
+            <trans-unit id="m2ayELo">
+                <source>label.guided_step_social_instagram_connect</source>
+                <target>Autoryzuj konto</target>
+            </trans-unit>
+            <trans-unit id=".CR3q_I">
+                <source>label.guided_step_social_instagram_credentials</source>
+                <target>Wpisz dwa klucze</target>
+            </trans-unit>
+            <trans-unit id="Ja1bSVB">
+                <source>label.guided_step_social_instagram_prerequisites</source>
+                <target>Ustaw Instagram w aplikacji Meta</target>
+            </trans-unit>
+            <trans-unit id="Qr2OOFV">
+                <source>label.guided_step_social_linkedin_connect</source>
+                <target>Rozpocznij łączenie</target>
+            </trans-unit>
+            <trans-unit id="vKAjE7P">
+                <source>label.guided_step_social_linkedin_credentials</source>
+                <target>Wpisz dwa klucze aplikacji</target>
+            </trans-unit>
+            <trans-unit id="n1.S19b">
+                <source>label.guided_step_social_linkedin_prerequisites</source>
+                <target>Utwórz aplikację LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="xNJPblz">
+                <source>label.guided_step_social_links_display_label</source>
+                <target>Pokaż lub ukryj nazwę sieci</target>
+            </trans-unit>
+            <trans-unit id="PjuQ1t4">
+                <source>label.guided_step_social_links_edit</source>
+                <target>Otwórz listę</target>
+            </trans-unit>
+            <trans-unit id="bVVoZ2.">
+                <source>label.guided_step_social_links_entries</source>
+                <target>Dodaj sieć</target>
+            </trans-unit>
+            <trans-unit id="3ATLUxM">
+                <source>label.guided_step_social_links_icon_style</source>
+                <target>Wybierz styl ikon</target>
+            </trans-unit>
+            <trans-unit id="Hvrgr.T">
+                <source>label.guided_step_social_links_intro</source>
+                <target>Dodaj zdanie wprowadzające</target>
+            </trans-unit>
+            <trans-unit id="X38SgbN">
+                <source>label.guided_step_social_links_open</source>
+                <target>Otwórz linki społecznościowe</target>
+            </trans-unit>
+            <trans-unit id="pHgHpAK">
+                <source>label.guided_step_social_links_place</source>
+                <target>Umieść je w witrynie</target>
+            </trans-unit>
+            <trans-unit id="VwEvHxL">
+                <source>label.guided_step_social_links_save</source>
+                <target>Zapisz</target>
+            </trans-unit>
+            <trans-unit id="hkmOdgD">
+                <source>label.guided_step_social_meta_connect</source>
+                <target>Rozpocznij łączenie</target>
+            </trans-unit>
+            <trans-unit id="Ahhq3XF">
+                <source>label.guided_step_social_meta_credentials</source>
+                <target>Wpisz dwa klucze aplikacji</target>
+            </trans-unit>
+            <trans-unit id="BzznW61">
+                <source>label.guided_step_social_meta_prerequisites</source>
+                <target>Utwórz aplikację Meta</target>
+            </trans-unit>
+            <trans-unit id="3zgWo9F">
+                <source>label.guided_step_social_pinterest_board</source>
+                <target>Wybierz tablicę</target>
+            </trans-unit>
+            <trans-unit id="Jgkpl7L">
+                <source>label.guided_step_social_pinterest_connect</source>
+                <target>Rozpocznij łączenie</target>
+            </trans-unit>
+            <trans-unit id="Em24tUV">
+                <source>label.guided_step_social_pinterest_credentials</source>
+                <target>Wpisz dwa klucze aplikacji</target>
+            </trans-unit>
+            <trans-unit id="VXe0gNo">
+                <source>label.guided_step_social_pinterest_prerequisites</source>
+                <target>Utwórz aplikację Pinterest</target>
+            </trans-unit>
+            <trans-unit id="bIP872E">
+                <source>label.guided_step_social_posts_approve</source>
+                <target>Zatwierdź</target>
+            </trans-unit>
+            <trans-unit id="XkyAGQR">
+                <source>label.guided_step_social_posts_change_content</source>
+                <target>Zmień zawartość</target>
+            </trans-unit>
+            <trans-unit id="cC4fId_">
+                <source>label.guided_step_social_posts_comment</source>
+                <target>Dodaj pierwszy komentarz</target>
+            </trans-unit>
+            <trans-unit id="9zRMIWa">
+                <source>label.guided_step_social_posts_edit</source>
+                <target>Sprawdź teksty</target>
+            </trans-unit>
+            <trans-unit id="fvKKV3M">
+                <source>label.guided_step_social_posts_medias</source>
+                <target>Dodaj zdjęcia lub film</target>
+            </trans-unit>
+            <trans-unit id="P_m5tZm">
+                <source>label.guided_step_social_posts_networks</source>
+                <target>Wybierz sieci</target>
+            </trans-unit>
+            <trans-unit id="WTphy6s">
+                <source>label.guided_step_social_posts_open</source>
+                <target>Otwórz kalendarz</target>
+            </trans-unit>
+            <trans-unit id="P0gG9kM">
+                <source>label.guided_step_social_posts_planned_at</source>
+                <target>Wybierz datę</target>
+            </trans-unit>
+            <trans-unit id="2IN5mPN">
+                <source>label.guided_step_social_posts_prepare</source>
+                <target>Przygotuj z adresu URL</target>
+            </trans-unit>
+            <trans-unit id="SPmUXau">
+                <source>label.guided_step_social_posts_publish</source>
+                <target>Opublikuj</target>
+            </trans-unit>
+            <trans-unit id="P5REh5X">
+                <source>label.guided_step_social_posts_reshare</source>
+                <target>Udostępnij ponownie na swoim profilu</target>
+            </trans-unit>
+            <trans-unit id="M9j6s0Y">
+                <source>label.guided_step_social_posts_save</source>
+                <target>Zapisz</target>
+            </trans-unit>
+            <trans-unit id="IhPZtGG">
+                <source>label.guided_step_social_posts_series</source>
+                <target>Wygeneruj serię</target>
+            </trans-unit>
+            <trans-unit id="8rAjvT7">
+                <source>label.guided_step_social_posts_story</source>
+                <target>Opublikuj też jako relację</target>
+            </trans-unit>
+            <trans-unit id="JFghIOt">
+                <source>label.guided_step_social_posts_youtube_options</source>
+                <target>Wskaż, czy film YouTube jest dla dzieci</target>
+            </trans-unit>
+            <trans-unit id="OSuwsuF">
+                <source>label.guided_step_social_series_approve_picked</source>
+                <target>Zatwierdź zaznaczone</target>
+            </trans-unit>
+            <trans-unit id="zOe8TYJ">
+                <source>label.guided_step_social_series_delete</source>
+                <target>Usuń serię</target>
+            </trans-unit>
+            <trans-unit id="KrkNKln">
+                <source>label.guided_step_social_series_ended</source>
+                <target>Odszukaj zakończoną serię</target>
+            </trans-unit>
+            <trans-unit id="auA9NI7">
+                <source>label.guided_step_social_series_frequency</source>
+                <target>Wybierz rytm</target>
+            </trans-unit>
+            <trans-unit id="2T0pkTO">
+                <source>label.guided_step_social_series_generate</source>
+                <target>Wygeneruj szkice</target>
+            </trans-unit>
+            <trans-unit id="7D1JXLf">
+                <source>label.guided_step_social_series_media</source>
+                <target>Dodaj zdjęcie lub film</target>
+            </trans-unit>
+            <trans-unit id="_PTnfm9">
+                <source>label.guided_step_social_series_mode</source>
+                <target>Wybierz teksty</target>
+            </trans-unit>
+            <trans-unit id="MrMnSQv">
+                <source>label.guided_step_social_series_open</source>
+                <target>Otwórz generowanie</target>
+            </trans-unit>
+            <trans-unit id="K1iVkKH">
+                <source>label.guided_step_social_series_open_panel</source>
+                <target>Otwórz wpis serii</target>
+            </trans-unit>
+            <trans-unit id="T2cR_XR">
+                <source>label.guided_step_social_series_prolong</source>
+                <target>Przedłuż serię</target>
+            </trans-unit>
+            <trans-unit id="hccR_22">
+                <source>label.guided_step_social_series_review</source>
+                <target>Sprawdź serię</target>
+            </trans-unit>
+            <trans-unit id="G5A1L8U">
+                <source>label.guided_step_social_series_text</source>
+                <target>Napisz tekst</target>
+            </trans-unit>
+            <trans-unit id="GHatm_S">
+                <source>label.guided_step_social_share_buttons_anchor</source>
+                <target>Nazwij pasek</target>
+            </trans-unit>
+            <trans-unit id="eSKLNGw">
+                <source>label.guided_step_social_share_buttons_check</source>
+                <target>Sprawdź na stronie</target>
+            </trans-unit>
+            <trans-unit id="Vk569UO">
+                <source>label.guided_step_social_share_buttons_display_intro</source>
+                <target>Pokaż lub ukryj zdanie zachęty</target>
+            </trans-unit>
+            <trans-unit id="mMv1zf_">
+                <source>label.guided_step_social_share_buttons_edit</source>
+                <target>Otwórz ustawienia</target>
+            </trans-unit>
+            <trans-unit id="pTxyhi3">
+                <source>label.guided_step_social_share_buttons_fill</source>
+                <target>Wybierz wypełnienie</target>
+            </trans-unit>
+            <trans-unit id="88vw93b">
+                <source>label.guided_step_social_share_buttons_networks</source>
+                <target>Wybierz sieci</target>
+            </trans-unit>
+            <trans-unit id="WKTLxCm">
+                <source>label.guided_step_social_share_buttons_open</source>
+                <target>Otwórz ustawienia udostępniania</target>
+            </trans-unit>
+            <trans-unit id="YIUIIz9">
+                <source>label.guided_step_social_share_buttons_save</source>
+                <target>Zapisz</target>
+            </trans-unit>
+            <trans-unit id="YskjhFu">
+                <source>label.guided_step_social_share_buttons_shape</source>
+                <target>Wybierz kształt</target>
+            </trans-unit>
+            <trans-unit id="xWe8GeB">
+                <source>label.guided_step_social_slots_highlights</source>
+                <target>Dodaj ważną datę</target>
+            </trans-unit>
+            <trans-unit id="EFL00Z1">
+                <source>label.guided_step_social_slots_instructions</source>
+                <target>Napisz wskazówkę</target>
+            </trans-unit>
+            <trans-unit id="gQpCmqi">
+                <source>label.guided_step_social_slots_new</source>
+                <target>Dodaj termin</target>
+            </trans-unit>
+            <trans-unit id="hf7HiQU">
+                <source>label.guided_step_social_slots_open</source>
+                <target>Otwórz plan komunikacji</target>
+            </trans-unit>
+            <trans-unit id="FgWbhhH">
+                <source>label.guided_step_social_slots_relay</source>
+                <target>Dopasuj szkice</target>
+            </trans-unit>
+            <trans-unit id="A1NoepV">
+                <source>label.guided_step_social_slots_series</source>
+                <target>Przypisz serię</target>
+            </trans-unit>
+            <trans-unit id="a5R1HzE">
+                <source>label.guided_step_social_tiktok_connect</source>
+                <target>Rozpocznij łączenie</target>
+            </trans-unit>
+            <trans-unit id="2jIg5Ds">
+                <source>label.guided_step_social_tiktok_credentials</source>
+                <target>Wpisz dwa klucze aplikacji</target>
+            </trans-unit>
+            <trans-unit id="h_KwCrF">
+                <source>label.guided_step_social_tiktok_options</source>
+                <target>Wybierz opcje TikTok dla każdego wpisu</target>
+            </trans-unit>
+            <trans-unit id="v9cLa_x">
+                <source>label.guided_step_social_tiktok_prerequisites</source>
+                <target>Utwórz aplikację TikTok</target>
+            </trans-unit>
+            <trans-unit id="DYt2MRn">
+                <source>label.guided_step_social_youtube_connect</source>
+                <target>Rozpocznij łączenie</target>
+            </trans-unit>
+            <trans-unit id="ZjuJYl5">
+                <source>label.guided_step_social_youtube_credentials</source>
+                <target>Wpisz dane klienta i ustawienie dla dzieci</target>
+            </trans-unit>
+            <trans-unit id=".diy02V">
+                <source>label.guided_step_social_youtube_prerequisites</source>
+                <target>Otwórz klienta Google na YouTube</target>
+            </trans-unit>
+            <trans-unit id="lqEFtzf">
+                <source>label.icon</source>
+                <target>Ikona</target>
+            </trans-unit>
+            <trans-unit id="6oOiQbB">
+                <source>label.icon_style</source>
+                <target>Styl ikon</target>
+            </trans-unit>
+            <trans-unit id="JYZqOsl">
+                <source>label.icon_style_colored</source>
+                <target>Wersja kolorowa</target>
+            </trans-unit>
+            <trans-unit id="M_AiKSK">
+                <source>label.icon_style_minimal</source>
+                <target>Minimalistyczny (neutralna ikona)</target>
+            </trans-unit>
+            <trans-unit id="eu0IPxW">
+                <source>label.icon_style_outline</source>
+                <target>Kontur</target>
+            </trans-unit>
+            <trans-unit id="eTKzqbN">
+                <source>label.icon_style_text</source>
+                <target>Sam tekst</target>
+            </trans-unit>
+            <trans-unit id="KowqnWD">
+                <source>label.info_bluesky_connect</source>
+                <target>Łączy witrynę z Twoim kontem Bluesky: zezwalasz na dostęp w Bluesky, bez tworzenia aplikacji i bez wpisywania hasła. Wykonuje się raz, a potem ponownie, jeśli dostęp zostanie cofnięty.</target>
+            </trans-unit>
+            <trans-unit id="stDBjT.">
+                <source>label.info_google_connect</source>
+                <target>Pozwala witrynie czytać opinie z Twojej wizytówki Google, odpowiadać na nie i publikować w niej wpisy, przy których ją zaznaczysz.</target>
+            </trans-unit>
+            <trans-unit id="8MsrPrS">
+                <source>label.info_google_not_configured</source>
+                <target>Najpierw podaj w konfiguracji identyfikator i sekret klienta OAuth Google („social-google-oauth-client-id” i „social-google-oauth-client-secret”).</target>
+            </trans-unit>
+            <trans-unit id="jhpef3t">
+                <source>label.info_instagram_connect</source>
+                <target>Łączy witrynę z profesjonalnym kontem Instagram bez strony na Facebooku, dla konta, którego Meta nie pozwala powiązać ze stroną. Po połączeniu zastępuje konto powiązane ze stroną. Token odnawia się co noc.</target>
+            </trans-unit>
+            <trans-unit id="0cTMFAS">
+                <source>label.info_linkedin_connect</source>
+                <target>Łączy witrynę z Twoim osobistym profilem LinkedIn lub ze stroną, którą zarządzasz, za pomocą przeznaczonej do tego aplikacji. Dla strony dostęp odnawia się sam przez rok; dla profilu trwa 60 dni: połącz się ponownie przed wygaśnięciem.</target>
+            </trans-unit>
+            <trans-unit id="95gY_Ya">
+                <source>label.info_linkedin_not_configured</source>
+                <target>Najpierw podaj w konfiguracji identyfikator i sekret aplikacji LinkedIn („social-linkedin-client-id” i „social-linkedin-client-secret”).</target>
+            </trans-unit>
+            <trans-unit id="QtqwtAv">
+                <source>label.info_meta_connect</source>
+                <target>Łączy witrynę z Twoją stroną na Facebooku i z powiązanym z nią profesjonalnym kontem Instagram: wykonuje się raz, a potem ponownie, jeśli dostęp zostanie cofnięty. Po zmianie nazwy konta Instagram połącz ponownie, aby zaktualizować link.</target>
+            </trans-unit>
+            <trans-unit id="to_3wK2">
+                <source>label.info_meta_not_configured</source>
+                <target>Najpierw podaj w konfiguracji identyfikator i sekret aplikacji Meta („social-meta-app-id” i „social-meta-app-secret”).</target>
+            </trans-unit>
+            <trans-unit id="C_Ulqfe">
+                <source>label.info_no_connected_network</source>
+                <target>Żadna sieć nie jest jeszcze połączona: dopóki tak jest, nic nie zostanie opublikowane.</target>
+            </trans-unit>
+            <trans-unit id="QGfKhEv">
+                <source>label.info_pinterest_connect</source>
+                <target>Łączy witrynę z firmowym kontem Pinterest: każdy wpis staje się pinem, z obrazem lub filmem i linkiem, na wybranej tablicy. Tokeny odnawiają się same co noc.</target>
+            </trans-unit>
+            <trans-unit id="tu1qmPl">
+                <source>label.info_pinterest_not_configured</source>
+                <target>Najpierw podaj w konfiguracji identyfikator i sekret aplikacji Pinterest („social-pinterest-client-id” i „social-pinterest-client-secret”).</target>
+            </trans-unit>
+            <trans-unit id="lZ1hyGi">
+                <source>label.info_share_buttons_disabled</source>
+                <target>Przyciski udostępniania są wyłączone w całej witrynie: żadna strona ich nie wyświetla, więc te ustawienia na razie nie mają wpływu.</target>
+            </trans-unit>
+            <trans-unit id="AuLTjz5">
+                <source>label.info_share_buttons_settings</source>
+                <target>Domyślne sieci i styl przycisków udostępniania - jeden zestaw, który można zastąpić na stronie blokiem „share_buttons_display”. Zmień aktywne sieci, ich kolejność i styl wyświetlania.</target>
+            </trans-unit>
+            <trans-unit id="k1q7HYe">
+                <source>label.info_social_calendar</source>
+                <target>Kalendarz wpisów: to, co już wysłano, i każdy nadchodzący wpis z datą i godziną. Kliknij wpis, aby go otworzyć, zatwierdzić lub opublikować od razu; przyciski u góry tworzą nowy wpis, przygotowują go z adresu URL, generują serię, otwierają serie lub szkice do zatwierdzenia.</target>
+            </trans-unit>
+            <trans-unit id="G03WcyU">
+                <source>label.info_social_connections</source>
+                <target>Sieci, z którymi łączy się witryna. Po połączeniu otrzymują wpisy przygotowane na ekranie „Kalendarz”, bez włączania innych ustawień. Google daje dostęp do opinii z wizytówki firmy.</target>
+            </trans-unit>
+            <trans-unit id="CJ1xpE7">
+                <source>label.info_social_content_change</source>
+                <target>„%title%”: wylosuj inną zawartość z tej samej kategorii lub wybierz spośród tych, które nie są ani zarezerwowane, ani opublikowane. Poprzednia zostaje zwolniona.</target>
+            </trans-unit>
+            <trans-unit id="Rj7wVTQ">
+                <source>label.info_social_drafts_review</source>
+                <target>Wszystkie nadchodzące wpisy do wybranego dnia, ze wszystkich serii, dzień po dniu: każdy sprawdzony, z zaznaczonymi sieciami, a potem zatwierdzony osobno, razem z zaznaczonymi lub wszystkie naraz.</target>
+            </trans-unit>
+            <trans-unit id="UuyJ_zq">
+                <source>label.info_social_highlights</source>
+                <target>Daty ważne dla witryny, jednorazowo lub co roku: plan nadchodzących dni wskazuje te, które nie mają wpisu.</target>
+            </trans-unit>
+            <trans-unit id="lvU0n1T">
+                <source>label.info_social_linkedin_page</source>
+                <target>To konto LinkedIn zarządza kilkoma stronami: wybierz tę, na której publikuje witryna.</target>
+            </trans-unit>
+            <trans-unit id="RKLGNte">
+                <source>label.info_social_links</source>
+                <target>Linki społecznościowe wyświetlane w stopce - jeden zestaw linków. Zmień listę, aby dodać lub usunąć sieć społecznościową albo zmienić kolejność.</target>
+            </trans-unit>
+            <trans-unit id="LYuSraW">
+                <source>label.info_social_media_pick</source>
+                <target>Zaznacz zdjęcia lub filmy witryny, które mają być dodane do „%title%”, po jego multimediach. Zdjęcie jest kopiowane do wpisu jako JPEG, film pozostaje filmem witryny. Najpierw zapisz wpis: niezapisane zmiany nie zostaną uwzględnione.</target>
+            </trans-unit>
+            <trans-unit id="eZ5rH.c">
+                <source>label.info_social_meta_page</source>
+                <target>To konto Facebook zarządza kilkoma stronami: wybierz tę, na której publikuje witryna. Konto Instagram to to, które Meta wiąże ze stroną; aby je zmienić, zmień to powiązanie w Meta Business Suite, a potem połącz ponownie.</target>
+            </trans-unit>
+            <trans-unit id="O2FzWfg">
+                <source>label.info_social_pinterest_board</source>
+                <target>Konto %name% ma kilka publicznych tablic: wybierz tę, na której witryna przypina.</target>
+            </trans-unit>
+            <trans-unit id="td4VA3T">
+                <source>label.info_social_post_prepare_url</source>
+                <target>Adres strony, tej witryny lub innej: jej tytuł, streszczenie i obraz udostępniania stają się wpisem do sprawdzenia przed publikacją.</target>
+            </trans-unit>
+            <trans-unit id="68T_uBv">
+                <source>label.info_social_series</source>
+                <target>Przygotowuje za jednym razem serię szkiców w regularnych odstępach. Pojawiają się w kalendarzu na czerwono: sprawdź je, popraw, a potem zatwierdź pojedynczo lub razem na stronie serii. Gdy seria zostanie wysłana, wygeneruj nową.</target>
+            </trans-unit>
+            <trans-unit id="eC05Jip">
+                <source>label.info_social_series_delete</source>
+                <target>„%title%”: jeszcze niewysłane wpisy do usunięcia: %cancelled%, już wysłane, zachowane poza serią: %kept%. Usunięcie jest nieodwracalne.</target>
+            </trans-unit>
+            <trans-unit id="UQgKT5o">
+                <source>label.info_social_series_prolong</source>
+                <target>„%title%”: dodatkowe szkice: %count%, z tymi samymi ustawieniami, po ostatnim wpisie z dnia %date%.</target>
+            </trans-unit>
+            <trans-unit id="6QJC8SM">
+                <source>label.info_social_series_review</source>
+                <target>Nadchodzące wpisy serii obok siebie: każdy sprawdzony, z zaznaczonymi sieciami, a potem zatwierdzony osobno lub razem z innymi.</target>
+            </trans-unit>
+            <trans-unit id="TwS1CzI">
+                <source>label.info_social_slots</source>
+                <target>Terminy publikacji w tygodniu. Kliknij termin, aby go otworzyć.</target>
+            </trans-unit>
+            <trans-unit id="WjZtbyj">
+                <source>label.info_tiktok_connect</source>
+                <target>Łączy witrynę z kontem TikTok: film z każdego wpisu jest tam publikowany, z tekstem wpisu jako opisem i z opcjami, których TikTok wymaga na ekranie wpisu. Tokeny odnawiają się same co noc.</target>
+            </trans-unit>
+            <trans-unit id="Q9cY5V4">
+                <source>label.info_tiktok_not_configured</source>
+                <target>Najpierw podaj w konfiguracji klucz i sekret aplikacji TikTok („social-tiktok-client-key” i „social-tiktok-client-secret”).</target>
+            </trans-unit>
+            <trans-unit id="E9Dv0_T">
+                <source>label.info_youtube_connect</source>
+                <target>Łączy witrynę z kanałem YouTube: wpis zawierający film jest tam wysyłany, jako Short, gdy film jest pionowy i trwa krócej niż trzy minuty.</target>
+            </trans-unit>
+            <trans-unit id="04m7CjR">
+                <source>label.info_youtube_not_configured</source>
+                <target>Najpierw podaj w konfiguracji identyfikator i sekret klienta OAuth Google („social-google-oauth-client-id” i „social-google-oauth-client-secret”), tego samego klienta co dla wizytówki Google.</target>
+            </trans-unit>
+            <trans-unit id="YtqDGiK">
+                <source>label.intro</source>
+                <target>Tekst wprowadzający</target>
+            </trans-unit>
+            <trans-unit id="4f9lXsG">
+                <source>label.intro_help</source>
+                <target>Wyświetlane na środku nad ikonami. Gdy pole jest puste, nic się nie wyświetla.</target>
+            </trans-unit>
+            <trans-unit id="y.9x3G.">
+                <source>label.label</source>
+                <target>Etykieta</target>
+            </trans-unit>
+            <trans-unit id="FBmE4L8">
+                <source>label.link_copied</source>
+                <target>Link skopiowany</target>
+            </trans-unit>
+            <trans-unit id="qW0z.EV">
+                <source>label.network</source>
+                <target>Sieć</target>
+            </trans-unit>
+            <trans-unit id="duvrD74">
+                <source>label.network_bluesky</source>
+                <target>Bluesky</target>
+            </trans-unit>
+            <trans-unit id="D77Jgwt">
+                <source>label.network_google</source>
+                <target>Wizytówka Google</target>
+            </trans-unit>
+            <trans-unit id="CUspUFH">
+                <source>label.network_instagram</source>
+                <target>Instagram bez strony</target>
+            </trans-unit>
+            <trans-unit id="aMSshQf">
+                <source>label.network_linkedin</source>
+                <target>LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="BgAx0DX">
+                <source>label.network_meta</source>
+                <target>Facebook i Instagram</target>
+            </trans-unit>
+            <trans-unit id="MnnG0dN">
+                <source>label.network_not_connected</source>
+                <target>%network% (brak połączenia)</target>
+            </trans-unit>
+            <trans-unit id="o71OlA1">
+                <source>label.network_off</source>
+                <target>brak połączenia</target>
+            </trans-unit>
+            <trans-unit id="tvLY2Yw">
+                <source>label.network_pinterest</source>
+                <target>Pinterest</target>
+            </trans-unit>
+            <trans-unit id="SBF0gXI">
+                <source>label.network_tiktok</source>
+                <target>TikTok</target>
+            </trans-unit>
+            <trans-unit id="ROhCU6T">
+                <source>label.network_youtube</source>
+                <target>YouTube</target>
+            </trans-unit>
+            <trans-unit id="NFkKnJC">
+                <source>label.networks</source>
+                <target>Sieci</target>
+            </trans-unit>
+            <trans-unit id="Fa3jTj1">
+                <source>label.preview</source>
+                <target>Podgląd</target>
+            </trans-unit>
+            <trans-unit id="TRS_z2w">
+                <source>label.shape</source>
+                <target>Kształt</target>
+            </trans-unit>
+            <trans-unit id="SUMjBUS">
+                <source>label.shape_circle</source>
+                <target>Okrąg</target>
+            </trans-unit>
+            <trans-unit id="29fwXaP">
+                <source>label.shape_ellipse</source>
+                <target>Elipsa</target>
+            </trans-unit>
+            <trans-unit id="OKH2tFU">
+                <source>label.shape_rounded</source>
+                <target>Zaokrąglony</target>
+            </trans-unit>
+            <trans-unit id="5MAcXvo">
+                <source>label.shape_square</source>
+                <target>Kwadrat</target>
+            </trans-unit>
+            <trans-unit id=".NVRNIf">
+                <source>label.shape_wide</source>
+                <target>Szeroki</target>
+            </trans-unit>
+            <trans-unit id="evThGHm">
+                <source>label.share_buttons_enable</source>
+                <target>Włącz je</target>
+            </trans-unit>
+            <trans-unit id="QGQ5OoP">
+                <source>label.share_buttons_settings</source>
+                <target>Przyciski udostępniania</target>
+            </trans-unit>
+            <trans-unit id="HxmLC3v">
+                <source>label.share_intro</source>
+                <target>Podoba Ci się ta strona? Udostępnij ją!</target>
+            </trans-unit>
+            <trans-unit id="YKoIXTJ">
+                <source>label.share_on</source>
+                <target>Udostępnij w sieci %network%</target>
+            </trans-unit>
+            <trans-unit id="ihLkvSa">
+                <source>label.social</source>
+                <target>Społeczności</target>
+            </trans-unit>
+            <trans-unit id="sEl8agd">
+                <source>label.social_calendar</source>
+                <target>Kalendarz</target>
+            </trans-unit>
+            <trans-unit id="s2WL6hD">
+                <source>label.social_calendar_approve_series</source>
+                <target>Zatwierdź serię (%count%)</target>
+            </trans-unit>
+            <trans-unit id="bSspzgN">
+                <source>label.social_calendar_close</source>
+                <target>Zamknij</target>
+            </trans-unit>
+            <trans-unit id="7W.yGmo">
+                <source>label.social_calendar_day</source>
+                <target>Dzień</target>
+            </trans-unit>
+            <trans-unit id="sUdZ_OX">
+                <source>label.social_calendar_delete</source>
+                <target>Usuń</target>
+            </trans-unit>
+            <trans-unit id="hYDcRDD">
+                <source>label.social_calendar_delete_confirm</source>
+                <target>Usunąć ten wpis? Nie zostanie wysłany.</target>
+            </trans-unit>
+            <trans-unit id="Cc91PTx">
+                <source>label.social_calendar_dialog_cancel</source>
+                <target>Anuluj</target>
+            </trans-unit>
+            <trans-unit id="N.h9cl0">
+                <source>label.social_calendar_dialog_close</source>
+                <target>OK</target>
+            </trans-unit>
+            <trans-unit id="k7nV2Ju">
+                <source>label.social_calendar_dialog_confirm</source>
+                <target>Potwierdź</target>
+            </trans-unit>
+            <trans-unit id="l0Dqa_D">
+                <source>label.social_calendar_drag_hint</source>
+                <target>Kliknij dwukrotnie przyszłą godzinę lub, w widoku miesiąca, dzień, aby napisać tam wpis; przeciągnij wpis na inną godzinę lub inny dzień, aby go przenieść, jego zatwierdzenie się nie zmienia.</target>
+            </trans-unit>
+            <trans-unit id="6NlEPFx">
+                <source>label.social_calendar_drop</source>
+                <target>Upuść tutaj obrazy lub filmy albo kliknij, aby je wybrać</target>
+            </trans-unit>
+            <trans-unit id="Pf81mFx">
+                <source>label.social_calendar_duplicate</source>
+                <target>Duplikuj</target>
+            </trans-unit>
+            <trans-unit id="6zf3y2m">
+                <source>label.social_calendar_edit_texts</source>
+                <target>Pełny ekran</target>
+            </trans-unit>
+            <trans-unit id="mGq6bLy">
+                <source>label.social_calendar_feed</source>
+                <target>Subskrybuj z kalendarza (Outlook, Evolution, Kalendarz Google)</target>
+            </trans-unit>
+            <trans-unit id="xkmGyUz">
+                <source>label.social_calendar_feed_create</source>
+                <target>Utwórz adres</target>
+            </trans-unit>
+            <trans-unit id="hK45uK1">
+                <source>label.social_calendar_feed_renew</source>
+                <target>Odnów adres</target>
+            </trans-unit>
+            <trans-unit id="9jS6kqH">
+                <source>label.social_calendar_has_video</source>
+                <target>Towarzyszy mu film</target>
+            </trans-unit>
+            <trans-unit id="GP4H_YZ">
+                <source>label.social_calendar_media_play</source>
+                <target>Odtwórz film</target>
+            </trans-unit>
+            <trans-unit id="ok5Kn2u">
+                <source>label.social_calendar_media_remove</source>
+                <target>Usuń ten element</target>
+            </trans-unit>
+            <trans-unit id="8DF.bv2">
+                <source>label.social_calendar_media_remove_confirm</source>
+                <target>Usunąć ten element z wpisu?</target>
+            </trans-unit>
+            <trans-unit id="I.gKrUL">
+                <source>label.social_calendar_media_zoom</source>
+                <target>Powiększ</target>
+            </trans-unit>
+            <trans-unit id="quz2fN2">
+                <source>label.social_calendar_month</source>
+                <target>Miesiąc</target>
+            </trans-unit>
+            <trans-unit id="o6LGnzr">
+                <source>label.social_calendar_move_failed</source>
+                <target>Przeniesienie nie zostało zapisane. Strona zostanie odświeżona.</target>
+            </trans-unit>
+            <trans-unit id="kH3__25">
+                <source>label.social_calendar_new</source>
+                <target>Nowy wpis</target>
+            </trans-unit>
+            <trans-unit id="NUU5AmN">
+                <source>label.social_calendar_next</source>
+                <target>Dalej</target>
+            </trans-unit>
+            <trans-unit id="7xBlqmM">
+                <source>label.social_calendar_open_failed</source>
+                <target>Nie udało się otworzyć tego wpisu: być może w międzyczasie został usunięty.</target>
+            </trans-unit>
+            <trans-unit id="cr3425p">
+                <source>label.social_calendar_options_pending</source>
+                <target>Ustaw opcje %network% na ekranie wpisu</target>
+            </trans-unit>
+            <trans-unit id="m2MIvc9">
+                <source>label.social_calendar_panel_next</source>
+                <target>Następny wpis serii</target>
+            </trans-unit>
+            <trans-unit id="tHvvxwV">
+                <source>label.social_calendar_panel_previous</source>
+                <target>Poprzedni wpis serii</target>
+            </trans-unit>
+            <trans-unit id="oZ_OaKV">
+                <source>label.social_calendar_plan</source>
+                <target>Zmień termin</target>
+            </trans-unit>
+            <trans-unit id="mVWRLZ8">
+                <source>label.social_calendar_plan_at</source>
+                <target>Publikacja zaplanowana na</target>
+            </trans-unit>
+            <trans-unit id="x_A7kw0">
+                <source>label.social_calendar_previous</source>
+                <target>Wstecz</target>
+            </trans-unit>
+            <trans-unit id="S_ODLRf">
+                <source>label.social_calendar_retry</source>
+                <target>Opublikuj ponownie w sieci %network%</target>
+            </trans-unit>
+            <trans-unit id="ceizl1c">
+                <source>label.social_calendar_retry_comment</source>
+                <target>Wyślij ponownie komentarz do sieci %network%</target>
+            </trans-unit>
+            <trans-unit id="rQdsc_U">
+                <source>label.social_calendar_retry_failed</source>
+                <target>Nie udało się ponownie wysłać wpisu.</target>
+            </trans-unit>
+            <trans-unit id="3xEccVy">
+                <source>label.social_calendar_retry_nothing</source>
+                <target>Nie ma nic do ponownego wysłania w tej sieci: odśwież stronę.</target>
+            </trans-unit>
+            <trans-unit id="IlTsjzj">
+                <source>label.social_calendar_retry_reshare</source>
+                <target>Ponów udostępnienie w sieci %network%</target>
+            </trans-unit>
+            <trans-unit id="rVjecu_">
+                <source>label.social_calendar_retry_story</source>
+                <target>Wyślij ponownie relację do sieci %network%</target>
+            </trans-unit>
+            <trans-unit id="Tbz6Hmi">
+                <source>label.social_calendar_save_networks</source>
+                <target>Zapisz sieci</target>
+            </trans-unit>
+            <trans-unit id="D8RSkan">
+                <source>label.social_calendar_save_texts</source>
+                <target>Zapisz teksty</target>
+            </trans-unit>
+            <trans-unit id="Oh3g0mi">
+                <source>label.social_calendar_series_view</source>
+                <target>Zobacz serię</target>
+            </trans-unit>
+            <trans-unit id="fjAINU5">
+                <source>label.social_calendar_shared_failed</source>
+                <target>Nieodczytane współdzielone kalendarze: %count%</target>
+            </trans-unit>
+            <trans-unit id="Gtmv2ay">
+                <source>label.social_calendar_shared_invalid</source>
+                <target>Nieczytelny kanał witryny %site%</target>
+            </trans-unit>
+            <trans-unit id="Yhxhwl0">
+                <source>label.social_calendar_shared_malformed</source>
+                <target>Wpis „%site%” bez prawidłowego adresu kanału</target>
+            </trans-unit>
+            <trans-unit id="hr3egGJ">
+                <source>label.social_calendar_shared_refused</source>
+                <target>Kalendarz witryny %site%: adres odrzucony, wklej go ponownie z tej witryny</target>
+            </trans-unit>
+            <trans-unit id="1SxQDNO">
+                <source>label.social_calendar_shared_unreachable</source>
+                <target>Kalendarz witryny %site% jest nieosiągalny</target>
+            </trans-unit>
+            <trans-unit id="q59uuo1">
+                <source>label.social_calendar_state_approved</source>
+                <target>Zatwierdzony</target>
+            </trans-unit>
+            <trans-unit id="XoPg4k5">
+                <source>label.social_calendar_state_draft</source>
+                <target>Do zatwierdzenia</target>
+            </trans-unit>
+            <trans-unit id="T6Xt2Wg">
+                <source>label.social_calendar_state_failed</source>
+                <target>Niepowodzenie</target>
+            </trans-unit>
+            <trans-unit id="gifHQBY">
+                <source>label.social_calendar_state_failed_on</source>
+                <target>Niepowodzenie: %networks%</target>
+            </trans-unit>
+            <trans-unit id="1FWwu6R">
+                <source>label.social_calendar_state_published</source>
+                <target>Opublikowany</target>
+            </trans-unit>
+            <trans-unit id="yJ1wHuh">
+                <source>label.social_calendar_text_empty</source>
+                <target>tekst nie może być pusty.</target>
+            </trans-unit>
+            <trans-unit id=".wi1q9a">
+                <source>label.social_calendar_text_refused</source>
+                <target>%network%: %reason%</target>
+            </trans-unit>
+            <trans-unit id="Ai8R5VZ">
+                <source>label.social_calendar_texts_failed</source>
+                <target>Teksty nie zostały zapisane.</target>
+            </trans-unit>
+            <trans-unit id="PBdq0dl">
+                <source>label.social_calendar_texts_saved</source>
+                <target>Teksty zapisane.</target>
+            </trans-unit>
+            <trans-unit id="zGk8.GX">
+                <source>label.social_calendar_today</source>
+                <target>Dziś</target>
+            </trans-unit>
+            <trans-unit id="6sKyWv4">
+                <source>label.social_calendar_upload_refused</source>
+                <target>%name%: ten plik nie jest obsługiwanym obrazem ani filmem albo nie dotarł w całości. Nic nie zostało dodane.</target>
+            </trans-unit>
+            <trans-unit id="X6hDpRL">
+                <source>label.social_calendar_uploading</source>
+                <target>Wysyłanie…</target>
+            </trans-unit>
+            <trans-unit id="9cqH5Ke">
+                <source>label.social_calendar_week</source>
+                <target>Tydzień</target>
+            </trans-unit>
+            <trans-unit id="J4QK2iR">
+                <source>label.social_connections</source>
+                <target>Połączenia</target>
+            </trans-unit>
+            <trans-unit id="FPjmrw6">
+                <source>label.social_content_all_scopes</source>
+                <target>Wszystkie kategorie</target>
+            </trans-unit>
+            <trans-unit id="hFURYrF">
+                <source>label.social_content_change</source>
+                <target>Zmień zawartość</target>
+            </trans-unit>
+            <trans-unit id="2RhuuI2">
+                <source>label.social_content_choose</source>
+                <target>Wybierz tę</target>
+            </trans-unit>
+            <trans-unit id="uLb8Dsy">
+                <source>label.social_content_none</source>
+                <target>Brak wolnej zawartości.</target>
+            </trans-unit>
+            <trans-unit id=".AP7YxM">
+                <source>label.social_content_redraw</source>
+                <target>Wylosuj inną</target>
+            </trans-unit>
+            <trans-unit id="CPMj.aO">
+                <source>label.social_drafts_due</source>
+                <target>Wpisy, które w ciągu 24 godzin mają jeszcze sieć ze szkicem: %count%</target>
+            </trans-unit>
+            <trans-unit id="yjMBwsH">
+                <source>label.social_drafts_review</source>
+                <target>Szkice do zatwierdzenia</target>
+            </trans-unit>
+            <trans-unit id="0fwXRbF">
+                <source>label.social_drafts_review_approve_all</source>
+                <target>Zatwierdź wszystko (%count%)</target>
+            </trans-unit>
+            <trans-unit id="FJUYCpZ">
+                <source>label.social_drafts_review_approve_all_confirm</source>
+                <target>Zatwierdzić szkice z tego okresu (%count%), każdy na jego termin?</target>
+            </trans-unit>
+            <trans-unit id="DM20_Gv">
+                <source>label.social_drafts_review_empty</source>
+                <target>Brak nadchodzących wpisów w tym okresie.</target>
+            </trans-unit>
+            <trans-unit id="U0MrjEY">
+                <source>label.social_drafts_review_menu</source>
+                <target>Szkice do zatwierdzenia</target>
+            </trans-unit>
+            <trans-unit id="4x1kfEJ">
+                <source>label.social_drafts_review_period</source>
+                <target>Od %from% do %until%: do zatwierdzenia: %to_approve%, zatwierdzone: %approved%</target>
+            </trans-unit>
+            <trans-unit id="XGCvNAR">
+                <source>label.social_drafts_review_until</source>
+                <target>Do</target>
+            </trans-unit>
+            <trans-unit id="FVl8DfW">
+                <source>label.social_drafts_review_until_submit</source>
+                <target>Pokaż</target>
+            </trans-unit>
+            <trans-unit id="Uh22XWf">
+                <source>label.social_highlight_day</source>
+                <target>Dzień</target>
+            </trans-unit>
+            <trans-unit id="M0PKvaS">
+                <source>label.social_highlight_edit</source>
+                <target>Zmień ważną datę</target>
+            </trans-unit>
+            <trans-unit id="BFfb7um">
+                <source>label.social_highlight_instructions</source>
+                <target>Wskazówka</target>
+            </trans-unit>
+            <trans-unit id="eLPze79">
+                <source>label.social_highlight_new</source>
+                <target>Dodaj ważną datę</target>
+            </trans-unit>
+            <trans-unit id="YrmUdSx">
+                <source>label.social_highlight_title</source>
+                <target>Tytuł</target>
+            </trans-unit>
+            <trans-unit id="MgRvbn5">
+                <source>label.social_highlight_yearly</source>
+                <target>Co roku</target>
+            </trans-unit>
+            <trans-unit id="wuRGyoM">
+                <source>label.social_highlights</source>
+                <target>Ważne daty</target>
+            </trans-unit>
+            <trans-unit id="Mo2pr83">
+                <source>label.social_highlights_none</source>
+                <target>Na razie brak ważnych dat.</target>
+            </trans-unit>
+            <trans-unit id="hqYGPbp">
+                <source>label.social_linkedin_page</source>
+                <target>Wybierz stronę LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="XCvVrcB">
+                <source>label.social_linkedin_page_current</source>
+                <target>Obecna strona</target>
+            </trans-unit>
+            <trans-unit id="MBLODuu">
+                <source>label.social_linkedin_page_pick</source>
+                <target>Wybierz tę stronę</target>
+            </trans-unit>
+            <trans-unit id="Eyn1gXP">
+                <source>label.social_links</source>
+                <target>Sieci społecznościowe</target>
+            </trans-unit>
+            <trans-unit id="WW4VPUW">
+                <source>label.social_links_none</source>
+                <target>Na razie brak linków</target>
+            </trans-unit>
+            <trans-unit id="w1pJ779">
+                <source>label.social_media_alt</source>
+                <target>Opis (tekst alternatywny)</target>
+            </trans-unit>
+            <trans-unit id="Z_lnag3">
+                <source>label.social_media_file</source>
+                <target>Plik</target>
+            </trans-unit>
+            <trans-unit id="CbaMOYf">
+                <source>label.social_media_image_too_big</source>
+                <target>zdjęcie przekracza %max% MB</target>
+            </trans-unit>
+            <trans-unit id="bJsgnXw">
+                <source>label.social_media_network</source>
+                <target>Sieć</target>
+            </trans-unit>
+            <trans-unit id="DDIce8Y">
+                <source>label.social_media_network_all</source>
+                <target>Wszystkie sieci</target>
+            </trans-unit>
+            <trans-unit id="LLCgoW3">
+                <source>label.social_media_network_unticked</source>
+                <target>już niezaznaczona</target>
+            </trans-unit>
+            <trans-unit id="f6SQAxN">
+                <source>label.social_media_no_mix</source>
+                <target>zdjęć i filmu nie można łączyć w jednym wpisie</target>
+            </trans-unit>
+            <trans-unit id="yL9PkO5">
+                <source>label.social_media_no_video</source>
+                <target>bez filmów</target>
+            </trans-unit>
+            <trans-unit id="jAaAgEa">
+                <source>label.social_media_one_video</source>
+                <target>tylko jeden film na wpis</target>
+            </trans-unit>
+            <trans-unit id="dEEIWOF">
+                <source>label.social_media_pick</source>
+                <target>Dodaj z witryny</target>
+            </trans-unit>
+            <trans-unit id="feTTKlo">
+                <source>label.social_media_pick_none</source>
+                <target>Brak multimediów.</target>
+            </trans-unit>
+            <trans-unit id="t3sCURf">
+                <source>label.social_media_pick_search</source>
+                <target>Szukaj po tytule</target>
+            </trans-unit>
+            <trans-unit id="4iYsdqL">
+                <source>label.social_media_pick_submit</source>
+                <target>Dodaj do wpisu</target>
+            </trans-unit>
+            <trans-unit id="wtfHnvu">
+                <source>label.social_media_position</source>
+                <target>Kolejność</target>
+            </trans-unit>
+            <trans-unit id="R0yQQrM">
+                <source>label.social_media_required</source>
+                <target>wymagane jest zdjęcie lub film</target>
+            </trans-unit>
+            <trans-unit id="QH5X4ep">
+                <source>label.social_media_too_many</source>
+                <target>maksymalna liczba zdjęć: %max%</target>
+            </trans-unit>
+            <trans-unit id="RuMGVAu">
+                <source>label.social_media_video_required</source>
+                <target>Ta sieć przyjmuje tylko filmy: dodaj film do wpisu.</target>
+            </trans-unit>
+            <trans-unit id="kXejKxZ">
+                <source>label.social_media_video_too_big</source>
+                <target>film przekracza %max% MB</target>
+            </trans-unit>
+            <trans-unit id="U70TJeB">
+                <source>label.social_media_video_too_long</source>
+                <target>film trwa dłużej niż %max% min</target>
+            </trans-unit>
+            <trans-unit id="aFKhq.k">
+                <source>label.social_media_video_too_short</source>
+                <target>film trwa krócej niż %min% s</target>
+            </trans-unit>
+            <trans-unit id="Ehl11pZ">
+                <source>label.social_media_video_type</source>
+                <target>film przyjmowany tylko w formacie %types%</target>
+            </trans-unit>
+            <trans-unit id="kbi4aVg">
+                <source>label.social_meta_page</source>
+                <target>Wybierz stronę</target>
+            </trans-unit>
+            <trans-unit id="ywnN0CZ">
+                <source>label.social_meta_page_current</source>
+                <target>Obecna strona</target>
+            </trans-unit>
+            <trans-unit id="Q9Z8sF0">
+                <source>label.social_meta_page_instagram_linked</source>
+                <target>Powiązane profesjonalne konto Instagram</target>
+            </trans-unit>
+            <trans-unit id="O.QWmc1">
+                <source>label.social_meta_page_pick</source>
+                <target>Wybierz tę stronę</target>
+            </trans-unit>
+            <trans-unit id="L3B3.jU">
+                <source>label.social_pinterest_board</source>
+                <target>Wybierz tablicę Pinterest</target>
+            </trans-unit>
+            <trans-unit id="Ic7_UrU">
+                <source>label.social_pinterest_board_current</source>
+                <target>Obecna tablica</target>
+            </trans-unit>
+            <trans-unit id="iLpaHNv">
+                <source>label.social_pinterest_board_pick</source>
+                <target>Wybierz tę tablicę</target>
+            </trans-unit>
+            <trans-unit id="z6GkQvQ">
+                <source>label.social_plan_tone</source>
+                <target>Ton</target>
+            </trans-unit>
+            <trans-unit id="yn8Otuj">
+                <source>label.social_plan_tone_none</source>
+                <target>Nie określono tonu: ustawia się go w konfiguracji witryny (social-ai-guidelines).</target>
+            </trans-unit>
+            <trans-unit id="tiqhi.Y">
+                <source>label.social_post</source>
+                <target>Wpis</target>
+            </trans-unit>
+            <trans-unit id="cCYS3xz">
+                <source>label.social_post_approve</source>
+                <target>Zatwierdź</target>
+            </trans-unit>
+            <trans-unit id="1K_xpba">
+                <source>label.social_post_comment</source>
+                <target>Pierwszy komentarz</target>
+            </trans-unit>
+            <trans-unit id="BDnUgUx">
+                <source>label.social_post_created_at</source>
+                <target>Przygotowano</target>
+            </trans-unit>
+            <trans-unit id="SKEd7Fa">
+                <source>label.social_post_failed_help</source>
+                <target>Odrzucony przez sieć: %error%</target>
+            </trans-unit>
+            <trans-unit id="2vvsd7Y">
+                <source>label.social_post_locale</source>
+                <target>Język</target>
+            </trans-unit>
+            <trans-unit id="3pF3BRH">
+                <source>label.social_post_medias</source>
+                <target>Zdjęcia i filmy</target>
+            </trans-unit>
+            <trans-unit id="kXR9uwq">
+                <source>label.social_post_minute_held</source>
+                <target>Ten moment jest już zajęty przez „%title%”: dwa wpisy nigdy nie są wysyłane w tej samej minucie.</target>
+            </trans-unit>
+            <trans-unit id="6O9YNYV">
+                <source>label.social_post_networks</source>
+                <target>Sieci</target>
+            </trans-unit>
+            <trans-unit id=".4ENbZd">
+                <source>label.social_post_planned_at</source>
+                <target>Zaplanowano na</target>
+            </trans-unit>
+            <trans-unit id="1wEVf6X">
+                <source>label.social_post_prepare</source>
+                <target>Przygotuj</target>
+            </trans-unit>
+            <trans-unit id="Ajfb2GE">
+                <source>label.social_post_prepare_url</source>
+                <target>Z adresu URL</target>
+            </trans-unit>
+            <trans-unit id="0b4w2zz">
+                <source>label.social_post_publish</source>
+                <target>Opublikuj</target>
+            </trans-unit>
+            <trans-unit id="dW0chIk">
+                <source>label.social_post_repost_help</source>
+                <target>Udostępnia ponownie wpis konta %account% z linkiem tego wpisu: ten tekst nigdy nie jest wysyłany.</target>
+            </trans-unit>
+            <trans-unit id="pvdNhMC">
+                <source>label.social_post_reshare</source>
+                <target>Udostępnij ponownie na moim profilu</target>
+            </trans-unit>
+            <trans-unit id="k5F77xT">
+                <source>label.social_post_retry</source>
+                <target>Ponów wysyłkę wpisu</target>
+            </trans-unit>
+            <trans-unit id="kOWAu6X">
+                <source>label.social_post_retry_edit</source>
+                <target>Otwórz, aby poprawić</target>
+            </trans-unit>
+            <trans-unit id="Xl5hMfH">
+                <source>label.social_post_retry_none</source>
+                <target>Żadna sieć go nie odrzuciła: nie ma czego ponawiać.</target>
+            </trans-unit>
+            <trans-unit id="mOYoCdT">
+                <source>label.social_post_retry_submit</source>
+                <target>Ponów teraz</target>
+            </trans-unit>
+            <trans-unit id="bFuD5Vi">
+                <source>label.social_post_send_on</source>
+                <target>Opublikuj w</target>
+            </trans-unit>
+            <trans-unit id="3sXk__W">
+                <source>label.social_post_status_approved</source>
+                <target>Zatwierdzony</target>
+            </trans-unit>
+            <trans-unit id="NEMzvnD">
+                <source>label.social_post_status_draft</source>
+                <target>Szkic</target>
+            </trans-unit>
+            <trans-unit id="tucv7yH">
+                <source>label.social_post_status_failed</source>
+                <target>Niepowodzenie</target>
+            </trans-unit>
+            <trans-unit id="1TUVASP">
+                <source>label.social_post_status_published</source>
+                <target>Opublikowany</target>
+            </trans-unit>
+            <trans-unit id="LOFdBAg">
+                <source>label.social_post_story</source>
+                <target>Także jako relacja</target>
+            </trans-unit>
+            <trans-unit id="dlGt4a2">
+                <source>label.social_post_text</source>
+                <target>Tekst</target>
+            </trans-unit>
+            <trans-unit id="HcZTdf9">
+                <source>label.social_post_text_help</source>
+                <target>Maksymalna liczba znaków: %max%.</target>
+            </trans-unit>
+            <trans-unit id="bn7.hzs">
+                <source>label.social_post_title</source>
+                <target>Treść</target>
+            </trans-unit>
+            <trans-unit id="3.CrzT8">
+                <source>label.social_post_unapprove</source>
+                <target>Przywróć jako szkic</target>
+            </trans-unit>
+            <trans-unit id="L40zOCk">
+                <source>label.social_post_url</source>
+                <target>Adres</target>
+            </trans-unit>
+            <trans-unit id="ie73Hib">
+                <source>label.social_posts</source>
+                <target>Wpisy</target>
+            </trans-unit>
+            <trans-unit id="BOri2_L">
+                <source>label.social_sample_review_answered_author</source>
+                <target>Nadia Berthomieu</target>
+            </trans-unit>
+            <trans-unit id="lnVv1gI">
+                <source>label.social_sample_review_answered_comment</source>
+                <target>Trafiliśmy tu przypadkiem, przechodząc obok, i bardzo się cieszymy, że się zatrzymaliśmy. Ktoś poświęcił czas, żeby nam wszystko wyjaśnić, bez namawiania do zakupu.</target>
+            </trans-unit>
+            <trans-unit id="Bbw1Ga1">
+                <source>label.social_sample_review_answered_reply</source>
+                <target>Dziękujemy, Nadio, do zobaczenia wkrótce. Zapraszamy o każdej porze, nawet bez zakupów.</target>
+            </trans-unit>
+            <trans-unit id="gAkADpU">
+                <source>label.social_sample_review_waiting_author</source>
+                <target>Thierry Combaz</target>
+            </trans-unit>
+            <trans-unit id="LlZoHrF">
+                <source>label.social_sample_review_waiting_comment</source>
+                <target>Praca jest solidna, nie mam nic do zarzucenia. Za to w soboty trudno zaparkować przed wejściem.</target>
+            </trans-unit>
+            <trans-unit id="xyJjbQD">
+                <source>label.social_series_all_sources</source>
+                <target>Treści witryny</target>
+            </trans-unit>
+            <trans-unit id="_olmR8R">
+                <source>label.social_series_count</source>
+                <target>Liczba wpisów</target>
+            </trans-unit>
+            <trans-unit id="P.6OKDc">
+                <source>label.social_series_delete</source>
+                <target>Usuń serię</target>
+            </trans-unit>
+            <trans-unit id="NMEQBct">
+                <source>label.social_series_frequency</source>
+                <target>Rytm</target>
+            </trans-unit>
+            <trans-unit id="oCTC_nE">
+                <source>label.social_series_frequency_days</source>
+                <target>Co N dni</target>
+            </trans-unit>
+            <trans-unit id="rNFxPxN">
+                <source>label.social_series_frequency_month</source>
+                <target>Co miesiąc</target>
+            </trans-unit>
+            <trans-unit id="OA845Cz">
+                <source>label.social_series_frequency_weekdays</source>
+                <target>W wybrane dni tygodnia</target>
+            </trans-unit>
+            <trans-unit id="LZyHW4t">
+                <source>label.social_series_generate</source>
+                <target>Wygeneruj serię</target>
+            </trans-unit>
+            <trans-unit id="D1GuluD">
+                <source>label.social_series_interval</source>
+                <target>Co</target>
+            </trans-unit>
+            <trans-unit id="7rBrUdC">
+                <source>label.social_series_media</source>
+                <target>Zdjęcie lub film</target>
+            </trans-unit>
+            <trans-unit id="Iq_6JNH">
+                <source>label.social_series_mode</source>
+                <target>Teksty</target>
+            </trans-unit>
+            <trans-unit id="W_3Bcge">
+                <source>label.social_series_mode_ai</source>
+                <target>Napisane przez AI na podstawie wskazówki</target>
+            </trans-unit>
+            <trans-unit id="HFEEXZa">
+                <source>label.social_series_mode_source</source>
+                <target>Kolejne treści witryny (galeria, strony…)</target>
+            </trans-unit>
+            <trans-unit id="Sm7UvXD">
+                <source>label.social_series_mode_text</source>
+                <target>Ten sam tekst dla wszystkich</target>
+            </trans-unit>
+            <trans-unit id="UI867RG">
+                <source>label.social_series_prolong</source>
+                <target>Przedłuż serię</target>
+            </trans-unit>
+            <trans-unit id="hCTzTyg">
+                <source>label.social_series_review_all</source>
+                <target>Wszystkie (%count%)</target>
+            </trans-unit>
+            <trans-unit id="T.CHxdk">
+                <source>label.social_series_review_approve_picked</source>
+                <target>Zatwierdź zaznaczone</target>
+            </trans-unit>
+            <trans-unit id="faaOpFd">
+                <source>label.social_series_review_approved</source>
+                <target>Zatwierdzone (%count%)</target>
+            </trans-unit>
+            <trans-unit id="KlrVFwi">
+                <source>label.social_series_review_approved_button</source>
+                <target>Zatwierdzony</target>
+            </trans-unit>
+            <trans-unit id="YJGoSRF">
+                <source>label.social_series_review_empty</source>
+                <target>Brak nadchodzących wpisów w tej serii.</target>
+            </trans-unit>
+            <trans-unit id="tJaYuhR">
+                <source>label.social_series_review_ended</source>
+                <target>Zakończone serie (%count%)</target>
+            </trans-unit>
+            <trans-unit id="d35TKuO">
+                <source>label.social_series_review_ended_at</source>
+                <target>zakończona %date%</target>
+            </trans-unit>
+            <trans-unit id="kVjSgHZ">
+                <source>label.social_series_review_last</source>
+                <target>Ostatni wpis: %date%</target>
+            </trans-unit>
+            <trans-unit id="B075NnB">
+                <source>label.social_series_review_menu</source>
+                <target>Serie</target>
+            </trans-unit>
+            <trans-unit id="Uhp7wZ6">
+                <source>label.social_series_review_no_image</source>
+                <target>Bez obrazu</target>
+            </trans-unit>
+            <trans-unit id="5ej7CCE">
+                <source>label.social_series_review_others</source>
+                <target>Bieżące serie</target>
+            </trans-unit>
+            <trans-unit id="mNaPyds">
+                <source>label.social_series_review_pick</source>
+                <target>Zaznacz „%title%”</target>
+            </trans-unit>
+            <trans-unit id="vQDK.B_">
+                <source>label.social_series_review_pick_all</source>
+                <target>Zaznacz wszystko</target>
+            </trans-unit>
+            <trans-unit id="Rfyxs7q">
+                <source>label.social_series_review_repost</source>
+                <target>Ponowne udostępnienie: %account%</target>
+            </trans-unit>
+            <trans-unit id="ZZMxgeB">
+                <source>label.social_series_review_skipped</source>
+                <target>Wpisy, które nie były już nadchodzącymi szkicami, pozostawione bez zmian: %count%.</target>
+            </trans-unit>
+            <trans-unit id="jgSzGJ0">
+                <source>label.social_series_review_text</source>
+                <target>Tekst serii, używany w każdym wpisie</target>
+            </trans-unit>
+            <trans-unit id="c6beyQV">
+                <source>label.social_series_review_to_approve</source>
+                <target>Do zatwierdzenia (%count%)</target>
+            </trans-unit>
+            <trans-unit id="qCi9qFI">
+                <source>label.social_series_sources</source>
+                <target>Treści</target>
+            </trans-unit>
+            <trans-unit id="IfcRk0.">
+                <source>label.social_series_start</source>
+                <target>Pierwszy wpis</target>
+            </trans-unit>
+            <trans-unit id="qsVRukQ">
+                <source>label.social_series_story</source>
+                <target>Także jako relacja</target>
+            </trans-unit>
+            <trans-unit id="UKWcsrC">
+                <source>label.social_series_submit</source>
+                <target>Wygeneruj szkice</target>
+            </trans-unit>
+            <trans-unit id="i7_9dBk">
+                <source>label.social_series_text</source>
+                <target>Tekst lub wskazówka</target>
+            </trans-unit>
+            <trans-unit id="tZ0rqIs">
+                <source>label.social_series_text_required</source>
+                <target>Napisz tekst lub wskazówkę.</target>
+            </trans-unit>
+            <trans-unit id="q8ovzU6">
+                <source>label.social_series_weekday_1</source>
+                <target>poniedziałek</target>
+            </trans-unit>
+            <trans-unit id="SWNLeBx">
+                <source>label.social_series_weekday_2</source>
+                <target>wtorek</target>
+            </trans-unit>
+            <trans-unit id="bt1UcVO">
+                <source>label.social_series_weekday_3</source>
+                <target>środa</target>
+            </trans-unit>
+            <trans-unit id=".htUwlJ">
+                <source>label.social_series_weekday_4</source>
+                <target>czwartek</target>
+            </trans-unit>
+            <trans-unit id="mSnumel">
+                <source>label.social_series_weekday_5</source>
+                <target>piątek</target>
+            </trans-unit>
+            <trans-unit id="eoBgU68">
+                <source>label.social_series_weekday_6</source>
+                <target>sobota</target>
+            </trans-unit>
+            <trans-unit id="OCRQTTx">
+                <source>label.social_series_weekday_7</source>
+                <target>niedziela</target>
+            </trans-unit>
+            <trans-unit id="ax51BiJ">
+                <source>label.social_series_weekdays</source>
+                <target>Dni</target>
+            </trans-unit>
+            <trans-unit id="6prrGwu">
+                <source>label.social_series_weekdays_required</source>
+                <target>Zaznacz co najmniej jeden dzień tygodnia.</target>
+            </trans-unit>
+            <trans-unit id="vTSiaj4">
+                <source>label.social_slot_clash</source>
+                <target>Ta sama minuta co: %slots%</target>
+            </trans-unit>
+            <trans-unit id="tIiuu1x">
+                <source>label.social_slot_edit</source>
+                <target>Zmień termin</target>
+            </trans-unit>
+            <trans-unit id="EM5JfCR">
+                <source>label.social_slot_instructions</source>
+                <target>Wskazówka</target>
+            </trans-unit>
+            <trans-unit id="EgHh_wY">
+                <source>label.social_slot_key</source>
+                <target>Klucz do importu</target>
+            </trans-unit>
+            <trans-unit id="0sfUu_U">
+                <source>label.social_slot_label</source>
+                <target>Nazwa terminu</target>
+            </trans-unit>
+            <trans-unit id="c1ew3Vg">
+                <source>label.social_slot_missing</source>
+                <target>To pole jest wymagane przy wybranej częstotliwości.</target>
+            </trans-unit>
+            <trans-unit id="DbfLLYb">
+                <source>label.social_slot_month_day</source>
+                <target>Dzień miesiąca</target>
+            </trans-unit>
+            <trans-unit id="zeuWXNa">
+                <source>label.social_slot_month_day_short</source>
+                <target>%day%. dnia miesiąca</target>
+            </trans-unit>
+            <trans-unit id="K3LNbJD">
+                <source>label.social_slot_new</source>
+                <target>Nowy termin</target>
+            </trans-unit>
+            <trans-unit id="FDeiXkb">
+                <source>label.social_slot_pace</source>
+                <target>Częstotliwość</target>
+            </trans-unit>
+            <trans-unit id="gtCl62r">
+                <source>label.social_slot_pace_fortnight</source>
+                <target>Co dwa tygodnie</target>
+            </trans-unit>
+            <trans-unit id="dDaQZPV">
+                <source>label.social_slot_pace_month_day</source>
+                <target>Raz w miesiącu, o stałej dacie</target>
+            </trans-unit>
+            <trans-unit id="gZUmcel">
+                <source>label.social_slot_pace_month_rank</source>
+                <target>Raz w miesiącu, w wybrany z kolei dzień</target>
+            </trans-unit>
+            <trans-unit id="RaGID0E">
+                <source>label.social_slot_pace_week</source>
+                <target>Co tydzień</target>
+            </trans-unit>
+            <trans-unit id="cJ8I9kO">
+                <source>label.social_slot_rank</source>
+                <target>Który z kolei w miesiącu</target>
+            </trans-unit>
+            <trans-unit id="WOG4hXo">
+                <source>label.social_slot_rank_1</source>
+                <target>1.</target>
+            </trans-unit>
+            <trans-unit id="D5algYP">
+                <source>label.social_slot_rank_2</source>
+                <target>2.</target>
+            </trans-unit>
+            <trans-unit id="D5aUYmt">
+                <source>label.social_slot_rank_3</source>
+                <target>3.</target>
+            </trans-unit>
+            <trans-unit id="Q7NTxkM">
+                <source>label.social_slot_rank_4</source>
+                <target>4.</target>
+            </trans-unit>
+            <trans-unit id="5x5ZV7K">
+                <source>label.social_slot_rank_last</source>
+                <target>Ostatni</target>
+            </trans-unit>
+            <trans-unit id="Ezf3G30">
+                <source>label.social_slot_series</source>
+                <target>Seria przedłużana w tym terminie</target>
+            </trans-unit>
+            <trans-unit id="OnesdLu">
+                <source>label.social_slot_starts_on</source>
+                <target>Pierwszy tydzień</target>
+            </trans-unit>
+            <trans-unit id="ufaZLKK">
+                <source>label.social_slot_time</source>
+                <target>Godzina</target>
+            </trans-unit>
+            <trans-unit id="AKl_Ij9">
+                <source>label.social_slot_weekday</source>
+                <target>Dzień</target>
+            </trans-unit>
+            <trans-unit id="y57XJtU">
+                <source>label.social_slots</source>
+                <target>Plan komunikacji</target>
+            </trans-unit>
+            <trans-unit id="GD6uz0h">
+                <source>label.social_slots_none</source>
+                <target>Na razie brak terminów: dodaj pierwszy za pomocą formularza.</target>
+            </trans-unit>
+            <trans-unit id="auiEfOB">
+                <source>label.social_slots_off</source>
+                <target>Szkice poza terminem: %count%</target>
+            </trans-unit>
+            <trans-unit id="zJXlNFv">
+                <source>label.social_slots_on</source>
+                <target>Szkice w swoich terminach</target>
+            </trans-unit>
+            <trans-unit id="caT4.08">
+                <source>label.social_slots_relay</source>
+                <target>Dopasuj szkice</target>
+            </trans-unit>
+            <trans-unit id="eO1TOZd">
+                <source>label.social_slots_series</source>
+                <target>Serie przedłużane w terminach</target>
+            </trans-unit>
+            <trans-unit id="OHJ769G">
+                <source>label.social_tiktok_brand_content</source>
+                <target>Treść związana z marką</target>
+            </trans-unit>
+            <trans-unit id="PZCutA0">
+                <source>label.social_tiktok_brand_organic</source>
+                <target>Twoja marka</target>
+            </trans-unit>
+            <trans-unit id="u4DoElc">
+                <source>label.social_tiktok_branded_private</source>
+                <target>Treść związana z marką nie może być prywatna w TikToku.</target>
+            </trans-unit>
+            <trans-unit id="Pk9awg.">
+                <source>label.social_tiktok_cannot_post</source>
+                <target>TikTok nie pozwala teraz publikować na tym koncie: %error%</target>
+            </trans-unit>
+            <trans-unit id="TQSdAwx">
+                <source>label.social_tiktok_comment</source>
+                <target>Zezwalaj na komentarze</target>
+            </trans-unit>
+            <trans-unit id="RXOUwnj">
+                <source>label.social_tiktok_commercial</source>
+                <target>Ujawnij treść komercyjną</target>
+            </trans-unit>
+            <trans-unit id="8bqQfDZ">
+                <source>label.social_tiktok_commercial_required</source>
+                <target>Wskaż „Twoja marka”, „Treść związana z marką” lub obie opcje albo odznacz ujawnienie treści komercyjnej.</target>
+            </trans-unit>
+            <trans-unit id="2PtEV.F">
+                <source>label.social_tiktok_consent</source>
+                <target>Publikując, akceptuję &lt;a href="%music%" target="_blank" rel="noopener noreferrer"&gt;Music Usage Confirmation&lt;/a&gt; TikToka oraz jego &lt;a href="%branded%" target="_blank" rel="noopener noreferrer"&gt;Branded Content Policy&lt;/a&gt; w przypadku treści związanej z marką.</target>
+            </trans-unit>
+            <trans-unit id="ymVqNgY">
+                <source>label.social_tiktok_consent_required</source>
+                <target>Zaznacz zgodę TikTok.</target>
+            </trans-unit>
+            <trans-unit id="ErsI2fh">
+                <source>label.social_tiktok_duet</source>
+                <target>Zezwalaj na duety</target>
+            </trans-unit>
+            <trans-unit id="BHTiLZZ">
+                <source>label.social_tiktok_options</source>
+                <target>Wybór TikTok</target>
+            </trans-unit>
+            <trans-unit id="Bni75m3">
+                <source>label.social_tiktok_privacy</source>
+                <target>Kto może zobaczyć ten film</target>
+            </trans-unit>
+            <trans-unit id="WmyP1L3">
+                <source>label.social_tiktok_privacy_follower_of_creator</source>
+                <target>Obserwujący</target>
+            </trans-unit>
+            <trans-unit id="xNEDPdU">
+                <source>label.social_tiktok_privacy_mutual_follow_friends</source>
+                <target>Znajomi</target>
+            </trans-unit>
+            <trans-unit id="6tBajV6">
+                <source>label.social_tiktok_privacy_pick</source>
+                <target>Wybierz…</target>
+            </trans-unit>
+            <trans-unit id="JwGpP59">
+                <source>label.social_tiktok_privacy_public_to_everyone</source>
+                <target>Wszyscy</target>
+            </trans-unit>
+            <trans-unit id="SEvvsxi">
+                <source>label.social_tiktok_privacy_required</source>
+                <target>Wybierz, kto może zobaczyć film w TikToku.</target>
+            </trans-unit>
+            <trans-unit id="lqqTDCI">
+                <source>label.social_tiktok_privacy_self_only</source>
+                <target>Tylko ja</target>
+            </trans-unit>
+            <trans-unit id="Uyi0lAE">
+                <source>label.social_tiktok_privacy_unavailable</source>
+                <target>Konto TikTok nie oferuje już tego ustawienia prywatności: wybierz inne.</target>
+            </trans-unit>
+            <trans-unit id="IeKT3He">
+                <source>label.social_tiktok_stitch</source>
+                <target>Zezwalaj na sklejki (Stitch)</target>
+            </trans-unit>
+            <trans-unit id="8gwiHSV">
+                <source>label.social_tiktok_video_too_long</source>
+                <target>To konto TikTok przyjmuje filmy o długości do %max% s.</target>
+            </trans-unit>
+            <trans-unit id="jSl6lvB">
+                <source>label.social_youtube_kids</source>
+                <target>Film przeznaczony dla dzieci</target>
+            </trans-unit>
+            <trans-unit id="nxxT0SP">
+                <source>label.social_youtube_kids_default_no</source>
+                <target>Ustawienie witryny: nie</target>
+            </trans-unit>
+            <trans-unit id="EGasBmz">
+                <source>label.social_youtube_kids_default_yes</source>
+                <target>Ustawienie witryny: tak</target>
+            </trans-unit>
+            <trans-unit id="yfl7BhB">
+                <source>label.social_youtube_kids_no</source>
+                <target>Nie, jest skierowany do dorosłych</target>
+            </trans-unit>
+            <trans-unit id="Q71O6VX">
+                <source>label.social_youtube_kids_yes</source>
+                <target>Tak, jest skierowany do dzieci</target>
+            </trans-unit>
+            <trans-unit id="YcB96RE">
+                <source>label.social_youtube_options</source>
+                <target>Wybór YouTube</target>
+            </trans-unit>
+            <trans-unit id="XWMpUxP">
+                <source>label.style</source>
+                <target>Styl</target>
+            </trans-unit>
+            <trans-unit id="kOYnrgC">
+                <source>label.style_preview</source>
+                <target>Podgląd</target>
+            </trans-unit>
+            <trans-unit id="mcQ1Bzu">
+                <source>label.url</source>
+                <target>Adres URL</target>
+            </trans-unit>
+            <trans-unit id="rau13w0">
+                <source>review.google_authorization_refused</source>
+                <target>Odmówiono autoryzacji Google.</target>
+            </trans-unit>
+            <trans-unit id="R5rv6GX">
+                <source>review.google_connected</source>
+                <target>Witryna połączona z Google: opinie zostaną zaimportowane przy następnej synchronizacji.</target>
+            </trans-unit>
+            <trans-unit id="TQ449uD">
+                <source>review.google_not_configured</source>
+                <target>Najpierw podaj identyfikator i sekret klienta OAuth Google.</target>
+            </trans-unit>
+            <trans-unit id="Vbjyj2g">
+                <source>review.google_state_mismatch</source>
+                <target>Łączenie z Google zostało przerwane: rozpocznij je ponownie z pulpitu.</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

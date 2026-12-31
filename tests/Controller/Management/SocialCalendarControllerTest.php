@@ -424,6 +424,9 @@ class SocialCalendarControllerTest extends TestCase
     #[TestWith(['fr', 'month', 'Octobre 2026'])]
     #[TestWith(['es', 'month', 'Octubre de 2026'])]
     #[TestWith(['fi', 'month', 'Lokakuu 2026'])]
+    #[TestWith(['da', 'month', 'Oktober 2026'])]
+    #[TestWith(['pl', 'day', 'Czwartek, 22 października 2026'])]
+    #[TestWith(['pl', 'month', 'Październik 2026'])]
     #[TestWith(['de', 'week', '19. Okt. - 25. Okt. 2026'])]
     public function testTheTitleIsWrittenAsTheLanguageDoes(string $locale, string $view, string $title): void
     {
