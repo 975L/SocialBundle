@@ -1,0 +1,2815 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="sv" datatype="plaintext" original="social.fr.xlf">
+        <body>
+            <trans-unit id="H7R6pn9">
+                <source>block.google_reviews</source>
+                <target>Google-omdömen</target>
+            </trans-unit>
+            <trans-unit id="Zc6TsoF">
+                <source>block.google_reviews_description</source>
+                <target>Karusell med omdömen som importerats från Google-profilen, med snittbetyget</target>
+            </trans-unit>
+            <trans-unit id="7SpI0nW">
+                <source>block.share_buttons_display</source>
+                <target>Delningsknappar</target>
+            </trans-unit>
+            <trans-unit id="5psnf9R">
+                <source>block.share_buttons_display_description</source>
+                <target>Infogar delningsknapparna från kontrollpanelen</target>
+            </trans-unit>
+            <trans-unit id="frNa1k9">
+                <source>block.social_links</source>
+                <target>Sociala nätverk</target>
+            </trans-unit>
+            <trans-unit id="LV_GO1c">
+                <source>block.social_links_description</source>
+                <target>Ikoner för sociala nätverk, var och en med en länk till en URL som du väljer</target>
+            </trans-unit>
+            <trans-unit id="Xdf5gBw">
+                <source>block.social_links_display</source>
+                <target>Sociala nätverk</target>
+            </trans-unit>
+            <trans-unit id="v3cHlpZ">
+                <source>block.social_links_display_description</source>
+                <target>Infogar kontrollpanelens sociala nätverk, utan att länkarna anges på nytt</target>
+            </trans-unit>
+            <trans-unit id="hc2yGuH">
+                <source>description.guided_project_social_bluesky_connect</source>
+                <target>Koppla webbplatsen till ditt Bluesky-konto, utan app att skapa eller lösenord att fylla i. Görs en gång, och igen om åtkomsten tas bort eller om rutan visar att behörigheterna är föråldrade.</target>
+            </trans-unit>
+            <trans-unit id="DmlLCtb">
+                <source>description.guided_project_social_calendar</source>
+                <target>Se varje inlägg på dess datum och tid och flytta det genom att dra och släppa.</target>
+            </trans-unit>
+            <trans-unit id="iWPxVLo">
+                <source>description.guided_project_social_comments_alert</source>
+                <target>Få ett e-postmeddelande när dina inlägg har nya kommentarer, där nätverken inte skickar något själva.</target>
+            </trans-unit>
+            <trans-unit id="Z4mtym8">
+                <source>description.guided_project_social_google_connect</source>
+                <target>Webbyråns del: åtkomsten hos Google, de två nycklarna och samtycket. Görs en gång, och sedan den dag då token återkallas.</target>
+            </trans-unit>
+            <trans-unit id="VNxe2Mo">
+                <source>description.guided_project_social_google_reviews</source>
+                <target>Läs vad Google har hämtat hem, svara på det, dölj ett omdöme och placera blocket med omdömen på en sida.</target>
+            </trans-unit>
+            <trans-unit id="yD3qstr">
+                <source>description.guided_project_social_instagram_connect</source>
+                <target>Webbyråns del, för ett konto som Meta vägrar att koppla till en sida: Meta-appens Instagram-inställning, dess två nycklar och samtycket. Görs en gång: åtkomsten förnyas sedan varje natt.</target>
+            </trans-unit>
+            <trans-unit id="1Qxr9lg">
+                <source>description.guided_project_social_linkedin_connect</source>
+                <target>Webbyråns del: LinkedIn-appen, dess två nycklar och samtycket. Görs en gång: för en sida förnyas åtkomsten sedan av sig själv i ett år, för en profil måste du ansluta igen var 60:e dag.</target>
+            </trans-unit>
+            <trans-unit id="FrDtWdT">
+                <source>description.guided_project_social_links</source>
+                <target>En enda lista för hela webbplatsen, som visas överallt där blocket ”sociala nätverk” är placerat</target>
+            </trans-unit>
+            <trans-unit id="WjNRnbT">
+                <source>description.guided_project_social_meta_connect</source>
+                <target>Webbyråns del: Meta-appen, dess två nycklar och samtycket. Görs en gång, och igen om åtkomsten tas bort.</target>
+            </trans-unit>
+            <trans-unit id="Vd8mLw7">
+                <source>description.guided_project_social_pinterest_connect</source>
+                <target>Webbyråns del: Pinterest-appen, dess två nycklar, samtycket och anslagstavlan. Görs en gång: åtkomsten förnyas sedan av sig själv varje natt.</target>
+            </trans-unit>
+            <trans-unit id="osYKEjU">
+                <source>description.guided_project_social_posts</source>
+                <target>Dina inlägg för nätverken: skapa en serie eller förbered ett enstaka, läs igenom texter och medier och godkänn eller skicka det sedan.</target>
+            </trans-unit>
+            <trans-unit id="eIR76HP">
+                <source>description.guided_project_social_series</source>
+                <target>Flera utkast på en gång, i jämn takt: välj takten, varifrån texterna och mediet kommer, och skapa sedan utkasten att läsa igenom.</target>
+            </trans-unit>
+            <trans-unit id="GjyFwm5">
+                <source>description.guided_project_social_share_buttons</source>
+                <target>Välj nätverken som dina besökare erbjuds, deras ordning och utseende</target>
+            </trans-unit>
+            <trans-unit id="vXJnSyN">
+                <source>description.guided_project_social_slots</source>
+                <target>Placera webbplatsens tidsluckor på en vecka med deras instruktion, koppla serierna till dem, anteckna årets höjdpunkter och flytta om utkasten när en tidslucka ändras.</target>
+            </trans-unit>
+            <trans-unit id="ot1_rRx">
+                <source>description.guided_project_social_tiktok_connect</source>
+                <target>Webbyråns del: TikTok-appen, dess två nycklar och samtycket. Görs en gång: åtkomsten förnyas sedan av sig själv varje natt.</target>
+            </trans-unit>
+            <trans-unit id="IsHF91L">
+                <source>description.guided_project_social_youtube_connect</source>
+                <target>Webbyråns del: Googles OAuth-klient med YouTube aktiverat, och sedan kanalens samtycke. Görs en gång.</target>
+            </trans-unit>
+            <trans-unit id="0CvXFm7">
+                <source>description.guided_step_social_bluesky_connect</source>
+                <target>Klicka på ”Anslut” (eller ”Anslut igen”) i rutan ”Bluesky” och godkänn sedan åtkomsten på Bluesky. Webbplatsen sparar själv sessionen.</target>
+            </trans-unit>
+            <trans-unit id="opsSET4">
+                <source>description.guided_step_social_bluesky_handle</source>
+                <target>Valfritt, i konfigurationen: sök efter ”social-bluesky-handle” och ange kontots användarnamn, till exempel exemple.bsky.social, så att nästa anslutning föreslår det direkt. Om det är tomt väljs kontot på Blueskys sida.</target>
+            </trans-unit>
+            <trans-unit id="pX_uYzK">
+                <source>description.guided_step_social_bluesky_outdated</source>
+                <target>Om rutan ”Bluesky” visar att behörigheterna är föråldrade (ett e-postmeddelande påminner också om det), eller om webbplatsen ska dela inlägg vidare, en behörighet som bara begärs vid en ny anslutning, gör du om anslutningssteget med ”Anslut igen”.</target>
+            </trans-unit>
+            <trans-unit id="L8sqUEj">
+                <source>description.guided_step_social_calendar_drafts</source>
+                <target>”Utkast att godkänna” listar alla kommande inlägg till och med den 5 nästa månad, från alla serier, dag för dag: läs igenom dem och godkänn sedan urvalet eller allt på en gång.</target>
+            </trans-unit>
+            <trans-unit id="6i891bK">
+                <source>description.guided_step_social_calendar_feed</source>
+                <target>Fäll ut ”Prenumerera från en kalender” och skapa den hemliga adressen: inklistrad i Outlook, Evolution eller Google Kalender visar den de planerade inläggen där. Om du förnyar den slutar den gamla att fungera. Publicerar flera webbplatser på samma konton? Klistra in deras adresser i ”Kalender: delade webbplatser” på en enda av dem: dess kalender och flöde visar då allt.</target>
+            </trans-unit>
+            <trans-unit id="y3lKM_7">
+                <source>description.guided_step_social_calendar_move</source>
+                <target>Dra ett inlägg till en kommande timme i veckan eller dagen, eller till en kommande dag i månaden där det behåller sin tid: det planeras dit, och dess godkännande ändras inte.</target>
+            </trans-unit>
+            <trans-unit id="H0wxayG">
+                <source>description.guided_step_social_calendar_networks</source>
+                <target>I panelen är de anslutna nätverken förbockade som inlägget går till: bocka för eller av dem och klicka sedan på ”Spara nätverken”, så får ett förbockat nätverk sin text. När inlägget har publicerats någonstans ändras dess nätverk inte längre.</target>
+            </trans-unit>
+            <trans-unit id="QikFj7G">
+                <source>description.guided_step_social_calendar_new</source>
+                <target>”Nytt inlägg” öppnar ett inlägg att skriva, planerat till nästa kvart. Ett dubbelklick på en kommande timme i veckan eller dagen, eller på en dag i månaden, öppnar det direkt vid den tiden.</target>
+            </trans-unit>
+            <trans-unit id="17dUjo3">
+                <source>description.guided_step_social_calendar_open</source>
+                <target>Veckans inlägg: de som är publicerade och alla kommande på sitt datum och sin tid, rött för dem som ska godkännas, grönt för de godkända. ”Dag” visar en enda dag, ”Månad” hela månaden. Klicka på en dags datum för att öppna den. Timmarna som visas ställs in i konfigurationen.</target>
+            </trans-unit>
+            <trans-unit id="UA0SeWu">
+                <source>description.guided_step_social_calendar_panel</source>
+                <target>Klicka på ett inlägg. I dess panel ändrar du datum och tid, godkänner det eller gör det till utkast igen, godkänner hela dess serie på en gång eller öppnar serien för att läsa igenom inläggen sida vid sida. Med pilarna går du till föregående eller nästa inlägg. Du ordnar om eller tar bort dess medier, reserverar ett för ett visst nätverk, förstorar dem eller spelar upp videorna med ett klick, och lägger till fler från webbplatsen eller genom att släppa filer där. Du kan också byta dess innehåll, genast skicka om till ett nätverk som har nekat det, duplicera det till dagen därpå eller ta bort det.</target>
+            </trans-unit>
+            <trans-unit id="DKossy4">
+                <source>description.guided_step_social_calendar_texts</source>
+                <target>Panelen visar texten för varje nätverk: rätta den på plats och klicka sedan på ”Spara texterna”. En text som redan är publicerad är skrivskyddad. ”Helskärm” öppnar hela inlägget, för dess gemensamma text eller omformulering.</target>
+            </trans-unit>
+            <trans-unit id="uqOW6UK">
+                <source>description.guided_step_social_comments_days</source>
+                <target>Sök i konfigurationen efter ”social-comments-alert-days” och ange antalet dagar som ett inlägg ska bevakas. Vid 0 bevakas inget.</target>
+            </trans-unit>
+            <trans-unit id="LxI8f0T">
+                <source>description.guided_step_social_comments_email</source>
+                <target>Var tredje timme läser webbplatsen kommentarerna på Bluesky, Instagram och YouTube och skickar ett enda e-postmeddelande till ”email-to”, som citerar varje ny kommentar med dess adress, för att svara på eller ta bort den, och inläggets adress. LinkedIn och Facebook meddelar redan själva.</target>
+            </trans-unit>
+            <trans-unit id="hLyq6N2">
+                <source>description.guided_step_social_connections_open</source>
+                <target>Skärmen ”Anslutningar”, i menyn ”Sociala medier” i sidofältet: varje nätverk har sin ruta där, med status, kontona som det når (öppnas på nätverket med ett klick) och knappen ”Anslut”.</target>
+            </trans-unit>
+            <trans-unit id="Q2.88W1">
+                <source>description.guided_step_social_google_connect</source>
+                <target>Klicka på ”Anslut” i rutan ”Google-profil” och godkänn sedan åtkomsten med Google-kontot som äger profilen. Webbplatsen sparar själv token, kontot och profilen.</target>
+            </trans-unit>
+            <trans-unit id="XzEU5fT">
+                <source>description.guided_step_social_google_credentials</source>
+                <target>Sök efter ”social-google-oauth-client-id” och ”social-google-oauth-client-secret” i listan och klistra in de två värdena från Google Cloud-konsolen. Hemligheten visas bara med knappen ”Visa känsliga uppgifter”. Token, kontot och profilen fylls i av sig själva i nästa steg.</target>
+            </trans-unit>
+            <trans-unit id="RJQ_vuA">
+                <source>description.guided_step_social_google_display</source>
+                <target>Lägg till blocket ”Google-omdömen” på önskad sida: en karusell med de omdömen som visas, med snittbetyget och länken till Google-profilen. Utan omdömen att visa syns det inte. Knappen ”dölj” i dess fält tar bort det från sidan.</target>
+            </trans-unit>
+            <trans-unit id="a8hhPTh">
+                <source>description.guided_step_social_google_hide</source>
+                <target>Reglaget Visas på raden döljer omdömet på webbplatsen, eller visar det igen, med ett klick. Ett dolt omdöme förblir dolt: nattens import publicerar det inte på nytt. Blocket påminner om att omdömena kommer från Google och länkar till alla de andra.</target>
+            </trans-unit>
+            <trans-unit id="ae2tGGD">
+                <source>description.guided_step_social_google_posts</source>
+                <target>Google-profilen finns bland ett inläggs nätverk, men är aldrig förbockad från början: bocka för den på inläggen som är viktiga (en nyhet, ett erbjudande, ett evenemang), ungefär ett i veckan. Texten skickas utan länk, och en knapp ”Läs mer” leder till sidan.</target>
+            </trans-unit>
+            <trans-unit id="6xgYazB">
+                <source>description.guided_step_social_google_prerequisites</source>
+                <target>Den här första delen görs hos Google och tar 7 till 10 arbetsdagar: åtkomst till API:et Business Profile och sedan publicering av OAuth-appen. Hjälpguiden ”Visa Google-omdömena om ditt företag” ger länkarna och den exakta ordningen. Kom tillbaka hit när åtkomsten har beviljats.</target>
+            </trans-unit>
+            <trans-unit id="cFM7OuY">
+                <source>description.guided_step_social_google_reply</source>
+                <target>Knappen i form av en pil öppnar det offentliga svaret, som skickas till Google så snart det sparas. Omdömets text och betyg tillhör den som har skrivit det: de kan varken ändras eller tas bort. Ett otillbörligt omdöme anmäls till Google.</target>
+            </trans-unit>
+            <trans-unit id="pu1hp1o">
+                <source>description.guided_step_social_google_reviews</source>
+                <target>Alla webbplatsens omdömen, oavsett plattform. De från Google kommer av sig själva varje natt: listan är tom tills den första synkroniseringen har körts.</target>
+            </trans-unit>
+            <trans-unit id="r_RYin.">
+                <source>description.guided_step_social_google_sync</source>
+                <target>Omdömena kommer av sig själva varje natt, eftersom bundlet schemalägger uppgiften ”c975l:social:reviews:sync”. En valfri nyckel återstår, ”social-google-listing-url”: profilens offentliga adress, som används i webbplatsens strukturerade data.</target>
+            </trans-unit>
+            <trans-unit id="QOWDZgK">
+                <source>description.guided_step_social_instagram_connect</source>
+                <target>Klicka på ”Anslut” i rutan ”Instagram utan sida”, logga sedan in med kontot som publicerar och godkänn åtkomsten. Webbplatsen sparar själv token och kontot och publicerar där från och med nu.</target>
+            </trans-unit>
+            <trans-unit id="2ldAs97">
+                <source>description.guided_step_social_instagram_credentials</source>
+                <target>Sök efter ”social-instagram-app-id” och ”social-instagram-app-secret” i listan och klistra in Instagram-appens ID och hemliga nyckel. Den hemliga nyckeln visas bara med knappen ”Visa känsliga uppgifter”. Rutan ”Instagram utan sida” visas i ”Anslutningar” först när de två nycklarna är ifyllda. Token och kontot fylls i i nästa steg.</target>
+            </trans-unit>
+            <trans-unit id="sP4YKFK">
+                <source>description.guided_step_social_instagram_prerequisites</source>
+                <target>Den här delen görs på developers.facebook.com, i Meta-appen, under ”API-konfiguration med Instagram-inloggning”: lägg till behörigheterna instagram_business_basic, instagram_business_content_publish och instagram_business_manage_comments, ange webbplatsens adress följd av ”/social/instagram/callback” som omdirigerings-URI, bjud sedan in kontot som Instagram-testare och acceptera inbjudan i Instagrams inställningar ”Appar och webbplatser”. Kom tillbaka hit med Instagram-appens ID och hemliga nyckel.</target>
+            </trans-unit>
+            <trans-unit id="2BLT8wV">
+                <source>description.guided_step_social_linkedin_connect</source>
+                <target>Klicka på ”Anslut en profil” i rutan ”LinkedIn”, eller på ”Anslut en sida” med en app för sidor, och godkänn sedan åtkomsten med det LinkedIn-konto det gäller. Webbplatsen sparar själv token, medlemmen och i förekommande fall sidan, som väljs på nästa skärm när kontot administrerar flera.</target>
+            </trans-unit>
+            <trans-unit id="w.Eq8PT">
+                <source>description.guided_step_social_linkedin_credentials</source>
+                <target>Sök efter ”social-linkedin-client-id” och ”social-linkedin-client-secret” i listan och klistra in appens två värden. Hemligheten visas bara med knappen ”Visa känsliga uppgifter”. Token och kontot fylls i av sig själva i nästa steg.</target>
+            </trans-unit>
+            <trans-unit id="h8ze_vb">
+                <source>description.guided_step_social_linkedin_prerequisites</source>
+                <target>Den här delen görs på linkedin.com/developers: skapa en app som är knuten till en LinkedIn-sida som du administrerar, lägg till produkterna ”Share on LinkedIn” och ”Sign In with LinkedIn using OpenID Connect” och ange webbplatsens adress följd av ”/social/linkedin/callback” som omdirigeringsadress. För att publicera på en sida i stället för på en profil skapar du en separat app med enbart produkten ”Community Management API”, som LinkedIn beviljar efter att ha granskat ansökan. Kom tillbaka hit med appens identifierare och hemliga nyckel.</target>
+            </trans-unit>
+            <trans-unit id="vgXH0gX">
+                <source>description.guided_step_social_links_display_label</source>
+                <target>Om rutan inte är förbockad läses namnet fortfarande upp av skärmläsare: det försvinner från skärmen, aldrig från tillgängligheten.</target>
+            </trans-unit>
+            <trans-unit id="TOBz.H3">
+                <source>description.guided_step_social_links_edit</source>
+                <target>Skapa den om den inte finns ännu, öppna den annars: det finns bara en för hela webbplatsen.</target>
+            </trans-unit>
+            <trans-unit id="ajiJRR8">
+                <source>description.guided_step_social_links_entries</source>
+                <target>En rad per nätverk: dess ikon, adressen till din sida där och en etikett om du vill ersätta nätverkets egen. Dra en rad i dess handtag för att ändra visningsordningen.</target>
+            </trans-unit>
+            <trans-unit id="CbQbxws">
+                <source>description.guided_step_social_links_icon_style</source>
+                <target>Bara ikon, färgad bricka i nätverkets färger, ring som fylls när pekaren förs över, eller bara text utan ikon. Förhandsvisningen precis under visar resultatet.</target>
+            </trans-unit>
+            <trans-unit id="XKnrijD">
+                <source>description.guided_step_social_links_intro</source>
+                <target>Valfritt: en rad ovanför ikonerna som uppmanar besökaren att följa dig. Om den är tom visas ingenting alls.</target>
+            </trans-unit>
+            <trans-unit id="IiZiN6F">
+                <source>description.guided_step_social_links_open</source>
+                <target>Dina nätverk är inte ett sidinnehåll: de fylls i en gång här, och webbplatsen använder dem överallt.</target>
+            </trans-unit>
+            <trans-unit id="qTr5m1O">
+                <source>description.guided_step_social_links_place</source>
+                <target>Lägg till blocket ”sociala nätverk” på en sida eller i sidfoten: det visar den här listan, var det än finns.</target>
+            </trans-unit>
+            <trans-unit id="a4QkcYj">
+                <source>description.guided_step_social_meta_connect</source>
+                <target>Klicka på ”Anslut” i rutan ”Facebook och Instagram” och godkänn sedan åtkomsten med Facebook-kontot som hanterar sidan, och bocka för sidan och dess Instagram-konto under ”Redigera åtkomst”. Om kontot hanterar flera sidor frågar webbplatsen sedan vilken som ska väljas. Den sparar själv sidan, dess token och Instagram-kontot, som sedan visas i rutan med sina namn.</target>
+            </trans-unit>
+            <trans-unit id="0xEpiaR">
+                <source>description.guided_step_social_meta_credentials</source>
+                <target>Sök efter ”social-meta-app-id” och ”social-meta-app-secret” i listan och klistra in appens två värden. Hemligheten visas bara med knappen ”Visa känsliga uppgifter”. Token och Instagram-kontot fylls i av sig själva i nästa steg.</target>
+            </trans-unit>
+            <trans-unit id="JCFGCmV">
+                <source>description.guided_step_social_meta_prerequisites</source>
+                <target>Den här delen görs på developers.facebook.com: skapa en app, lägg till Facebook-inloggningen med webbplatsens adress följd av ”/social/meta/callback” som omdirigeringsadress och låt appen vara kvar i utvecklingsläge. Sidan måste vara kopplad till det professionella Instagram-kontot. Kom tillbaka hit med appens identifierare och hemliga nyckel.</target>
+            </trans-unit>
+            <trans-unit id="r5uBYQS">
+                <source>description.guided_step_social_pinterest_board</source>
+                <target>På skärmen som öppnas efter godkännandet klickar du på ”Välj den här anslagstavlan” under den dit dina pins ska. Om det bara finns en offentlig anslagstavla väljs den direkt. Om det inte finns någon offentlig anslagstavla skapar du först en på Pinterest. För att byta senare leder knappen ”Välj Pinterest-anslagstavla” i rutan tillbaka hit.</target>
+            </trans-unit>
+            <trans-unit id="OBOzS8E">
+                <source>description.guided_step_social_pinterest_connect</source>
+                <target>Klicka på ”Anslut” i rutan ”Pinterest” och godkänn sedan åtkomsten med företagskontot som sätter upp pins. Webbplatsen sparar själv token och kontot och tar sedan anslagstavlan om det bara finns en.</target>
+            </trans-unit>
+            <trans-unit id="R_0tjWV">
+                <source>description.guided_step_social_pinterest_credentials</source>
+                <target>Sök efter ”social-pinterest-client-id” och ”social-pinterest-client-secret” i listan och klistra in App ID och App secret key. Hemligheten visas bara med knappen ”Visa känsliga uppgifter”. Token, kontot och anslagstavlan fylls i av sig själva i nästa steg.</target>
+            </trans-unit>
+            <trans-unit id="08tI43H">
+                <source>description.guided_step_social_pinterest_prerequisites</source>
+                <target>Den här delen görs på developers.pinterest.com, med ett företagskonto på Pinterest: skapa en app och ange webbplatsens adress följd av ”/social/pinterest/callback” som omdirigeringsadress. Med provåtkomst går bara pins från kontot som äger appen igenom, och de syns bara för det kontot. Åtkomsten Standard ansöker du sedan om med en demonstrationsvideo. Kom tillbaka hit med App ID och App secret key.</target>
+            </trans-unit>
+            <trans-unit id="2_2asy8">
+                <source>description.guided_step_social_posts_approve</source>
+                <target>Öppna inlägget igen när du är tillbaka i kalendern: ”Godkänn” i dess panel överlåter det till dess planerade datum: det publiceras av sig självt, i stället för att skickas direkt. ”Utkast att godkänna” godkänner flera tillsammans. Du får en påminnelse om ett utkast med e-post varje morgon, från två dagar i förväg och tills det är godkänt.</target>
+            </trans-unit>
+            <trans-unit id="cJ_J6x4">
+                <source>description.guided_step_social_posts_change_content</source>
+                <target>För ett inlägg som har förberetts från webbplatsen tar ”Byt innehåll” ett annat foto: slumpat på nytt ur samma galleri, eller valt bland dem som ännu är lediga. Dess texter skrivs om för det.</target>
+            </trans-unit>
+            <trans-unit id="hq1t6co">
+                <source>description.guided_step_social_posts_edit</source>
+                <target>Klicka på ett inlägg och sedan på ”Helskärm” i dess panel: en text per nätverk, var och en begränsad till den längd som nätverket godtar, under fotona eller videon som följer med.</target>
+            </trans-unit>
+            <trans-unit id="xXIWC.O">
+                <source>description.guided_step_social_posts_open</source>
+                <target>Varje inlägg har sin plats i kalendern, på sitt datum och sin tid. Utkasten, i rött, väntar på att du läser igenom dem och sedan godkänner dem.</target>
+            </trans-unit>
+            <trans-unit id="hc6ecvb">
+                <source>description.guided_step_social_posts_prepare</source>
+                <target>”Från en adress” förbereder ett utkast av vilken sida som helst, på den här webbplatsen eller en annan, utifrån dess Open Graph-taggar, på det valda datumet.</target>
+            </trans-unit>
+            <trans-unit id="SvQRq5R">
+                <source>description.guided_step_social_posts_publish</source>
+                <target>”Publicera”, i inläggets panel, skickar det direkt till varje nätverk som inte har fått det ännu. Ett nätverk som nekar behåller sitt felmeddelande, och ”Publicera” försöker igen.</target>
+            </trans-unit>
+            <trans-unit id="QWFdKJe">
+                <source>description.guided_step_social_posts_series</source>
+                <target>Förbereder flera utkast på en gång, varje dag, vecka eller månad: en och samma text, texter skrivna av AI utifrån en instruktion, eller webbplatsens nästa innehåll. De läses sedan igenom och godkänns, ett i taget eller tillsammans.</target>
+            </trans-unit>
+            <trans-unit id="6zlzogz">
+                <source>description.guided_step_social_posts_youtube_options</source>
+                <target>YouTube frågar för varje video om den är för barn. På skärmen för ett inlägg som går till YouTube följer blocket ”YouTube-val” webbplatsens inställning, om inget annat svar anges här: en barnkanal kan alltså vända sig till föräldrarna i en video. En video som vänder sig till barn förblir ”för barn”.</target>
+            </trans-unit>
+            <trans-unit id="OFmbv9e">
+                <source>description.guided_step_social_series_approve_picked</source>
+                <target>Alla utkast är förbockade från början: bocka av dem som ska förbli utkast, så godkänner ”Godkänn urvalet” de andra tillsammans, vart och ett vid sin tid. ”Markera alla” bockar för eller av alla.</target>
+            </trans-unit>
+            <trans-unit id="hdT6lTG">
+                <source>description.guided_step_social_series_delete</source>
+                <target>”Ta bort serien”, överst på dess sida, ställer in inläggen som ännu inte är publicerade och behåller de redan publicerade, utanför serien, efter bekräftelse.</target>
+            </trans-unit>
+            <trans-unit id="T.dB46C">
+                <source>description.guided_step_social_series_ended</source>
+                <target>En färdig serie lämnar listan över pågående serier: ”Avslutade serier”, hopfälld på en series sida, behåller den med dess slutdatum, för att läsa om, förlänga eller ta bort den.</target>
+            </trans-unit>
+            <trans-unit id="Sr07Dp3">
+                <source>description.guided_step_social_series_frequency</source>
+                <target>Ett utkast var N:e dag (1 varje dag, 2 varannan dag, 7 varje vecka), vissa veckodagar eller varje månad, från och med den valda tidpunkten.</target>
+            </trans-unit>
+            <trans-unit id="lAe7DDv">
+                <source>description.guided_step_social_series_generate</source>
+                <target>Utkasten skapas och kalendern öppnas på det första: läs igenom dem och godkänn dem sedan ett i taget, eller alla på en gång med ”Godkänn serien” i panelen för något av dem.</target>
+            </trans-unit>
+            <trans-unit id="3sBXLnS">
+                <source>description.guided_step_social_series_mode</source>
+                <target>En och samma text för alla, texter skrivna av AI utifrån en instruktion, eller webbplatsens nästa innehåll, vart och ett med sin egen text.</target>
+            </trans-unit>
+            <trans-unit id="9.bO7zc">
+                <source>description.guided_step_social_series_open</source>
+                <target>Skärmen för serier, som ”Skapa en serie” också öppnar från kalendern: hur många utkast, från och med när och på vilka nätverk.</target>
+            </trans-unit>
+            <trans-unit id="bP6r1Lp">
+                <source>description.guided_step_social_series_open_panel</source>
+                <target>Klicka på ett inläggs bild eller rubrik: kalenderns panel öppnas på seriens sida, och dess pilar går till föregående eller nästa inlägg. ”Godkänn” öppnar genast nästa utkast att läsa igenom. Det som ändras där syns direkt på inläggets kort.</target>
+            </trans-unit>
+            <trans-unit id="YQtvut9">
+                <source>description.guided_step_social_series_prolong</source>
+                <target>Ett e-postmeddelande påminner dig när serien närmar sig sitt slut. ”Förläng serien”, överst på dess sida (”Visa serien” i panelen för något av dess inlägg) eller på ett inläggs skärm, skapar lika många till i följd, i samma takt – från och med i dag för en serie som är avslutad sedan en tid, aldrig bakåt i tiden.</target>
+            </trans-unit>
+            <trans-unit id="1LrVmDy">
+                <source>description.guided_step_social_series_review</source>
+                <target>”Serier”, överst i kalendern, eller ”Visa serien” i panelen för något av dess inlägg, visar alla kommande inlägg sida vid sida: godkänn dem ett i taget, bocka för eller av ett nätverk på dess märke, spela upp en video med ett klick. Ett inlägg utan bild visar det. Filtren skiljer dem som ska godkännas från de godkända.</target>
+            </trans-unit>
+            <trans-unit id="i3T88kV">
+                <source>description.guided_step_social_share_buttons_anchor</source>
+                <target>Valfritt: en kort identifierare (”delning”) så att en menypost kan peka direkt på bandet. Utan ankare går det ändå att nå genom att rulla på sidan.</target>
+            </trans-unit>
+            <trans-unit id="qRGp6fm">
+                <source>description.guided_step_social_share_buttons_check</source>
+                <target>Öppna vilken publicerad sida som helst: knapparna finns där, med utseendet som du nyss gav dem. När du för pekaren över bandet leder en knapp dig direkt tillbaka hit.</target>
+            </trans-unit>
+            <trans-unit id="XoOi0Jd">
+                <source>description.guided_step_social_share_buttons_display_intro</source>
+                <target>Raden ”dela den här sidan” ovanför knapparna: texten är webbplatsens, här ställer du bara in om den visas.</target>
+            </trans-unit>
+            <trans-unit id="dcxhtln">
+                <source>description.guided_step_social_share_buttons_edit</source>
+                <target>Skapa dem om de inte finns ännu, öppna dem annars: det finns bara en uppsättning för hela webbplatsen.</target>
+            </trans-unit>
+            <trans-unit id="k0_UuQi">
+                <source>description.guided_step_social_share_buttons_fill</source>
+                <target>Förhandsvisningen precis under uppdateras vid varje ändring, redan innan du sparar.</target>
+            </trans-unit>
+            <trans-unit id="XwJ3XNI">
+                <source>description.guided_step_social_share_buttons_networks</source>
+                <target>Bocka för dem som du vill ha och dra dem: listans ordning är ordningen som visas.</target>
+            </trans-unit>
+            <trans-unit id="LxtX23p">
+                <source>description.guided_step_social_share_buttons_open</source>
+                <target>Delningsknapparna visas på dina sidor: här ställer du in vilka och hur de ser ut. Om en varning visar att de är avstängda slår du först på dem igen.</target>
+            </trans-unit>
+            <trans-unit id="bRoisnG">
+                <source>description.guided_step_social_share_buttons_shape</source>
+                <target>Bred, fyrkantig eller rund knapp: så mycket plats tar knapparna under dina sidor.</target>
+            </trans-unit>
+            <trans-unit id="w9By57C">
+                <source>description.guided_step_social_slots_highlights</source>
+                <target>Fäll ut ”Höjdpunkter” och klicka sedan på ”Lägg till en höjdpunkt”. En höjdpunkt är ett viktigt datum, en gång eller varje år, med det som ska publiceras: planen för de kommande dagarna påpekar det så länge det saknar inlägg.</target>
+            </trans-unit>
+            <trans-unit id="H2E3UgN">
+                <source>description.guided_step_social_slots_instructions</source>
+                <target>Instruktionen säger vad som publiceras i tidsluckan, varifrån innehållet kommer och hur det görs: det är den som läses om innan månaden planeras.</target>
+            </trans-unit>
+            <trans-unit id="Yaw_48M">
+                <source>description.guided_step_social_slots_new</source>
+                <target>Klicka på ”Ny tidslucka” och ge den sedan ett namn, en frekvens (varje vecka, varannan vecka, en gång i månaden på en viss veckodag eller ett fast datum) och en tid på kvarten när.</target>
+            </trans-unit>
+            <trans-unit id="sJEZ3fW">
+                <source>description.guided_step_social_slots_open</source>
+                <target>Varje tidslucka är placerad under sin dag, på sin tid. En tidslucka som infaller samma minut som en annan markeras i rött.</target>
+            </trans-unit>
+            <trans-unit id="lzMAB3p">
+                <source>description.guided_step_social_slots_relay</source>
+                <target>När du har flyttat en tidslucka lägger ”Flytta om utkasten” seriens kommande utkast på dess tidsluckor igen. Ett godkänt inlägg flyttas inte.</target>
+            </trans-unit>
+            <trans-unit id="uUlopHU">
+                <source>description.guided_step_social_slots_series</source>
+                <target>En serie som är kopplad till sina tidsluckor förlängs på dem. För en importerad fil ger du i stället tidsluckan en nyckel: filen anger den med enbart datumet.</target>
+            </trans-unit>
+            <trans-unit id="UmUOu7_">
+                <source>description.guided_step_social_tiktok_connect</source>
+                <target>Klicka på ”Anslut” i rutan ”TikTok” och godkänn sedan åtkomsten med kontot som publicerar. Webbplatsen sparar själv token och kontots namn.</target>
+            </trans-unit>
+            <trans-unit id="X4u3z5G">
+                <source>description.guided_step_social_tiktok_credentials</source>
+                <target>Sök efter ”social-tiktok-client-key” och ”social-tiktok-client-secret” i listan och klistra in Client key och Client secret, de från sandlådan så länge appen inte är granskad. Hemligheten visas bara med knappen ”Visa känsliga uppgifter”. Token och kontot fylls i av sig själva i nästa steg.</target>
+            </trans-unit>
+            <trans-unit id="0Gnq4vD">
+                <source>description.guided_step_social_tiktok_options</source>
+                <target>TikTok kräver sina val inlägg för inlägg: på skärmen för ett inlägg som går till TikTok visar blocket ”TikTok-val” kontot, vem som får se videon, de tillåtna interaktionerna, upplysningen om kommersiellt innehåll och samtycket. Inlägget kan inte godkännas utan dem. Videon måste levereras från en domän som är verifierad i appen.</target>
+            </trans-unit>
+            <trans-unit id="253geAg">
+                <source>description.guided_step_social_tiktok_prerequisites</source>
+                <target>Den här delen görs på developers.tiktok.com: skapa en app med produkterna Login Kit och Content Posting API (med direktpublicering påslagen), ange webbplatsens adress följd av ”/social/tiktok/callback” som omdirigeringsadress och verifiera webbplatsens domän, som TikTok hämtar videorna från. Så länge TikTok inte har granskat appen sker allt i dess sandlåda: kontot som publicerar läggs till där som testanvändare, ställs in som privat, och dess videor förblir privata. Kom tillbaka hit med nyckeln och hemligheten.</target>
+            </trans-unit>
+            <trans-unit id="2LBFP3E">
+                <source>description.guided_step_social_youtube_connect</source>
+                <target>Klicka på ”Anslut” i rutan ”YouTube”, välj kontot som äger kanalen (en varumärkeskanal väljs i Googles lista) och godkänn sedan åtkomsten. Rutan visar därefter kanalens namn: kontrollera att det är rätt.</target>
+            </trans-unit>
+            <trans-unit id="WMePrm1">
+                <source>description.guided_step_social_youtube_credentials</source>
+                <target>Om det inte redan är gjort för Google-profilen klistrar du in klientens två värden i ”social-google-oauth-client-id” och ”social-google-oauth-client-secret”. Bocka för ”social-youtube-made-for-kids” för en barnkanal. Token och kanalen fylls i av sig själva i nästa steg.</target>
+            </trans-unit>
+            <trans-unit id="7jaXTbn">
+                <source>description.guided_step_social_youtube_prerequisites</source>
+                <target>Den här delen görs på console.cloud.google.com, i projektet för Googles OAuth-klient (det för Google-profilen, eller ett nytt): aktivera ”YouTube Data API v3”, lägg till behörigheterna youtube.upload, youtube.readonly och youtube.force-ssl på samtyckesskärmen och ställ den i ”I produktion”, och ange sedan webbplatsens adress följd av ”/social/youtube/callback” i OAuth-klienten.</target>
+            </trans-unit>
+            <trans-unit id="yuPeBS_">
+                <source>description.social_drafts_due</source>
+                <target>Ett utkast publiceras inte: godkänn det före dess tid. Det första: ”%title%”, %time%.</target>
+            </trans-unit>
+            <trans-unit id="SPQyqak">
+                <source>email.social_bluesky_reminder_body</source>
+                <target>Bluesky kräver nu behörigheter som webbplatsens anslutning inte har fått (till exempel för att skicka videor): inlägg som behöver dem nekas där. Klicka på ”Anslut igen” i rutan Bluesky i ”Anslutningar” och godkänn det nya samtycket:</target>
+            </trans-unit>
+            <trans-unit id="StIQtBJ">
+                <source>email.social_bluesky_reminder_subject</source>
+                <target>Anslut Bluesky igen</target>
+            </trans-unit>
+            <trans-unit id="08Si0qd">
+                <source>email.social_comments_body</source>
+                <target>Nya kommentarer väntar på svar. En kommentars adress öppnar den så att du kan svara på eller ta bort den, och knappen öppnar dess inlägg:</target>
+            </trans-unit>
+            <trans-unit id="eJCBQmL">
+                <source>email.social_comments_quote</source>
+                <target>”%text%”</target>
+            </trans-unit>
+            <trans-unit id="9p8rLGp">
+                <source>email.social_comments_subject</source>
+                <target>Nya kommentarer till dina inlägg: %count%</target>
+            </trans-unit>
+            <trans-unit id="D.UQAAl">
+                <source>email.social_comments_unread</source>
+                <target>Texten kunde inte läsas: anslut nätverket igen i ”Anslutningar” så att den citeras här:</target>
+            </trans-unit>
+            <trans-unit id="h2bpfmG">
+                <source>email.social_drafts_reminder_body</source>
+                <target>De här inläggen är planerade senast i övermorgon men väntar fortfarande på ditt godkännande för de angivna nätverken: ett utkast publiceras aldrig. Länken till vart och ett öppnar dess panel i kalendern:</target>
+            </trans-unit>
+            <trans-unit id="V15sv54">
+                <source>email.social_drafts_reminder_subject</source>
+                <target>Utkast till inlägg att godkänna senast i övermorgon: %count%</target>
+            </trans-unit>
+            <trans-unit id="jdGTNCS">
+                <source>email.social_instagram_refresh_failed_body</source>
+                <target>Instagram har nekat att förnya webbplatsens åtkomst (%error%). Inget mer publiceras där när token har gått ut, så länge kontot inte har anslutits igen från ”Anslutningar”:</target>
+            </trans-unit>
+            <trans-unit id="2Eb1h7d">
+                <source>email.social_instagram_refresh_failed_subject</source>
+                <target>Anslut Instagram igen</target>
+            </trans-unit>
+            <trans-unit id="fcDzyeM">
+                <source>email.social_linkedin_reminder_body</source>
+                <target>Webbplatsens åtkomst till LinkedIn upphör den %date%. Efter det datumet publiceras inget mer där. Klicka på ”Anslut en profil” eller på ”Anslut en sida” i rutan LinkedIn i ”Anslutningar”, beroende på vilket konto webbplatsen publicerar på:</target>
+            </trans-unit>
+            <trans-unit id="D5AHhy9">
+                <source>email.social_linkedin_reminder_subject</source>
+                <target>Anslut LinkedIn igen före den %date%</target>
+            </trans-unit>
+            <trans-unit id="qmfkMYq">
+                <source>email.social_pinterest_refresh_failed_body</source>
+                <target>Pinterest har nekat att förnya webbplatsens åtkomst (%error%). Inget mer sätts upp där så länge kontot inte har anslutits igen från ”Anslutningar”:</target>
+            </trans-unit>
+            <trans-unit id="Z4dMkeM">
+                <source>email.social_pinterest_refresh_failed_subject</source>
+                <target>Anslut Pinterest igen</target>
+            </trans-unit>
+            <trans-unit id="Zcn3ppA">
+                <source>email.social_post_comment_failed</source>
+                <target>inlägget har skickats, men dess första kommentar nekades (%error%): bara kommentaren skickas om</target>
+            </trans-unit>
+            <trans-unit id="nVJ6Jbx">
+                <source>email.social_post_failed_body</source>
+                <target>Ett nätverk har nekat de här inläggen när det var dags. Öppna länken för att se orsaken och försöka igen, eller rätta inlägget först:</target>
+            </trans-unit>
+            <trans-unit id="fKPJ625">
+                <source>email.social_post_failed_subject</source>
+                <target>Inlägg som nekats av ett nätverk: %count%</target>
+            </trans-unit>
+            <trans-unit id="cEP13_X">
+                <source>email.social_post_reshare_failed</source>
+                <target>inlägget har skickats, men delningen vidare på din profil nekades (%error%): bara den delningen skickas om</target>
+            </trans-unit>
+            <trans-unit id="VNA_ep4">
+                <source>email.social_post_story_failed</source>
+                <target>inlägget har skickats, men dess story nekades (%error%): bara storyn skickas om</target>
+            </trans-unit>
+            <trans-unit id="fFRxt4W">
+                <source>email.social_series_ending_body</source>
+                <target>De här serierna närmar sig sitt sista inlägg. Länken till var och en öppnar dess sida, där ”Förläng serien” fortsätter med samma inställningar:</target>
+            </trans-unit>
+            <trans-unit id="cV8_CqX">
+                <source>email.social_series_ending_import</source>
+                <target>importerade utkast: förbered de nästa</target>
+            </trans-unit>
+            <trans-unit id="KWHHNzs">
+                <source>email.social_series_ending_subject</source>
+                <target>Inläggsserier som snart är slut: %count%</target>
+            </trans-unit>
+            <trans-unit id="Coi_ugY">
+                <source>email.social_tiktok_refresh_failed_body</source>
+                <target>TikTok har nekat att förnya webbplatsens åtkomst (%error%). Inget mer publiceras på TikTok så länge kontot inte har anslutits igen från ”Anslutningar”:</target>
+            </trans-unit>
+            <trans-unit id="9z3Zlp2">
+                <source>email.social_tiktok_refresh_failed_subject</source>
+                <target>Anslut TikTok igen</target>
+            </trans-unit>
+            <trans-unit id="0h0NDdA">
+                <source>flash.bluesky_connected</source>
+                <target>Bluesky-kontot är anslutet.</target>
+            </trans-unit>
+            <trans-unit id="10Bz8lS">
+                <source>flash.bluesky_refused</source>
+                <target>Anslutningen till Bluesky avbröts: starta om den från kontrollpanelen.</target>
+            </trans-unit>
+            <trans-unit id="JaWFl_W">
+                <source>flash.bluesky_unreachable</source>
+                <target>Blueskys servrar kunde inte nås: försök igen senare.</target>
+            </trans-unit>
+            <trans-unit id="4_w_WZC">
+                <source>flash.bluesky_wrong_host</source>
+                <target>Bluesky kan bara anslutas från %url%, adressen som det känner webbplatsen under.</target>
+            </trans-unit>
+            <trans-unit id="AUZjEja">
+                <source>flash.instagram_connected</source>
+                <target>Instagram är anslutet med kontot %name%.</target>
+            </trans-unit>
+            <trans-unit id="8TQgf3S">
+                <source>flash.instagram_not_configured</source>
+                <target>Fyll först i Instagram-appens ID och hemliga nyckel i konfigurationen.</target>
+            </trans-unit>
+            <trans-unit id="Pcga9Dd">
+                <source>flash.instagram_refused</source>
+                <target>Anslutningen till Instagram nekades eller avbröts.</target>
+            </trans-unit>
+            <trans-unit id="ZAt717E">
+                <source>flash.linkedin_connected</source>
+                <target>LinkedIn-profilen för %name% är ansluten, till och med den %date%.</target>
+            </trans-unit>
+            <trans-unit id="JwEE9Ar">
+                <source>flash.linkedin_no_page</source>
+                <target>LinkedIn-kontot %name% administrerar ingen sida: inget har ändrats.</target>
+            </trans-unit>
+            <trans-unit id="r5XMty8">
+                <source>flash.linkedin_not_configured</source>
+                <target>Fyll först i LinkedIn-appens identifierare och hemlighet i konfigurationen.</target>
+            </trans-unit>
+            <trans-unit id="O5Ratfy">
+                <source>flash.linkedin_page_connected</source>
+                <target>LinkedIn-sidan %name% är ansluten, till och med den %date%.</target>
+            </trans-unit>
+            <trans-unit id="8bBT9e3">
+                <source>flash.linkedin_page_invalid</source>
+                <target>Valet kunde inte sparas: ladda om sidan och välj igen.</target>
+            </trans-unit>
+            <trans-unit id="kYVRLNI">
+                <source>flash.linkedin_refused</source>
+                <target>Anslutningen till LinkedIn nekades eller avbröts.</target>
+            </trans-unit>
+            <trans-unit id="yx.oG_O">
+                <source>flash.linkedin_wrong_app</source>
+                <target>Den konfigurerade LinkedIn-appen tillåter inte den här typen av anslutning: använd den andra knappen, eller appen som är avsedd för den.</target>
+            </trans-unit>
+            <trans-unit id="iOFL8AK">
+                <source>flash.meta_connected</source>
+                <target>Facebook-sidan och Instagram-kontot är anslutna.</target>
+            </trans-unit>
+            <trans-unit id="YHOn7V4">
+                <source>flash.meta_connected_without_instagram</source>
+                <target>Facebook-sidan är ansluten. Inget professionellt Instagram-konto är kopplat till sidan.</target>
+            </trans-unit>
+            <trans-unit id="im1osly">
+                <source>flash.meta_not_configured</source>
+                <target>Fyll först i Meta-appens identifierare och hemliga nyckel i konfigurationen.</target>
+            </trans-unit>
+            <trans-unit id="VUEJdjL">
+                <source>flash.meta_page_invalid</source>
+                <target>Valet kunde inte sparas: ladda om sidan och välj igen.</target>
+            </trans-unit>
+            <trans-unit id="XAjNZmW">
+                <source>flash.meta_refused</source>
+                <target>Anslutningen till Meta nekades eller avbröts.</target>
+            </trans-unit>
+            <trans-unit id="UFJQCAs">
+                <source>flash.pinterest_board_invalid</source>
+                <target>Anslagstavlan kunde inte väljas: ladda om sidan och försök igen.</target>
+            </trans-unit>
+            <trans-unit id="MMzQZm4">
+                <source>flash.pinterest_board_picked</source>
+                <target>Pins hamnar på anslagstavlan ”%name%”.</target>
+            </trans-unit>
+            <trans-unit id="jiRwSLU">
+                <source>flash.pinterest_connected</source>
+                <target>Pinterest är anslutet med kontot %name%.</target>
+            </trans-unit>
+            <trans-unit id="R3wxs8E">
+                <source>flash.pinterest_no_board</source>
+                <target>Det här Pinterest-kontot har ingen offentlig anslagstavla: skapa en på Pinterest och välj den sedan här.</target>
+            </trans-unit>
+            <trans-unit id="aKOIwUl">
+                <source>flash.pinterest_not_configured</source>
+                <target>Fyll först i Pinterest-appens identifierare och hemlighet i konfigurationen.</target>
+            </trans-unit>
+            <trans-unit id="SEFk2aH">
+                <source>flash.pinterest_refused</source>
+                <target>Anslutningen till Pinterest nekades eller avbröts.</target>
+            </trans-unit>
+            <trans-unit id="sgZ4.jB">
+                <source>flash.social_calendar_feed_created</source>
+                <target>En ny prenumerationsadress har skapats: den gamla fungerar inte längre.</target>
+            </trans-unit>
+            <trans-unit id="iZFVnLR">
+                <source>flash.social_content_changed</source>
+                <target>Inlägget är kopplat till ett annat innehåll, det tidigare är ledigt igen.</target>
+            </trans-unit>
+            <trans-unit id="XKmpGCm">
+                <source>flash.social_content_unchanged</source>
+                <target>Inget annat innehåll är ledigt: inlägget behåller sitt.</target>
+            </trans-unit>
+            <trans-unit id="j31Wjl1">
+                <source>flash.social_highlight_deleted</source>
+                <target>Höjdpunkten har tagits bort.</target>
+            </trans-unit>
+            <trans-unit id="dGPaQBa">
+                <source>flash.social_highlight_saved</source>
+                <target>Höjdpunkten har sparats.</target>
+            </trans-unit>
+            <trans-unit id="IAy1Rxc">
+                <source>flash.social_media_picked</source>
+                <target>Tillagda medier: %count%.</target>
+            </trans-unit>
+            <trans-unit id="87Pcbcr">
+                <source>flash.social_post_draft</source>
+                <target>Förberett för %network%, väntar på att du läser igenom det.</target>
+            </trans-unit>
+            <trans-unit id="k5cHJcN">
+                <source>flash.social_post_failed</source>
+                <target>%network% nekade inlägget: %error%</target>
+            </trans-unit>
+            <trans-unit id="oa5njhM">
+                <source>flash.social_post_gone_out</source>
+                <target>Inlägget har redan skickats: det finns kvar som spår av vad som skickades.</target>
+            </trans-unit>
+            <trans-unit id="14WGC.k">
+                <source>flash.social_post_nothing</source>
+                <target>Inget att förbereda: inget nätverk är konfigurerat, eller så finns inget innehåll kvar att publicera.</target>
+            </trans-unit>
+            <trans-unit id="WiyMFq7">
+                <source>flash.social_post_published</source>
+                <target>Publicerat på %network%.</target>
+            </trans-unit>
+            <trans-unit id="CfxlZSK">
+                <source>flash.social_post_publishing</source>
+                <target>Inlägget håller redan på att skickas: vänta tills det är klart.</target>
+            </trans-unit>
+            <trans-unit id="1ZZu95h">
+                <source>flash.social_series_delete_sending</source>
+                <target>Ett inlägg i serien håller på att skickas: försök igen om en stund.</target>
+            </trans-unit>
+            <trans-unit id="rf6o3Oc">
+                <source>flash.social_series_deleted</source>
+                <target>Serien ”%title%” har tagits bort. Inställda inlägg: %cancelled%, behållna: %kept%.</target>
+            </trans-unit>
+            <trans-unit id="BmODYyf">
+                <source>flash.social_series_generated</source>
+                <target>Skapade utkast att läsa igenom och godkänna: %count%.</target>
+            </trans-unit>
+            <trans-unit id="wGkF9zA">
+                <source>flash.social_series_none</source>
+                <target>Ingen serie pågår: skapa en med ”Skapa en serie”.</target>
+            </trans-unit>
+            <trans-unit id="sHVtxBx">
+                <source>flash.social_series_skipped</source>
+                <target>Tidsluckor som hoppades över, redan tagna av ett annat inlägg: %moments%.</target>
+            </trans-unit>
+            <trans-unit id="zXemgpG">
+                <source>flash.social_slot_deleted</source>
+                <target>Tidsluckan har tagits bort.</target>
+            </trans-unit>
+            <trans-unit id="Dwd77pE">
+                <source>flash.social_slot_relayed</source>
+                <target>Utkast som flyttats till seriens tidsluckor: %count%.</target>
+            </trans-unit>
+            <trans-unit id="RH00bQq">
+                <source>flash.social_slot_saved</source>
+                <target>Tidsluckan har sparats.</target>
+            </trans-unit>
+            <trans-unit id="K4CZlG4">
+                <source>flash.tiktok_connected</source>
+                <target>TikTok är anslutet med kontot %name%.</target>
+            </trans-unit>
+            <trans-unit id="D4sXXDX">
+                <source>flash.tiktok_not_configured</source>
+                <target>Fyll först i TikTok-appens nyckel och hemlighet i konfigurationen.</target>
+            </trans-unit>
+            <trans-unit id="a4J.l97">
+                <source>flash.tiktok_refused</source>
+                <target>Anslutningen till TikTok nekades eller avbröts.</target>
+            </trans-unit>
+            <trans-unit id="cjgig6f">
+                <source>flash.youtube_connected</source>
+                <target>YouTube-kanalen ”%name%” är ansluten.</target>
+            </trans-unit>
+            <trans-unit id="zdX6Mym">
+                <source>flash.youtube_not_configured</source>
+                <target>Fyll först i identifieraren och hemligheten för Googles OAuth-klient i konfigurationen.</target>
+            </trans-unit>
+            <trans-unit id="CQahOw1">
+                <source>flash.youtube_refused</source>
+                <target>Anslutningen till YouTube nekades eller avbröts.</target>
+            </trans-unit>
+            <trans-unit id="r8RnTTk">
+                <source>help.social_calendar_drop</source>
+                <target>De läggs till efter inläggets medier. JPEG, PNG, WebP, GIF, MP4 eller MOV.</target>
+            </trans-unit>
+            <trans-unit id="MtGVTQR">
+                <source>help.social_calendar_feed</source>
+                <target>Kopiera adressen till din kalender: Evolution, Ny och sedan Kalender ”På webben”; Google Kalender, Andra kalendrar och sedan ”Från webbadress” (syns därefter på Android); Outlook, Lägg till kalender och sedan ”Prenumerera från webben”. Skrivskyddad, uppdateras av kalendern i dess egen takt. Håll adressen hemlig: om du förnyar den slutar den gamla att fungera. För en gemensam kalender för flera webbplatser klistrar du in adressen till var och en i ”Kalender: delade webbplatser” på webbplatsen som samlar dem.</target>
+            </trans-unit>
+            <trans-unit id="hs5kZPn">
+                <source>help.social_calendar_feed_none</source>
+                <target>Skapa en hemlig adress för att se inläggen i din egen kalender, skrivskyddade.</target>
+            </trans-unit>
+            <trans-unit id="8ZHKXrI">
+                <source>help.social_calendar_medias</source>
+                <target>Dra ett medium till ett annat för att ändra ordningen.</target>
+            </trans-unit>
+            <trans-unit id="ab2SmZ5">
+                <source>help.social_calendar_plan</source>
+                <target>Välj datum och tid (på kvarten när) och klicka sedan på Planera om.</target>
+            </trans-unit>
+            <trans-unit id="g2.GYCB">
+                <source>help.social_highlight_instructions</source>
+                <target>Vad som ska publiceras den dagen, på vilka nätverk och utifrån vilket innehåll.</target>
+            </trans-unit>
+            <trans-unit id="DK6lXje">
+                <source>help.social_media_network</source>
+                <target>Reserverat för det här nätverket ersätter det där medierna för alla nätverk; de andra nätverken får det inte.</target>
+            </trans-unit>
+            <trans-unit id="TRKXywk">
+                <source>help.social_media_reference</source>
+                <target>Fil från webbplatsen (mediebibliotek, galleri): den ändras där den ligger och tas aldrig bort tillsammans med inlägget.</target>
+            </trans-unit>
+            <trans-unit id="pIwpMTT">
+                <source>help.social_post_comment</source>
+                <target>Skrivs direkt efter inlägget, i ditt namn. Om fältet är ifyllt skickas inlägget utan sitt länkkort: skriv länken här, efter en kort mening.</target>
+            </trans-unit>
+            <trans-unit id="eLp064i">
+                <source>help.social_post_locale</source>
+                <target>Språket som inlägget är skrivet på. Bluesky sorterar det under det språket; om fältet är tomt används webbplatsens språk.</target>
+            </trans-unit>
+            <trans-unit id="MzBnBYd">
+                <source>help.social_post_medias</source>
+                <target>I den ordning de skickas. Ett foto sparas som JPEG, det enda format som alla nätverk godtar. ”Lägg till från webbplatsen” hämtar ett foto eller en video från mediebiblioteket, eller från galleriet när webbplatsen har ett. Utan foto eller video skickas ett inlägg som förberetts från ett innehåll med det innehållets bild. Reglerna för varje förbockat nätverk kontrolleras när du sparar, och inlägget kan inte godkännas så länge något nätverk inte godtar medierna. Ett medium som är reserverat för ett nätverk ersätter de andra där: en enda bild för det ena, en karusell för det andra.</target>
+            </trans-unit>
+            <trans-unit id="6dpEFVs">
+                <source>help.social_post_planned_at</source>
+                <target>Datumet och tiden då inlägget skickas när det är godkänt, på kvarten när.</target>
+            </trans-unit>
+            <trans-unit id="SXWNZZj">
+                <source>help.social_post_reshare</source>
+                <target>Inlägget publiceras på sidan och delas sedan vidare på din profil med den här texten ovanför. Om fältet är tomt delas det inte vidare.</target>
+            </trans-unit>
+            <trans-unit id="PoY.WA0">
+                <source>help.social_post_send_on</source>
+                <target>Bocka av ett nätverk för att inte publicera inlägget där; bocka för ett för att skriva en text till det, som visas nästa gång du öppnar inlägget. Ett gråtonat nätverk är inte anslutet: se ”Anslutningar”.</target>
+            </trans-unit>
+            <trans-unit id="UvEM6_l">
+                <source>help.social_post_story</source>
+                <target>Direkt efter publiceringen skickas inlägget också som story, synlig i 24 timmar, utan länk till inlägget, vilket API:et inte tillåter: dess video om det har en (stående, högst 60 s), annars dess första bild eller innehållets, i 9:16 (1080 × 1920) på webbplatsens bakgrund, med dess rubrik och webbplatsens namn i temats typsnitt. Webbplatsens standardbild skickas inte som story, och en bild som redan fyller skärmen får texterna i ett band.</target>
+            </trans-unit>
+            <trans-unit id="BPzQBuz">
+                <source>help.social_post_text</source>
+                <target>Inläggets text, omformulerad eller översatt med Donovan. Varje nätverk får en kopia som kortats till dess längd och som sedan kan ändras nätverk för nätverk; om du ändrar den här texten skrivs alla kopior om.</target>
+            </trans-unit>
+            <trans-unit id="6EH5xQL">
+                <source>help.social_series_interval</source>
+                <target>I dagar, för ”Var N:e dag”: 1 varje dag, 2 varannan dag, 7 varje vecka.</target>
+            </trans-unit>
+            <trans-unit id="OixUWN1">
+                <source>help.social_series_media</source>
+                <target>Valfritt: bifogas till varje inlägg som skrivs här, sparas bara en gång, i stället för fotona från det förbockade innehållet.</target>
+            </trans-unit>
+            <trans-unit id="a1xocww">
+                <source>help.social_series_sources</source>
+                <target>Med webbplatsens innehåll: om inget är förbockat används allt, i tur och ordning. Med en text eller AI får varje inlägg ett slumpat foto bland de förbockade, reserverat tills det publiceras och möjligt att byta på inläggets skärm. Innehåll som är knutet till ett datum publiceras bara den dagen, och en dag utan innehåll hoppas över. Innehåll utan bild hoppas också över, om inte serien har ett eget medium.</target>
+            </trans-unit>
+            <trans-unit id="J69dshv">
+                <source>help.social_series_story</source>
+                <target>Varje inlägg i serien, och i dess förlängningar, skickas också som story på Facebook och Instagram: dess video, annars dess bild.</target>
+            </trans-unit>
+            <trans-unit id="4h1xjIz">
+                <source>help.social_series_text</source>
+                <target>Texten i varje inlägg eller, med AI, vad de handlar om: AI:n skriver en egen version för vart och ett, med den längd som det kortaste förbockade nätverket tillåter. Behövs inte för webbplatsens innehåll.</target>
+            </trans-unit>
+            <trans-unit id="ID5.WEL">
+                <source>help.social_slot_instructions</source>
+                <target>Vad som publiceras i tidsluckan, varifrån innehållet kommer och hur det görs.</target>
+            </trans-unit>
+            <trans-unit id="pg.lFOS">
+                <source>help.social_slot_key</source>
+                <target>Namnet som en importerad fil anger ("slot"), med små bokstäver, siffror och bindestreck.</target>
+            </trans-unit>
+            <trans-unit id="4akQ51G">
+                <source>help.social_slot_month_day</source>
+                <target>För ”En gång i månaden, på ett fast datum”: månadens sista dag när månaden är kortare.</target>
+            </trans-unit>
+            <trans-unit id="Vo194QS">
+                <source>help.social_slot_rank</source>
+                <target>För ”En gång i månaden, på en viss veckodag”: den 1:a, 2:a, 3:e, 4:e eller sista valda veckodagen i månaden.</target>
+            </trans-unit>
+            <trans-unit id="gkhKT6j">
+                <source>help.social_slot_series</source>
+                <target>Serien förlängs på sina tidsluckor i stället för på samma tid som dess sista inlägg.</target>
+            </trans-unit>
+            <trans-unit id="DJg9Zl7">
+                <source>help.social_slot_starts_on</source>
+                <target>För ”Varannan vecka”: en dag i den första veckan då tidsluckan infaller.</target>
+            </trans-unit>
+            <trans-unit id="cp157Z.">
+                <source>help.social_slot_weekday</source>
+                <target>Används inte för ett fast datum i månaden.</target>
+            </trans-unit>
+            <trans-unit id="I8AKzzK">
+                <source>help.social_tiktok_account</source>
+                <target>Publiceras på TikTok-kontot %name%.</target>
+            </trans-unit>
+            <trans-unit id="A798mEK">
+                <source>help.social_tiktok_brand_content</source>
+                <target>Du marknadsför ett annat varumärke eller en tredje part. Videon märks med ”Betalt partnerskap” och kan inte vara privat: den ändras till ”Alla” vid behov.</target>
+            </trans-unit>
+            <trans-unit id="Chxpur_">
+                <source>help.social_tiktok_brand_organic</source>
+                <target>Du marknadsför dig själv eller ditt eget företag. Videon märks med ”Reklaminnehåll”.</target>
+            </trans-unit>
+            <trans-unit id="aPHYhn1">
+                <source>help.social_tiktok_commercial</source>
+                <target>Ange om videon marknadsför dig själv, en tredje part eller båda.</target>
+            </trans-unit>
+            <trans-unit id="Z23.ypc">
+                <source>help.social_tiktok_interaction_disabled</source>
+                <target>Avstängt i TikTok-kontots inställningar.</target>
+            </trans-unit>
+            <trans-unit id="Em2VFga">
+                <source>help.social_tiktok_processing</source>
+                <target>Efter att videon har skickats bearbetar TikTok den i några minuter: det kan dröja innan den syns på profilen.</target>
+            </trans-unit>
+            <trans-unit id="eqiNMyu">
+                <source>help.social_youtube_kids</source>
+                <target>”Nej” för en video som vänder sig till föräldrar (app, böcker, bakom kulisserna): den behåller kommentarer och aviseringar. En video som vänder sig till barn måste stå kvar på ”Ja”, det kräver YouTube.</target>
+            </trans-unit>
+            <trans-unit id="PmT6SQr">
+                <source>label.anchor</source>
+                <target>Ankare</target>
+            </trans-unit>
+            <trans-unit id="ufovuez">
+                <source>label.anchor_help</source>
+                <target>Kort identifierare för att länka en menypost till bandet (t.ex. ”delning”). Utan ankare kan det inte nås från en meny.</target>
+            </trans-unit>
+            <trans-unit id="tKFuD86">
+                <source>label.category_navigation</source>
+                <target>Navigering</target>
+            </trans-unit>
+            <trans-unit id="h7bW5vi">
+                <source>label.connection_connect</source>
+                <target>Anslut</target>
+            </trans-unit>
+            <trans-unit id="gzBt7O4">
+                <source>label.connection_connect_page</source>
+                <target>Anslut en sida</target>
+            </trans-unit>
+            <trans-unit id="DBPgQhx">
+                <source>label.connection_connect_profile</source>
+                <target>Anslut en profil</target>
+            </trans-unit>
+            <trans-unit id="aIBoIFC">
+                <source>label.connection_connected</source>
+                <target>Ansluten</target>
+            </trans-unit>
+            <trans-unit id="vlvWStb">
+                <source>label.connection_expires</source>
+                <target>Gäller till och med den %date%.</target>
+            </trans-unit>
+            <trans-unit id="eYUcNRk">
+                <source>label.connection_instagram_missing</source>
+                <target>Inget professionellt Instagram-konto är kopplat till Facebook-sidan: bara Facebook får inläggen.</target>
+            </trans-unit>
+            <trans-unit id="UxBN9pJ">
+                <source>label.connection_not_configured</source>
+                <target>App att konfigurera</target>
+            </trans-unit>
+            <trans-unit id="ovlfB2H">
+                <source>label.connection_not_connected</source>
+                <target>Inte ansluten</target>
+            </trans-unit>
+            <trans-unit id="JOD96Pj">
+                <source>label.connection_pinterest_board_missing</source>
+                <target>Ingen anslagstavla vald: inget sätts upp förrän en har valts.</target>
+            </trans-unit>
+            <trans-unit id="B8XG1pX">
+                <source>label.connection_reconnect</source>
+                <target>Anslut igen</target>
+            </trans-unit>
+            <trans-unit id="bc8ME_G">
+                <source>label.connection_scope_outdated</source>
+                <target>Anslutningen gjordes före de nuvarande behörigheterna (även för videor): anslut igen så att allt kan skickas dit.</target>
+            </trans-unit>
+            <trans-unit id="JQ_3soN">
+                <source>label.connection_wrong_host</source>
+                <target>Bluesky känner webbplatsen bara under dess adress: anslut den från %url%.</target>
+            </trans-unit>
+            <trans-unit id="QVohPpC">
+                <source>label.copy_link</source>
+                <target>Kopiera länken</target>
+            </trans-unit>
+            <trans-unit id="cnGpTz.">
+                <source>label.display_label</source>
+                <target>Visa etiketten</target>
+            </trans-unit>
+            <trans-unit id="rw_F3pR">
+                <source>label.display_share_intro</source>
+                <target>Visa uppmaningstexten</target>
+            </trans-unit>
+            <trans-unit id="K89VtQk">
+                <source>label.display_share_intro_help</source>
+                <target>Rad som visas ovanför knapparna – se förhandsvisningen nedan.</target>
+            </trans-unit>
+            <trans-unit id="ShygsJr">
+                <source>label.fill</source>
+                <target>Fyllning</target>
+            </trans-unit>
+            <trans-unit id="5qL7rY1">
+                <source>label.fill_help</source>
+                <target>”Transparent” har ingen egen färg: den syns bara på ett band som är målat via --social-share-background</target>
+            </trans-unit>
+            <trans-unit id="aCKBcFm">
+                <source>label.fill_minimal</source>
+                <target>Minimalistisk</target>
+            </trans-unit>
+            <trans-unit id="qgzorvj">
+                <source>label.fill_outline</source>
+                <target>Kontur</target>
+            </trans-unit>
+            <trans-unit id="jF.QrcU">
+                <source>label.fill_solid</source>
+                <target>Varumärkesfärg</target>
+            </trans-unit>
+            <trans-unit id="p42povi">
+                <source>label.fill_transparent</source>
+                <target>Transparent</target>
+            </trans-unit>
+            <trans-unit id="2Lwfwsw">
+                <source>label.gallery_showcase_google_reviews</source>
+                <target>Google-omdömen</target>
+            </trans-unit>
+            <trans-unit id="EtUmQgH">
+                <source>label.gallery_showcase_google_reviews_description</source>
+                <target>Omdömena från Google-profilen i en karusell, med snittbetyg och källa.</target>
+            </trans-unit>
+            <trans-unit id="hZcDv5c">
+                <source>label.gallery_showcase_google_reviews_sample_1</source>
+                <target>Varmt välkomnande och noggrant arbete, jag rekommenderar dem utan tvekan.</target>
+            </trans-unit>
+            <trans-unit id="4rcDWYJ">
+                <source>label.gallery_showcase_google_reviews_sample_2</source>
+                <target>Snabba, tydliga med priserna, och resultatet är perfekt.</target>
+            </trans-unit>
+            <trans-unit id="BZjPMO7">
+                <source>label.gallery_showcase_google_reviews_sample_3</source>
+                <target>Mycket bra service, lite väntan på en tid.</target>
+            </trans-unit>
+            <trans-unit id="iWUyO.e">
+                <source>label.gallery_showcase_google_reviews_sample_4</source>
+                <target>Alltid goda råd, vi kommer tillbaka utan att tveka.</target>
+            </trans-unit>
+            <trans-unit id="QI77jSF">
+                <source>label.gallery_showcase_share_buttons</source>
+                <target>Delningsknappar</target>
+            </trans-unit>
+            <trans-unit id="1oW5S0c">
+                <source>label.gallery_showcase_share_buttons_description</source>
+                <target>Stilar som finns för delningsknapparna.</target>
+            </trans-unit>
+            <trans-unit id="nhQVvug">
+                <source>label.gallery_showcase_social_links</source>
+                <target>Sociala nätverk</target>
+            </trans-unit>
+            <trans-unit id="nECqDP1">
+                <source>label.gallery_showcase_social_links_description</source>
+                <target>Stilar som finns för länkarna till sociala nätverk.</target>
+            </trans-unit>
+            <trans-unit id="uPwqG0b">
+                <source>label.google_reviews_average</source>
+                <target>Snittbetyg: %average% av 5, baserat på %count% omdöme|Snittbetyg: %average% av 5, baserat på %count% omdömen</target>
+            </trans-unit>
+            <trans-unit id="RfNflLq">
+                <source>label.google_reviews_count</source>
+                <target>Omdömen: %count%</target>
+            </trans-unit>
+            <trans-unit id="sFFqrHJ">
+                <source>label.google_reviews_duration</source>
+                <target>Sekunder mellan två bläddringar</target>
+            </trans-unit>
+            <trans-unit id=".Q7GrOI">
+                <source>label.google_reviews_duration_help</source>
+                <target>0 för att bläddra manuellt, med pilarna.</target>
+            </trans-unit>
+            <trans-unit id="IhVUFIX">
+                <source>label.google_reviews_limit</source>
+                <target>Antal omdömen</target>
+            </trans-unit>
+            <trans-unit id=".Qlrbbe">
+                <source>label.google_reviews_limit_help</source>
+                <target>De senaste först. Om fältet är tomt visas alla synliga omdömen.</target>
+            </trans-unit>
+            <trans-unit id="qSa3Ka2">
+                <source>label.google_reviews_see_all</source>
+                <target>Se alla omdömen på Google</target>
+            </trans-unit>
+            <trans-unit id="1zdyp5b">
+                <source>label.google_reviews_slider</source>
+                <target>Google-omdömen</target>
+            </trans-unit>
+            <trans-unit id="REMQqyu">
+                <source>label.google_reviews_source</source>
+                <target>Omdömena kommer från vår Google-profil.</target>
+            </trans-unit>
+            <trans-unit id="wgImOkz">
+                <source>label.google_reviews_title</source>
+                <target>Titel</target>
+            </trans-unit>
+            <trans-unit id="tf7xOaW">
+                <source>label.guided_project_social_bluesky_connect</source>
+                <target>Anslut Bluesky-kontot</target>
+            </trans-unit>
+            <trans-unit id="4Y81vK8">
+                <source>label.guided_project_social_calendar</source>
+                <target>Planera dina inlägg i kalendern</target>
+            </trans-unit>
+            <trans-unit id="lSKhzC_">
+                <source>label.guided_project_social_comments_alert</source>
+                <target>Få besked om kommentarer</target>
+            </trans-unit>
+            <trans-unit id="viNLaDg">
+                <source>label.guided_project_social_google_connect</source>
+                <target>Anslut företagets Google-profil</target>
+            </trans-unit>
+            <trans-unit id="9gMwOTb">
+                <source>label.guided_project_social_google_reviews</source>
+                <target>Läs och visa Google-omdömena</target>
+            </trans-unit>
+            <trans-unit id="VIajr34">
+                <source>label.guided_project_social_instagram_connect</source>
+                <target>Anslut Instagram utan sida</target>
+            </trans-unit>
+            <trans-unit id="M.lArB1">
+                <source>label.guided_project_social_linkedin_connect</source>
+                <target>Anslut LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="__S_HiT">
+                <source>label.guided_project_social_links</source>
+                <target>Lägg upp länkarna till dina nätverk</target>
+            </trans-unit>
+            <trans-unit id="vmn9fNr">
+                <source>label.guided_project_social_meta_connect</source>
+                <target>Anslut Facebook-sidan och Instagram</target>
+            </trans-unit>
+            <trans-unit id="gd7_sA.">
+                <source>label.guided_project_social_pinterest_connect</source>
+                <target>Anslut Pinterest</target>
+            </trans-unit>
+            <trans-unit id="Wh.sgxE">
+                <source>label.guided_project_social_posts</source>
+                <target>Läs igenom och publicera på dina nätverk</target>
+            </trans-unit>
+            <trans-unit id="xnZAeX8">
+                <source>label.guided_project_social_series</source>
+                <target>Skapa en serie inlägg</target>
+            </trans-unit>
+            <trans-unit id="QAWYjtj">
+                <source>label.guided_project_social_share_buttons</source>
+                <target>Ställ in delningsknapparna</target>
+            </trans-unit>
+            <trans-unit id="FWLJ19H">
+                <source>label.guided_project_social_slots</source>
+                <target>Håll kommunikationsplanen</target>
+            </trans-unit>
+            <trans-unit id="K_sxbNO">
+                <source>label.guided_project_social_tiktok_connect</source>
+                <target>Anslut TikTok</target>
+            </trans-unit>
+            <trans-unit id="iENBvgq">
+                <source>label.guided_project_social_youtube_connect</source>
+                <target>Anslut YouTube-kanalen</target>
+            </trans-unit>
+            <trans-unit id="FCqhtF4">
+                <source>label.guided_step_social_bluesky_connect</source>
+                <target>Starta anslutningen</target>
+            </trans-unit>
+            <trans-unit id="WAKi3s4">
+                <source>label.guided_step_social_bluesky_handle</source>
+                <target>Ange kontot</target>
+            </trans-unit>
+            <trans-unit id="AU4DMuj">
+                <source>label.guided_step_social_bluesky_outdated</source>
+                <target>Anslut igen vid behov</target>
+            </trans-unit>
+            <trans-unit id="lfXvHb6">
+                <source>label.guided_step_social_calendar_drafts</source>
+                <target>Godkänn allt på en gång</target>
+            </trans-unit>
+            <trans-unit id="TL21sYA">
+                <source>label.guided_step_social_calendar_feed</source>
+                <target>Prenumerera från en kalender</target>
+            </trans-unit>
+            <trans-unit id="CF6D8_T">
+                <source>label.guided_step_social_calendar_move</source>
+                <target>Flytta ett inlägg</target>
+            </trans-unit>
+            <trans-unit id="vTQDiCm">
+                <source>label.guided_step_social_calendar_networks</source>
+                <target>Välj nätverken</target>
+            </trans-unit>
+            <trans-unit id="k.rSJli">
+                <source>label.guided_step_social_calendar_new</source>
+                <target>Skriv ett inlägg</target>
+            </trans-unit>
+            <trans-unit id="a8cneSW">
+                <source>label.guided_step_social_calendar_open</source>
+                <target>Öppna kalendern</target>
+            </trans-unit>
+            <trans-unit id="9fHDZ.c">
+                <source>label.guided_step_social_calendar_panel</source>
+                <target>Öppna ett inlägg</target>
+            </trans-unit>
+            <trans-unit id="7.d72qh">
+                <source>label.guided_step_social_calendar_texts</source>
+                <target>Rätta texterna</target>
+            </trans-unit>
+            <trans-unit id="cDFiImd">
+                <source>label.guided_step_social_comments_days</source>
+                <target>Ställ in hur länge du vill bevaka</target>
+            </trans-unit>
+            <trans-unit id="VxEP_J1">
+                <source>label.guided_step_social_comments_email</source>
+                <target>Läs e-postmeddelandet</target>
+            </trans-unit>
+            <trans-unit id="tVdTpfQ">
+                <source>label.guided_step_social_connections_open</source>
+                <target>Öppna anslutningarna</target>
+            </trans-unit>
+            <trans-unit id="WWlxIlv">
+                <source>label.guided_step_social_google_connect</source>
+                <target>Starta anslutningen</target>
+            </trans-unit>
+            <trans-unit id="mAuOzTf">
+                <source>label.guided_step_social_google_credentials</source>
+                <target>Fyll i de två OAuth-nycklarna</target>
+            </trans-unit>
+            <trans-unit id="jO4qa1.">
+                <source>label.guided_step_social_google_display</source>
+                <target>Visa omdömena på en sida</target>
+            </trans-unit>
+            <trans-unit id="zE1MrrB">
+                <source>label.guided_step_social_google_hide</source>
+                <target>Dölj ett omdöme</target>
+            </trans-unit>
+            <trans-unit id="drgfQ6H">
+                <source>label.guided_step_social_google_posts</source>
+                <target>Publicera på profilen, inlägg för inlägg</target>
+            </trans-unit>
+            <trans-unit id="ilGA6aD">
+                <source>label.guided_step_social_google_prerequisites</source>
+                <target>Förbered åtkomsten hos Google</target>
+            </trans-unit>
+            <trans-unit id="cZJLDf8">
+                <source>label.guided_step_social_google_reply</source>
+                <target>Svara på ett omdöme</target>
+            </trans-unit>
+            <trans-unit id="SupTUqT">
+                <source>label.guided_step_social_google_reviews</source>
+                <target>Läs de importerade omdömena</target>
+            </trans-unit>
+            <trans-unit id="oqWYK8u">
+                <source>label.guided_step_social_google_sync</source>
+                <target>Låt synkroniseringen göra resten</target>
+            </trans-unit>
+            <trans-unit id="m2ayELo">
+                <source>label.guided_step_social_instagram_connect</source>
+                <target>Godkänn kontot</target>
+            </trans-unit>
+            <trans-unit id=".CR3q_I">
+                <source>label.guided_step_social_instagram_credentials</source>
+                <target>Ange de två nycklarna</target>
+            </trans-unit>
+            <trans-unit id="Ja1bSVB">
+                <source>label.guided_step_social_instagram_prerequisites</source>
+                <target>Ställ in Instagram i Meta-appen</target>
+            </trans-unit>
+            <trans-unit id="Qr2OOFV">
+                <source>label.guided_step_social_linkedin_connect</source>
+                <target>Starta anslutningen</target>
+            </trans-unit>
+            <trans-unit id="vKAjE7P">
+                <source>label.guided_step_social_linkedin_credentials</source>
+                <target>Fyll i appens två nycklar</target>
+            </trans-unit>
+            <trans-unit id="n1.S19b">
+                <source>label.guided_step_social_linkedin_prerequisites</source>
+                <target>Skapa LinkedIn-appen</target>
+            </trans-unit>
+            <trans-unit id="xNJPblz">
+                <source>label.guided_step_social_links_display_label</source>
+                <target>Visa nätverkets namn eller inte</target>
+            </trans-unit>
+            <trans-unit id="PjuQ1t4">
+                <source>label.guided_step_social_links_edit</source>
+                <target>Öppna listan</target>
+            </trans-unit>
+            <trans-unit id="bVVoZ2.">
+                <source>label.guided_step_social_links_entries</source>
+                <target>Lägg till ett nätverk</target>
+            </trans-unit>
+            <trans-unit id="3ATLUxM">
+                <source>label.guided_step_social_links_icon_style</source>
+                <target>Välj ikonernas stil</target>
+            </trans-unit>
+            <trans-unit id="Hvrgr.T">
+                <source>label.guided_step_social_links_intro</source>
+                <target>Lägg till en inledande mening</target>
+            </trans-unit>
+            <trans-unit id="X38SgbN">
+                <source>label.guided_step_social_links_open</source>
+                <target>Öppna de sociala länkarna</target>
+            </trans-unit>
+            <trans-unit id="pHgHpAK">
+                <source>label.guided_step_social_links_place</source>
+                <target>Placera dem på webbplatsen</target>
+            </trans-unit>
+            <trans-unit id="VwEvHxL">
+                <source>label.guided_step_social_links_save</source>
+                <target>Spara</target>
+            </trans-unit>
+            <trans-unit id="hkmOdgD">
+                <source>label.guided_step_social_meta_connect</source>
+                <target>Starta anslutningen</target>
+            </trans-unit>
+            <trans-unit id="Ahhq3XF">
+                <source>label.guided_step_social_meta_credentials</source>
+                <target>Fyll i appens två nycklar</target>
+            </trans-unit>
+            <trans-unit id="BzznW61">
+                <source>label.guided_step_social_meta_prerequisites</source>
+                <target>Skapa Meta-appen</target>
+            </trans-unit>
+            <trans-unit id="3zgWo9F">
+                <source>label.guided_step_social_pinterest_board</source>
+                <target>Välj anslagstavlan</target>
+            </trans-unit>
+            <trans-unit id="Jgkpl7L">
+                <source>label.guided_step_social_pinterest_connect</source>
+                <target>Starta anslutningen</target>
+            </trans-unit>
+            <trans-unit id="Em24tUV">
+                <source>label.guided_step_social_pinterest_credentials</source>
+                <target>Fyll i appens två nycklar</target>
+            </trans-unit>
+            <trans-unit id="VXe0gNo">
+                <source>label.guided_step_social_pinterest_prerequisites</source>
+                <target>Skapa Pinterest-appen</target>
+            </trans-unit>
+            <trans-unit id="bIP872E">
+                <source>label.guided_step_social_posts_approve</source>
+                <target>Godkänn</target>
+            </trans-unit>
+            <trans-unit id="XkyAGQR">
+                <source>label.guided_step_social_posts_change_content</source>
+                <target>Byt innehåll</target>
+            </trans-unit>
+            <trans-unit id="cC4fId_">
+                <source>label.guided_step_social_posts_comment</source>
+                <target>Lägg till en första kommentar</target>
+            </trans-unit>
+            <trans-unit id="9zRMIWa">
+                <source>label.guided_step_social_posts_edit</source>
+                <target>Läs igenom texterna</target>
+            </trans-unit>
+            <trans-unit id="fvKKV3M">
+                <source>label.guided_step_social_posts_medias</source>
+                <target>Lägg till foton eller en video</target>
+            </trans-unit>
+            <trans-unit id="P_m5tZm">
+                <source>label.guided_step_social_posts_networks</source>
+                <target>Välj nätverken</target>
+            </trans-unit>
+            <trans-unit id="WTphy6s">
+                <source>label.guided_step_social_posts_open</source>
+                <target>Öppna kalendern</target>
+            </trans-unit>
+            <trans-unit id="P0gG9kM">
+                <source>label.guided_step_social_posts_planned_at</source>
+                <target>Välj datum</target>
+            </trans-unit>
+            <trans-unit id="2IN5mPN">
+                <source>label.guided_step_social_posts_prepare</source>
+                <target>Förbered från en adress</target>
+            </trans-unit>
+            <trans-unit id="SPmUXau">
+                <source>label.guided_step_social_posts_publish</source>
+                <target>Publicera</target>
+            </trans-unit>
+            <trans-unit id="P5REh5X">
+                <source>label.guided_step_social_posts_reshare</source>
+                <target>Dela vidare på din profil</target>
+            </trans-unit>
+            <trans-unit id="M9j6s0Y">
+                <source>label.guided_step_social_posts_save</source>
+                <target>Spara</target>
+            </trans-unit>
+            <trans-unit id="IhPZtGG">
+                <source>label.guided_step_social_posts_series</source>
+                <target>Skapa en serie</target>
+            </trans-unit>
+            <trans-unit id="8rAjvT7">
+                <source>label.guided_step_social_posts_story</source>
+                <target>Publicera även som story</target>
+            </trans-unit>
+            <trans-unit id="JFghIOt">
+                <source>label.guided_step_social_posts_youtube_options</source>
+                <target>Ange om YouTube-videon är för barn</target>
+            </trans-unit>
+            <trans-unit id="OSuwsuF">
+                <source>label.guided_step_social_series_approve_picked</source>
+                <target>Godkänn urvalet</target>
+            </trans-unit>
+            <trans-unit id="zOe8TYJ">
+                <source>label.guided_step_social_series_delete</source>
+                <target>Ta bort serien</target>
+            </trans-unit>
+            <trans-unit id="KrkNKln">
+                <source>label.guided_step_social_series_ended</source>
+                <target>Hitta en avslutad serie</target>
+            </trans-unit>
+            <trans-unit id="auA9NI7">
+                <source>label.guided_step_social_series_frequency</source>
+                <target>Välj takten</target>
+            </trans-unit>
+            <trans-unit id="2T0pkTO">
+                <source>label.guided_step_social_series_generate</source>
+                <target>Skapa utkasten</target>
+            </trans-unit>
+            <trans-unit id="7D1JXLf">
+                <source>label.guided_step_social_series_media</source>
+                <target>Lägg till ett foto eller en video</target>
+            </trans-unit>
+            <trans-unit id="_PTnfm9">
+                <source>label.guided_step_social_series_mode</source>
+                <target>Välj texterna</target>
+            </trans-unit>
+            <trans-unit id="MrMnSQv">
+                <source>label.guided_step_social_series_open</source>
+                <target>Öppna skärmen för serier</target>
+            </trans-unit>
+            <trans-unit id="K1iVkKH">
+                <source>label.guided_step_social_series_open_panel</source>
+                <target>Öppna ett inlägg i serien</target>
+            </trans-unit>
+            <trans-unit id="T2cR_XR">
+                <source>label.guided_step_social_series_prolong</source>
+                <target>Förläng serien</target>
+            </trans-unit>
+            <trans-unit id="hccR_22">
+                <source>label.guided_step_social_series_review</source>
+                <target>Läs igenom serien</target>
+            </trans-unit>
+            <trans-unit id="G5A1L8U">
+                <source>label.guided_step_social_series_text</source>
+                <target>Skriv texten</target>
+            </trans-unit>
+            <trans-unit id="GHatm_S">
+                <source>label.guided_step_social_share_buttons_anchor</source>
+                <target>Ge bandet ett namn</target>
+            </trans-unit>
+            <trans-unit id="eSKLNGw">
+                <source>label.guided_step_social_share_buttons_check</source>
+                <target>Kontrollera på en sida</target>
+            </trans-unit>
+            <trans-unit id="Vk569UO">
+                <source>label.guided_step_social_share_buttons_display_intro</source>
+                <target>Visa uppmaningen eller inte</target>
+            </trans-unit>
+            <trans-unit id="mMv1zf_">
+                <source>label.guided_step_social_share_buttons_edit</source>
+                <target>Öppna inställningarna</target>
+            </trans-unit>
+            <trans-unit id="pTxyhi3">
+                <source>label.guided_step_social_share_buttons_fill</source>
+                <target>Välj fyllning</target>
+            </trans-unit>
+            <trans-unit id="88vw93b">
+                <source>label.guided_step_social_share_buttons_networks</source>
+                <target>Välj nätverken</target>
+            </trans-unit>
+            <trans-unit id="WKTLxCm">
+                <source>label.guided_step_social_share_buttons_open</source>
+                <target>Öppna delningsinställningarna</target>
+            </trans-unit>
+            <trans-unit id="YIUIIz9">
+                <source>label.guided_step_social_share_buttons_save</source>
+                <target>Spara</target>
+            </trans-unit>
+            <trans-unit id="YskjhFu">
+                <source>label.guided_step_social_share_buttons_shape</source>
+                <target>Välj form</target>
+            </trans-unit>
+            <trans-unit id="xWe8GeB">
+                <source>label.guided_step_social_slots_highlights</source>
+                <target>Lägg till en höjdpunkt</target>
+            </trans-unit>
+            <trans-unit id="EFL00Z1">
+                <source>label.guided_step_social_slots_instructions</source>
+                <target>Skriv instruktionen</target>
+            </trans-unit>
+            <trans-unit id="gQpCmqi">
+                <source>label.guided_step_social_slots_new</source>
+                <target>Lägg till en tidslucka</target>
+            </trans-unit>
+            <trans-unit id="hf7HiQU">
+                <source>label.guided_step_social_slots_open</source>
+                <target>Öppna kommunikationsplanen</target>
+            </trans-unit>
+            <trans-unit id="FgWbhhH">
+                <source>label.guided_step_social_slots_relay</source>
+                <target>Flytta om utkasten</target>
+            </trans-unit>
+            <trans-unit id="A1NoepV">
+                <source>label.guided_step_social_slots_series</source>
+                <target>Koppla en serie</target>
+            </trans-unit>
+            <trans-unit id="a5R1HzE">
+                <source>label.guided_step_social_tiktok_connect</source>
+                <target>Starta anslutningen</target>
+            </trans-unit>
+            <trans-unit id="2jIg5Ds">
+                <source>label.guided_step_social_tiktok_credentials</source>
+                <target>Fyll i appens två nycklar</target>
+            </trans-unit>
+            <trans-unit id="h_KwCrF">
+                <source>label.guided_step_social_tiktok_options</source>
+                <target>Gör TikTok-valen för varje inlägg</target>
+            </trans-unit>
+            <trans-unit id="v9cLa_x">
+                <source>label.guided_step_social_tiktok_prerequisites</source>
+                <target>Skapa TikTok-appen</target>
+            </trans-unit>
+            <trans-unit id="DYt2MRn">
+                <source>label.guided_step_social_youtube_connect</source>
+                <target>Starta anslutningen</target>
+            </trans-unit>
+            <trans-unit id="ZjuJYl5">
+                <source>label.guided_step_social_youtube_credentials</source>
+                <target>Fyll i klienten och barninställningen</target>
+            </trans-unit>
+            <trans-unit id=".diy02V">
+                <source>label.guided_step_social_youtube_prerequisites</source>
+                <target>Öppna Google-klienten för YouTube</target>
+            </trans-unit>
+            <trans-unit id="lqEFtzf">
+                <source>label.icon</source>
+                <target>Ikon</target>
+            </trans-unit>
+            <trans-unit id="6oOiQbB">
+                <source>label.icon_style</source>
+                <target>Ikonernas stil</target>
+            </trans-unit>
+            <trans-unit id="JYZqOsl">
+                <source>label.icon_style_colored</source>
+                <target>Färgad version</target>
+            </trans-unit>
+            <trans-unit id="M_AiKSK">
+                <source>label.icon_style_minimal</source>
+                <target>Minimalistisk (neutral ikon)</target>
+            </trans-unit>
+            <trans-unit id="eu0IPxW">
+                <source>label.icon_style_outline</source>
+                <target>Kontur</target>
+            </trans-unit>
+            <trans-unit id="eTKzqbN">
+                <source>label.icon_style_text</source>
+                <target>Bara text</target>
+            </trans-unit>
+            <trans-unit id="KowqnWD">
+                <source>label.info_bluesky_connect</source>
+                <target>Kopplar webbplatsen till ditt Bluesky-konto: du godkänner åtkomsten på Bluesky, utan app att skapa eller lösenord att fylla i. Görs en gång, och igen om åtkomsten tas bort.</target>
+            </trans-unit>
+            <trans-unit id="stDBjT.">
+                <source>label.info_google_connect</source>
+                <target>Ger webbplatsen rätt att läsa omdömena på din Google-profil, svara på dem och publicera de inlägg där du bockar för profilen.</target>
+            </trans-unit>
+            <trans-unit id="8MsrPrS">
+                <source>label.info_google_not_configured</source>
+                <target>Fyll först i identifieraren och hemligheten för Googles OAuth-klient i konfigurationen (”social-google-oauth-client-id” och ”social-google-oauth-client-secret”).</target>
+            </trans-unit>
+            <trans-unit id="jhpef3t">
+                <source>label.info_instagram_connect</source>
+                <target>Kopplar webbplatsen till ett professionellt Instagram-konto utan Facebook-sida, för ett konto som Meta vägrar att koppla till en sida. När det är anslutet ersätter det kontot som är kopplat till sidan. Token förnyas varje natt.</target>
+            </trans-unit>
+            <trans-unit id="0cTMFAS">
+                <source>label.info_linkedin_connect</source>
+                <target>Kopplar webbplatsen till din personliga LinkedIn-profil, eller till en sida som du administrerar med en särskild app. På en sida förnyas åtkomsten av sig själv i ett år; på en profil gäller den i 60 dagar: anslut igen innan den går ut.</target>
+            </trans-unit>
+            <trans-unit id="95gY_Ya">
+                <source>label.info_linkedin_not_configured</source>
+                <target>Fyll först i LinkedIn-appens identifierare och hemlighet i konfigurationen (”social-linkedin-client-id” och ”social-linkedin-client-secret”).</target>
+            </trans-unit>
+            <trans-unit id="QtqwtAv">
+                <source>label.info_meta_connect</source>
+                <target>Kopplar webbplatsen till din Facebook-sida och det professionella Instagram-konto som hör till den: görs en gång, och igen om åtkomsten tas bort. Om Instagram-kontot har bytt namn ansluter du igen för att uppdatera länken.</target>
+            </trans-unit>
+            <trans-unit id="to_3wK2">
+                <source>label.info_meta_not_configured</source>
+                <target>Fyll först i Meta-appens identifierare och hemlighet i konfigurationen (”social-meta-app-id” och ”social-meta-app-secret”).</target>
+            </trans-unit>
+            <trans-unit id="C_Ulqfe">
+                <source>label.info_no_connected_network</source>
+                <target>Inget nätverk är anslutet ännu: inget publiceras förrän något är det.</target>
+            </trans-unit>
+            <trans-unit id="QGfKhEv">
+                <source>label.info_pinterest_connect</source>
+                <target>Kopplar webbplatsen till ett företagskonto på Pinterest: varje inlägg blir en pin, med sin bild eller video och sin länk, på den valda anslagstavlan. Token förnyas av sig själv varje natt.</target>
+            </trans-unit>
+            <trans-unit id="tu1qmPl">
+                <source>label.info_pinterest_not_configured</source>
+                <target>Fyll först i Pinterest-appens identifierare och hemlighet i konfigurationen (”social-pinterest-client-id” och ”social-pinterest-client-secret”).</target>
+            </trans-unit>
+            <trans-unit id="lZ1hyGi">
+                <source>label.info_share_buttons_disabled</source>
+                <target>Delningsknapparna är avstängda för hela webbplatsen: ingen sida visar dem, så de här inställningarna har ingen effekt just nu.</target>
+            </trans-unit>
+            <trans-unit id="AuLTjz5">
+                <source>label.info_share_buttons_settings</source>
+                <target>Delningsknapparnas standardnätverk och standardstil – en enda uppsättning, som kan åsidosättas per sida med blocket "share_buttons_display". Ändra vilka nätverk som är aktiva, deras ordning och hur de visas.</target>
+            </trans-unit>
+            <trans-unit id="k1q7HYe">
+                <source>label.info_social_calendar</source>
+                <target>Kalendern över inläggen: vad som har publicerats och varje kommande inlägg på sitt datum och sin tid. Klicka på ett inlägg för att öppna det, godkänna det eller publicera det direkt; knapparna överst skapar ett, förbereder det från en adress, skapar en serie, öppnar serierna eller utkasten att godkänna.</target>
+            </trans-unit>
+            <trans-unit id="G03WcyU">
+                <source>label.info_social_connections</source>
+                <target>Nätverken som webbplatsen ansluter till. När de är anslutna får de inläggen som förbereds i ”Kalender”, utan att något mer behöver slås på. Google ger tillgång till omdömena på din företagsprofil.</target>
+            </trans-unit>
+            <trans-unit id="CJ1xpE7">
+                <source>label.info_social_content_change</source>
+                <target>”%title%”: slumpa fram ett annat innehåll ur samma kategori, eller välj ett bland dem som varken är reserverade eller publicerade. Det tidigare blir ledigt igen.</target>
+            </trans-unit>
+            <trans-unit id="Rj7wVTQ">
+                <source>label.info_social_drafts_review</source>
+                <target>Alla kommande inlägg till och med den valda dagen, från alla serier, dag för dag: läs igenom vart och ett, bocka för dess nätverk och godkänn det sedan ensamt, med urvalet eller tillsammans med alla.</target>
+            </trans-unit>
+            <trans-unit id="UuyJ_zq">
+                <source>label.info_social_highlights</source>
+                <target>Datumen som är viktiga för webbplatsen, en gång eller varje år: planen för de kommande dagarna visar vilka som saknar inlägg.</target>
+            </trans-unit>
+            <trans-unit id="lvU0n1T">
+                <source>label.info_social_linkedin_page</source>
+                <target>Det här LinkedIn-kontot administrerar flera sidor: välj den som webbplatsen ska publicera på.</target>
+            </trans-unit>
+            <trans-unit id="RKLGNte">
+                <source>label.info_social_links</source>
+                <target>Sociala länkar som visas i sidfoten – en enda uppsättning länkar. Ändra listan för att lägga till, ta bort eller ordna om ett socialt nätverk.</target>
+            </trans-unit>
+            <trans-unit id="LYuSraW">
+                <source>label.info_social_media_pick</source>
+                <target>Bocka för webbplatsens foton eller videor som ska läggas till i ”%title%”, efter dess medier. Ett foto kopieras som JPEG för inlägget, en video förblir webbplatsens egen. Spara inlägget först: ändringar som inte är sparade följer inte med.</target>
+            </trans-unit>
+            <trans-unit id="eZ5rH.c">
+                <source>label.info_social_meta_page</source>
+                <target>Det här Facebook-kontot hanterar flera sidor: välj den som webbplatsen ska publicera på. Instagram-kontot är det som Meta kopplar till sidan; för att byta det ändrar du kopplingen i Meta Business Suite och ansluter sedan igen.</target>
+            </trans-unit>
+            <trans-unit id="O2FzWfg">
+                <source>label.info_social_pinterest_board</source>
+                <target>Kontot %name% har flera offentliga anslagstavlor: välj den där webbplatsen ska sätta upp pins.</target>
+            </trans-unit>
+            <trans-unit id="td4VA3T">
+                <source>label.info_social_post_prepare_url</source>
+                <target>Adressen till en sida, på den här webbplatsen eller en annan: dess titel, sammanfattning och delningsbild blir ett inlägg att läsa igenom före publicering.</target>
+            </trans-unit>
+            <trans-unit id="68T_uBv">
+                <source>label.info_social_series</source>
+                <target>Förbereder en serie utkast på en gång, i jämn takt. De visas i rött i kalendern: läs igenom dem, rätta dem och godkänn dem sedan ett i taget eller tillsammans från seriens sida. När serien är publicerad skapar du en ny.</target>
+            </trans-unit>
+            <trans-unit id="eC05Jip">
+                <source>label.info_social_series_delete</source>
+                <target>”%title%”: inlägg som ännu inte är publicerade och tas bort: %cancelled%, redan publicerade som behålls utanför serien: %kept%. Borttagningen går inte att ångra.</target>
+            </trans-unit>
+            <trans-unit id="UQgKT5o">
+                <source>label.info_social_series_prolong</source>
+                <target>”%title%”: ytterligare utkast med samma inställningar: %count%, efter det sista inlägget den %date%.</target>
+            </trans-unit>
+            <trans-unit id="6QJC8SM">
+                <source>label.info_social_series_review</source>
+                <target>Kommande inlägg i en serie sida vid sida: läs igenom vart och ett, bocka för dess nätverk och godkänn det sedan ensamt eller tillsammans med de andra.</target>
+            </trans-unit>
+            <trans-unit id="TwS1CzI">
+                <source>label.info_social_slots</source>
+                <target>Veckans tidsluckor för publicering. Klicka på en tidslucka för att öppna den.</target>
+            </trans-unit>
+            <trans-unit id="WjZtbyj">
+                <source>label.info_tiktok_connect</source>
+                <target>Kopplar webbplatsen till ett TikTok-konto: varje inläggs video publiceras där, med texten som bildtext och med de val som TikTok kräver på inläggets skärm. Token förnyas av sig själv varje natt.</target>
+            </trans-unit>
+            <trans-unit id="Q9cY5V4">
+                <source>label.info_tiktok_not_configured</source>
+                <target>Fyll först i TikTok-appens nyckel och hemlighet i konfigurationen (”social-tiktok-client-key” och ”social-tiktok-client-secret”).</target>
+            </trans-unit>
+            <trans-unit id="E9Dv0_T">
+                <source>label.info_youtube_connect</source>
+                <target>Kopplar webbplatsen till en YouTube-kanal: ett inlägg med en video skickas dit, som Short när videon är stående och kortare än tre minuter.</target>
+            </trans-unit>
+            <trans-unit id="04m7CjR">
+                <source>label.info_youtube_not_configured</source>
+                <target>Fyll först i identifieraren och hemligheten för Googles OAuth-klient i konfigurationen (”social-google-oauth-client-id” och ”social-google-oauth-client-secret”), samma klient som för Google-profilen.</target>
+            </trans-unit>
+            <trans-unit id="YtqDGiK">
+                <source>label.intro</source>
+                <target>Introduktionstext</target>
+            </trans-unit>
+            <trans-unit id="4f9lXsG">
+                <source>label.intro_help</source>
+                <target>Visas centrerat ovanför ikonerna. Om fältet är tomt visas inget.</target>
+            </trans-unit>
+            <trans-unit id="y.9x3G.">
+                <source>label.label</source>
+                <target>Etikett</target>
+            </trans-unit>
+            <trans-unit id="FBmE4L8">
+                <source>label.link_copied</source>
+                <target>Länken har kopierats</target>
+            </trans-unit>
+            <trans-unit id="qW0z.EV">
+                <source>label.network</source>
+                <target>Nätverk</target>
+            </trans-unit>
+            <trans-unit id="duvrD74">
+                <source>label.network_bluesky</source>
+                <target>Bluesky</target>
+            </trans-unit>
+            <trans-unit id="D77Jgwt">
+                <source>label.network_google</source>
+                <target>Google-profil</target>
+            </trans-unit>
+            <trans-unit id="CUspUFH">
+                <source>label.network_instagram</source>
+                <target>Instagram utan sida</target>
+            </trans-unit>
+            <trans-unit id="aMSshQf">
+                <source>label.network_linkedin</source>
+                <target>LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="BgAx0DX">
+                <source>label.network_meta</source>
+                <target>Facebook och Instagram</target>
+            </trans-unit>
+            <trans-unit id="MnnG0dN">
+                <source>label.network_not_connected</source>
+                <target>%network% (inte anslutet)</target>
+            </trans-unit>
+            <trans-unit id="o71OlA1">
+                <source>label.network_off</source>
+                <target>inte anslutet</target>
+            </trans-unit>
+            <trans-unit id="tvLY2Yw">
+                <source>label.network_pinterest</source>
+                <target>Pinterest</target>
+            </trans-unit>
+            <trans-unit id="SBF0gXI">
+                <source>label.network_tiktok</source>
+                <target>TikTok</target>
+            </trans-unit>
+            <trans-unit id="ROhCU6T">
+                <source>label.network_youtube</source>
+                <target>YouTube</target>
+            </trans-unit>
+            <trans-unit id="NFkKnJC">
+                <source>label.networks</source>
+                <target>Nätverk</target>
+            </trans-unit>
+            <trans-unit id="Fa3jTj1">
+                <source>label.preview</source>
+                <target>Förhandsvisning</target>
+            </trans-unit>
+            <trans-unit id="TRS_z2w">
+                <source>label.shape</source>
+                <target>Form</target>
+            </trans-unit>
+            <trans-unit id="SUMjBUS">
+                <source>label.shape_circle</source>
+                <target>Cirkel</target>
+            </trans-unit>
+            <trans-unit id="29fwXaP">
+                <source>label.shape_ellipse</source>
+                <target>Ellips</target>
+            </trans-unit>
+            <trans-unit id="OKH2tFU">
+                <source>label.shape_rounded</source>
+                <target>Rundad</target>
+            </trans-unit>
+            <trans-unit id="5MAcXvo">
+                <source>label.shape_square</source>
+                <target>Fyrkantig</target>
+            </trans-unit>
+            <trans-unit id=".NVRNIf">
+                <source>label.shape_wide</source>
+                <target>Bred</target>
+            </trans-unit>
+            <trans-unit id="evThGHm">
+                <source>label.share_buttons_enable</source>
+                <target>Slå på dem</target>
+            </trans-unit>
+            <trans-unit id="QGQ5OoP">
+                <source>label.share_buttons_settings</source>
+                <target>Delningsknappar</target>
+            </trans-unit>
+            <trans-unit id="HxmLC3v">
+                <source>label.share_intro</source>
+                <target>Tyckte du om den här sidan? Dela den!</target>
+            </trans-unit>
+            <trans-unit id="YKoIXTJ">
+                <source>label.share_on</source>
+                <target>Dela på %network%</target>
+            </trans-unit>
+            <trans-unit id="ihLkvSa">
+                <source>label.social</source>
+                <target>Sociala medier</target>
+            </trans-unit>
+            <trans-unit id="sEl8agd">
+                <source>label.social_calendar</source>
+                <target>Kalender</target>
+            </trans-unit>
+            <trans-unit id="s2WL6hD">
+                <source>label.social_calendar_approve_series</source>
+                <target>Godkänn serien (%count%)</target>
+            </trans-unit>
+            <trans-unit id="bSspzgN">
+                <source>label.social_calendar_close</source>
+                <target>Stäng</target>
+            </trans-unit>
+            <trans-unit id="7W.yGmo">
+                <source>label.social_calendar_day</source>
+                <target>Dag</target>
+            </trans-unit>
+            <trans-unit id="sUdZ_OX">
+                <source>label.social_calendar_delete</source>
+                <target>Ta bort</target>
+            </trans-unit>
+            <trans-unit id="hYDcRDD">
+                <source>label.social_calendar_delete_confirm</source>
+                <target>Ta bort inlägget? Det kommer inte att skickas.</target>
+            </trans-unit>
+            <trans-unit id="Cc91PTx">
+                <source>label.social_calendar_dialog_cancel</source>
+                <target>Avbryt</target>
+            </trans-unit>
+            <trans-unit id="N.h9cl0">
+                <source>label.social_calendar_dialog_close</source>
+                <target>OK</target>
+            </trans-unit>
+            <trans-unit id="k7nV2Ju">
+                <source>label.social_calendar_dialog_confirm</source>
+                <target>Bekräfta</target>
+            </trans-unit>
+            <trans-unit id="l0Dqa_D">
+                <source>label.social_calendar_drag_hint</source>
+                <target>Dubbelklicka på en kommande timme, eller på en dag i månadsvyn, för att skriva ett inlägg där; dra ett inlägg till en annan timme eller dag för att flytta det, dess godkännande ändras inte.</target>
+            </trans-unit>
+            <trans-unit id="6NlEPFx">
+                <source>label.social_calendar_drop</source>
+                <target>Släpp bilder eller videor här, eller klicka för att välja dem</target>
+            </trans-unit>
+            <trans-unit id="Pf81mFx">
+                <source>label.social_calendar_duplicate</source>
+                <target>Duplicera</target>
+            </trans-unit>
+            <trans-unit id="6zf3y2m">
+                <source>label.social_calendar_edit_texts</source>
+                <target>Helskärm</target>
+            </trans-unit>
+            <trans-unit id="mGq6bLy">
+                <source>label.social_calendar_feed</source>
+                <target>Prenumerera från en kalender (Outlook, Evolution, Google Kalender)</target>
+            </trans-unit>
+            <trans-unit id="xkmGyUz">
+                <source>label.social_calendar_feed_create</source>
+                <target>Skapa adressen</target>
+            </trans-unit>
+            <trans-unit id="hK45uK1">
+                <source>label.social_calendar_feed_renew</source>
+                <target>Förnya adressen</target>
+            </trans-unit>
+            <trans-unit id="9jS6kqH">
+                <source>label.social_calendar_has_video</source>
+                <target>Det åtföljs av en video</target>
+            </trans-unit>
+            <trans-unit id="GP4H_YZ">
+                <source>label.social_calendar_media_play</source>
+                <target>Spela videon</target>
+            </trans-unit>
+            <trans-unit id="ok5Kn2u">
+                <source>label.social_calendar_media_remove</source>
+                <target>Ta bort det här mediet</target>
+            </trans-unit>
+            <trans-unit id="8DF.bv2">
+                <source>label.social_calendar_media_remove_confirm</source>
+                <target>Ta bort det här mediet från inlägget?</target>
+            </trans-unit>
+            <trans-unit id="I.gKrUL">
+                <source>label.social_calendar_media_zoom</source>
+                <target>Visa större</target>
+            </trans-unit>
+            <trans-unit id="quz2fN2">
+                <source>label.social_calendar_month</source>
+                <target>Månad</target>
+            </trans-unit>
+            <trans-unit id="o6LGnzr">
+                <source>label.social_calendar_move_failed</source>
+                <target>Flytten sparades inte. Sidan laddas om.</target>
+            </trans-unit>
+            <trans-unit id="kH3__25">
+                <source>label.social_calendar_new</source>
+                <target>Nytt inlägg</target>
+            </trans-unit>
+            <trans-unit id="NUU5AmN">
+                <source>label.social_calendar_next</source>
+                <target>Nästa</target>
+            </trans-unit>
+            <trans-unit id="7xBlqmM">
+                <source>label.social_calendar_open_failed</source>
+                <target>Inlägget kunde inte öppnas: det kan ha tagits bort under tiden.</target>
+            </trans-unit>
+            <trans-unit id="cr3425p">
+                <source>label.social_calendar_options_pending</source>
+                <target>Gör valen för %network% på inläggets skärm</target>
+            </trans-unit>
+            <trans-unit id="m2MIvc9">
+                <source>label.social_calendar_panel_next</source>
+                <target>Nästa inlägg i serien</target>
+            </trans-unit>
+            <trans-unit id="tHvvxwV">
+                <source>label.social_calendar_panel_previous</source>
+                <target>Föregående inlägg i serien</target>
+            </trans-unit>
+            <trans-unit id="oZ_OaKV">
+                <source>label.social_calendar_plan</source>
+                <target>Planera om</target>
+            </trans-unit>
+            <trans-unit id="mVWRLZ8">
+                <source>label.social_calendar_plan_at</source>
+                <target>Publicering planerad till</target>
+            </trans-unit>
+            <trans-unit id="x_A7kw0">
+                <source>label.social_calendar_previous</source>
+                <target>Föregående</target>
+            </trans-unit>
+            <trans-unit id="S_ODLRf">
+                <source>label.social_calendar_retry</source>
+                <target>Publicera igen på %network%</target>
+            </trans-unit>
+            <trans-unit id="ceizl1c">
+                <source>label.social_calendar_retry_comment</source>
+                <target>Skicka om kommentaren på %network%</target>
+            </trans-unit>
+            <trans-unit id="rQdsc_U">
+                <source>label.social_calendar_retry_failed</source>
+                <target>Inlägget kunde inte skickas om.</target>
+            </trans-unit>
+            <trans-unit id="3xEccVy">
+                <source>label.social_calendar_retry_nothing</source>
+                <target>Inget att skicka om på det här nätverket: ladda om sidan.</target>
+            </trans-unit>
+            <trans-unit id="IlTsjzj">
+                <source>label.social_calendar_retry_reshare</source>
+                <target>Skicka om vidaredelningen på %network%</target>
+            </trans-unit>
+            <trans-unit id="rVjecu_">
+                <source>label.social_calendar_retry_story</source>
+                <target>Skicka om storyn på %network%</target>
+            </trans-unit>
+            <trans-unit id="Tbz6Hmi">
+                <source>label.social_calendar_save_networks</source>
+                <target>Spara nätverken</target>
+            </trans-unit>
+            <trans-unit id="D8RSkan">
+                <source>label.social_calendar_save_texts</source>
+                <target>Spara texterna</target>
+            </trans-unit>
+            <trans-unit id="Oh3g0mi">
+                <source>label.social_calendar_series_view</source>
+                <target>Visa serien</target>
+            </trans-unit>
+            <trans-unit id="fjAINU5">
+                <source>label.social_calendar_shared_failed</source>
+                <target>Delade kalendrar som inte kunde läsas: %count%</target>
+            </trans-unit>
+            <trans-unit id="Gtmv2ay">
+                <source>label.social_calendar_shared_invalid</source>
+                <target>Flödet från %site% går inte att läsa</target>
+            </trans-unit>
+            <trans-unit id="Yhxhwl0">
+                <source>label.social_calendar_shared_malformed</source>
+                <target>Posten ”%site%” saknar en giltig flödesadress</target>
+            </trans-unit>
+            <trans-unit id="hr3egGJ">
+                <source>label.social_calendar_shared_refused</source>
+                <target>Kalendern för %site%: adressen nekades, klistra in den igen från dess webbplats</target>
+            </trans-unit>
+            <trans-unit id="1SxQDNO">
+                <source>label.social_calendar_shared_unreachable</source>
+                <target>Kalendern för %site% kan inte nås</target>
+            </trans-unit>
+            <trans-unit id="q59uuo1">
+                <source>label.social_calendar_state_approved</source>
+                <target>Godkänt</target>
+            </trans-unit>
+            <trans-unit id="XoPg4k5">
+                <source>label.social_calendar_state_draft</source>
+                <target>Att godkänna</target>
+            </trans-unit>
+            <trans-unit id="T6Xt2Wg">
+                <source>label.social_calendar_state_failed</source>
+                <target>Misslyckat</target>
+            </trans-unit>
+            <trans-unit id="gifHQBY">
+                <source>label.social_calendar_state_failed_on</source>
+                <target>Misslyckat: %networks%</target>
+            </trans-unit>
+            <trans-unit id="1FWwu6R">
+                <source>label.social_calendar_state_published</source>
+                <target>Publicerat</target>
+            </trans-unit>
+            <trans-unit id="yJ1wHuh">
+                <source>label.social_calendar_text_empty</source>
+                <target>texten får inte vara tom.</target>
+            </trans-unit>
+            <trans-unit id=".wi1q9a">
+                <source>label.social_calendar_text_refused</source>
+                <target>%network%: %reason%</target>
+            </trans-unit>
+            <trans-unit id="Ai8R5VZ">
+                <source>label.social_calendar_texts_failed</source>
+                <target>Texterna sparades inte.</target>
+            </trans-unit>
+            <trans-unit id="PBdq0dl">
+                <source>label.social_calendar_texts_saved</source>
+                <target>Texterna har sparats.</target>
+            </trans-unit>
+            <trans-unit id="zGk8.GX">
+                <source>label.social_calendar_today</source>
+                <target>I dag</target>
+            </trans-unit>
+            <trans-unit id="6sKyWv4">
+                <source>label.social_calendar_upload_refused</source>
+                <target>%name%: filen är varken en bild eller en video som godtas, eller så kom den inte fram i sin helhet. Inget har lagts till.</target>
+            </trans-unit>
+            <trans-unit id="X6hDpRL">
+                <source>label.social_calendar_uploading</source>
+                <target>Skickar …</target>
+            </trans-unit>
+            <trans-unit id="9cqH5Ke">
+                <source>label.social_calendar_week</source>
+                <target>Vecka</target>
+            </trans-unit>
+            <trans-unit id="J4QK2iR">
+                <source>label.social_connections</source>
+                <target>Anslutningar</target>
+            </trans-unit>
+            <trans-unit id="FPjmrw6">
+                <source>label.social_content_all_scopes</source>
+                <target>Alla kategorier</target>
+            </trans-unit>
+            <trans-unit id="hFURYrF">
+                <source>label.social_content_change</source>
+                <target>Byt innehåll</target>
+            </trans-unit>
+            <trans-unit id="2RhuuI2">
+                <source>label.social_content_choose</source>
+                <target>Ta den här</target>
+            </trans-unit>
+            <trans-unit id="uLb8Dsy">
+                <source>label.social_content_none</source>
+                <target>Inget ledigt innehåll här.</target>
+            </trans-unit>
+            <trans-unit id=".AP7YxM">
+                <source>label.social_content_redraw</source>
+                <target>Slumpa fram en annan</target>
+            </trans-unit>
+            <trans-unit id="CPMj.aO">
+                <source>label.social_drafts_due</source>
+                <target>Inlägg med ett nätverk som fortfarande är utkast inom 24 timmar: %count%</target>
+            </trans-unit>
+            <trans-unit id="yjMBwsH">
+                <source>label.social_drafts_review</source>
+                <target>Utkast att godkänna</target>
+            </trans-unit>
+            <trans-unit id="0fwXRbF">
+                <source>label.social_drafts_review_approve_all</source>
+                <target>Godkänn alla (%count%)</target>
+            </trans-unit>
+            <trans-unit id="FJUYCpZ">
+                <source>label.social_drafts_review_approve_all_confirm</source>
+                <target>Godkänna periodens utkast (%count%), vart och ett vid sin tid?</target>
+            </trans-unit>
+            <trans-unit id="DM20_Gv">
+                <source>label.social_drafts_review_empty</source>
+                <target>Inget kommande inlägg under perioden.</target>
+            </trans-unit>
+            <trans-unit id="U0MrjEY">
+                <source>label.social_drafts_review_menu</source>
+                <target>Utkast att godkänna</target>
+            </trans-unit>
+            <trans-unit id="4x1kfEJ">
+                <source>label.social_drafts_review_period</source>
+                <target>Från den %from% till den %until%: %to_approve% att godkänna, %approved% godkända</target>
+            </trans-unit>
+            <trans-unit id="XGCvNAR">
+                <source>label.social_drafts_review_until</source>
+                <target>Till och med</target>
+            </trans-unit>
+            <trans-unit id="FVl8DfW">
+                <source>label.social_drafts_review_until_submit</source>
+                <target>Visa</target>
+            </trans-unit>
+            <trans-unit id="Uh22XWf">
+                <source>label.social_highlight_day</source>
+                <target>Dag</target>
+            </trans-unit>
+            <trans-unit id="M0PKvaS">
+                <source>label.social_highlight_edit</source>
+                <target>Redigera höjdpunkten</target>
+            </trans-unit>
+            <trans-unit id="BFfb7um">
+                <source>label.social_highlight_instructions</source>
+                <target>Instruktion</target>
+            </trans-unit>
+            <trans-unit id="eLPze79">
+                <source>label.social_highlight_new</source>
+                <target>Lägg till en höjdpunkt</target>
+            </trans-unit>
+            <trans-unit id="YrmUdSx">
+                <source>label.social_highlight_title</source>
+                <target>Titel</target>
+            </trans-unit>
+            <trans-unit id="MgRvbn5">
+                <source>label.social_highlight_yearly</source>
+                <target>Varje år</target>
+            </trans-unit>
+            <trans-unit id="wuRGyoM">
+                <source>label.social_highlights</source>
+                <target>Höjdpunkter</target>
+            </trans-unit>
+            <trans-unit id="Mo2pr83">
+                <source>label.social_highlights_none</source>
+                <target>Ingen höjdpunkt ännu.</target>
+            </trans-unit>
+            <trans-unit id="hqYGPbp">
+                <source>label.social_linkedin_page</source>
+                <target>Välj LinkedIn-sida</target>
+            </trans-unit>
+            <trans-unit id="XCvVrcB">
+                <source>label.social_linkedin_page_current</source>
+                <target>Nuvarande sida</target>
+            </trans-unit>
+            <trans-unit id="MBLODuu">
+                <source>label.social_linkedin_page_pick</source>
+                <target>Välj den här sidan</target>
+            </trans-unit>
+            <trans-unit id="Eyn1gXP">
+                <source>label.social_links</source>
+                <target>Sociala nätverk</target>
+            </trans-unit>
+            <trans-unit id="WW4VPUW">
+                <source>label.social_links_none</source>
+                <target>Ingen länk ännu</target>
+            </trans-unit>
+            <trans-unit id="w1pJ779">
+                <source>label.social_media_alt</source>
+                <target>Beskrivning (alternativ text)</target>
+            </trans-unit>
+            <trans-unit id="Z_lnag3">
+                <source>label.social_media_file</source>
+                <target>Fil</target>
+            </trans-unit>
+            <trans-unit id="CbaMOYf">
+                <source>label.social_media_image_too_big</source>
+                <target>ett foto är större än %max% MB</target>
+            </trans-unit>
+            <trans-unit id="bJsgnXw">
+                <source>label.social_media_network</source>
+                <target>Nätverk</target>
+            </trans-unit>
+            <trans-unit id="DDIce8Y">
+                <source>label.social_media_network_all</source>
+                <target>Alla nätverk</target>
+            </trans-unit>
+            <trans-unit id="LLCgoW3">
+                <source>label.social_media_network_unticked</source>
+                <target>inte längre förbockat</target>
+            </trans-unit>
+            <trans-unit id="f6SQAxN">
+                <source>label.social_media_no_mix</source>
+                <target>foton och video går inte att kombinera i ett inlägg</target>
+            </trans-unit>
+            <trans-unit id="yL9PkO5">
+                <source>label.social_media_no_video</source>
+                <target>ingen video</target>
+            </trans-unit>
+            <trans-unit id="jAaAgEa">
+                <source>label.social_media_one_video</source>
+                <target>bara en video per inlägg</target>
+            </trans-unit>
+            <trans-unit id="dEEIWOF">
+                <source>label.social_media_pick</source>
+                <target>Lägg till från webbplatsen</target>
+            </trans-unit>
+            <trans-unit id="feTTKlo">
+                <source>label.social_media_pick_none</source>
+                <target>Inga medier.</target>
+            </trans-unit>
+            <trans-unit id="t3sCURf">
+                <source>label.social_media_pick_search</source>
+                <target>Sök på titel</target>
+            </trans-unit>
+            <trans-unit id="4iYsdqL">
+                <source>label.social_media_pick_submit</source>
+                <target>Lägg till i inlägget</target>
+            </trans-unit>
+            <trans-unit id="wtfHnvu">
+                <source>label.social_media_position</source>
+                <target>Ordning</target>
+            </trans-unit>
+            <trans-unit id="R0yQQrM">
+                <source>label.social_media_required</source>
+                <target>ett foto eller en video krävs</target>
+            </trans-unit>
+            <trans-unit id="QH5X4ep">
+                <source>label.social_media_too_many</source>
+                <target>högst %max% foton</target>
+            </trans-unit>
+            <trans-unit id="RuMGVAu">
+                <source>label.social_media_video_required</source>
+                <target>Det här nätverket tar bara emot videor: lägg till en i inlägget.</target>
+            </trans-unit>
+            <trans-unit id="kXejKxZ">
+                <source>label.social_media_video_too_big</source>
+                <target>videon är större än %max% MB</target>
+            </trans-unit>
+            <trans-unit id="U70TJeB">
+                <source>label.social_media_video_too_long</source>
+                <target>videon är längre än %max% min</target>
+            </trans-unit>
+            <trans-unit id="aFKhq.k">
+                <source>label.social_media_video_too_short</source>
+                <target>videon är kortare än %min% s</target>
+            </trans-unit>
+            <trans-unit id="Ehl11pZ">
+                <source>label.social_media_video_type</source>
+                <target>videon godtas bara som %types%</target>
+            </trans-unit>
+            <trans-unit id="kbi4aVg">
+                <source>label.social_meta_page</source>
+                <target>Välj sida</target>
+            </trans-unit>
+            <trans-unit id="ywnN0CZ">
+                <source>label.social_meta_page_current</source>
+                <target>Nuvarande sida</target>
+            </trans-unit>
+            <trans-unit id="Q9Z8sF0">
+                <source>label.social_meta_page_instagram_linked</source>
+                <target>Kopplat professionellt Instagram-konto</target>
+            </trans-unit>
+            <trans-unit id="O.QWmc1">
+                <source>label.social_meta_page_pick</source>
+                <target>Välj den här sidan</target>
+            </trans-unit>
+            <trans-unit id="L3B3.jU">
+                <source>label.social_pinterest_board</source>
+                <target>Välj Pinterest-anslagstavla</target>
+            </trans-unit>
+            <trans-unit id="Ic7_UrU">
+                <source>label.social_pinterest_board_current</source>
+                <target>Nuvarande anslagstavla</target>
+            </trans-unit>
+            <trans-unit id="iLpaHNv">
+                <source>label.social_pinterest_board_pick</source>
+                <target>Välj den här anslagstavlan</target>
+            </trans-unit>
+            <trans-unit id="z6GkQvQ">
+                <source>label.social_plan_tone</source>
+                <target>Ton</target>
+            </trans-unit>
+            <trans-unit id="yn8Otuj">
+                <source>label.social_plan_tone_none</source>
+                <target>Ingen ton har angetts: den ställs in i webbplatsens konfiguration (social-ai-guidelines).</target>
+            </trans-unit>
+            <trans-unit id="tiqhi.Y">
+                <source>label.social_post</source>
+                <target>Inlägg</target>
+            </trans-unit>
+            <trans-unit id="cCYS3xz">
+                <source>label.social_post_approve</source>
+                <target>Godkänn</target>
+            </trans-unit>
+            <trans-unit id="1K_xpba">
+                <source>label.social_post_comment</source>
+                <target>Första kommentar</target>
+            </trans-unit>
+            <trans-unit id="BDnUgUx">
+                <source>label.social_post_created_at</source>
+                <target>Förberett den</target>
+            </trans-unit>
+            <trans-unit id="SKEd7Fa">
+                <source>label.social_post_failed_help</source>
+                <target>Nekat av nätverket: %error%</target>
+            </trans-unit>
+            <trans-unit id="2vvsd7Y">
+                <source>label.social_post_locale</source>
+                <target>Språk</target>
+            </trans-unit>
+            <trans-unit id="3pF3BRH">
+                <source>label.social_post_medias</source>
+                <target>Foton och videor</target>
+            </trans-unit>
+            <trans-unit id="kXR9uwq">
+                <source>label.social_post_minute_held</source>
+                <target>Tidpunkten är redan tagen av ”%title%”: två inlägg skickas aldrig samma minut.</target>
+            </trans-unit>
+            <trans-unit id="6O9YNYV">
+                <source>label.social_post_networks</source>
+                <target>Nätverk</target>
+            </trans-unit>
+            <trans-unit id=".4ENbZd">
+                <source>label.social_post_planned_at</source>
+                <target>Planerat till</target>
+            </trans-unit>
+            <trans-unit id="1wEVf6X">
+                <source>label.social_post_prepare</source>
+                <target>Förbered</target>
+            </trans-unit>
+            <trans-unit id="Ajfb2GE">
+                <source>label.social_post_prepare_url</source>
+                <target>Från en adress</target>
+            </trans-unit>
+            <trans-unit id="0b4w2zz">
+                <source>label.social_post_publish</source>
+                <target>Publicera</target>
+            </trans-unit>
+            <trans-unit id="dW0chIk">
+                <source>label.social_post_repost_help</source>
+                <target>Delar vidare inlägget från %account% som har det här inläggets länk: den här texten skickas aldrig.</target>
+            </trans-unit>
+            <trans-unit id="pvdNhMC">
+                <source>label.social_post_reshare</source>
+                <target>Dela vidare på min profil</target>
+            </trans-unit>
+            <trans-unit id="k5F77xT">
+                <source>label.social_post_retry</source>
+                <target>Skicka om inlägget</target>
+            </trans-unit>
+            <trans-unit id="kOWAu6X">
+                <source>label.social_post_retry_edit</source>
+                <target>Öppna för att rätta</target>
+            </trans-unit>
+            <trans-unit id="Xl5hMfH">
+                <source>label.social_post_retry_none</source>
+                <target>Inget nätverk har nekat det: inget att skicka om.</target>
+            </trans-unit>
+            <trans-unit id="mOYoCdT">
+                <source>label.social_post_retry_submit</source>
+                <target>Skicka om nu</target>
+            </trans-unit>
+            <trans-unit id="bFuD5Vi">
+                <source>label.social_post_send_on</source>
+                <target>Publicera på</target>
+            </trans-unit>
+            <trans-unit id="3sXk__W">
+                <source>label.social_post_status_approved</source>
+                <target>Godkänt</target>
+            </trans-unit>
+            <trans-unit id="NEMzvnD">
+                <source>label.social_post_status_draft</source>
+                <target>Utkast</target>
+            </trans-unit>
+            <trans-unit id="tucv7yH">
+                <source>label.social_post_status_failed</source>
+                <target>Misslyckat</target>
+            </trans-unit>
+            <trans-unit id="1TUVASP">
+                <source>label.social_post_status_published</source>
+                <target>Publicerat</target>
+            </trans-unit>
+            <trans-unit id="LOFdBAg">
+                <source>label.social_post_story</source>
+                <target>Även som story</target>
+            </trans-unit>
+            <trans-unit id="dlGt4a2">
+                <source>label.social_post_text</source>
+                <target>Text</target>
+            </trans-unit>
+            <trans-unit id="HcZTdf9">
+                <source>label.social_post_text_help</source>
+                <target>Högst %max% tecken.</target>
+            </trans-unit>
+            <trans-unit id="bn7.hzs">
+                <source>label.social_post_title</source>
+                <target>Innehåll</target>
+            </trans-unit>
+            <trans-unit id="3.CrzT8">
+                <source>label.social_post_unapprove</source>
+                <target>Gör till utkast igen</target>
+            </trans-unit>
+            <trans-unit id="L40zOCk">
+                <source>label.social_post_url</source>
+                <target>Adress</target>
+            </trans-unit>
+            <trans-unit id="ie73Hib">
+                <source>label.social_posts</source>
+                <target>Inlägg</target>
+            </trans-unit>
+            <trans-unit id="BOri2_L">
+                <source>label.social_sample_review_answered_author</source>
+                <target>Nadia Berthomieu</target>
+            </trans-unit>
+            <trans-unit id="lnVv1gI">
+                <source>label.social_sample_review_answered_comment</source>
+                <target>Vi hittade dem av en slump när vi gick förbi, och är väldigt glada att vi stannade. De tog sig tid att förklara, utan att pressa oss att köpa.</target>
+            </trans-unit>
+            <trans-unit id="Bbw1Ga1">
+                <source>label.social_sample_review_answered_reply</source>
+                <target>Tack Nadia, vi ses gärna igen. Titta in när du vill, även utan att köpa något.</target>
+            </trans-unit>
+            <trans-unit id="gAkADpU">
+                <source>label.social_sample_review_waiting_author</source>
+                <target>Thierry Combaz</target>
+            </trans-unit>
+            <trans-unit id="LlZoHrF">
+                <source>label.social_sample_review_waiting_comment</source>
+                <target>Arbetet är seriöst, inget att anmärka på där. Däremot är det svårt att parkera utanför på lördagar.</target>
+            </trans-unit>
+            <trans-unit id="xyJjbQD">
+                <source>label.social_series_all_sources</source>
+                <target>Webbplatsens innehåll</target>
+            </trans-unit>
+            <trans-unit id="_olmR8R">
+                <source>label.social_series_count</source>
+                <target>Antal inlägg</target>
+            </trans-unit>
+            <trans-unit id="P.6OKDc">
+                <source>label.social_series_delete</source>
+                <target>Ta bort serien</target>
+            </trans-unit>
+            <trans-unit id="NMEQBct">
+                <source>label.social_series_frequency</source>
+                <target>Takt</target>
+            </trans-unit>
+            <trans-unit id="oCTC_nE">
+                <source>label.social_series_frequency_days</source>
+                <target>Var N:e dag</target>
+            </trans-unit>
+            <trans-unit id="rNFxPxN">
+                <source>label.social_series_frequency_month</source>
+                <target>Varje månad</target>
+            </trans-unit>
+            <trans-unit id="OA845Cz">
+                <source>label.social_series_frequency_weekdays</source>
+                <target>Vissa veckodagar</target>
+            </trans-unit>
+            <trans-unit id="LZyHW4t">
+                <source>label.social_series_generate</source>
+                <target>Skapa en serie</target>
+            </trans-unit>
+            <trans-unit id="D1GuluD">
+                <source>label.social_series_interval</source>
+                <target>Intervall</target>
+            </trans-unit>
+            <trans-unit id="7rBrUdC">
+                <source>label.social_series_media</source>
+                <target>Foto eller video</target>
+            </trans-unit>
+            <trans-unit id="Iq_6JNH">
+                <source>label.social_series_mode</source>
+                <target>Texter</target>
+            </trans-unit>
+            <trans-unit id="W_3Bcge">
+                <source>label.social_series_mode_ai</source>
+                <target>Skrivna av AI utifrån en instruktion</target>
+            </trans-unit>
+            <trans-unit id="HFEEXZa">
+                <source>label.social_series_mode_source</source>
+                <target>Webbplatsens nästa innehåll (galleri, sidor …)</target>
+            </trans-unit>
+            <trans-unit id="Sm7UvXD">
+                <source>label.social_series_mode_text</source>
+                <target>Samma text för alla</target>
+            </trans-unit>
+            <trans-unit id="UI867RG">
+                <source>label.social_series_prolong</source>
+                <target>Förläng serien</target>
+            </trans-unit>
+            <trans-unit id="hCTzTyg">
+                <source>label.social_series_review_all</source>
+                <target>Alla (%count%)</target>
+            </trans-unit>
+            <trans-unit id="T.CHxdk">
+                <source>label.social_series_review_approve_picked</source>
+                <target>Godkänn urvalet</target>
+            </trans-unit>
+            <trans-unit id="faaOpFd">
+                <source>label.social_series_review_approved</source>
+                <target>Godkända (%count%)</target>
+            </trans-unit>
+            <trans-unit id="KlrVFwi">
+                <source>label.social_series_review_approved_button</source>
+                <target>Godkänt</target>
+            </trans-unit>
+            <trans-unit id="YJGoSRF">
+                <source>label.social_series_review_empty</source>
+                <target>Inget kommande inlägg i serien.</target>
+            </trans-unit>
+            <trans-unit id="tJaYuhR">
+                <source>label.social_series_review_ended</source>
+                <target>Avslutade serier (%count%)</target>
+            </trans-unit>
+            <trans-unit id="d35TKuO">
+                <source>label.social_series_review_ended_at</source>
+                <target>avslutad den %date%</target>
+            </trans-unit>
+            <trans-unit id="kVjSgHZ">
+                <source>label.social_series_review_last</source>
+                <target>Sista inlägget den %date%</target>
+            </trans-unit>
+            <trans-unit id="B075NnB">
+                <source>label.social_series_review_menu</source>
+                <target>Serier</target>
+            </trans-unit>
+            <trans-unit id="Uhp7wZ6">
+                <source>label.social_series_review_no_image</source>
+                <target>Utan bild</target>
+            </trans-unit>
+            <trans-unit id="5ej7CCE">
+                <source>label.social_series_review_others</source>
+                <target>Pågående serier</target>
+            </trans-unit>
+            <trans-unit id="mNaPyds">
+                <source>label.social_series_review_pick</source>
+                <target>Markera ”%title%”</target>
+            </trans-unit>
+            <trans-unit id="vQDK.B_">
+                <source>label.social_series_review_pick_all</source>
+                <target>Markera alla</target>
+            </trans-unit>
+            <trans-unit id="Rfyxs7q">
+                <source>label.social_series_review_repost</source>
+                <target>Vidaredelning av %account%</target>
+            </trans-unit>
+            <trans-unit id="ZZMxgeB">
+                <source>label.social_series_review_skipped</source>
+                <target>Inlägg som inte längre var kommande utkast och lämnades som de var: %count%.</target>
+            </trans-unit>
+            <trans-unit id="jgSzGJ0">
+                <source>label.social_series_review_text</source>
+                <target>Seriens text, används i varje inlägg</target>
+            </trans-unit>
+            <trans-unit id="c6beyQV">
+                <source>label.social_series_review_to_approve</source>
+                <target>Att godkänna (%count%)</target>
+            </trans-unit>
+            <trans-unit id="qCi9qFI">
+                <source>label.social_series_sources</source>
+                <target>Innehåll</target>
+            </trans-unit>
+            <trans-unit id="IfcRk0.">
+                <source>label.social_series_start</source>
+                <target>Första inlägget</target>
+            </trans-unit>
+            <trans-unit id="qsVRukQ">
+                <source>label.social_series_story</source>
+                <target>Även som story</target>
+            </trans-unit>
+            <trans-unit id="UKWcsrC">
+                <source>label.social_series_submit</source>
+                <target>Skapa utkasten</target>
+            </trans-unit>
+            <trans-unit id="i7_9dBk">
+                <source>label.social_series_text</source>
+                <target>Text eller instruktion</target>
+            </trans-unit>
+            <trans-unit id="tZ0rqIs">
+                <source>label.social_series_text_required</source>
+                <target>Skriv texten eller instruktionen.</target>
+            </trans-unit>
+            <trans-unit id="q8ovzU6">
+                <source>label.social_series_weekday_1</source>
+                <target>måndag</target>
+            </trans-unit>
+            <trans-unit id="SWNLeBx">
+                <source>label.social_series_weekday_2</source>
+                <target>tisdag</target>
+            </trans-unit>
+            <trans-unit id="bt1UcVO">
+                <source>label.social_series_weekday_3</source>
+                <target>onsdag</target>
+            </trans-unit>
+            <trans-unit id=".htUwlJ">
+                <source>label.social_series_weekday_4</source>
+                <target>torsdag</target>
+            </trans-unit>
+            <trans-unit id="mSnumel">
+                <source>label.social_series_weekday_5</source>
+                <target>fredag</target>
+            </trans-unit>
+            <trans-unit id="eoBgU68">
+                <source>label.social_series_weekday_6</source>
+                <target>lördag</target>
+            </trans-unit>
+            <trans-unit id="OCRQTTx">
+                <source>label.social_series_weekday_7</source>
+                <target>söndag</target>
+            </trans-unit>
+            <trans-unit id="ax51BiJ">
+                <source>label.social_series_weekdays</source>
+                <target>Dagar</target>
+            </trans-unit>
+            <trans-unit id="6prrGwu">
+                <source>label.social_series_weekdays_required</source>
+                <target>Bocka för minst en veckodag.</target>
+            </trans-unit>
+            <trans-unit id="vTSiaj4">
+                <source>label.social_slot_clash</source>
+                <target>Samma minut som: %slots%</target>
+            </trans-unit>
+            <trans-unit id="tIiuu1x">
+                <source>label.social_slot_edit</source>
+                <target>Redigera tidsluckan</target>
+            </trans-unit>
+            <trans-unit id="EM5JfCR">
+                <source>label.social_slot_instructions</source>
+                <target>Instruktion</target>
+            </trans-unit>
+            <trans-unit id="EgHh_wY">
+                <source>label.social_slot_key</source>
+                <target>Nyckel för importer</target>
+            </trans-unit>
+            <trans-unit id="0sfUu_U">
+                <source>label.social_slot_label</source>
+                <target>Tidsluckans namn</target>
+            </trans-unit>
+            <trans-unit id="c1ew3Vg">
+                <source>label.social_slot_missing</source>
+                <target>Den valda frekvensen kräver det här fältet.</target>
+            </trans-unit>
+            <trans-unit id="DbfLLYb">
+                <source>label.social_slot_month_day</source>
+                <target>Dag i månaden</target>
+            </trans-unit>
+            <trans-unit id="zeuWXNa">
+                <source>label.social_slot_month_day_short</source>
+                <target>den %day% i månaden</target>
+            </trans-unit>
+            <trans-unit id="K3LNbJD">
+                <source>label.social_slot_new</source>
+                <target>Ny tidslucka</target>
+            </trans-unit>
+            <trans-unit id="FDeiXkb">
+                <source>label.social_slot_pace</source>
+                <target>Frekvens</target>
+            </trans-unit>
+            <trans-unit id="gtCl62r">
+                <source>label.social_slot_pace_fortnight</source>
+                <target>Varannan vecka</target>
+            </trans-unit>
+            <trans-unit id="dDaQZPV">
+                <source>label.social_slot_pace_month_day</source>
+                <target>En gång i månaden, på ett fast datum</target>
+            </trans-unit>
+            <trans-unit id="gZUmcel">
+                <source>label.social_slot_pace_month_rank</source>
+                <target>En gång i månaden, på en viss veckodag</target>
+            </trans-unit>
+            <trans-unit id="RaGID0E">
+                <source>label.social_slot_pace_week</source>
+                <target>Varje vecka</target>
+            </trans-unit>
+            <trans-unit id="cJ8I9kO">
+                <source>label.social_slot_rank</source>
+                <target>Ordning i månaden</target>
+            </trans-unit>
+            <trans-unit id="WOG4hXo">
+                <source>label.social_slot_rank_1</source>
+                <target>1:a</target>
+            </trans-unit>
+            <trans-unit id="D5algYP">
+                <source>label.social_slot_rank_2</source>
+                <target>2:a</target>
+            </trans-unit>
+            <trans-unit id="D5aUYmt">
+                <source>label.social_slot_rank_3</source>
+                <target>3:e</target>
+            </trans-unit>
+            <trans-unit id="Q7NTxkM">
+                <source>label.social_slot_rank_4</source>
+                <target>4:e</target>
+            </trans-unit>
+            <trans-unit id="5x5ZV7K">
+                <source>label.social_slot_rank_last</source>
+                <target>Sista</target>
+            </trans-unit>
+            <trans-unit id="Ezf3G30">
+                <source>label.social_slot_series</source>
+                <target>Serie som förlängs på tidsluckan</target>
+            </trans-unit>
+            <trans-unit id="OnesdLu">
+                <source>label.social_slot_starts_on</source>
+                <target>Första veckan</target>
+            </trans-unit>
+            <trans-unit id="ufaZLKK">
+                <source>label.social_slot_time</source>
+                <target>Tid</target>
+            </trans-unit>
+            <trans-unit id="AKl_Ij9">
+                <source>label.social_slot_weekday</source>
+                <target>Dag</target>
+            </trans-unit>
+            <trans-unit id="y57XJtU">
+                <source>label.social_slots</source>
+                <target>Kommunikationsplan</target>
+            </trans-unit>
+            <trans-unit id="GD6uz0h">
+                <source>label.social_slots_none</source>
+                <target>Ingen tidslucka ännu: lägg till den första med formuläret.</target>
+            </trans-unit>
+            <trans-unit id="auiEfOB">
+                <source>label.social_slots_off</source>
+                <target>Utkast utanför sina tidsluckor: %count%</target>
+            </trans-unit>
+            <trans-unit id="zJXlNFv">
+                <source>label.social_slots_on</source>
+                <target>Utkasten ligger på sina tidsluckor</target>
+            </trans-unit>
+            <trans-unit id="caT4.08">
+                <source>label.social_slots_relay</source>
+                <target>Flytta om utkasten</target>
+            </trans-unit>
+            <trans-unit id="eO1TOZd">
+                <source>label.social_slots_series</source>
+                <target>Serier som förlängs på tidsluckorna</target>
+            </trans-unit>
+            <trans-unit id="OHJ769G">
+                <source>label.social_tiktok_brand_content</source>
+                <target>Varumärkesinnehåll</target>
+            </trans-unit>
+            <trans-unit id="PZCutA0">
+                <source>label.social_tiktok_brand_organic</source>
+                <target>Ditt varumärke</target>
+            </trans-unit>
+            <trans-unit id="u4DoElc">
+                <source>label.social_tiktok_branded_private</source>
+                <target>Varumärkesinnehåll kan inte vara privat på TikTok.</target>
+            </trans-unit>
+            <trans-unit id="Pk9awg.">
+                <source>label.social_tiktok_cannot_post</source>
+                <target>TikTok tillåter inte publicering på kontot just nu: %error%</target>
+            </trans-unit>
+            <trans-unit id="TQSdAwx">
+                <source>label.social_tiktok_comment</source>
+                <target>Tillåt kommentarer</target>
+            </trans-unit>
+            <trans-unit id="RXOUwnj">
+                <source>label.social_tiktok_commercial</source>
+                <target>Upplys om kommersiellt innehåll</target>
+            </trans-unit>
+            <trans-unit id="8bqQfDZ">
+                <source>label.social_tiktok_commercial_required</source>
+                <target>Ange ”Ditt varumärke”, ”Varumärkesinnehåll” eller båda, eller bocka av upplysningen om kommersiellt innehåll.</target>
+            </trans-unit>
+            <trans-unit id="2PtEV.F">
+                <source>label.social_tiktok_consent</source>
+                <target>Genom att publicera godkänner jag TikToks &lt;a href="%music%" target="_blank" rel="noopener noreferrer"&gt;Music Usage Confirmation&lt;/a&gt;, och dess &lt;a href="%branded%" target="_blank" rel="noopener noreferrer"&gt;Branded Content Policy&lt;/a&gt; för varumärkesinnehåll.</target>
+            </trans-unit>
+            <trans-unit id="ymVqNgY">
+                <source>label.social_tiktok_consent_required</source>
+                <target>Bocka för TikTok-samtycket.</target>
+            </trans-unit>
+            <trans-unit id="ErsI2fh">
+                <source>label.social_tiktok_duet</source>
+                <target>Tillåt Duett</target>
+            </trans-unit>
+            <trans-unit id="BHTiLZZ">
+                <source>label.social_tiktok_options</source>
+                <target>TikTok-val</target>
+            </trans-unit>
+            <trans-unit id="Bni75m3">
+                <source>label.social_tiktok_privacy</source>
+                <target>Vem som kan se videon</target>
+            </trans-unit>
+            <trans-unit id="WmyP1L3">
+                <source>label.social_tiktok_privacy_follower_of_creator</source>
+                <target>Följare</target>
+            </trans-unit>
+            <trans-unit id="xNEDPdU">
+                <source>label.social_tiktok_privacy_mutual_follow_friends</source>
+                <target>Vänner</target>
+            </trans-unit>
+            <trans-unit id="6tBajV6">
+                <source>label.social_tiktok_privacy_pick</source>
+                <target>Välj …</target>
+            </trans-unit>
+            <trans-unit id="JwGpP59">
+                <source>label.social_tiktok_privacy_public_to_everyone</source>
+                <target>Alla</target>
+            </trans-unit>
+            <trans-unit id="SEvvsxi">
+                <source>label.social_tiktok_privacy_required</source>
+                <target>Välj vem som kan se videon på TikTok.</target>
+            </trans-unit>
+            <trans-unit id="lqqTDCI">
+                <source>label.social_tiktok_privacy_self_only</source>
+                <target>Bara jag</target>
+            </trans-unit>
+            <trans-unit id="Uyi0lAE">
+                <source>label.social_tiktok_privacy_unavailable</source>
+                <target>TikTok-kontot erbjuder inte längre den här sekretessinställningen: välj en annan.</target>
+            </trans-unit>
+            <trans-unit id="IeKT3He">
+                <source>label.social_tiktok_stitch</source>
+                <target>Tillåt Stitch</target>
+            </trans-unit>
+            <trans-unit id="8gwiHSV">
+                <source>label.social_tiktok_video_too_long</source>
+                <target>Det här TikTok-kontot tar emot videor på högst %max% sekunder.</target>
+            </trans-unit>
+            <trans-unit id="jSl6lvB">
+                <source>label.social_youtube_kids</source>
+                <target>Videon är gjord för barn</target>
+            </trans-unit>
+            <trans-unit id="nxxT0SP">
+                <source>label.social_youtube_kids_default_no</source>
+                <target>Webbplatsens inställning: nej</target>
+            </trans-unit>
+            <trans-unit id="EGasBmz">
+                <source>label.social_youtube_kids_default_yes</source>
+                <target>Webbplatsens inställning: ja</target>
+            </trans-unit>
+            <trans-unit id="yfl7BhB">
+                <source>label.social_youtube_kids_no</source>
+                <target>Nej, den vänder sig till vuxna</target>
+            </trans-unit>
+            <trans-unit id="Q71O6VX">
+                <source>label.social_youtube_kids_yes</source>
+                <target>Ja, den vänder sig till barn</target>
+            </trans-unit>
+            <trans-unit id="YcB96RE">
+                <source>label.social_youtube_options</source>
+                <target>YouTube-val</target>
+            </trans-unit>
+            <trans-unit id="XWMpUxP">
+                <source>label.style</source>
+                <target>Stil</target>
+            </trans-unit>
+            <trans-unit id="kOYnrgC">
+                <source>label.style_preview</source>
+                <target>Förhandsvisning</target>
+            </trans-unit>
+            <trans-unit id="mcQ1Bzu">
+                <source>label.url</source>
+                <target>URL</target>
+            </trans-unit>
+            <trans-unit id="rau13w0">
+                <source>review.google_authorization_refused</source>
+                <target>Godkännandet hos Google nekades.</target>
+            </trans-unit>
+            <trans-unit id="R5rv6GX">
+                <source>review.google_connected</source>
+                <target>Webbplatsen är ansluten till Google: omdömena importeras vid nästa synkronisering.</target>
+            </trans-unit>
+            <trans-unit id="TQ449uD">
+                <source>review.google_not_configured</source>
+                <target>Fyll först i identifieraren och hemligheten för Googles OAuth-klient.</target>
+            </trans-unit>
+            <trans-unit id="Vbjyj2g">
+                <source>review.google_state_mismatch</source>
+                <target>Anslutningen till Google avbröts: starta om den från kontrollpanelen.</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

@@ -31,6 +31,7 @@ use c975L\SocialBundle\Service\SocialSharedCalendar;
 use c975L\SocialBundle\Tests\Controller\ControllerTestTrait;
 use Doctrine\ORM\EntityManagerInterface;
 use EasyCorp\Bundle\EasyAdminBundle\Router\AdminUrlGeneratorInterface;
+use PHPUnit\Framework\Attributes\TestWith;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\HttpFoundation\File\UploadedFile;
 use Symfony\Component\HttpFoundation\Request;
@@ -320,39 +321,13 @@ class SocialCalendarControllerTest extends TestCase
         $csrf->method('isTokenValid')->willReturnCallback(static fn (CsrfToken $csrfToken): bool => 'valid' === $csrfToken->getValue());
         $csrf->method('getToken')->willReturnCallback(static fn (string $id): CsrfToken => new CsrfToken($id, 'token-' . $id));
 
-        // The url generated is the action, followed by the parameters set since the last unsetAll()
-        $adminUrlGenerator = $this->createStub(AdminUrlGeneratorInterface::class);
-        $action = '';
-        $query = [];
-        $adminUrlGenerator->method('unsetAll')->willReturnCallback(static function () use (&$action, &$query, $adminUrlGenerator): AdminUrlGeneratorInterface {
-            $action = '';
-            $query = [];
-
-            return $adminUrlGenerator;
-        });
-        $adminUrlGenerator->method('setController')->willReturnSelf();
-        $adminUrlGenerator->method('setEntityId')->willReturnSelf();
-        $adminUrlGenerator->method('setAction')->willReturnCallback(static function (string $name) use (&$action, $adminUrlGenerator): AdminUrlGeneratorInterface {
-            $action = $name;
-
-            return $adminUrlGenerator;
-        });
-        $adminUrlGenerator->method('set')->willReturnCallback(static function (string $name, mixed $value) use (&$query, $adminUrlGenerator): AdminUrlGeneratorInterface {
-            $query[$name] = $value;
-
-            return $adminUrlGenerator;
-        });
-        $adminUrlGenerator->method('generateUrl')->willReturnCallback(static function () use (&$action, &$query): string {
-            return '/admin/' . $action . '?' . http_build_query($query);
-        });
-
         $controller = new SocialCalendarController(
             $configService,
             new SocialPlanner(),
             $publisher,
             $postRepository,
             $entityManager,
-            $adminUrlGenerator,
+            $this->adminUrlGenerator(),
             $this->mediaChecker ?? $this->createStub(SocialMediaChecker::class),
             $translator,
             $this->createStub(SocialMediaPicker::class),
@@ -379,6 +354,37 @@ class SocialCalendarControllerTest extends TestCase
         $controller->setContainer($this->serviceContainer(['request_stack' => new RequestStack([$request]), 'security.csrf.token_manager' => $csrf, 'twig' => $twig, 'router' => $router, 'security.authorization_checker' => $authorizationChecker]));
 
         return $controller;
+    }
+
+    // The url generated is the action, followed by the parameters set since the last unsetAll()
+    private function adminUrlGenerator(): AdminUrlGeneratorInterface
+    {
+        $adminUrlGenerator = $this->createStub(AdminUrlGeneratorInterface::class);
+        $action = '';
+        $query = [];
+        $adminUrlGenerator->method('unsetAll')->willReturnCallback(static function () use (&$action, &$query, $adminUrlGenerator): AdminUrlGeneratorInterface {
+            $action = '';
+            $query = [];
+
+            return $adminUrlGenerator;
+        });
+        $adminUrlGenerator->method('setController')->willReturnSelf();
+        $adminUrlGenerator->method('setEntityId')->willReturnSelf();
+        $adminUrlGenerator->method('setAction')->willReturnCallback(static function (string $name) use (&$action, $adminUrlGenerator): AdminUrlGeneratorInterface {
+            $action = $name;
+
+            return $adminUrlGenerator;
+        });
+        $adminUrlGenerator->method('set')->willReturnCallback(static function (string $name, mixed $value) use (&$query, $adminUrlGenerator): AdminUrlGeneratorInterface {
+            $query[$name] = $value;
+
+            return $adminUrlGenerator;
+        });
+        $adminUrlGenerator->method('generateUrl')->willReturnCallback(static function () use (&$action, &$query): string {
+            return '/admin/' . $action . '?' . http_build_query($query);
+        });
+
+        return $adminUrlGenerator;
     }
 
     private function move(string $to, string $token = 'valid'): Response
@@ -409,6 +415,24 @@ class SocialCalendarControllerTest extends TestCase
         $this->assertCount(1, $this->rendered['weeks'][0]);
         $this->assertNotEmpty($this->rendered['weeks'][0][0]['cells']);
         $this->assertNotEmpty($this->rendered['hours']);
+    }
+
+    // The title puts the parts of its date in the order and with the marks of the language
+    #[TestWith(['en', 'day', 'Thursday 22 October 2026'])]
+    #[TestWith(['fr', 'day', 'Jeudi 22 octobre 2026'])]
+    #[TestWith(['de', 'day', 'Donnerstag, 22. Oktober 2026'])]
+    #[TestWith(['pt', 'day', 'Quinta-feira, 22 de outubro de 2026'])]
+    #[TestWith(['fr', 'month', 'Octobre 2026'])]
+    #[TestWith(['es', 'month', 'Octubre de 2026'])]
+    #[TestWith(['fi', 'month', 'Lokakuu 2026'])]
+    #[TestWith(['de', 'week', '19. Okt. - 25. Okt. 2026'])]
+    public function testTheTitleIsWrittenAsTheLanguageDoes(string $locale, string $view, string $title): void
+    {
+        $request = Request::create('/', 'GET', ['view' => $view, 'date' => '2026-10-22']);
+        $request->setLocale($locale);
+        $this->createController($request)->index($request);
+
+        $this->assertSame(mb_strtolower($title), mb_strtolower((string) $this->rendered['title']));
     }
 
     // Another site's post sits on its day at the server's own time, read only: its site and link, and nothing that drags or opens the panel - a feed unread is said, the calendar still shown

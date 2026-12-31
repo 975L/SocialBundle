@@ -1,0 +1,527 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="it" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="ynVdtEb">
+                <source>description.social_ai_guidelines</source>
+                <target>Ciò che l'IA del sito deve sapere per scrivere i tuoi post: pubblico, tono, emoji, parole da evitare. Usa la chiave della riformulazione; senza chiave, i post vengono scritti con il modello di testo qui sopra.</target>
+            </trans-unit>
+            <trans-unit id="kmlwOk1">
+                <source>description.social_bluesky_handle</source>
+                <target>Identificativo dell'account su cui pubblicare, per esempio exemple.bsky.social.</target>
+            </trans-unit>
+            <trans-unit id="cjp8vim">
+                <source>description.social_bluesky_label</source>
+                <target>Etichetta applicata a ogni post di Bluesky, perché le app lo sfochino per chi non vuole questo contenuto: none (nessuna), sexual (allusivo), nudity (nudità), porn (pornografico) o graphic-media (violento o scioccante). Le regole di Bluesky la richiedono per un contenuto per adulti.</target>
+            </trans-unit>
+            <trans-unit id="LYr0t5Y">
+                <source>description.social_bluesky_oauth_key</source>
+                <target>Generata dal sito al primo collegamento. Se la cambi, devi ricollegare Bluesky.</target>
+            </trans-unit>
+            <trans-unit id="4Q5pl6G">
+                <source>description.social_bluesky_oauth_session</source>
+                <target>Compilata da «Collega Bluesky», mai a mano. Svuotarla scollega l'account.</target>
+            </trans-unit>
+            <trans-unit id="r0wZwja">
+                <source>description.social_calendar_hour_end</source>
+                <target>L'ora in fondo alla griglia della vista settimanale (23 per impostazione predefinita). Un post fuori da queste ore viene mostrato sul bordo della griglia.</target>
+            </trans-unit>
+            <trans-unit id="lp2codY">
+                <source>description.social_calendar_hour_start</source>
+                <target>L'ora in cima alla griglia della vista settimanale (6 per impostazione predefinita).</target>
+            </trans-unit>
+            <trans-unit id="qEOm5mf">
+                <source>description.social_calendar_ics_token</source>
+                <target>Parte segreta dell'indirizzo del feed iCal dei post, creata o rinnovata dal calendario. Vuoto: nessun feed.</target>
+            </trans-unit>
+            <trans-unit id="MS1ymuK">
+                <source>description.social_calendar_shared_feeds</source>
+                <target>Gli altri siti che pubblicano sugli stessi account, in JSON: {"Nome": "indirizzo del suo feed iCal"}. I loro post compaiono in grigio nel calendario e si aggiungono al feed di questo sito.</target>
+            </trans-unit>
+            <trans-unit id="7bNFF92">
+                <source>description.social_comments_alert_days</source>
+                <target>Numero di giorni durante i quali i commenti di un post vengono sorvegliati, ogni tre ore, su Bluesky, Instagram e YouTube: un'email a «email-to» segnala quelli nuovi. 0 non sorveglia nulla.</target>
+            </trans-unit>
+            <trans-unit id="qi3JaGX">
+                <source>description.social_enable_share_buttons</source>
+                <target>Mostra automaticamente i pulsanti di condivisione in ogni pagina (impostazioni in "Pulsanti di condivisione").</target>
+            </trans-unit>
+            <trans-unit id="TELuAM2">
+                <source>description.social_google_business_account_id</source>
+                <target>Account Google Business Profile che possiede la scheda, scelto dopo il collegamento.</target>
+            </trans-unit>
+            <trans-unit id="E7lJkTq">
+                <source>description.social_google_business_location_id</source>
+                <target>Scheda dell'attività di cui vengono importate le recensioni, scelta dopo il collegamento.</target>
+            </trans-unit>
+            <trans-unit id="R3dEfsB">
+                <source>description.social_google_listing_url</source>
+                <target>Indirizzo pubblico della scheda, per esempio https://www.google.com/maps?cid=...: pubblicato in sameAs nel blocco contatti, collega il sito e la scheda come una sola impresa, e viene mostrato per ultimo tra i link dei social.</target>
+            </trans-unit>
+            <trans-unit id="3Uz1NWR">
+                <source>description.social_google_oauth_client_id</source>
+                <target>Identificativo client OAuth creato nella console Google Cloud.</target>
+            </trans-unit>
+            <trans-unit id="pgmScSU">
+                <source>description.social_google_oauth_client_secret</source>
+                <target>Segreto client OAuth associato all'identificativo qui sopra.</target>
+            </trans-unit>
+            <trans-unit id="5Phnt3P">
+                <source>description.social_google_oauth_refresh_token</source>
+                <target>Token ottenuto durante il collegamento a Google; sostituirlo interrompe l'importazione delle recensioni.</target>
+            </trans-unit>
+            <trans-unit id="00x9orl">
+                <source>description.social_image_format</source>
+                <target>framed: l'immagine così com'è, incorniciata solo per il social che ne ha bisogno (Instagram). square: uno stesso quadrato 1080 x 1080 su tutti i social, con l'immagine centrata sul colore di sfondo del sito.</target>
+            </trans-unit>
+            <trans-unit id="70DFApE">
+                <source>description.social_instagram_access_token</source>
+                <target>Compilato dal collegamento del riquadro «Instagram senza Pagina» di «Connessioni», rinnovato ogni notte da c975l:social:instagram:refresh. Valido 60 giorni. Una volta compilato, i post vanno su questo account invece che su quello collegato alla Pagina.</target>
+            </trans-unit>
+            <trans-unit id="bjTI92W">
+                <source>description.social_instagram_app_id</source>
+                <target>ID dell'applicazione Instagram mostrato in «Configurazione dell'API con l'accesso a Instagram» nell'applicazione Meta, con l'URI di reindirizzamento /social/instagram/callback del sito. Solo per un account senza Pagina Facebook.</target>
+            </trans-unit>
+            <trans-unit id="y1sdAol">
+                <source>description.social_instagram_app_secret</source>
+                <target>Chiave segreta di Instagram della stessa schermata.</target>
+            </trans-unit>
+            <trans-unit id="8nRvkBE">
+                <source>description.social_instagram_token_expires_at</source>
+                <target>Compilato dal collegamento: la data dopo la quale bisogna ricollegare Instagram se il rinnovo notturno non è stato eseguito.</target>
+            </trans-unit>
+            <trans-unit id="pdfpkOP">
+                <source>description.social_instagram_user_id</source>
+                <target>Compilato dal collegamento: l'ID dell'account Instagram collegato.</target>
+            </trans-unit>
+            <trans-unit id="3LzvpF6">
+                <source>description.social_instagram_username</source>
+                <target>Compilato dal collegamento: il nome dell'account Instagram collegato.</target>
+            </trans-unit>
+            <trans-unit id="BANWhG0">
+                <source>description.social_linkedin_access_token</source>
+                <target>Compilato dal collegamento del riquadro LinkedIn di «Connessioni». Valido 60 giorni: rinnovato da solo su una Pagina, da ricollegare prima della scadenza su un profilo.</target>
+            </trans-unit>
+            <trans-unit id="XIOiN6Y">
+                <source>description.social_linkedin_client_id</source>
+                <target>Client ID dell'app creata su linkedin.com/developers: con i prodotti «Share on LinkedIn» e «Sign In with LinkedIn using OpenID Connect» per un profilo, con il solo «Community Management API» per una Pagina.</target>
+            </trans-unit>
+            <trans-unit id="2nDJLVA">
+                <source>description.social_linkedin_client_secret</source>
+                <target>Primary Client Secret dell'app, scheda Auth.</target>
+            </trans-unit>
+            <trans-unit id="hNZKcg8">
+                <source>description.social_linkedin_member_id</source>
+                <target>Compilato dal collegamento: il membro collegato, sul cui profilo partono i post quando non è collegata alcuna Pagina.</target>
+            </trans-unit>
+            <trans-unit id="gcgVIxi">
+                <source>description.social_linkedin_organization_id</source>
+                <target>Compilato da «Collega una Pagina»: la Pagina su cui partono i post, scelta durante il collegamento quando l'account ne amministra più di una. Se è vuoto, partono sul profilo del membro.</target>
+            </trans-unit>
+            <trans-unit id="eGCpWt7">
+                <source>description.social_linkedin_organization_name</source>
+                <target>Compilato dal collegamento: il nome della Pagina, mostrato nel riquadro LinkedIn di «Connessioni».</target>
+            </trans-unit>
+            <trans-unit id="QeAxBQh">
+                <source>description.social_linkedin_refresh_token</source>
+                <target>Compilato dal collegamento di una Pagina: l'app LinkedIn di un profilo non ne riceve. Valido un anno.</target>
+            </trans-unit>
+            <trans-unit id="SFW30on">
+                <source>description.social_linkedin_refresh_token_expires_at</source>
+                <target>Compilato dal collegamento: la data dopo la quale bisogna ricollegare LinkedIn.</target>
+            </trans-unit>
+            <trans-unit id="36ObS3d">
+                <source>description.social_linkedin_token_expires_at</source>
+                <target>Compilato dal collegamento: la data dopo la quale LinkedIn rifiuta il token.</target>
+            </trans-unit>
+            <trans-unit id="kjb5dLd">
+                <source>description.social_media_retention_days</source>
+                <target>Le foto e i video caricati per un post partito su tutti i suoi social vengono eliminati dopo questo numero di giorni, mentre il post resta come traccia. I social conservano la propria copia. 0 conserva tutto.</target>
+            </trans-unit>
+            <trans-unit id="vdijy68">
+                <source>description.social_meta_app_id</source>
+                <target>App creata su developers.facebook.com, in modalità sviluppo: non ha bisogno né di revisione né di verifica finché la usi solo tu.</target>
+            </trans-unit>
+            <trans-unit id="yUDu_eU">
+                <source>description.social_meta_app_secret</source>
+                <target>Impostazioni &gt; Di base dell'app, su developers.facebook.com.</target>
+            </trans-unit>
+            <trans-unit id="L9TwCh5">
+                <source>description.social_meta_instagram_id</source>
+                <target>Compilato da «Collega Meta»: l'account professionale Instagram collegato alla Pagina.</target>
+            </trans-unit>
+            <trans-unit id="JO8h3d6">
+                <source>description.social_meta_instagram_username</source>
+                <target>Compilato da «Collega Meta»: il nome dell'account Instagram collegato alla Pagina, mostrato in «Connessioni».</target>
+            </trans-unit>
+            <trans-unit id="u6Xslj2">
+                <source>description.social_meta_page_id</source>
+                <target>Compilato da «Collega Meta»: la Pagina su cui partono i post. Scelta durante il collegamento quando l'account gestisce più Pagine.</target>
+            </trans-unit>
+            <trans-unit id="4scQM3r">
+                <source>description.social_meta_page_name</source>
+                <target>Compilato da «Collega Meta»: il nome della Pagina, mostrato in «Connessioni».</target>
+            </trans-unit>
+            <trans-unit id="_0D94rb">
+                <source>description.social_meta_page_token</source>
+                <target>Compilato da «Collega Meta». Non scade, salvo cambio di password o rimozione dell'app.</target>
+            </trans-unit>
+            <trans-unit id="Eg.B5hh">
+                <source>description.social_pinterest_access_token</source>
+                <target>Compilato dal collegamento del riquadro Pinterest di «Connessioni», rinnovato ogni notte da c975l:social:pinterest:refresh. Valido 30 giorni.</target>
+            </trans-unit>
+            <trans-unit id="7fvIquZ">
+                <source>description.social_pinterest_board_id</source>
+                <target>Compilato da «Scegli la bacheca Pinterest»: l'identificativo della bacheca in cui il sito crea i pin.</target>
+            </trans-unit>
+            <trans-unit id="PRj9tx_">
+                <source>description.social_pinterest_board_name</source>
+                <target>Compilato con la bacheca: il suo nome, mostrato in «Connessioni».</target>
+            </trans-unit>
+            <trans-unit id="0_ccaPt">
+                <source>description.social_pinterest_client_id</source>
+                <target>App ID dell'app creata su developers.pinterest.com, da un account professionale, con l'indirizzo di callback /social/pinterest/callback del sito.</target>
+            </trans-unit>
+            <trans-unit id="qo_o3nU">
+                <source>description.social_pinterest_client_secret</source>
+                <target>App secret key della stessa app Pinterest.</target>
+            </trans-unit>
+            <trans-unit id="sdzXBsQ">
+                <source>description.social_pinterest_refresh_token</source>
+                <target>Compilato dal collegamento, sostituito a ogni rinnovo. Valido 60 giorni.</target>
+            </trans-unit>
+            <trans-unit id="1hfQEQj">
+                <source>description.social_pinterest_refresh_token_expires_at</source>
+                <target>Compilato dal collegamento: la data dopo la quale bisogna ricollegare Pinterest se il rinnovo notturno non è stato eseguito.</target>
+            </trans-unit>
+            <trans-unit id="JF0EDkE">
+                <source>description.social_pinterest_sandbox</source>
+                <target>Da selezionare finché l'app Pinterest ha solo l'accesso di prova (Trial): i pin partono nella sandbox di Pinterest, visibili solo a te, su una bacheca «Sandbox» creata alla scelta della bacheca. Ricollega Pinterest dopo ogni cambiamento: un token della sandbox non vale nulla in produzione, e viceversa. Da deselezionare una volta concesso l'accesso Standard, poi ricollega e scegli di nuovo la bacheca.</target>
+            </trans-unit>
+            <trans-unit id="IuQbtES">
+                <source>description.social_pinterest_token_expires_at</source>
+                <target>Compilato dal collegamento: la data dopo la quale Pinterest rifiuta il token di accesso.</target>
+            </trans-unit>
+            <trans-unit id="0Wm6h8_">
+                <source>description.social_pinterest_username</source>
+                <target>Compilato dal collegamento: il nome dell'account Pinterest collegato.</target>
+            </trans-unit>
+            <trans-unit id="KPbdz0r">
+                <source>description.social_publish_template</source>
+                <target>Modello del testo pubblicato. Variabili: {title}, {url}, e quelle del contenuto ({category}, {description}...). Una variabile senza valore viene tolta.</target>
+            </trans-unit>
+            <trans-unit id="CNtk6sR">
+                <source>description.social_series_ending_days</source>
+                <target>Numero di giorni prima dell'ultimo post di una serie in cui viene inviata un'email a «email-to» per prolungarla. 0 non invia nulla.</target>
+            </trans-unit>
+            <trans-unit id="PV535Z9">
+                <source>description.social_tiktok_access_token</source>
+                <target>Compilato dal collegamento del riquadro TikTok di «Connessioni», rinnovato ogni notte da c975l:social:tiktok:refresh. Valido 2 ore.</target>
+            </trans-unit>
+            <trans-unit id="GI90rUs">
+                <source>description.social_tiktok_client_key</source>
+                <target>Client key dell'app creata su developers.tiktok.com (Login Kit e Content Posting API), con l'indirizzo di callback /social/tiktok/callback del sito. Quella della sandbox finché TikTok non ha verificato l'app.</target>
+            </trans-unit>
+            <trans-unit id="KSZU0on">
+                <source>description.social_tiktok_client_secret</source>
+                <target>Client secret della stessa app TikTok.</target>
+            </trans-unit>
+            <trans-unit id="nu.tkms">
+                <source>description.social_tiktok_display_name</source>
+                <target>Compilato dal collegamento: il nome dell'account TikTok collegato, mostrato in «Connessioni».</target>
+            </trans-unit>
+            <trans-unit id="IPvqSFH">
+                <source>description.social_tiktok_open_id</source>
+                <target>Compilato dal collegamento: l'identificativo che TikTok dà all'account collegato per questa app.</target>
+            </trans-unit>
+            <trans-unit id="ygs8BW8">
+                <source>description.social_tiktok_refresh_token</source>
+                <target>Compilato dal collegamento, sostituito a ogni rinnovo. Valido 180 giorni.</target>
+            </trans-unit>
+            <trans-unit id="C0FKBx.">
+                <source>description.social_tiktok_refresh_token_expires_at</source>
+                <target>Compilato dal collegamento: la data dopo la quale bisogna ricollegare TikTok se il rinnovo notturno non è stato eseguito.</target>
+            </trans-unit>
+            <trans-unit id="Q8eJDTF">
+                <source>description.social_tiktok_token_expires_at</source>
+                <target>Compilato dal collegamento: la data dopo la quale TikTok rifiuta il token di accesso.</target>
+            </trans-unit>
+            <trans-unit id="..3_lm_">
+                <source>description.social_youtube_channel_id</source>
+                <target>Compilato dal collegamento: il canale su cui partono i video.</target>
+            </trans-unit>
+            <trans-unit id="8rXof4B">
+                <source>description.social_youtube_channel_title</source>
+                <target>Compilato dal collegamento: il nome mostrato nel riquadro YouTube.</target>
+            </trans-unit>
+            <trans-unit id="ZmDlFm6">
+                <source>description.social_youtube_made_for_kids</source>
+                <target>Se la casella è selezionata, ogni video inviato su YouTube viene dichiarato «destinato ai bambini», cosa che YouTube richiede a un canale per bambini. YouTube vi disattiva allora i commenti e le notifiche. Ogni post può rispondere diversamente nella sua schermata.</target>
+            </trans-unit>
+            <trans-unit id=".bHuPqM">
+                <source>description.social_youtube_oauth_refresh_token</source>
+                <target>Compilato da «Collega» nel riquadro YouTube di «Connessioni».</target>
+            </trans-unit>
+            <trans-unit id="cqh6P23">
+                <source>label.social_ai_guidelines</source>
+                <target>Tono dei post (IA)</target>
+            </trans-unit>
+            <trans-unit id="EXIzXnl">
+                <source>label.social_bluesky_handle</source>
+                <target>Identificativo Bluesky</target>
+            </trans-unit>
+            <trans-unit id="MQtLh67">
+                <source>label.social_bluesky_label</source>
+                <target>Etichetta Bluesky</target>
+            </trans-unit>
+            <trans-unit id="lyX1njK">
+                <source>label.social_bluesky_oauth_key</source>
+                <target>Chiave del client Bluesky</target>
+            </trans-unit>
+            <trans-unit id="2MtcXuy">
+                <source>label.social_bluesky_oauth_session</source>
+                <target>Sessione Bluesky</target>
+            </trans-unit>
+            <trans-unit id="cQjSQul">
+                <source>label.social_calendar_hour_end</source>
+                <target>Calendario: ultima ora</target>
+            </trans-unit>
+            <trans-unit id="ijmz2OX">
+                <source>label.social_calendar_hour_start</source>
+                <target>Calendario: prima ora</target>
+            </trans-unit>
+            <trans-unit id="zo6BSQn">
+                <source>label.social_calendar_ics_token</source>
+                <target>Calendario: chiave dell'iscrizione iCal</target>
+            </trans-unit>
+            <trans-unit id="mvJRLvP">
+                <source>label.social_calendar_shared_feeds</source>
+                <target>Calendario: siti condivisi</target>
+            </trans-unit>
+            <trans-unit id="sV2pRlV">
+                <source>label.social_comments_alert_days</source>
+                <target>Nuovi commenti: sorveglia (giorni)</target>
+            </trans-unit>
+            <trans-unit id="Dfr17Uy">
+                <source>label.social_enable_share_buttons</source>
+                <target>Attiva i pulsanti di condivisione</target>
+            </trans-unit>
+            <trans-unit id="9BLGp.J">
+                <source>label.social_google_business_account_id</source>
+                <target>Account Google Business Profile</target>
+            </trans-unit>
+            <trans-unit id="yO2l7Ek">
+                <source>label.social_google_business_location_id</source>
+                <target>Scheda dell'attività su Google</target>
+            </trans-unit>
+            <trans-unit id="g3YkJT5">
+                <source>label.social_google_listing_url</source>
+                <target>Link della scheda Google</target>
+            </trans-unit>
+            <trans-unit id="hZffD1Y">
+                <source>label.social_google_oauth_client_id</source>
+                <target>Identificativo client OAuth Google (recensioni)</target>
+            </trans-unit>
+            <trans-unit id="iJJMfbS">
+                <source>label.social_google_oauth_client_secret</source>
+                <target>Segreto client OAuth Google (recensioni)</target>
+            </trans-unit>
+            <trans-unit id="sWcVVas">
+                <source>label.social_google_oauth_refresh_token</source>
+                <target>Token di rinnovo Google (recensioni)</target>
+            </trans-unit>
+            <trans-unit id="NHvPdOc">
+                <source>label.social_image_format</source>
+                <target>Formato dell'immagine</target>
+            </trans-unit>
+            <trans-unit id="9WLZmkD">
+                <source>label.social_instagram_access_token</source>
+                <target>Token di accesso Instagram</target>
+            </trans-unit>
+            <trans-unit id="nPZEN4z">
+                <source>label.social_instagram_app_id</source>
+                <target>ID dell'applicazione Instagram</target>
+            </trans-unit>
+            <trans-unit id="76eSgtv">
+                <source>label.social_instagram_app_secret</source>
+                <target>Chiave segreta dell'applicazione Instagram</target>
+            </trans-unit>
+            <trans-unit id="yvfcO5e">
+                <source>label.social_instagram_token_expires_at</source>
+                <target>Scadenza del token Instagram</target>
+            </trans-unit>
+            <trans-unit id="sj.ahHT">
+                <source>label.social_instagram_user_id</source>
+                <target>ID dell'account Instagram</target>
+            </trans-unit>
+            <trans-unit id="5A9eXZQ">
+                <source>label.social_instagram_username</source>
+                <target>Account Instagram</target>
+            </trans-unit>
+            <trans-unit id="MIY6APF">
+                <source>label.social_linkedin_access_token</source>
+                <target>Token LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="NNCAytt">
+                <source>label.social_linkedin_client_id</source>
+                <target>Identificativo dell'app LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="zzm_PBk">
+                <source>label.social_linkedin_client_secret</source>
+                <target>Segreto dell'app LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="W6z9srG">
+                <source>label.social_linkedin_member_id</source>
+                <target>Membro LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="6Jue2Sy">
+                <source>label.social_linkedin_organization_id</source>
+                <target>Pagina LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="cTdwkFS">
+                <source>label.social_linkedin_organization_name</source>
+                <target>Nome della Pagina LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="b2hgyvv">
+                <source>label.social_linkedin_refresh_token</source>
+                <target>Token di rinnovo LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="TUJgLwv">
+                <source>label.social_linkedin_refresh_token_expires_at</source>
+                <target>Scadenza del collegamento LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="VNIF16G">
+                <source>label.social_linkedin_token_expires_at</source>
+                <target>Scadenza del token LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="Ijbvg0M">
+                <source>label.social_media_retention_days</source>
+                <target>Durata di conservazione dei file multimediali dei post (giorni)</target>
+            </trans-unit>
+            <trans-unit id="5EmIqzw">
+                <source>label.social_meta_app_id</source>
+                <target>Identificativo dell'app Meta</target>
+            </trans-unit>
+            <trans-unit id="tU2YyQe">
+                <source>label.social_meta_app_secret</source>
+                <target>Chiave segreta dell'app Meta</target>
+            </trans-unit>
+            <trans-unit id="88Fds2N">
+                <source>label.social_meta_instagram_id</source>
+                <target>Account Instagram</target>
+            </trans-unit>
+            <trans-unit id="W31l07z">
+                <source>label.social_meta_instagram_username</source>
+                <target>Nome dell'account Instagram</target>
+            </trans-unit>
+            <trans-unit id="mfEfNnJ">
+                <source>label.social_meta_page_id</source>
+                <target>Pagina Facebook</target>
+            </trans-unit>
+            <trans-unit id="nImbsSp">
+                <source>label.social_meta_page_name</source>
+                <target>Nome della Pagina Facebook</target>
+            </trans-unit>
+            <trans-unit id="q7doyNI">
+                <source>label.social_meta_page_token</source>
+                <target>Token della Pagina Facebook</target>
+            </trans-unit>
+            <trans-unit id="RruQ2jU">
+                <source>label.social_pinterest_access_token</source>
+                <target>Token di accesso Pinterest</target>
+            </trans-unit>
+            <trans-unit id="9ctlrw9">
+                <source>label.social_pinterest_board_id</source>
+                <target>Bacheca Pinterest</target>
+            </trans-unit>
+            <trans-unit id="JvWgqMq">
+                <source>label.social_pinterest_board_name</source>
+                <target>Nome della bacheca Pinterest</target>
+            </trans-unit>
+            <trans-unit id="gfMTpV2">
+                <source>label.social_pinterest_client_id</source>
+                <target>Client ID dell'app Pinterest</target>
+            </trans-unit>
+            <trans-unit id="q.6Gr0O">
+                <source>label.social_pinterest_client_secret</source>
+                <target>Segreto dell'app Pinterest</target>
+            </trans-unit>
+            <trans-unit id="is9XTiL">
+                <source>label.social_pinterest_refresh_token</source>
+                <target>Token di rinnovo Pinterest</target>
+            </trans-unit>
+            <trans-unit id="Oe0aDiG">
+                <source>label.social_pinterest_refresh_token_expires_at</source>
+                <target>Scadenza del collegamento Pinterest</target>
+            </trans-unit>
+            <trans-unit id="ev_6FUG">
+                <source>label.social_pinterest_sandbox</source>
+                <target>Pinterest nella sandbox</target>
+            </trans-unit>
+            <trans-unit id="mEuSNqN">
+                <source>label.social_pinterest_token_expires_at</source>
+                <target>Scadenza del token Pinterest</target>
+            </trans-unit>
+            <trans-unit id="9ym1oNy">
+                <source>label.social_pinterest_username</source>
+                <target>Account Pinterest</target>
+            </trans-unit>
+            <trans-unit id="XYTOV4b">
+                <source>label.social_publish_template</source>
+                <target>Testo dei post</target>
+            </trans-unit>
+            <trans-unit id="icVmnRG">
+                <source>label.social_series_ending_days</source>
+                <target>Fine di una serie: avvisa (giorni prima)</target>
+            </trans-unit>
+            <trans-unit id="fTG7nuq">
+                <source>label.social_tiktok_access_token</source>
+                <target>Token di accesso TikTok</target>
+            </trans-unit>
+            <trans-unit id="opsLofJ">
+                <source>label.social_tiktok_client_key</source>
+                <target>Client key dell'app TikTok</target>
+            </trans-unit>
+            <trans-unit id="VL51E21">
+                <source>label.social_tiktok_client_secret</source>
+                <target>Segreto dell'app TikTok</target>
+            </trans-unit>
+            <trans-unit id="IO60Y9P">
+                <source>label.social_tiktok_display_name</source>
+                <target>Account TikTok</target>
+            </trans-unit>
+            <trans-unit id="o.v6aUf">
+                <source>label.social_tiktok_open_id</source>
+                <target>Identificativo dell'account TikTok</target>
+            </trans-unit>
+            <trans-unit id="GUBlYxo">
+                <source>label.social_tiktok_refresh_token</source>
+                <target>Token di rinnovo TikTok</target>
+            </trans-unit>
+            <trans-unit id="u35vYB5">
+                <source>label.social_tiktok_refresh_token_expires_at</source>
+                <target>Scadenza del collegamento TikTok</target>
+            </trans-unit>
+            <trans-unit id="Ee7LYIn">
+                <source>label.social_tiktok_token_expires_at</source>
+                <target>Scadenza del token TikTok</target>
+            </trans-unit>
+            <trans-unit id="xz.l018">
+                <source>label.social_youtube_channel_id</source>
+                <target>Identificativo del canale YouTube</target>
+            </trans-unit>
+            <trans-unit id="9oAMtMh">
+                <source>label.social_youtube_channel_title</source>
+                <target>Nome del canale YouTube</target>
+            </trans-unit>
+            <trans-unit id="hQ4tTEu">
+                <source>label.social_youtube_made_for_kids</source>
+                <target>Video di YouTube destinati ai bambini</target>
+            </trans-unit>
+            <trans-unit id="RLCbNst">
+                <source>label.social_youtube_oauth_refresh_token</source>
+                <target>Token YouTube</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

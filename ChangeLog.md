@@ -1,5 +1,14 @@
 # Changelog
 
+## v2.51.0
+
+Interface in seven more languages
+
+- Interface in Italian, German, Portuguese, Dutch, Swedish, Norwegian and Finnish, the spoken narrations staying in English, French and Spanish (31/12/2026)
+- Guided projects: button showing the sensitive data quoted under its real name (31/12/2026)
+- French and Spanish: formal address throughout (31/12/2026)
+- Calendar: title and days written in the order of each language (31/12/2026)
+
 ## v2.50.2
 
 Imported drafts: a new file leaves the other months' posts approved

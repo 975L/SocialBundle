@@ -1,0 +1,2815 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="fi" datatype="plaintext" original="social.fr.xlf">
+        <body>
+            <trans-unit id="H7R6pn9">
+                <source>block.google_reviews</source>
+                <target>Google-arvostelut</target>
+            </trans-unit>
+            <trans-unit id="Zc6TsoF">
+                <source>block.google_reviews_description</source>
+                <target>Karuselli Google-yritysprofiilista tuoduista arvosteluista ja niiden keskiarvosta</target>
+            </trans-unit>
+            <trans-unit id="7SpI0nW">
+                <source>block.share_buttons_display</source>
+                <target>Jakopainikkeet</target>
+            </trans-unit>
+            <trans-unit id="5psnf9R">
+                <source>block.share_buttons_display_description</source>
+                <target>Lisää koontinäytössä määritetyt jakopainikkeet</target>
+            </trans-unit>
+            <trans-unit id="frNa1k9">
+                <source>block.social_links</source>
+                <target>Sosiaalinen media</target>
+            </trans-unit>
+            <trans-unit id="LV_GO1c">
+                <source>block.social_links_description</source>
+                <target>Sosiaalisen median kuvakkeet, joista kukin vie valitsemaasi URL-osoitteeseen</target>
+            </trans-unit>
+            <trans-unit id="Xdf5gBw">
+                <source>block.social_links_display</source>
+                <target>Sosiaalinen media</target>
+            </trans-unit>
+            <trans-unit id="v3cHlpZ">
+                <source>block.social_links_display_description</source>
+                <target>Lisää koontinäytössä määritetyt sosiaalisen median linkit, joita ei voi muuttaa tässä</target>
+            </trans-unit>
+            <trans-unit id="hc2yGuH">
+                <source>description.guided_project_social_bluesky_connect</source>
+                <target>Yhdistä sivusto Bluesky-tiliisi ilman, että sinun tarvitsee luoda sovellusta tai antaa salasanaa. Tehdään kerran ja uudelleen, jos käyttöoikeus poistetaan tai ruutu ilmoittaa vanhentuneista oikeuksista.</target>
+            </trans-unit>
+            <trans-unit id="DmlLCtb">
+                <source>description.guided_project_social_calendar</source>
+                <target>Näe jokainen julkaisu omalla päivällään ja kellonajallaan ja siirrä se vetämällä ja pudottamalla.</target>
+            </trans-unit>
+            <trans-unit id="iWPxVLo">
+                <source>description.guided_project_social_comments_alert</source>
+                <target>Saat sähköpostin, kun julkaisuihisi tulee uusia kommentteja, niistäkin kanavista, jotka eivät itse ilmoita.</target>
+            </trans-unit>
+            <trans-unit id="Z4mtym8">
+                <source>description.guided_project_social_google_connect</source>
+                <target>Toimiston osuus: käyttöoikeus Googlelta, kaksi avainta ja suostumus. Tehdään kerran ja uudelleen, jos tunniste mitätöidään.</target>
+            </trans-unit>
+            <trans-unit id="VNxe2Mo">
+                <source>description.guided_project_social_google_reviews</source>
+                <target>Lue, mitä Googlesta on tuotu, vastaa arvosteluihin, piilota arvostelu ja lisää arvostelulohko sivulle.</target>
+            </trans-unit>
+            <trans-unit id="yD3qstr">
+                <source>description.guided_project_social_instagram_connect</source>
+                <target>Toimiston osuus tilille, jota Meta ei suostu liittämään sivuun: Meta-sovelluksen Instagram-asetus, sen kaksi avainta ja suostumus. Tehdään kerran: sen jälkeen käyttöoikeus uusiutuu joka yö.</target>
+            </trans-unit>
+            <trans-unit id="1Qxr9lg">
+                <source>description.guided_project_social_linkedin_connect</source>
+                <target>Toimiston osuus: LinkedIn-sovellus, sen kaksi avainta ja suostumus. Tehdään kerran: sivulla käyttöoikeus uusiutuu sen jälkeen itsestään vuoden ajan; profiilissa on yhdistettävä uudelleen 60 päivän välein.</target>
+            </trans-unit>
+            <trans-unit id="FrDtWdT">
+                <source>description.guided_project_social_links</source>
+                <target>Yksi ainoa luettelo koko sivustolle, näkyy kaikkialla, minne lohko ”sosiaalisen median linkit” on lisätty</target>
+            </trans-unit>
+            <trans-unit id="WjNRnbT">
+                <source>description.guided_project_social_meta_connect</source>
+                <target>Toimiston osuus: Meta-sovellus, sen kaksi avainta ja suostumus. Tehdään kerran ja uudelleen, jos käyttöoikeus poistetaan.</target>
+            </trans-unit>
+            <trans-unit id="Vd8mLw7">
+                <source>description.guided_project_social_pinterest_connect</source>
+                <target>Toimiston osuus: Pinterest-sovellus, sen kaksi avainta, suostumus ja taulu. Tehdään kerran: sen jälkeen käyttöoikeus uusiutuu itsestään joka yö.</target>
+            </trans-unit>
+            <trans-unit id="osYKEjU">
+                <source>description.guided_project_social_posts</source>
+                <target>Sosiaalisen median julkaisusi: luo sarja tai valmistele yksittäinen julkaisu, tarkista sen tekstit ja mediat ja hyväksy tai lähetä se.</target>
+            </trans-unit>
+            <trans-unit id="eIR76HP">
+                <source>description.guided_project_social_series</source>
+                <target>Useita luonnoksia kerralla säännölliseen tahtiin: valitse tahti, tekstien ja median lähde ja luo sitten tarkistettavat luonnokset.</target>
+            </trans-unit>
+            <trans-unit id="GjyFwm5">
+                <source>description.guided_project_social_share_buttons</source>
+                <target>Valitse kävijöillesi tarjottavat kanavat, niiden järjestys ja ulkoasu</target>
+            </trans-unit>
+            <trans-unit id="vXJnSyN">
+                <source>description.guided_project_social_slots</source>
+                <target>Sijoita sivuston julkaisuajat viikolle ohjeineen, liitä niihin sarjat, merkitse muistiin vuoden kohokohdat ja kohdista luonnokset uudelleen, kun julkaisuaika siirtyy.</target>
+            </trans-unit>
+            <trans-unit id="ot1_rRx">
+                <source>description.guided_project_social_tiktok_connect</source>
+                <target>Toimiston osuus: TikTok-sovellus, sen kaksi avainta ja suostumus. Tehdään kerran: sen jälkeen käyttöoikeus uusiutuu itsestään joka yö.</target>
+            </trans-unit>
+            <trans-unit id="IsHF91L">
+                <source>description.guided_project_social_youtube_connect</source>
+                <target>Toimiston osuus: YouTubelle avattu Googlen OAuth-asiakas ja sitten kanavan suostumus. Tehdään kerran.</target>
+            </trans-unit>
+            <trans-unit id="0CvXFm7">
+                <source>description.guided_step_social_bluesky_connect</source>
+                <target>Napsauta ruudussa ”Bluesky” painiketta ”Yhdistä” (tai ”Yhdistä uudelleen”) ja salli käyttö Blueskyssa. Sivusto tallentaa istunnon itse.</target>
+            </trans-unit>
+            <trans-unit id="opsSET4">
+                <source>description.guided_step_social_bluesky_handle</source>
+                <target>Valinnainen, määrityksissä: etsi ”social-bluesky-handle” ja anna siihen tilin tunnus, esimerkiksi exemple.bsky.social, niin seuraava yhdistäminen ehdottaa sitä suoraan. Jos kenttä on tyhjä, tili valitaan Blueskyn sivulla.</target>
+            </trans-unit>
+            <trans-unit id="pX_uYzK">
+                <source>description.guided_step_social_bluesky_outdated</source>
+                <target>Jos ruutu ”Bluesky” ilmoittaa vanhentuneista oikeuksista (myös sähköposti muistuttaa siitä) tai jos sivuston pitää jakaa julkaisuja uudelleen, toista yhdistämisvaihe painikkeella ”Yhdistä uudelleen”: tätä oikeutta pyydetään vain uuden yhdistämisen yhteydessä.</target>
+            </trans-unit>
+            <trans-unit id="L8sqUEj">
+                <source>description.guided_step_social_calendar_drafts</source>
+                <target>”Hyväksyttävät luonnokset” luettelee päivä päivältä kaikki tulevat julkaisut ensi kuun 5. päivään asti, sarjasta riippumatta: tarkista ne ja hyväksy sitten valitut tai kaikki kerralla.</target>
+            </trans-unit>
+            <trans-unit id="6i891bK">
+                <source>description.guided_step_social_calendar_feed</source>
+                <target>Avaa kohta ”Tilaa kalenteriin” ja luo salainen osoite: kun liität sen Outlookiin, Evolutioniin tai Google Kalenteriin, suunnitellut julkaisut näkyvät siellä. Osoitteen uusiminen katkaisee vanhan. Julkaiseeko useampi sivusto samoille tileille? Liitä niiden osoitteet yhden sivuston kohtaan ”Kalenteri: jaetut sivustot”: sen kalenteri ja syöte näyttävät silloin kaiken.</target>
+            </trans-unit>
+            <trans-unit id="y3lKM_7">
+                <source>description.guided_step_social_calendar_move</source>
+                <target>Vedä julkaisu viikko- tai päivänäkymässä tulevaan kellonaikaan tai kuukausinäkymässä tulevaan päivään, jolloin kellonaika säilyy: julkaisu ajoitetaan siihen, eikä sen hyväksyntä muutu.</target>
+            </trans-unit>
+            <trans-unit id="H0wxayG">
+                <source>description.guided_step_social_calendar_networks</source>
+                <target>Paneelissa on valittuna ne yhdistetyt kanavat, joihin julkaisu lähtee: muuta valintoja ja napsauta ”Tallenna kanavat”; valittu kanava saa oman tekstinsä. Kun julkaisu on jo lähtenyt johonkin, sen kanavat pysyvät ennallaan.</target>
+            </trans-unit>
+            <trans-unit id="QikFj7G">
+                <source>description.guided_step_social_calendar_new</source>
+                <target>”Uusi julkaisu” avaa kirjoitettavan julkaisun, joka on ajoitettu seuraavaan varttiin. Kaksoisnapsauta tulevaa kellonaikaa viikko- tai päivänäkymässä tai päivää kuukausinäkymässä, niin julkaisu avautuu suoraan siihen hetkeen.</target>
+            </trans-unit>
+            <trans-unit id="17dUjo3">
+                <source>description.guided_step_social_calendar_open</source>
+                <target>Julkaisujen viikko: jo lähteneet ja kaikki tulevat omalla päivällään ja kellonajallaan, hyväksyttävät punaisella ja hyväksytyt vihreällä. ”Päivä” näyttää yhden päivän, ”Kuukausi” koko kuukauden; avaa päivä napsauttamalla sen päivämäärää. Näytettävät kellonajat valitaan määrityksissä.</target>
+            </trans-unit>
+            <trans-unit id="UA0SeWu">
+                <source>description.guided_step_social_calendar_panel</source>
+                <target>Napsauta julkaisua: sen paneelissa voit muuttaa päivää ja kellonaikaa, hyväksyä julkaisun tai palauttaa sen luonnokseksi, hyväksyä koko sarjan kerralla tai avata sarjan ja tarkistaa sen julkaisut rinnakkain, siirtyä nuolilla edelliseen tai seuraavaan julkaisuun, järjestää tai poistaa medioita, varata median yhdelle kanavalle, suurentaa medioita tai toistaa videoita napsautuksella, lisätä medioita sivustolta tai pudottamalla tiedostoja, vaihtaa sisällön, lähettää julkaisun heti uudelleen kanavaan, joka hylkäsi sen, monistaa sen seuraavalle päivälle tai poistaa sen.</target>
+            </trans-unit>
+            <trans-unit id="DKossy4">
+                <source>description.guided_step_social_calendar_texts</source>
+                <target>Paneeli näyttää jokaisen kanavan tekstin: korjaa se siinä ja napsauta ”Tallenna tekstit”; jo julkaistua tekstiä voi vain lukea. ”Koko näyttö” avaa koko julkaisun, jos haluat muokata sen yhteistä tekstiä tai muotoilla sen uudelleen.</target>
+            </trans-unit>
+            <trans-unit id="uqOW6UK">
+                <source>description.guided_step_social_comments_days</source>
+                <target>Etsi määrityksistä ”social-comments-alert-days” ja anna siihen, kuinka monta päivää julkaisua seurataan. Arvolla 0 mitään ei seurata.</target>
+            </trans-unit>
+            <trans-unit id="LxI8f0T">
+                <source>description.guided_step_social_comments_email</source>
+                <target>Sivusto lukee kolmen tunnin välein kommentit Blueskysta, Instagramista ja YouTubesta ja lähettää osoitteeseen ”email-to” yhden sähköpostin. Siinä on jokainen uusi kommentti ja sen osoite, josta voit vastata tai poistaa kommentin, sekä julkaisun osoite. LinkedIn ja Facebook ilmoittavat kommenteista jo itse.</target>
+            </trans-unit>
+            <trans-unit id="hLyq6N2">
+                <source>description.guided_step_social_connections_open</source>
+                <target>Näkymä ”Yhteydet” sivupalkin valikossa ”Sosiaalinen media”: jokaisella kanavalla on siellä oma ruutunsa, jossa näkyvät sen tila, siihen liitetyt tilit (avautuvat kanavassa napsautuksella) ja painike ”Yhdistä”.</target>
+            </trans-unit>
+            <trans-unit id="Q2.88W1">
+                <source>description.guided_step_social_google_connect</source>
+                <target>Napsauta ruudussa ”Google-yritysprofiili” painiketta ”Yhdistä” ja salli käyttö profiilin omistavalla Google-tilillä. Sivusto tallentaa itse tunnisteen, tilin ja profiilin.</target>
+            </trans-unit>
+            <trans-unit id="XzEU5fT">
+                <source>description.guided_step_social_google_credentials</source>
+                <target>Etsi luettelosta ”social-google-oauth-client-id” ja ”social-google-oauth-client-secret” ja liitä niihin Google Cloud -konsolista saadut kaksi arvoa. Salaisuus näkyy vain painikkeella ”Näytä arkaluonteiset tiedot”. Tunniste, tili ja profiili täyttyvät itsestään seuraavassa vaiheessa.</target>
+            </trans-unit>
+            <trans-unit id="RJQ_vuA">
+                <source>description.guided_step_social_google_display</source>
+                <target>Lisää haluamallesi sivulle lohko ”Google-arvostelut”: karuselli näkyvissä olevista arvosteluista, niiden keskiarvo ja linkki Google-yritysprofiiliin. Jos näytettäviä arvosteluja ei ole, lohkoa ei näy. Lohkon palkin painike ”piilota” poistaa lohkon sivulta.</target>
+            </trans-unit>
+            <trans-unit id="a8hhPTh">
+                <source>description.guided_step_social_google_hide</source>
+                <target>Rivin kytkin Näkyvissä piilottaa arvostelun sivustolta tai tuo sen takaisin yhdellä napsautuksella. Piilotettu arvostelu pysyy piilossa: yöllinen tuonti ei julkaise sitä uudelleen. Lohko kertoo, että arvostelut ovat Googlesta, ja ohjaa kaikkiin muihin arvosteluihin.</target>
+            </trans-unit>
+            <trans-unit id="ae2tGGD">
+                <source>description.guided_step_social_google_posts</source>
+                <target>Google-yritysprofiili on julkaisun kanavien joukossa, mutta sitä ei koskaan valita automaattisesti: valitse se tärkeisiin julkaisuihin (uutuus, tarjous, tapahtuma), noin yhteen viikossa. Teksti lähtee ilman linkkiä, ja painike ”Lue lisää” vie sivulle.</target>
+            </trans-unit>
+            <trans-unit id="6xgYazB">
+                <source>description.guided_step_social_google_prerequisites</source>
+                <target>Tämä ensimmäinen osuus tehdään Googlessa ja kestää 7–10 arkipäivää: ensin Business Profile API:n käyttöoikeus, sitten OAuth-sovelluksen julkaiseminen. Ohje ”Näytä yrityksesi Google-arvostelut” sisältää linkit ja tarkan järjestyksen. Palaa tänne, kun käyttöoikeus on myönnetty.</target>
+            </trans-unit>
+            <trans-unit id="cFM7OuY">
+                <source>description.guided_step_social_google_reply</source>
+                <target>Nuolipainike avaa julkisen vastauksen, joka lähtee Googleen heti tallennettaessa. Arvostelun teksti ja arvosana kuuluvat sen kirjoittajalle: niitä ei voi muokata eikä poistaa. Asiattomasta arvostelusta ilmoitetaan Googlelle.</target>
+            </trans-unit>
+            <trans-unit id="pu1hp1o">
+                <source>description.guided_step_social_google_reviews</source>
+                <target>Kaikki sivuston arvostelut alustasta riippumatta. Googlen arvostelut saapuvat itsestään joka yö: luettelo on tyhjä, kunnes ensimmäinen synkronointi on suoritettu.</target>
+            </trans-unit>
+            <trans-unit id="r_RYin.">
+                <source>description.guided_step_social_google_sync</source>
+                <target>Arvostelut saapuvat itsestään joka yö, sillä bundle ajastaa tehtävän ”c975l:social:reviews:sync”. Jäljellä on yksi valinnainen avain, ”social-google-listing-url”: yritysprofiilin julkinen osoite, jota käytetään sivuston jäsennellyissä tiedoissa.</target>
+            </trans-unit>
+            <trans-unit id="QOWDZgK">
+                <source>description.guided_step_social_instagram_connect</source>
+                <target>Napsauta ruudussa ”Instagram ilman sivua” painiketta ”Yhdistä”, kirjaudu tilille, jolla julkaistaan, ja salli käyttö. Sivusto tallentaa itse tunnisteen ja tilin ja julkaisee tästä lähtien sillä tilillä.</target>
+            </trans-unit>
+            <trans-unit id="2ldAs97">
+                <source>description.guided_step_social_instagram_credentials</source>
+                <target>Etsi luettelosta ”social-instagram-app-id” ja ”social-instagram-app-secret” ja liitä niihin Instagram-sovelluksen tunnus ja salainen avain. Salainen avain näkyy vain painikkeella ”Näytä arkaluonteiset tiedot”. Ruutu ”Instagram ilman sivua” ilmestyy kohtaan ”Yhteydet” vasta, kun molemmat avaimet on annettu. Tunniste ja tili täyttyvät seuraavassa vaiheessa.</target>
+            </trans-unit>
+            <trans-unit id="sP4YKFK">
+                <source>description.guided_step_social_instagram_prerequisites</source>
+                <target>Tämä osuus tehdään osoitteessa developers.facebook.com, Meta-sovelluksessa kohdassa ”API-asetukset Instagram-kirjautumisella”: lisää käyttöoikeudet instagram_business_basic, instagram_business_content_publish ja instagram_business_manage_comments, ilmoita uudelleenohjauksen URI:ksi sivuston osoite, jonka perässä on ”/social/instagram/callback”, kutsu sitten tili Instagram-testaajaksi ja hyväksy kutsu Instagramin asetuksissa kohdassa ”Sovellukset ja verkkosivustot”. Palaa tänne Instagram-sovelluksen tunnuksen ja salaisen avaimen kanssa.</target>
+            </trans-unit>
+            <trans-unit id="2BLT8wV">
+                <source>description.guided_step_social_linkedin_connect</source>
+                <target>Napsauta ruudussa ”LinkedIn” painiketta ”Yhdistä profiili” tai, jos käytät sivua varten tehtyä sovellusta, painiketta ”Yhdistä sivu”, ja salli käyttö kyseisellä LinkedIn-tilillä. Sivusto tallentaa itse tunnisteen, jäsenen ja tarvittaessa sivun, joka valitaan seuraavassa näkymässä, jos tili hallinnoi useita sivuja.</target>
+            </trans-unit>
+            <trans-unit id="w.Eq8PT">
+                <source>description.guided_step_social_linkedin_credentials</source>
+                <target>Etsi luettelosta ”social-linkedin-client-id” ja ”social-linkedin-client-secret” ja liitä niihin sovelluksen kaksi arvoa. Salaisuus näkyy vain painikkeella ”Näytä arkaluonteiset tiedot”. Tunniste ja tili täyttyvät itsestään seuraavassa vaiheessa.</target>
+            </trans-unit>
+            <trans-unit id="h8ze_vb">
+                <source>description.guided_step_social_linkedin_prerequisites</source>
+                <target>Tämä osuus tehdään osoitteessa linkedin.com/developers: luo sovellus, joka on liitetty hallinnoimaasi LinkedIn-sivuun, lisää siihen tuotteet ”Share on LinkedIn” ja ”Sign In with LinkedIn using OpenID Connect” ja ilmoita uudelleenohjausosoitteeksi sivuston osoite, jonka perässä on ”/social/linkedin/callback”. Jos haluat julkaista sivulla etkä profiilissa, luo erillinen sovellus, jossa on vain tuote ”Community Management API”; LinkedIn myöntää sen tutkittuaan hakemuksen. Palaa tänne sovelluksen tunnuksen ja salaisen avaimen kanssa.</target>
+            </trans-unit>
+            <trans-unit id="vgXH0gX">
+                <source>description.guided_step_social_links_display_label</source>
+                <target>Kun valinta on poistettu, ruudunlukijat lukevat nimen yhä: se katoaa näytöltä, ei koskaan saavutettavuudesta.</target>
+            </trans-unit>
+            <trans-unit id="TOBz.H3">
+                <source>description.guided_step_social_links_edit</source>
+                <target>Luo luettelo, jos sitä ei vielä ole, tai avaa se: koko sivustolla on vain yksi.</target>
+            </trans-unit>
+            <trans-unit id="ajiJRR8">
+                <source>description.guided_step_social_links_entries</source>
+                <target>Yksi rivi kanavaa kohti: kuvake, oman sivusi osoite kanavassa ja teksti, jos haluat korvata kanavan nimen. Muuta järjestystä vetämällä riviä kahvasta.</target>
+            </trans-unit>
+            <trans-unit id="CbQbxws">
+                <source>description.guided_step_social_links_icon_style</source>
+                <target>Pelkkä kuvake, kanavan väreissä oleva pyöreä merkki, osoitettaessa täyttyvä rengas tai pelkkä teksti ilman kuvaketta. Alla oleva esikatselu näyttää tuloksen.</target>
+            </trans-unit>
+            <trans-unit id="XKnrijD">
+                <source>description.guided_step_social_links_intro</source>
+                <target>Valinnainen: rivi kuvakkeiden yläpuolella, kutsu seuraamaan sinua. Jos kenttä on tyhjä, mitään ei näytetä.</target>
+            </trans-unit>
+            <trans-unit id="IiZiN6F">
+                <source>description.guided_step_social_links_open</source>
+                <target>Kanavasi eivät ole sivun sisältöä: ne annetaan kerran tässä, ja sivusto käyttää niitä kaikkialla.</target>
+            </trans-unit>
+            <trans-unit id="qTr5m1O">
+                <source>description.guided_step_social_links_place</source>
+                <target>Lisää lohko ”sosiaalisen median linkit” sivulle tai alatunnisteeseen: se näyttää tämän luettelon missä tahansa.</target>
+            </trans-unit>
+            <trans-unit id="a4QkcYj">
+                <source>description.guided_step_social_meta_connect</source>
+                <target>Napsauta ruudussa ”Facebook ja Instagram” painiketta ”Yhdistä”, salli käyttö sivua hallinnoivalla Facebook-tilillä ja valitse sivu ja sen Instagram-tili kohdassa ”Muokkaa käyttöoikeuksia”. Jos tili hallinnoi useita sivuja, sivusto kysyy seuraavaksi, mikä niistä valitaan. Se tallentaa itse sivun, sen tunnisteen ja Instagram-tilin, jotka näkyvät sitten ruudussa nimillään.</target>
+            </trans-unit>
+            <trans-unit id="0xEpiaR">
+                <source>description.guided_step_social_meta_credentials</source>
+                <target>Etsi luettelosta ”social-meta-app-id” ja ”social-meta-app-secret” ja liitä niihin sovelluksen kaksi arvoa. Salaisuus näkyy vain painikkeella ”Näytä arkaluonteiset tiedot”. Tunniste ja Instagram-tili täyttyvät itsestään seuraavassa vaiheessa.</target>
+            </trans-unit>
+            <trans-unit id="JCFGCmV">
+                <source>description.guided_step_social_meta_prerequisites</source>
+                <target>Tämä osuus tehdään osoitteessa developers.facebook.com: luo sovellus, lisää siihen Facebook-kirjautuminen, jonka uudelleenohjausosoite on sivuston osoite ja sen perässä ”/social/meta/callback”, ja jätä sovellus kehitystilaan. Sivun on oltava liitetty Instagramin yritystiliin. Palaa tänne sovelluksen tunnuksen ja salaisen avaimen kanssa.</target>
+            </trans-unit>
+            <trans-unit id="r5uBYQS">
+                <source>description.guided_step_social_pinterest_board</source>
+                <target>Napsauta sallimisen jälkeen avautuvassa näkymässä ”Valitse tämä taulu” sen taulun alta, johon pinnit menevät. Jos julkisia tauluja on vain yksi, se valitaan automaattisesti. Jos niitä ei ole, luo ensin sellainen Pinterestissä. Jos haluat vaihtaa taulua myöhemmin, ruudun painike ”Valitse Pinterest-taulu” tuo takaisin tänne.</target>
+            </trans-unit>
+            <trans-unit id="OBOzS8E">
+                <source>description.guided_step_social_pinterest_connect</source>
+                <target>Napsauta ruudussa ”Pinterest” painiketta ”Yhdistä” ja salli käyttö yritystilillä, joka lisää pinnit. Sivusto tallentaa itse tunnisteet ja tilin ja ottaa käyttöön taulun, jos niitä on vain yksi.</target>
+            </trans-unit>
+            <trans-unit id="R_0tjWV">
+                <source>description.guided_step_social_pinterest_credentials</source>
+                <target>Etsi luettelosta ”social-pinterest-client-id” ja ”social-pinterest-client-secret” ja liitä niihin App ID ja App secret key. Salaisuus näkyy vain painikkeella ”Näytä arkaluonteiset tiedot”. Tunnisteet, tili ja taulu täyttyvät itsestään seuraavissa vaiheissa.</target>
+            </trans-unit>
+            <trans-unit id="08tI43H">
+                <source>description.guided_step_social_pinterest_prerequisites</source>
+                <target>Tämä osuus tehdään osoitteessa developers.pinterest.com Pinterestin yritystilillä: luo sovellus ja ilmoita uudelleenohjausosoitteeksi sivuston osoite, jonka perässä on ”/social/pinterest/callback”. Kokeilukäytössä vain sovelluksen omistavan tilin pinnit menevät läpi, ja ne näkyvät vain sille; Standard-käyttöoikeutta haetaan sen jälkeen esittelyvideolla. Palaa tänne App ID:n ja App secret keyn kanssa.</target>
+            </trans-unit>
+            <trans-unit id="2_2asy8">
+                <source>description.guided_step_social_posts_approve</source>
+                <target>Palaa kalenteriin ja avaa julkaisu uudelleen: sen paneelin ”Hyväksy” jättää julkaisun odottamaan ajankohtaansa, jolloin se lähtee itsestään eikä heti. ”Hyväksyttävät luonnokset” hyväksyy useita kerralla. Luonnoksesta muistutetaan sähköpostilla joka aamu kahta päivää ennen julkaisuaikaa alkaen, kunnes se on hyväksytty.</target>
+            </trans-unit>
+            <trans-unit id="cJ_J6x4">
+                <source>description.guided_step_social_posts_change_content</source>
+                <target>Sivuston sisällöstä valmistellulle julkaisulle ”Vaihda sisältö” ottaa toisen valokuvan: se arvotaan samasta galleriasta tai valitaan vielä vapaista kuvista. Julkaisun tekstit kirjoitetaan uudelleen kuvaa varten.</target>
+            </trans-unit>
+            <trans-unit id="hq1t6co">
+                <source>description.guided_step_social_posts_edit</source>
+                <target>Napsauta julkaisua ja sitten sen paneelissa ”Koko näyttö”: jokaisella kanavalla on oma tekstinsä, jonka pituus on rajattu kanavan sallimaan, mukana lähtevien valokuvien tai videon alla.</target>
+            </trans-unit>
+            <trans-unit id="xXIWC.O">
+                <source>description.guided_step_social_posts_open</source>
+                <target>Jokaisella julkaisulla on paikkansa kalenterissa, omalla päivällään ja kellonajallaan. Punaiset luonnokset odottavat, että tarkistat ja hyväksyt ne.</target>
+            </trans-unit>
+            <trans-unit id="hc6ecvb">
+                <source>description.guided_step_social_posts_prepare</source>
+                <target>”Osoitteesta” valmistelee luonnoksen mistä tahansa tämän tai toisen sivuston sivusta sen Open Graph -tagien perusteella valittuun ajankohtaan.</target>
+            </trans-unit>
+            <trans-unit id="SvQRq5R">
+                <source>description.guided_step_social_posts_publish</source>
+                <target>Julkaisun paneelin ”Julkaise” lähettää sen heti jokaiseen kanavaan, joka ei ole vielä saanut sitä. Jos kanava hylkää julkaisun, virheilmoitus säilyy, ja ”Julkaise” yrittää uudelleen.</target>
+            </trans-unit>
+            <trans-unit id="QWFdKJe">
+                <source>description.guided_step_social_posts_series</source>
+                <target>Valmistelee useita luonnoksia kerralla päivittäin, viikoittain tai kuukausittain: sama teksti kaikkiin, tekoälyn ohjeen perusteella kirjoittamat tekstit tai sivuston seuraavat sisällöt. Ne tarkistetaan ja hyväksytään sitten yksitellen tai yhdessä.</target>
+            </trans-unit>
+            <trans-unit id="6zlzogz">
+                <source>description.guided_step_social_posts_youtube_options</source>
+                <target>YouTube kysyy jokaisesta videosta, onko se tarkoitettu lapsille. YouTubeen lähtevän julkaisun näkymässä lohko ”YouTube-valinnat” noudattaa sivuston asetusta, ellei tässä vastata toisin: lastenkanava voi siis puhutella videolla vanhempia. Lapsille suunnattu video on aina lapsille tarkoitettu.</target>
+            </trans-unit>
+            <trans-unit id="OFmbv9e">
+                <source>description.guided_step_social_series_approve_picked</source>
+                <target>Aluksi kaikki luonnokset on valittu: poista valinta niistä, jotka haluat pitää luonnoksina, ja ”Hyväksy valitut” hyväksyy muut yhdessä, kunkin omaan ajankohtaansa. ”Valitse kaikki” valitsee ne kaikki tai poistaa valinnat.</target>
+            </trans-unit>
+            <trans-unit id="hdT6lTG">
+                <source>description.guided_step_social_series_delete</source>
+                <target>Sarjan sivun yläosan ”Poista sarja” peruuttaa vahvistuksen jälkeen julkaisut, jotka eivät ole vielä lähteneet, ja säilyttää jo lähteneet sarjan ulkopuolella.</target>
+            </trans-unit>
+            <trans-unit id="T.dB46C">
+                <source>description.guided_step_social_series_ended</source>
+                <target>Päättynyt sarja poistuu käynnissä olevien sarjojen luettelosta: sarjan sivulla avattava kohta ”Päättyneet sarjat” säilyttää sen ja sen päättymispäivän, jotta voit lukea sitä, jatkaa sitä tai poistaa sen.</target>
+            </trans-unit>
+            <trans-unit id="Sr07Dp3">
+                <source>description.guided_step_social_series_frequency</source>
+                <target>Luonnos joka N. päivä (1 joka päivä, 2 joka toinen päivä, 7 joka viikko), tiettyinä viikonpäivinä tai joka kuukausi, valitusta hetkestä alkaen.</target>
+            </trans-unit>
+            <trans-unit id="lAe7DDv">
+                <source>description.guided_step_social_series_generate</source>
+                <target>Luonnokset luodaan ja kalenteri avautuu ensimmäiseen: tarkista ne ja hyväksy ne yksitellen tai kaikki kerralla jonkin luonnoksen paneelin toiminnolla ”Hyväksy sarja”.</target>
+            </trans-unit>
+            <trans-unit id="3sBXLnS">
+                <source>description.guided_step_social_series_mode</source>
+                <target>Sama teksti kaikkiin, tekoälyn ohjeen perusteella kirjoittamat tekstit tai sivuston seuraavat sisällöt, kullakin oma tekstinsä.</target>
+            </trans-unit>
+            <trans-unit id="9.bO7zc">
+                <source>description.guided_step_social_series_open</source>
+                <target>Sarjan näkymä, jonka myös kalenterin ”Luo sarja” avaa: montako luonnosta, mistä alkaen ja mihin kanaviin.</target>
+            </trans-unit>
+            <trans-unit id="bP6r1Lp">
+                <source>description.guided_step_social_series_open_panel</source>
+                <target>Napsauta julkaisun kuvaa tai otsikkoa: kalenterin paneeli avautuu sarjan sivulle, sen nuolet siirtyvät edelliseen tai seuraavaan julkaisuun, ja ”Hyväksy” avaa heti seuraavan tarkistettavan luonnoksen. Muutokset näkyvät saman tien julkaisun kortissa.</target>
+            </trans-unit>
+            <trans-unit id="YQtvut9">
+                <source>description.guided_step_social_series_prolong</source>
+                <target>Sähköposti kertoo, kun sarja lähestyy loppuaan. ”Jatka sarjaa” sarjan sivun yläosassa (”Näytä sarja” sarjan julkaisun paneelissa) tai julkaisun näkymässä luo yhtä monta julkaisua lisää samaan tahtiin; jo aiemmin päättyneelle sarjalle tästä päivästä alkaen, ei koskaan menneisyyteen.</target>
+            </trans-unit>
+            <trans-unit id="1LrVmDy">
+                <source>description.guided_step_social_series_review</source>
+                <target>Kalenterin yläosan ”Sarjat” tai sarjan julkaisun paneelin ”Näytä sarja” näyttää kaikki sarjan tulevat julkaisut rinnakkain: hyväksy ne yksitellen, valitse kanava tai poista sen valinta kanavan merkistä, toista video napsauttamalla. Jos julkaisusta puuttuu kuva, siitä ilmoitetaan. Suodattimet erottavat hyväksyttävät hyväksytyistä.</target>
+            </trans-unit>
+            <trans-unit id="i3T88kV">
+                <source>description.guided_step_social_share_buttons_anchor</source>
+                <target>Valinnainen: lyhyt tunnus (”jaa”), jotta valikon kohta voi viitata suoraan palkkiin. Ilman ankkuria palkin löytää sivua vierittämällä.</target>
+            </trans-unit>
+            <trans-unit id="qRGp6fm">
+                <source>description.guided_step_social_share_buttons_check</source>
+                <target>Avaa mikä tahansa julkaistu sivu: painikkeet näkyvät siinä juuri antamallasi ulkoasulla. Kun viet osoittimen palkin päälle, painike tuo sinut suoraan takaisin tänne.</target>
+            </trans-unit>
+            <trans-unit id="XoOi0Jd">
+                <source>description.guided_step_social_share_buttons_display_intro</source>
+                <target>Rivi ”jaa tämä sivu” painikkeiden yläpuolella: teksti on sivuston oma, tässä valitaan vain, näytetäänkö se.</target>
+            </trans-unit>
+            <trans-unit id="dcxhtln">
+                <source>description.guided_step_social_share_buttons_edit</source>
+                <target>Luo painikkeet, jos niitä ei vielä ole, tai avaa ne: koko sivustolla on vain yhdet.</target>
+            </trans-unit>
+            <trans-unit id="k0_UuQi">
+                <source>description.guided_step_social_share_buttons_fill</source>
+                <target>Alla oleva esikatselu päivittyy jokaisesta muutoksesta jo ennen tallennusta.</target>
+            </trans-unit>
+            <trans-unit id="XwJ3XNI">
+                <source>description.guided_step_social_share_buttons_networks</source>
+                <target>Valitse haluamasi kanavat ja vedä niitä: luettelon järjestys on myös näyttöjärjestys.</target>
+            </trans-unit>
+            <trans-unit id="LxtX23p">
+                <source>description.guided_step_social_share_buttons_open</source>
+                <target>Jakopainikkeet näkyvät sivuillasi: tässä valitaan, mitkä niistä näytetään ja miltä ne näyttävät. Jos varoitus kertoo niiden olevan pois käytöstä, ota ne ensin käyttöön.</target>
+            </trans-unit>
+            <trans-unit id="bRoisnG">
+                <source>description.guided_step_social_share_buttons_shape</source>
+                <target>Leveä, neliömäinen tai pyöreä painike: sen mukaan painikkeet vievät tilaa sivujesi alla.</target>
+            </trans-unit>
+            <trans-unit id="w9By57C">
+                <source>description.guided_step_social_slots_highlights</source>
+                <target>Avaa kohta ”Kohokohdat” ja napsauta ”Lisää kohokohta”. Kohokohta on tärkeä päivä, kerran tai joka vuosi, ja siihen kuuluu tieto siitä, mitä julkaistaan: tulevien päivien suunnitelma muistuttaa siitä niin kauan kuin sillä ei ole julkaisua.</target>
+            </trans-unit>
+            <trans-unit id="H2E3UgN">
+                <source>description.guided_step_social_slots_instructions</source>
+                <target>Ohje kertoo, mitä julkaisuaikana lähtee, mistä sisältö tulee ja miten se tehdään: se luetaan ennen kuukauden ajoittamista.</target>
+            </trans-unit>
+            <trans-unit id="Yaw_48M">
+                <source>description.guided_step_social_slots_new</source>
+                <target>Napsauta ”Uusi julkaisuaika” ja anna sille nimi, toistuvuus (joka viikko, joka toinen viikko, kerran kuukaudessa tiettynä viikonpäivänä tai kiinteänä päivänä) ja kellonaika vartin tarkkuudella.</target>
+            </trans-unit>
+            <trans-unit id="sJEZ3fW">
+                <source>description.guided_step_social_slots_open</source>
+                <target>Jokainen julkaisuaika on oman päivänsä alla omalla kellonajallaan; jos kaksi julkaisuaikaa osuu samaan minuuttiin, ne merkitään punaisella.</target>
+            </trans-unit>
+            <trans-unit id="lzMAB3p">
+                <source>description.guided_step_social_slots_relay</source>
+                <target>Kun olet siirtänyt julkaisuaikaa, ”Kohdista luonnokset uudelleen” palauttaa sarjan tulevat luonnokset julkaisuajoilleen; hyväksytty julkaisu ei siirry.</target>
+            </trans-unit>
+            <trans-unit id="uUlopHU">
+                <source>description.guided_step_social_slots_series</source>
+                <target>Julkaisuaikoihin liitettyä sarjaa jatketaan niiden mukaan. Tuotavaa tiedostoa varten anna julkaisuajalle avain: tiedostossa mainitaan silloin avain ja pelkkä päivämäärä.</target>
+            </trans-unit>
+            <trans-unit id="UmUOu7_">
+                <source>description.guided_step_social_tiktok_connect</source>
+                <target>Napsauta ruudussa ”TikTok” painiketta ”Yhdistä” ja salli käyttö tilillä, jolla julkaistaan. Sivusto tallentaa itse tunnisteet ja tilin nimen.</target>
+            </trans-unit>
+            <trans-unit id="X4u3z5G">
+                <source>description.guided_step_social_tiktok_credentials</source>
+                <target>Etsi luettelosta ”social-tiktok-client-key” ja ”social-tiktok-client-secret” ja liitä niihin Client key ja Client secret; käytä sandboxin arvoja, kunnes sovellus on auditoitu. Salaisuus näkyy vain painikkeella ”Näytä arkaluonteiset tiedot”. Tunnisteet ja tili täyttyvät itsestään seuraavassa vaiheessa.</target>
+            </trans-unit>
+            <trans-unit id="0Gnq4vD">
+                <source>description.guided_step_social_tiktok_options</source>
+                <target>TikTok pyytää valinnat julkaisu kerrallaan: TikTokiin lähtevän julkaisun näkymässä lohko ”TikTok-valinnat” sisältää tilin, videon katseluoikeuden, sallitut toiminnot, kaupallisen sisällön ilmoittamisen ja suostumuksen. Julkaisua ei voi hyväksyä ilman niitä. Videon on tultava verkkotunnuksesta, joka on vahvistettu sovelluksessa.</target>
+            </trans-unit>
+            <trans-unit id="253geAg">
+                <source>description.guided_step_social_tiktok_prerequisites</source>
+                <target>Tämä osuus tehdään osoitteessa developers.tiktok.com: luo sovellus, jossa on tuotteet Login Kit ja Content Posting API (suora julkaiseminen käytössä), ilmoita uudelleenohjausosoitteeksi sivuston osoite, jonka perässä on ”/social/tiktok/callback”, ja vahvista sivuston verkkotunnus, josta TikTok hakee videot. Kunnes TikTok on auditoinut sovelluksen, kaikki tapahtuu sen sandboxissa: julkaiseva tili lisätään sinne testikäyttäjäksi ja asetetaan yksityiseksi, ja sen videot pysyvät yksityisinä. Palaa tänne avaimen ja salaisuuden kanssa.</target>
+            </trans-unit>
+            <trans-unit id="2LBFP3E">
+                <source>description.guided_step_social_youtube_connect</source>
+                <target>Napsauta ruudussa ”YouTube” painiketta ”Yhdistä”, valitse kanavan omistava tili (bränditilin kanava valitaan Googlen luettelosta) ja salli käyttö. Ruutu näyttää sitten kanavan nimen: tarkista, että se on oikea.</target>
+            </trans-unit>
+            <trans-unit id="WMePrm1">
+                <source>description.guided_step_social_youtube_credentials</source>
+                <target>Jos et ole jo tehnyt sitä Google-yritysprofiilia varten, liitä asiakkaan kaksi arvoa kohtiin ”social-google-oauth-client-id” ja ”social-google-oauth-client-secret”. Valitse ”social-youtube-made-for-kids”, jos kyseessä on lastenkanava. Tunniste ja kanava täyttyvät itsestään seuraavassa vaiheessa.</target>
+            </trans-unit>
+            <trans-unit id="7jaXTbn">
+                <source>description.guided_step_social_youtube_prerequisites</source>
+                <target>Tämä osuus tehdään osoitteessa console.cloud.google.com Googlen OAuth-asiakkaan projektissa (Google-yritysprofiilin tai uuden): ota käyttöön ”YouTube Data API v3”, lisää suostumusnäyttöön scopet youtube.upload, youtube.readonly ja youtube.force-ssl, siirrä se tilaan ”Tuotannossa” ja ilmoita sitten OAuth-asiakkaassa sivuston osoite, jonka perässä on ”/social/youtube/callback”.</target>
+            </trans-unit>
+            <trans-unit id="yuPeBS_">
+                <source>description.social_drafts_due</source>
+                <target>Luonnos ei lähde: hyväksy se ennen sen kellonaikaa. Ensimmäinen: ”%title%”, ajankohta %time%.</target>
+            </trans-unit>
+            <trans-unit id="SPQyqak">
+                <source>email.social_bluesky_reminder_body</source>
+                <target>Bluesky vaatii nyt oikeuksia, joita sivuston yhteys ei ole saanut (esimerkiksi videoiden lähetys): niitä tarvitsevat julkaisut hylätään. Napsauta Bluesky-ruudussa kohdassa ”Yhteydet” painiketta ”Yhdistä uudelleen” ja hyväksy uusi suostumus:</target>
+            </trans-unit>
+            <trans-unit id="StIQtBJ">
+                <source>email.social_bluesky_reminder_subject</source>
+                <target>Yhdistä Bluesky uudelleen</target>
+            </trans-unit>
+            <trans-unit id="08Si0qd">
+                <source>email.social_comments_body</source>
+                <target>Uudet kommentit odottavat vastausta. Kommentin osoite avaa sen vastaamista tai poistamista varten, painike avaa julkaisun:</target>
+            </trans-unit>
+            <trans-unit id="eJCBQmL">
+                <source>email.social_comments_quote</source>
+                <target>”%text%”</target>
+            </trans-unit>
+            <trans-unit id="9p8rLGp">
+                <source>email.social_comments_subject</source>
+                <target>Uusia kommentteja julkaisuissasi: %count%</target>
+            </trans-unit>
+            <trans-unit id="D.UQAAl">
+                <source>email.social_comments_unread</source>
+                <target>Tekstiä ei voitu lukea: yhdistä tämä kanava uudelleen kohdassa ”Yhteydet”, niin teksti näkyy tässä:</target>
+            </trans-unit>
+            <trans-unit id="h2bpfmG">
+                <source>email.social_drafts_reminder_body</source>
+                <target>Nämä julkaisut on ajoitettu viimeistään ylihuomiseksi, mutta ne odottavat vielä hyväksyntääsi merkityissä kanavissa: luonnos ei koskaan lähde. Kunkin linkki avaa sen paneelin kalenterissa:</target>
+            </trans-unit>
+            <trans-unit id="V15sv54">
+                <source>email.social_drafts_reminder_subject</source>
+                <target>Luonnoksia hyväksyttävänä ylihuomiseen mennessä: %count%</target>
+            </trans-unit>
+            <trans-unit id="jdGTNCS">
+                <source>email.social_instagram_refresh_failed_body</source>
+                <target>Instagram kieltäytyi uusimasta sivuston käyttöoikeutta (%error%). Kun tunniste vanhenee, mitään ei enää lähde Instagramiin, ennen kuin tili yhdistetään uudelleen kohdassa ”Yhteydet”:</target>
+            </trans-unit>
+            <trans-unit id="2Eb1h7d">
+                <source>email.social_instagram_refresh_failed_subject</source>
+                <target>Yhdistä Instagram uudelleen</target>
+            </trans-unit>
+            <trans-unit id="fcDzyeM">
+                <source>email.social_linkedin_reminder_body</source>
+                <target>Sivuston LinkedIn-käyttöoikeus päättyy: %date%. Sen jälkeen mitään ei enää lähde sinne. Napsauta LinkedIn-ruudussa kohdassa ”Yhteydet” joko ”Yhdistä profiili” tai ”Yhdistä sivu” sen mukaan, mille tilille sivusto julkaisee:</target>
+            </trans-unit>
+            <trans-unit id="D5AHhy9">
+                <source>email.social_linkedin_reminder_subject</source>
+                <target>Yhdistä LinkedIn uudelleen ennen %date%</target>
+            </trans-unit>
+            <trans-unit id="qmfkMYq">
+                <source>email.social_pinterest_refresh_failed_body</source>
+                <target>Pinterest kieltäytyi uusimasta sivuston käyttöoikeutta (%error%). Yhtään pinniä ei lisätä, ennen kuin tili yhdistetään uudelleen kohdassa ”Yhteydet”:</target>
+            </trans-unit>
+            <trans-unit id="Z4dMkeM">
+                <source>email.social_pinterest_refresh_failed_subject</source>
+                <target>Yhdistä Pinterest uudelleen</target>
+            </trans-unit>
+            <trans-unit id="Zcn3ppA">
+                <source>email.social_post_comment_failed</source>
+                <target>julkaisu on lähtenyt, mutta sen ensimmäinen kommentti hylättiin (%error%): vain kommentti lähetetään uudelleen</target>
+            </trans-unit>
+            <trans-unit id="nVJ6Jbx">
+                <source>email.social_post_failed_body</source>
+                <target>Kanava hylkäsi nämä julkaisut niiden ajankohtana. Avaa linkki, niin näet syyn ja voit lähettää julkaisun uudelleen tai korjata sen ensin:</target>
+            </trans-unit>
+            <trans-unit id="fKPJ625">
+                <source>email.social_post_failed_subject</source>
+                <target>Kanavan hylkäämiä julkaisuja: %count%</target>
+            </trans-unit>
+            <trans-unit id="cEP13_X">
+                <source>email.social_post_reshare_failed</source>
+                <target>julkaisu on lähtenyt, mutta sen jakaminen profiilissasi hylättiin (%error%): vain jako lähetetään uudelleen</target>
+            </trans-unit>
+            <trans-unit id="VNA_ep4">
+                <source>email.social_post_story_failed</source>
+                <target>julkaisu on lähtenyt, mutta sen tarina hylättiin (%error%): vain tarina lähetetään uudelleen</target>
+            </trans-unit>
+            <trans-unit id="fFRxt4W">
+                <source>email.social_series_ending_body</source>
+                <target>Nämä sarjat lähestyvät viimeistä julkaisuaan. Kunkin linkki avaa sarjan sivun, jossa ”Jatka sarjaa” jatkaa samoilla asetuksilla:</target>
+            </trans-unit>
+            <trans-unit id="cV8_CqX">
+                <source>email.social_series_ending_import</source>
+                <target>tuodut luonnokset: valmistele seuraavat</target>
+            </trans-unit>
+            <trans-unit id="KWHHNzs">
+                <source>email.social_series_ending_subject</source>
+                <target>Pian päättyviä julkaisusarjoja: %count%</target>
+            </trans-unit>
+            <trans-unit id="Coi_ugY">
+                <source>email.social_tiktok_refresh_failed_body</source>
+                <target>TikTok kieltäytyi uusimasta sivuston käyttöoikeutta (%error%). TikTokissa ei julkaista enää mitään, ennen kuin tili yhdistetään uudelleen kohdassa ”Yhteydet”:</target>
+            </trans-unit>
+            <trans-unit id="9z3Zlp2">
+                <source>email.social_tiktok_refresh_failed_subject</source>
+                <target>Yhdistä TikTok uudelleen</target>
+            </trans-unit>
+            <trans-unit id="0h0NDdA">
+                <source>flash.bluesky_connected</source>
+                <target>Bluesky-tili yhdistetty.</target>
+            </trans-unit>
+            <trans-unit id="10Bz8lS">
+                <source>flash.bluesky_refused</source>
+                <target>Bluesky-yhteyden muodostus keskeytyi: aloita se uudelleen koontinäytöstä.</target>
+            </trans-unit>
+            <trans-unit id="JaWFl_W">
+                <source>flash.bluesky_unreachable</source>
+                <target>Blueskyn palvelimiin ei saatu yhteyttä: yritä myöhemmin uudelleen.</target>
+            </trans-unit>
+            <trans-unit id="4_w_WZC">
+                <source>flash.bluesky_wrong_host</source>
+                <target>Blueskyn voi yhdistää vain osoitteessa %url%, josta se tuntee sivuston.</target>
+            </trans-unit>
+            <trans-unit id="AUZjEja">
+                <source>flash.instagram_connected</source>
+                <target>Instagram on yhdistetty tilillä %name%.</target>
+            </trans-unit>
+            <trans-unit id="8TQgf3S">
+                <source>flash.instagram_not_configured</source>
+                <target>Anna ensin Instagram-sovelluksesi tunnus ja salainen avain määrityksissä.</target>
+            </trans-unit>
+            <trans-unit id="Pcga9Dd">
+                <source>flash.instagram_refused</source>
+                <target>Instagram-yhteys hylättiin tai keskeytettiin.</target>
+            </trans-unit>
+            <trans-unit id="ZAt717E">
+                <source>flash.linkedin_connected</source>
+                <target>LinkedIn-profiili %name% yhdistetty, voimassa %date% asti.</target>
+            </trans-unit>
+            <trans-unit id="JwEE9Ar">
+                <source>flash.linkedin_no_page</source>
+                <target>LinkedIn-tili %name% ei hallinnoi yhtään sivua: mitään ei muutettu.</target>
+            </trans-unit>
+            <trans-unit id="r5XMty8">
+                <source>flash.linkedin_not_configured</source>
+                <target>Anna ensin LinkedIn-sovelluksesi tunnus ja salaisuus määrityksissä.</target>
+            </trans-unit>
+            <trans-unit id="O5Ratfy">
+                <source>flash.linkedin_page_connected</source>
+                <target>LinkedIn-sivu %name% yhdistetty, voimassa %date% asti.</target>
+            </trans-unit>
+            <trans-unit id="8bBT9e3">
+                <source>flash.linkedin_page_invalid</source>
+                <target>Tätä valintaa ei voitu tallentaa: lataa sivu uudelleen ja valitse uudestaan.</target>
+            </trans-unit>
+            <trans-unit id="kYVRLNI">
+                <source>flash.linkedin_refused</source>
+                <target>LinkedIn-yhteys hylättiin tai keskeytettiin.</target>
+            </trans-unit>
+            <trans-unit id="yx.oG_O">
+                <source>flash.linkedin_wrong_app</source>
+                <target>Määritetty LinkedIn-sovellus ei salli tämäntyyppistä yhteyttä: käytä toista painiketta tai sille tarkoitettua sovellusta.</target>
+            </trans-unit>
+            <trans-unit id="iOFL8AK">
+                <source>flash.meta_connected</source>
+                <target>Facebook-sivu ja Instagram-tili yhdistetty.</target>
+            </trans-unit>
+            <trans-unit id="YHOn7V4">
+                <source>flash.meta_connected_without_instagram</source>
+                <target>Facebook-sivu yhdistetty. Tähän sivuun ei ole liitetty Instagramin yritystiliä.</target>
+            </trans-unit>
+            <trans-unit id="im1osly">
+                <source>flash.meta_not_configured</source>
+                <target>Anna ensin Meta-sovelluksesi tunnus ja salainen avain määrityksissä.</target>
+            </trans-unit>
+            <trans-unit id="VUEJdjL">
+                <source>flash.meta_page_invalid</source>
+                <target>Tätä valintaa ei voitu tallentaa: lataa sivu uudelleen ja valitse uudestaan.</target>
+            </trans-unit>
+            <trans-unit id="XAjNZmW">
+                <source>flash.meta_refused</source>
+                <target>Meta-yhteys hylättiin tai keskeytettiin.</target>
+            </trans-unit>
+            <trans-unit id="UFJQCAs">
+                <source>flash.pinterest_board_invalid</source>
+                <target>Tätä taulua ei voitu valita: lataa sivu uudelleen ja yritä uudestaan.</target>
+            </trans-unit>
+            <trans-unit id="MMzQZm4">
+                <source>flash.pinterest_board_picked</source>
+                <target>Pinnit menevät tauluun ”%name%”.</target>
+            </trans-unit>
+            <trans-unit id="jiRwSLU">
+                <source>flash.pinterest_connected</source>
+                <target>Pinterest on yhdistetty tilillä %name%.</target>
+            </trans-unit>
+            <trans-unit id="R3wxs8E">
+                <source>flash.pinterest_no_board</source>
+                <target>Tällä Pinterest-tilillä ei ole julkisia tauluja: luo sellainen Pinterestissä ja valitse se sitten täällä.</target>
+            </trans-unit>
+            <trans-unit id="aKOIwUl">
+                <source>flash.pinterest_not_configured</source>
+                <target>Anna ensin Pinterest-sovelluksesi tunnus ja salaisuus määrityksissä.</target>
+            </trans-unit>
+            <trans-unit id="SEFk2aH">
+                <source>flash.pinterest_refused</source>
+                <target>Pinterest-yhteys hylättiin tai keskeytettiin.</target>
+            </trans-unit>
+            <trans-unit id="sgZ4.jB">
+                <source>flash.social_calendar_feed_created</source>
+                <target>Uusi tilausosoite luotu: vanha ei enää toimi.</target>
+            </trans-unit>
+            <trans-unit id="iZFVnLR">
+                <source>flash.social_content_changed</source>
+                <target>Julkaisu on liitetty toiseen sisältöön, ja entinen sisältö on vapautettu.</target>
+            </trans-unit>
+            <trans-unit id="XKmpGCm">
+                <source>flash.social_content_unchanged</source>
+                <target>Muita vapaita sisältöjä ei ole: julkaisu säilyttää omansa.</target>
+            </trans-unit>
+            <trans-unit id="j31Wjl1">
+                <source>flash.social_highlight_deleted</source>
+                <target>Kohokohta poistettu.</target>
+            </trans-unit>
+            <trans-unit id="dGPaQBa">
+                <source>flash.social_highlight_saved</source>
+                <target>Kohokohta tallennettu.</target>
+            </trans-unit>
+            <trans-unit id="IAy1Rxc">
+                <source>flash.social_media_picked</source>
+                <target>Lisättyjä medioita: %count%.</target>
+            </trans-unit>
+            <trans-unit id="87Pcbcr">
+                <source>flash.social_post_draft</source>
+                <target>Valmisteltu kanavaan %network%, odottaa tarkistustasi.</target>
+            </trans-unit>
+            <trans-unit id="k5cHJcN">
+                <source>flash.social_post_failed</source>
+                <target>%network% hylkäsi julkaisun: %error%</target>
+            </trans-unit>
+            <trans-unit id="oa5njhM">
+                <source>flash.social_post_gone_out</source>
+                <target>Tämä julkaisu on jo lähtenyt: se säilyy merkintänä siitä, mitä lähetettiin.</target>
+            </trans-unit>
+            <trans-unit id="14WGC.k">
+                <source>flash.social_post_nothing</source>
+                <target>Ei mitään valmisteltavaa: yhtään kanavaa ei ole määritetty tai julkaistavaa sisältöä ei ole enää jäljellä.</target>
+            </trans-unit>
+            <trans-unit id="WiyMFq7">
+                <source>flash.social_post_published</source>
+                <target>Julkaistu kanavassa %network%.</target>
+            </trans-unit>
+            <trans-unit id="CfxlZSK">
+                <source>flash.social_post_publishing</source>
+                <target>Tätä julkaisua lähetetään jo: odota, että lähetys päättyy.</target>
+            </trans-unit>
+            <trans-unit id="1ZZu95h">
+                <source>flash.social_series_delete_sending</source>
+                <target>Yhtä sarjan julkaisuista lähetetään parhaillaan: yritä hetken kuluttua uudelleen.</target>
+            </trans-unit>
+            <trans-unit id="rf6o3Oc">
+                <source>flash.social_series_deleted</source>
+                <target>Sarja ”%title%” poistettu. Peruutettuja julkaisuja: %cancelled%, säilytettyjä: %kept%.</target>
+            </trans-unit>
+            <trans-unit id="BmODYyf">
+                <source>flash.social_series_generated</source>
+                <target>Luotuja luonnoksia: %count%. Tarkista ja hyväksy ne.</target>
+            </trans-unit>
+            <trans-unit id="wGkF9zA">
+                <source>flash.social_series_none</source>
+                <target>Ei käynnissä olevia sarjoja: luo sellainen toiminnolla ”Luo sarja”.</target>
+            </trans-unit>
+            <trans-unit id="sHVtxBx">
+                <source>flash.social_series_skipped</source>
+                <target>Ohitetut ajankohdat, jotka toinen julkaisu on jo varannut: %moments%.</target>
+            </trans-unit>
+            <trans-unit id="zXemgpG">
+                <source>flash.social_slot_deleted</source>
+                <target>Julkaisuaika poistettu.</target>
+            </trans-unit>
+            <trans-unit id="Dwd77pE">
+                <source>flash.social_slot_relayed</source>
+                <target>Sarjan julkaisuaikoihin uudelleen kohdistettuja luonnoksia: %count%.</target>
+            </trans-unit>
+            <trans-unit id="RH00bQq">
+                <source>flash.social_slot_saved</source>
+                <target>Julkaisuaika tallennettu.</target>
+            </trans-unit>
+            <trans-unit id="K4CZlG4">
+                <source>flash.tiktok_connected</source>
+                <target>TikTok on yhdistetty tilillä %name%.</target>
+            </trans-unit>
+            <trans-unit id="D4sXXDX">
+                <source>flash.tiktok_not_configured</source>
+                <target>Anna ensin TikTok-sovelluksesi avain ja salaisuus määrityksissä.</target>
+            </trans-unit>
+            <trans-unit id="a4J.l97">
+                <source>flash.tiktok_refused</source>
+                <target>TikTok-yhteys hylättiin tai keskeytettiin.</target>
+            </trans-unit>
+            <trans-unit id="cjgig6f">
+                <source>flash.youtube_connected</source>
+                <target>YouTube-kanava ”%name%” yhdistetty.</target>
+            </trans-unit>
+            <trans-unit id="zdX6Mym">
+                <source>flash.youtube_not_configured</source>
+                <target>Anna ensin Googlen OAuth-asiakkaan tunnus ja salaisuus määrityksissä.</target>
+            </trans-unit>
+            <trans-unit id="CQahOw1">
+                <source>flash.youtube_refused</source>
+                <target>YouTube-yhteys hylättiin tai keskeytettiin.</target>
+            </trans-unit>
+            <trans-unit id="r8RnTTk">
+                <source>help.social_calendar_drop</source>
+                <target>Ne lisätään julkaisun medioiden perään. JPEG, PNG, WebP, GIF, MP4 tai MOV.</target>
+            </trans-unit>
+            <trans-unit id="MtGVTQR">
+                <source>help.social_calendar_feed</source>
+                <target>Kopioi tämä osoite kalenteriisi: Evolutionissa Uusi ja sitten Kalenteri ”Verkossa”; Google Kalenterissa Muut kalenterit ja sitten ”URL-osoitteesta” (näkyy sen jälkeen Androidissa); Outlookissa Lisää kalenteri ja sitten ”Tilaa verkosta”. Vain luku; kalenteri päivittää sen omaan tahtiinsa. Pidä osoite salassa: sen uusiminen katkaisee vanhan. Jos haluat yhteisen kalenterin useille sivustoille, liitä niiden osoitteet kokoavan sivuston kohtaan ”Kalenteri: jaetut sivustot”.</target>
+            </trans-unit>
+            <trans-unit id="hs5kZPn">
+                <source>help.social_calendar_feed_none</source>
+                <target>Luo salainen osoite, niin näet julkaisut omassa kalenterissasi vain luku -muodossa.</target>
+            </trans-unit>
+            <trans-unit id="8ZHKXrI">
+                <source>help.social_calendar_medias</source>
+                <target>Muuta medioiden järjestystä vetämällä media toisen päälle.</target>
+            </trans-unit>
+            <trans-unit id="ab2SmZ5">
+                <source>help.social_calendar_plan</source>
+                <target>Valitse päivä ja kellonaika (vartin tarkkuudella) ja napsauta Ajoita uudelleen.</target>
+            </trans-unit>
+            <trans-unit id="g2.GYCB">
+                <source>help.social_highlight_instructions</source>
+                <target>Mitä sinä päivänä julkaistaan, missä kanavissa ja minkä sisällön pohjalta.</target>
+            </trans-unit>
+            <trans-unit id="DK6lXje">
+                <source>help.social_media_network</source>
+                <target>Tälle kanavalle varattuna media korvaa siinä kaikkien kanavien mediat; muut kanavat eivät saa sitä.</target>
+            </trans-unit>
+            <trans-unit id="TRKXywk">
+                <source>help.social_media_reference</source>
+                <target>Sivuston tiedosto (mediakirjasto, galleria): sitä muokataan siellä, missä se on, eikä sitä koskaan poisteta julkaisun mukana.</target>
+            </trans-unit>
+            <trans-unit id="pIwpMTT">
+                <source>help.social_post_comment</source>
+                <target>Lähetetään nimissäsi heti julkaisun jälkeen. Kun kenttä on täytetty, julkaisu lähtee ilman linkkikorttia: kirjoita linkki tähän lyhyen virkkeen perään.</target>
+            </trans-unit>
+            <trans-unit id="eLp064i">
+                <source>help.social_post_locale</source>
+                <target>Kieli, jolla julkaisu on kirjoitettu. Bluesky luokittelee sen tälle kielelle; tyhjänä sivuston kieli.</target>
+            </trans-unit>
+            <trans-unit id="MzBnBYd">
+                <source>help.social_post_medias</source>
+                <target>Lähtöjärjestyksessä. Valokuva tallennetaan JPEG-muotoon, joka on ainoa kaikkien kanavien hyväksymä muoto. ”Lisää sivustolta” ottaa valokuvan tai videon mediakirjastosta tai galleriasta, jos sivustolla on sellainen. Jos valokuvaa tai videota ei ole, sisällöstä valmisteltu julkaisu lähtee sisällön kuvalla. Jokaisen valitun kanavan säännöt tarkistetaan tallennettaessa, ja hyväksyntä estetään niin kauan kuin jokin kanava ei hyväksy medioita. Yhdelle kanavalle varattu media korvaa siinä muut: yhdelle yksi kuva, toiselle karuselli.</target>
+            </trans-unit>
+            <trans-unit id="6dpEFVs">
+                <source>help.social_post_planned_at</source>
+                <target>Päivä ja kellonaika, jolloin hyväksytty julkaisu lähtee, vartin tarkkuudella.</target>
+            </trans-unit>
+            <trans-unit id="SXWNZZj">
+                <source>help.social_post_reshare</source>
+                <target>Julkaisu lähtee sivulle, ja se jaetaan sitten profiilissasi tämä teksti yläpuolellaan. Jos kenttä on tyhjä, sitä ei jaeta.</target>
+            </trans-unit>
+            <trans-unit id="PoY.WA0">
+                <source>help.social_post_send_on</source>
+                <target>Poista kanavan valinta, jos et halua julkaista siinä; valitse kanava, jos haluat kirjoittaa sille tekstin, joka näkyy seuraavalla avauskerralla. Harmaata kanavaa ei ole yhdistetty: katso ”Yhteydet”.</target>
+            </trans-unit>
+            <trans-unit id="UvEM6_l">
+                <source>help.social_post_story</source>
+                <target>Heti julkaisun jälkeen se lähtee myös tarinana, joka näkyy 24 tuntia ilman linkkiä julkaisuun, koska API ei salli sitä: mukana on julkaisun video, jos sellainen on (pystysuuntainen, enintään 60 s), muuten sen ensimmäinen kuva tai sisällön kuva muodossa 9:16 (1080 × 1920) sivuston taustalla, otsikko ja sivuston nimi teeman fonteilla. Sivuston oletuskuva ei lähde tarinana, ja jos kuva täyttää jo ruudun, tekstit ovat palkissa.</target>
+            </trans-unit>
+            <trans-unit id="BPzQBuz">
+                <source>help.social_post_text</source>
+                <target>Julkaisun teksti, jonka Donovan voi muotoilla uudelleen tai kääntää. Jokainen kanava saa siitä pituuteensa lyhennetyn kopion, jota voi sen jälkeen muokata kanava kerrallaan; tämän tekstin muuttaminen kirjoittaa ne kaikki uudelleen.</target>
+            </trans-unit>
+            <trans-unit id="6EH5xQL">
+                <source>help.social_series_interval</source>
+                <target>Päivinä, vaihtoehdolle ”Joka N. päivä”: 1 joka päivä, 2 joka toinen päivä, 7 joka viikko.</target>
+            </trans-unit>
+            <trans-unit id="OixUWN1">
+                <source>help.social_series_media</source>
+                <target>Valinnainen: liitetään jokaiseen tässä kirjoitettuun julkaisuun ja tallennetaan vain kerran, valittujen sisältöjen valokuvien sijasta.</target>
+            </trans-unit>
+            <trans-unit id="a1xocww">
+                <source>help.social_series_sources</source>
+                <target>Kun käytät sivuston sisältöjä, valitsematta jättäminen ottaa ne kaikki vuorotellen. Tekstillä tai tekoälyllä jokainen julkaisu saa satunnaisen valokuvan valituista sisällöistä; se on varattu julkaisuun asti, ja sen voi vaihtaa julkaisun näkymässä. Päivämäärään sidottu sisältö julkaistaan vain sinä päivänä, ja päivä, jolla ei ole sisältöä, ohitetaan. Myös kuvaton sisältö ohitetaan, ellei sarjalla ole omaa mediaa.</target>
+            </trans-unit>
+            <trans-unit id="J69dshv">
+                <source>help.social_series_story</source>
+                <target>Sarjan ja sen jatkojen jokainen julkaisu lähtee myös tarinana Facebookiin ja Instagramiin: sen video, muuten sen kuva.</target>
+            </trans-unit>
+            <trans-unit id="4h1xjIz">
+                <source>help.social_series_text</source>
+                <target>Jokaisen julkaisun teksti tai, tekoälyä käytettäessä, julkaisujen aihe: tekoäly kirjoittaa jokaiseen oman version, jonka pituus sopii tiukimmin rajatulle valitulle kanavalle. Ei tarvita sivuston sisällöille.</target>
+            </trans-unit>
+            <trans-unit id="ID5.WEL">
+                <source>help.social_slot_instructions</source>
+                <target>Mitä tänä julkaisuaikana lähtee, mistä sisältö tulee ja miten se tehdään.</target>
+            </trans-unit>
+            <trans-unit id="pg.lFOS">
+                <source>help.social_slot_key</source>
+                <target>Nimi, jota tuotu tiedosto käyttää (”slot”): pieniä kirjaimia, numeroita ja yhdysmerkkejä.</target>
+            </trans-unit>
+            <trans-unit id="4akQ51G">
+                <source>help.social_slot_month_day</source>
+                <target>Vaihtoehdolle ”kerran kuukaudessa, kiinteänä päivänä”: kuukauden viimeinen päivä, jos kuukausi on lyhyempi.</target>
+            </trans-unit>
+            <trans-unit id="Vo194QS">
+                <source>help.social_slot_rank</source>
+                <target>Vaihtoehdolle ”kerran kuukaudessa, tiettynä viikonpäivänä”: kuukauden 1., 2., 3., 4. tai viimeinen valittu viikonpäivä.</target>
+            </trans-unit>
+            <trans-unit id="gkhKT6j">
+                <source>help.social_slot_series</source>
+                <target>Sarjaa jatketaan sen julkaisuaikojen mukaan eikä sen viimeisen julkaisun kellonaikaan.</target>
+            </trans-unit>
+            <trans-unit id="DJg9Zl7">
+                <source>help.social_slot_starts_on</source>
+                <target>Vaihtoehdolle ”joka toinen viikko”: jokin päivä ensimmäisellä viikolla, jolle julkaisuaika osuu.</target>
+            </trans-unit>
+            <trans-unit id="cp157Z.">
+                <source>help.social_slot_weekday</source>
+                <target>Ei käytetä, kun kuukauden päivä on kiinteä.</target>
+            </trans-unit>
+            <trans-unit id="I8AKzzK">
+                <source>help.social_tiktok_account</source>
+                <target>Julkaistaan TikTok-tilillä %name%.</target>
+            </trans-unit>
+            <trans-unit id="A798mEK">
+                <source>help.social_tiktok_brand_content</source>
+                <target>Mainostat toista brändiä tai kolmatta osapuolta. Videoon merkitään ”Maksettu kumppanuus”, eikä se voi olla yksityinen: se vaihdetaan tarvittaessa asetukseen ”Kaikki”.</target>
+            </trans-unit>
+            <trans-unit id="Chxpur_">
+                <source>help.social_tiktok_brand_organic</source>
+                <target>Mainostat itseäsi tai omaa yritystäsi. Videoon merkitään ”Mainossisältöä”.</target>
+            </trans-unit>
+            <trans-unit id="aPHYhn1">
+                <source>help.social_tiktok_commercial</source>
+                <target>Kerro, mainostaako tämä video sinua itseäsi, kolmatta osapuolta vai molempia.</target>
+            </trans-unit>
+            <trans-unit id="Z23.ypc">
+                <source>help.social_tiktok_interaction_disabled</source>
+                <target>Poistettu käytöstä TikTok-tilin asetuksissa.</target>
+            </trans-unit>
+            <trans-unit id="Em2VFga">
+                <source>help.social_tiktok_processing</source>
+                <target>Lähetyksen jälkeen TikTok käsittelee videota muutaman minuutin: se ei välttämättä näy profiilissa heti.</target>
+            </trans-unit>
+            <trans-unit id="eqiNMyu">
+                <source>help.social_youtube_kids</source>
+                <target>Valitse ”Ei”, jos video puhuttelee vanhempia (sovellus, kirjat, kulissien takaa): kommentit ja ilmoitukset säilyvät. Lapsille suunnatun videon asetuksen on oltava ”Kyllä”, YouTube vaatii sen.</target>
+            </trans-unit>
+            <trans-unit id="PmT6SQr">
+                <source>label.anchor</source>
+                <target>Ankkuri</target>
+            </trans-unit>
+            <trans-unit id="ufovuez">
+                <source>label.anchor_help</source>
+                <target>Lyhyt tunnus, jolla valikon kohta linkitetään tähän palkkiin (esim. ”jaa”). Ilman ankkuria siihen ei pääse valikosta.</target>
+            </trans-unit>
+            <trans-unit id="tKFuD86">
+                <source>label.category_navigation</source>
+                <target>Navigointi</target>
+            </trans-unit>
+            <trans-unit id="h7bW5vi">
+                <source>label.connection_connect</source>
+                <target>Yhdistä</target>
+            </trans-unit>
+            <trans-unit id="gzBt7O4">
+                <source>label.connection_connect_page</source>
+                <target>Yhdistä sivu</target>
+            </trans-unit>
+            <trans-unit id="DBPgQhx">
+                <source>label.connection_connect_profile</source>
+                <target>Yhdistä profiili</target>
+            </trans-unit>
+            <trans-unit id="aIBoIFC">
+                <source>label.connection_connected</source>
+                <target>Yhdistetty</target>
+            </trans-unit>
+            <trans-unit id="vlvWStb">
+                <source>label.connection_expires</source>
+                <target>Voimassa %date% asti.</target>
+            </trans-unit>
+            <trans-unit id="eYUcNRk">
+                <source>label.connection_instagram_missing</source>
+                <target>Facebook-sivuun ei ole liitetty Instagramin yritystiliä: vain Facebook saa julkaisut.</target>
+            </trans-unit>
+            <trans-unit id="UxBN9pJ">
+                <source>label.connection_not_configured</source>
+                <target>Sovellus määrittämättä</target>
+            </trans-unit>
+            <trans-unit id="ovlfB2H">
+                <source>label.connection_not_connected</source>
+                <target>Ei yhdistetty</target>
+            </trans-unit>
+            <trans-unit id="JOD96Pj">
+                <source>label.connection_pinterest_board_missing</source>
+                <target>Taulua ei ole valittu: yhtään pinniä ei lisätä ennen valintaa.</target>
+            </trans-unit>
+            <trans-unit id="B8XG1pX">
+                <source>label.connection_reconnect</source>
+                <target>Yhdistä uudelleen</target>
+            </trans-unit>
+            <trans-unit id="bc8ME_G">
+                <source>label.connection_scope_outdated</source>
+                <target>Yhteys on tehty ennen nykyisiä oikeuksia (videot mukaan lukien): yhdistä uudelleen, jotta kaikki lähtee.</target>
+            </trans-unit>
+            <trans-unit id="JQ_3soN">
+                <source>label.connection_wrong_host</source>
+                <target>Bluesky tuntee sivuston vain sen osoitteesta: yhdistä se osoitteessa %url%.</target>
+            </trans-unit>
+            <trans-unit id="QVohPpC">
+                <source>label.copy_link</source>
+                <target>Kopioi linkki</target>
+            </trans-unit>
+            <trans-unit id="cnGpTz.">
+                <source>label.display_label</source>
+                <target>Näytä nimi</target>
+            </trans-unit>
+            <trans-unit id="rw_F3pR">
+                <source>label.display_share_intro</source>
+                <target>Näytä kutsuteksti</target>
+            </trans-unit>
+            <trans-unit id="K89VtQk">
+                <source>label.display_share_intro_help</source>
+                <target>Painikkeiden yläpuolella näkyvä rivi, katso esikatselu alta.</target>
+            </trans-unit>
+            <trans-unit id="ShygsJr">
+                <source>label.fill</source>
+                <target>Täyttö</target>
+            </trans-unit>
+            <trans-unit id="5qL7rY1">
+                <source>label.fill_help</source>
+                <target>Vaihtoehdolla ”Läpinäkyvä” ei ole omaa väriä: se näkyy vain palkissa, joka on väritetty muuttujalla --social-share-background</target>
+            </trans-unit>
+            <trans-unit id="aCKBcFm">
+                <source>label.fill_minimal</source>
+                <target>Pelkistetty</target>
+            </trans-unit>
+            <trans-unit id="qgzorvj">
+                <source>label.fill_outline</source>
+                <target>Ääriviiva</target>
+            </trans-unit>
+            <trans-unit id="jF.QrcU">
+                <source>label.fill_solid</source>
+                <target>Brändiväri</target>
+            </trans-unit>
+            <trans-unit id="p42povi">
+                <source>label.fill_transparent</source>
+                <target>Läpinäkyvä</target>
+            </trans-unit>
+            <trans-unit id="2Lwfwsw">
+                <source>label.gallery_showcase_google_reviews</source>
+                <target>Google-arvostelut</target>
+            </trans-unit>
+            <trans-unit id="EtUmQgH">
+                <source>label.gallery_showcase_google_reviews_description</source>
+                <target>Google-yritysprofiilin arvostelut karusellina, keskiarvo ja lähde mukana.</target>
+            </trans-unit>
+            <trans-unit id="hZcDv5c">
+                <source>label.gallery_showcase_google_reviews_sample_1</source>
+                <target>Lämmin vastaanotto ja huolellinen työ, suosittelen empimättä.</target>
+            </trans-unit>
+            <trans-unit id="4rcDWYJ">
+                <source>label.gallery_showcase_google_reviews_sample_2</source>
+                <target>Nopeaa, hinnat selkeät ja lopputulos täydellinen.</target>
+            </trans-unit>
+            <trans-unit id="BZjPMO7">
+                <source>label.gallery_showcase_google_reviews_sample_3</source>
+                <target>Erittäin hyvä palvelu, aikaa joutui hieman odottamaan.</target>
+            </trans-unit>
+            <trans-unit id="iWUyO.e">
+                <source>label.gallery_showcase_google_reviews_sample_4</source>
+                <target>Aina hyviä neuvoja, tänne palaa silmät kiinni.</target>
+            </trans-unit>
+            <trans-unit id="QI77jSF">
+                <source>label.gallery_showcase_share_buttons</source>
+                <target>Jakopainikkeet</target>
+            </trans-unit>
+            <trans-unit id="1oW5S0c">
+                <source>label.gallery_showcase_share_buttons_description</source>
+                <target>Jakopainikkeiden valittavissa olevat tyylit.</target>
+            </trans-unit>
+            <trans-unit id="nhQVvug">
+                <source>label.gallery_showcase_social_links</source>
+                <target>Sosiaalinen media</target>
+            </trans-unit>
+            <trans-unit id="nECqDP1">
+                <source>label.gallery_showcase_social_links_description</source>
+                <target>Sosiaalisen median linkkien valittavissa olevat tyylit.</target>
+            </trans-unit>
+            <trans-unit id="uPwqG0b">
+                <source>label.google_reviews_average</source>
+                <target>Keskiarvo: %average%/5, arvosteluja: %count%</target>
+            </trans-unit>
+            <trans-unit id="RfNflLq">
+                <source>label.google_reviews_count</source>
+                <target>Arvosteluja: %count%</target>
+            </trans-unit>
+            <trans-unit id="sFFqrHJ">
+                <source>label.google_reviews_duration</source>
+                <target>Vaihtoväli sekunteina</target>
+            </trans-unit>
+            <trans-unit id=".Q7GrOI">
+                <source>label.google_reviews_duration_help</source>
+                <target>0, jos selataan käsin nuolilla.</target>
+            </trans-unit>
+            <trans-unit id="IhVUFIX">
+                <source>label.google_reviews_limit</source>
+                <target>Arvostelujen määrä</target>
+            </trans-unit>
+            <trans-unit id=".Qlrbbe">
+                <source>label.google_reviews_limit_help</source>
+                <target>Uusimmat ensin. Jos kenttä on tyhjä, kaikki näkyvissä olevat arvostelut näytetään.</target>
+            </trans-unit>
+            <trans-unit id="qSa3Ka2">
+                <source>label.google_reviews_see_all</source>
+                <target>Näytä kaikki arvostelut Googlessa</target>
+            </trans-unit>
+            <trans-unit id="1zdyp5b">
+                <source>label.google_reviews_slider</source>
+                <target>Google-arvostelut</target>
+            </trans-unit>
+            <trans-unit id="REMQqyu">
+                <source>label.google_reviews_source</source>
+                <target>Arvostelut ovat Google-yritysprofiilistamme.</target>
+            </trans-unit>
+            <trans-unit id="wgImOkz">
+                <source>label.google_reviews_title</source>
+                <target>Otsikko</target>
+            </trans-unit>
+            <trans-unit id="tf7xOaW">
+                <source>label.guided_project_social_bluesky_connect</source>
+                <target>Yhdistä Bluesky-tili</target>
+            </trans-unit>
+            <trans-unit id="4Y81vK8">
+                <source>label.guided_project_social_calendar</source>
+                <target>Suunnittele julkaisusi kalenterissa</target>
+            </trans-unit>
+            <trans-unit id="lSKhzC_">
+                <source>label.guided_project_social_comments_alert</source>
+                <target>Saa ilmoitus kommenteista</target>
+            </trans-unit>
+            <trans-unit id="viNLaDg">
+                <source>label.guided_project_social_google_connect</source>
+                <target>Yhdistä yrityksen Google-yritysprofiili</target>
+            </trans-unit>
+            <trans-unit id="9gMwOTb">
+                <source>label.guided_project_social_google_reviews</source>
+                <target>Lue ja näytä Google-arvostelut</target>
+            </trans-unit>
+            <trans-unit id="VIajr34">
+                <source>label.guided_project_social_instagram_connect</source>
+                <target>Yhdistä Instagram ilman sivua</target>
+            </trans-unit>
+            <trans-unit id="M.lArB1">
+                <source>label.guided_project_social_linkedin_connect</source>
+                <target>Yhdistä LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="__S_HiT">
+                <source>label.guided_project_social_links</source>
+                <target>Lisää linkit sosiaaliseen mediaan</target>
+            </trans-unit>
+            <trans-unit id="vmn9fNr">
+                <source>label.guided_project_social_meta_connect</source>
+                <target>Yhdistä Facebook-sivu ja Instagram</target>
+            </trans-unit>
+            <trans-unit id="gd7_sA.">
+                <source>label.guided_project_social_pinterest_connect</source>
+                <target>Yhdistä Pinterest</target>
+            </trans-unit>
+            <trans-unit id="Wh.sgxE">
+                <source>label.guided_project_social_posts</source>
+                <target>Tarkista ja julkaise kanavissasi</target>
+            </trans-unit>
+            <trans-unit id="xnZAeX8">
+                <source>label.guided_project_social_series</source>
+                <target>Luo julkaisusarja</target>
+            </trans-unit>
+            <trans-unit id="QAWYjtj">
+                <source>label.guided_project_social_share_buttons</source>
+                <target>Säädä jakopainikkeet</target>
+            </trans-unit>
+            <trans-unit id="FWLJ19H">
+                <source>label.guided_project_social_slots</source>
+                <target>Ylläpidä viestintäsuunnitelmaa</target>
+            </trans-unit>
+            <trans-unit id="K_sxbNO">
+                <source>label.guided_project_social_tiktok_connect</source>
+                <target>Yhdistä TikTok</target>
+            </trans-unit>
+            <trans-unit id="iENBvgq">
+                <source>label.guided_project_social_youtube_connect</source>
+                <target>Yhdistä YouTube-kanava</target>
+            </trans-unit>
+            <trans-unit id="FCqhtF4">
+                <source>label.guided_step_social_bluesky_connect</source>
+                <target>Aloita yhdistäminen</target>
+            </trans-unit>
+            <trans-unit id="WAKi3s4">
+                <source>label.guided_step_social_bluesky_handle</source>
+                <target>Anna tili</target>
+            </trans-unit>
+            <trans-unit id="AU4DMuj">
+                <source>label.guided_step_social_bluesky_outdated</source>
+                <target>Yhdistä tarvittaessa uudelleen</target>
+            </trans-unit>
+            <trans-unit id="lfXvHb6">
+                <source>label.guided_step_social_calendar_drafts</source>
+                <target>Hyväksy kaikki kerralla</target>
+            </trans-unit>
+            <trans-unit id="TL21sYA">
+                <source>label.guided_step_social_calendar_feed</source>
+                <target>Tilaa kalenteriin</target>
+            </trans-unit>
+            <trans-unit id="CF6D8_T">
+                <source>label.guided_step_social_calendar_move</source>
+                <target>Siirrä julkaisu</target>
+            </trans-unit>
+            <trans-unit id="vTQDiCm">
+                <source>label.guided_step_social_calendar_networks</source>
+                <target>Valitse kanavat</target>
+            </trans-unit>
+            <trans-unit id="k.rSJli">
+                <source>label.guided_step_social_calendar_new</source>
+                <target>Kirjoita julkaisu</target>
+            </trans-unit>
+            <trans-unit id="a8cneSW">
+                <source>label.guided_step_social_calendar_open</source>
+                <target>Avaa kalenteri</target>
+            </trans-unit>
+            <trans-unit id="9fHDZ.c">
+                <source>label.guided_step_social_calendar_panel</source>
+                <target>Avaa julkaisu</target>
+            </trans-unit>
+            <trans-unit id="7.d72qh">
+                <source>label.guided_step_social_calendar_texts</source>
+                <target>Korjaa tekstit</target>
+            </trans-unit>
+            <trans-unit id="cDFiImd">
+                <source>label.guided_step_social_comments_days</source>
+                <target>Aseta seuranta-aika</target>
+            </trans-unit>
+            <trans-unit id="VxEP_J1">
+                <source>label.guided_step_social_comments_email</source>
+                <target>Lue sähköposti</target>
+            </trans-unit>
+            <trans-unit id="tVdTpfQ">
+                <source>label.guided_step_social_connections_open</source>
+                <target>Avaa yhteydet</target>
+            </trans-unit>
+            <trans-unit id="WWlxIlv">
+                <source>label.guided_step_social_google_connect</source>
+                <target>Aloita yhdistäminen</target>
+            </trans-unit>
+            <trans-unit id="mAuOzTf">
+                <source>label.guided_step_social_google_credentials</source>
+                <target>Anna kaksi OAuth-avainta</target>
+            </trans-unit>
+            <trans-unit id="jO4qa1.">
+                <source>label.guided_step_social_google_display</source>
+                <target>Näytä arvostelut sivulla</target>
+            </trans-unit>
+            <trans-unit id="zE1MrrB">
+                <source>label.guided_step_social_google_hide</source>
+                <target>Piilota arvostelu</target>
+            </trans-unit>
+            <trans-unit id="drgfQ6H">
+                <source>label.guided_step_social_google_posts</source>
+                <target>Julkaise yritysprofiilissa julkaisu kerrallaan</target>
+            </trans-unit>
+            <trans-unit id="ilGA6aD">
+                <source>label.guided_step_social_google_prerequisites</source>
+                <target>Valmistele käyttöoikeus Googlessa</target>
+            </trans-unit>
+            <trans-unit id="cZJLDf8">
+                <source>label.guided_step_social_google_reply</source>
+                <target>Vastaa arvosteluun</target>
+            </trans-unit>
+            <trans-unit id="SupTUqT">
+                <source>label.guided_step_social_google_reviews</source>
+                <target>Lue tuodut arvostelut</target>
+            </trans-unit>
+            <trans-unit id="oqWYK8u">
+                <source>label.guided_step_social_google_sync</source>
+                <target>Anna synkronoinnin hoitaa loput</target>
+            </trans-unit>
+            <trans-unit id="m2ayELo">
+                <source>label.guided_step_social_instagram_connect</source>
+                <target>Salli tilin käyttö</target>
+            </trans-unit>
+            <trans-unit id=".CR3q_I">
+                <source>label.guided_step_social_instagram_credentials</source>
+                <target>Anna kaksi avainta</target>
+            </trans-unit>
+            <trans-unit id="Ja1bSVB">
+                <source>label.guided_step_social_instagram_prerequisites</source>
+                <target>Määritä Instagram Meta-sovelluksessa</target>
+            </trans-unit>
+            <trans-unit id="Qr2OOFV">
+                <source>label.guided_step_social_linkedin_connect</source>
+                <target>Aloita yhdistäminen</target>
+            </trans-unit>
+            <trans-unit id="vKAjE7P">
+                <source>label.guided_step_social_linkedin_credentials</source>
+                <target>Anna sovelluksen kaksi avainta</target>
+            </trans-unit>
+            <trans-unit id="n1.S19b">
+                <source>label.guided_step_social_linkedin_prerequisites</source>
+                <target>Luo LinkedIn-sovellus</target>
+            </trans-unit>
+            <trans-unit id="xNJPblz">
+                <source>label.guided_step_social_links_display_label</source>
+                <target>Näytä tai piilota kanavan nimi</target>
+            </trans-unit>
+            <trans-unit id="PjuQ1t4">
+                <source>label.guided_step_social_links_edit</source>
+                <target>Avaa luettelo</target>
+            </trans-unit>
+            <trans-unit id="bVVoZ2.">
+                <source>label.guided_step_social_links_entries</source>
+                <target>Lisää kanava</target>
+            </trans-unit>
+            <trans-unit id="3ATLUxM">
+                <source>label.guided_step_social_links_icon_style</source>
+                <target>Valitse kuvakkeiden tyyli</target>
+            </trans-unit>
+            <trans-unit id="Hvrgr.T">
+                <source>label.guided_step_social_links_intro</source>
+                <target>Lisää houkutteleva lause</target>
+            </trans-unit>
+            <trans-unit id="X38SgbN">
+                <source>label.guided_step_social_links_open</source>
+                <target>Avaa sosiaalisen median linkit</target>
+            </trans-unit>
+            <trans-unit id="pHgHpAK">
+                <source>label.guided_step_social_links_place</source>
+                <target>Lisää ne sivustolle</target>
+            </trans-unit>
+            <trans-unit id="VwEvHxL">
+                <source>label.guided_step_social_links_save</source>
+                <target>Tallenna</target>
+            </trans-unit>
+            <trans-unit id="hkmOdgD">
+                <source>label.guided_step_social_meta_connect</source>
+                <target>Aloita yhdistäminen</target>
+            </trans-unit>
+            <trans-unit id="Ahhq3XF">
+                <source>label.guided_step_social_meta_credentials</source>
+                <target>Anna sovelluksen kaksi avainta</target>
+            </trans-unit>
+            <trans-unit id="BzznW61">
+                <source>label.guided_step_social_meta_prerequisites</source>
+                <target>Luo Meta-sovellus</target>
+            </trans-unit>
+            <trans-unit id="3zgWo9F">
+                <source>label.guided_step_social_pinterest_board</source>
+                <target>Valitse taulu</target>
+            </trans-unit>
+            <trans-unit id="Jgkpl7L">
+                <source>label.guided_step_social_pinterest_connect</source>
+                <target>Aloita yhdistäminen</target>
+            </trans-unit>
+            <trans-unit id="Em24tUV">
+                <source>label.guided_step_social_pinterest_credentials</source>
+                <target>Anna sovelluksen kaksi avainta</target>
+            </trans-unit>
+            <trans-unit id="VXe0gNo">
+                <source>label.guided_step_social_pinterest_prerequisites</source>
+                <target>Luo Pinterest-sovellus</target>
+            </trans-unit>
+            <trans-unit id="bIP872E">
+                <source>label.guided_step_social_posts_approve</source>
+                <target>Hyväksy</target>
+            </trans-unit>
+            <trans-unit id="XkyAGQR">
+                <source>label.guided_step_social_posts_change_content</source>
+                <target>Vaihda sisältö</target>
+            </trans-unit>
+            <trans-unit id="cC4fId_">
+                <source>label.guided_step_social_posts_comment</source>
+                <target>Lisää ensimmäinen kommentti</target>
+            </trans-unit>
+            <trans-unit id="9zRMIWa">
+                <source>label.guided_step_social_posts_edit</source>
+                <target>Tarkista tekstit</target>
+            </trans-unit>
+            <trans-unit id="fvKKV3M">
+                <source>label.guided_step_social_posts_medias</source>
+                <target>Lisää valokuvia tai video</target>
+            </trans-unit>
+            <trans-unit id="P_m5tZm">
+                <source>label.guided_step_social_posts_networks</source>
+                <target>Valitse kanavat</target>
+            </trans-unit>
+            <trans-unit id="WTphy6s">
+                <source>label.guided_step_social_posts_open</source>
+                <target>Avaa kalenteri</target>
+            </trans-unit>
+            <trans-unit id="P0gG9kM">
+                <source>label.guided_step_social_posts_planned_at</source>
+                <target>Valitse päivä</target>
+            </trans-unit>
+            <trans-unit id="2IN5mPN">
+                <source>label.guided_step_social_posts_prepare</source>
+                <target>Valmistele osoitteesta</target>
+            </trans-unit>
+            <trans-unit id="SPmUXau">
+                <source>label.guided_step_social_posts_publish</source>
+                <target>Julkaise</target>
+            </trans-unit>
+            <trans-unit id="P5REh5X">
+                <source>label.guided_step_social_posts_reshare</source>
+                <target>Jaa profiilissasi</target>
+            </trans-unit>
+            <trans-unit id="M9j6s0Y">
+                <source>label.guided_step_social_posts_save</source>
+                <target>Tallenna</target>
+            </trans-unit>
+            <trans-unit id="IhPZtGG">
+                <source>label.guided_step_social_posts_series</source>
+                <target>Luo sarja</target>
+            </trans-unit>
+            <trans-unit id="8rAjvT7">
+                <source>label.guided_step_social_posts_story</source>
+                <target>Julkaise myös tarinana</target>
+            </trans-unit>
+            <trans-unit id="JFghIOt">
+                <source>label.guided_step_social_posts_youtube_options</source>
+                <target>Kerro, onko YouTube-video lapsille</target>
+            </trans-unit>
+            <trans-unit id="OSuwsuF">
+                <source>label.guided_step_social_series_approve_picked</source>
+                <target>Hyväksy valitut</target>
+            </trans-unit>
+            <trans-unit id="zOe8TYJ">
+                <source>label.guided_step_social_series_delete</source>
+                <target>Poista sarja</target>
+            </trans-unit>
+            <trans-unit id="KrkNKln">
+                <source>label.guided_step_social_series_ended</source>
+                <target>Etsi päättynyt sarja</target>
+            </trans-unit>
+            <trans-unit id="auA9NI7">
+                <source>label.guided_step_social_series_frequency</source>
+                <target>Valitse tahti</target>
+            </trans-unit>
+            <trans-unit id="2T0pkTO">
+                <source>label.guided_step_social_series_generate</source>
+                <target>Luo luonnokset</target>
+            </trans-unit>
+            <trans-unit id="7D1JXLf">
+                <source>label.guided_step_social_series_media</source>
+                <target>Lisää valokuva tai video</target>
+            </trans-unit>
+            <trans-unit id="_PTnfm9">
+                <source>label.guided_step_social_series_mode</source>
+                <target>Valitse tekstit</target>
+            </trans-unit>
+            <trans-unit id="MrMnSQv">
+                <source>label.guided_step_social_series_open</source>
+                <target>Avaa sarjan luonti</target>
+            </trans-unit>
+            <trans-unit id="K1iVkKH">
+                <source>label.guided_step_social_series_open_panel</source>
+                <target>Avaa sarjan julkaisu</target>
+            </trans-unit>
+            <trans-unit id="T2cR_XR">
+                <source>label.guided_step_social_series_prolong</source>
+                <target>Jatka sarjaa</target>
+            </trans-unit>
+            <trans-unit id="hccR_22">
+                <source>label.guided_step_social_series_review</source>
+                <target>Tarkista sarja</target>
+            </trans-unit>
+            <trans-unit id="G5A1L8U">
+                <source>label.guided_step_social_series_text</source>
+                <target>Kirjoita teksti</target>
+            </trans-unit>
+            <trans-unit id="GHatm_S">
+                <source>label.guided_step_social_share_buttons_anchor</source>
+                <target>Nimeä palkki</target>
+            </trans-unit>
+            <trans-unit id="eSKLNGw">
+                <source>label.guided_step_social_share_buttons_check</source>
+                <target>Tarkista sivulla</target>
+            </trans-unit>
+            <trans-unit id="Vk569UO">
+                <source>label.guided_step_social_share_buttons_display_intro</source>
+                <target>Näytä tai piilota kutsulause</target>
+            </trans-unit>
+            <trans-unit id="mMv1zf_">
+                <source>label.guided_step_social_share_buttons_edit</source>
+                <target>Avaa asetukset</target>
+            </trans-unit>
+            <trans-unit id="pTxyhi3">
+                <source>label.guided_step_social_share_buttons_fill</source>
+                <target>Valitse täyttö</target>
+            </trans-unit>
+            <trans-unit id="88vw93b">
+                <source>label.guided_step_social_share_buttons_networks</source>
+                <target>Valitse kanavat</target>
+            </trans-unit>
+            <trans-unit id="WKTLxCm">
+                <source>label.guided_step_social_share_buttons_open</source>
+                <target>Avaa jakoasetukset</target>
+            </trans-unit>
+            <trans-unit id="YIUIIz9">
+                <source>label.guided_step_social_share_buttons_save</source>
+                <target>Tallenna</target>
+            </trans-unit>
+            <trans-unit id="YskjhFu">
+                <source>label.guided_step_social_share_buttons_shape</source>
+                <target>Valitse muoto</target>
+            </trans-unit>
+            <trans-unit id="xWe8GeB">
+                <source>label.guided_step_social_slots_highlights</source>
+                <target>Lisää kohokohta</target>
+            </trans-unit>
+            <trans-unit id="EFL00Z1">
+                <source>label.guided_step_social_slots_instructions</source>
+                <target>Kirjoita ohje</target>
+            </trans-unit>
+            <trans-unit id="gQpCmqi">
+                <source>label.guided_step_social_slots_new</source>
+                <target>Lisää julkaisuaika</target>
+            </trans-unit>
+            <trans-unit id="hf7HiQU">
+                <source>label.guided_step_social_slots_open</source>
+                <target>Avaa viestintäsuunnitelma</target>
+            </trans-unit>
+            <trans-unit id="FgWbhhH">
+                <source>label.guided_step_social_slots_relay</source>
+                <target>Kohdista luonnokset uudelleen</target>
+            </trans-unit>
+            <trans-unit id="A1NoepV">
+                <source>label.guided_step_social_slots_series</source>
+                <target>Liitä sarja</target>
+            </trans-unit>
+            <trans-unit id="a5R1HzE">
+                <source>label.guided_step_social_tiktok_connect</source>
+                <target>Aloita yhdistäminen</target>
+            </trans-unit>
+            <trans-unit id="2jIg5Ds">
+                <source>label.guided_step_social_tiktok_credentials</source>
+                <target>Anna sovelluksen kaksi avainta</target>
+            </trans-unit>
+            <trans-unit id="h_KwCrF">
+                <source>label.guided_step_social_tiktok_options</source>
+                <target>Tee kunkin julkaisun TikTok-valinnat</target>
+            </trans-unit>
+            <trans-unit id="v9cLa_x">
+                <source>label.guided_step_social_tiktok_prerequisites</source>
+                <target>Luo TikTok-sovellus</target>
+            </trans-unit>
+            <trans-unit id="DYt2MRn">
+                <source>label.guided_step_social_youtube_connect</source>
+                <target>Aloita yhdistäminen</target>
+            </trans-unit>
+            <trans-unit id="ZjuJYl5">
+                <source>label.guided_step_social_youtube_credentials</source>
+                <target>Anna asiakkaan tiedot ja lapsiasetus</target>
+            </trans-unit>
+            <trans-unit id=".diy02V">
+                <source>label.guided_step_social_youtube_prerequisites</source>
+                <target>Avaa Google-asiakas YouTubelle</target>
+            </trans-unit>
+            <trans-unit id="lqEFtzf">
+                <source>label.icon</source>
+                <target>Kuvake</target>
+            </trans-unit>
+            <trans-unit id="6oOiQbB">
+                <source>label.icon_style</source>
+                <target>Kuvakkeiden tyyli</target>
+            </trans-unit>
+            <trans-unit id="JYZqOsl">
+                <source>label.icon_style_colored</source>
+                <target>Värillinen</target>
+            </trans-unit>
+            <trans-unit id="M_AiKSK">
+                <source>label.icon_style_minimal</source>
+                <target>Pelkistetty (neutraali kuvake)</target>
+            </trans-unit>
+            <trans-unit id="eu0IPxW">
+                <source>label.icon_style_outline</source>
+                <target>Ääriviiva</target>
+            </trans-unit>
+            <trans-unit id="eTKzqbN">
+                <source>label.icon_style_text</source>
+                <target>Pelkkä teksti</target>
+            </trans-unit>
+            <trans-unit id="KowqnWD">
+                <source>label.info_bluesky_connect</source>
+                <target>Yhdistää sivuston Bluesky-tiliisi: sallit käytön Blueskyssa ilman, että sinun tarvitsee luoda sovellusta tai antaa salasanaa. Tehdään kerran ja uudelleen, jos käyttöoikeus poistetaan.</target>
+            </trans-unit>
+            <trans-unit id="stDBjT.">
+                <source>label.info_google_connect</source>
+                <target>Antaa sivustolle luvan lukea Google-yritysprofiilisi arvostelut, vastata niihin ja julkaista siellä ne julkaisut, joihin valitset sen.</target>
+            </trans-unit>
+            <trans-unit id="8MsrPrS">
+                <source>label.info_google_not_configured</source>
+                <target>Anna ensin Googlen OAuth-asiakkaan tunnus ja salaisuus määrityksissä (”social-google-oauth-client-id” ja ”social-google-oauth-client-secret”).</target>
+            </trans-unit>
+            <trans-unit id="jhpef3t">
+                <source>label.info_instagram_connect</source>
+                <target>Yhdistää sivuston Instagramin yritystiliin ilman Facebook-sivua, kun Meta ei suostu liittämään tiliä sivuun. Yhdistettynä se korvaa sivuun liitetyn tilin. Tunniste uusiutuu joka yö.</target>
+            </trans-unit>
+            <trans-unit id="0cTMFAS">
+                <source>label.info_linkedin_connect</source>
+                <target>Yhdistää sivuston omaan LinkedIn-profiiliisi tai hallinnoimaasi sivuun, jolla on oma sovelluksensa. Sivulla käyttöoikeus uusiutuu itsestään vuoden ajan; profiilissa se kestää 60 päivää: yhdistä uudelleen ennen sen päättymistä.</target>
+            </trans-unit>
+            <trans-unit id="95gY_Ya">
+                <source>label.info_linkedin_not_configured</source>
+                <target>Anna ensin LinkedIn-sovelluksen tunnus ja salaisuus määrityksissä (”social-linkedin-client-id” ja ”social-linkedin-client-secret”).</target>
+            </trans-unit>
+            <trans-unit id="QtqwtAv">
+                <source>label.info_meta_connect</source>
+                <target>Yhdistää sivuston Facebook-sivuusi ja siihen liitettyyn Instagramin yritystiliin: tehdään kerran ja uudelleen, jos käyttöoikeus poistetaan. Jos Instagram-tilin nimi vaihtuu, päivitä linkki yhdistämällä uudelleen.</target>
+            </trans-unit>
+            <trans-unit id="to_3wK2">
+                <source>label.info_meta_not_configured</source>
+                <target>Anna ensin Meta-sovelluksen tunnus ja salaisuus määrityksissä (”social-meta-app-id” ja ”social-meta-app-secret”).</target>
+            </trans-unit>
+            <trans-unit id="C_Ulqfe">
+                <source>label.info_no_connected_network</source>
+                <target>Yhtään kanavaa ei ole vielä yhdistetty: mitään ei julkaista ennen sitä.</target>
+            </trans-unit>
+            <trans-unit id="QGfKhEv">
+                <source>label.info_pinterest_connect</source>
+                <target>Yhdistää sivuston Pinterestin yritystiliin: jokaisesta julkaisusta tulee pinni kuvineen tai videoineen ja linkkeineen valittuun tauluun. Tunnisteet uusiutuvat itsestään joka yö.</target>
+            </trans-unit>
+            <trans-unit id="tu1qmPl">
+                <source>label.info_pinterest_not_configured</source>
+                <target>Anna ensin Pinterest-sovelluksen tunnus ja salaisuus määrityksissä (”social-pinterest-client-id” ja ”social-pinterest-client-secret”).</target>
+            </trans-unit>
+            <trans-unit id="lZ1hyGi">
+                <source>label.info_share_buttons_disabled</source>
+                <target>Jakopainikkeet on poistettu käytöstä koko sivustolla: ne eivät näy millään sivulla, joten näillä asetuksilla ei ole toistaiseksi vaikutusta.</target>
+            </trans-unit>
+            <trans-unit id="AuLTjz5">
+                <source>label.info_share_buttons_settings</source>
+                <target>Jakopainikkeiden oletuskanavat ja -tyyli: vain yhdet asetukset, jotka voi ohittaa sivukohtaisesti lohkolla ”share_buttons_display”. Muokkaa käytössä olevia kanavia, niiden järjestystä ja ulkoasua.</target>
+            </trans-unit>
+            <trans-unit id="k1q7HYe">
+                <source>label.info_social_calendar</source>
+                <target>Julkaisujen kalenteri: jo lähteneet ja jokainen tuleva julkaisu omalla päivällään ja kellonajallaan. Napsauta julkaisua, niin voit avata sen, hyväksyä sen tai julkaista sen heti; yläosan painikkeet luovat julkaisun, valmistelevat sen osoitteesta, luovat sarjan ja avaavat sarjat tai hyväksyttävät luonnokset.</target>
+            </trans-unit>
+            <trans-unit id="G03WcyU">
+                <source>label.info_social_connections</source>
+                <target>Kanavat, joihin sivusto yhdistyy. Yhdistämisen jälkeen ne saavat julkaisut, jotka on valmisteltu kohdassa ”Kalenteri”, ilman muita asetuksia. Google antaa pääsyn yritysprofiilisi arvosteluihin.</target>
+            </trans-unit>
+            <trans-unit id="CJ1xpE7">
+                <source>label.info_social_content_change</source>
+                <target>”%title%”: arvo satunnaisesti toinen sisältö samasta kategoriasta tai valitse sellainen, jota ei ole varattu eikä julkaistu. Entinen sisältö vapautetaan.</target>
+            </trans-unit>
+            <trans-unit id="Rj7wVTQ">
+                <source>label.info_social_drafts_review</source>
+                <target>Kaikki tulevat julkaisut valittuun päivään asti sarjasta riippumatta, päivä päivältä: jokainen tarkistetaan, sen kanavat valitaan ja se hyväksytään yksin, valittujen kanssa tai kaikki yhdessä.</target>
+            </trans-unit>
+            <trans-unit id="UuyJ_zq">
+                <source>label.info_social_highlights</source>
+                <target>Sivustolle tärkeät päivät, kerran tai joka vuosi: tulevien päivien suunnitelma merkitsee ne, joilla ei ole julkaisua.</target>
+            </trans-unit>
+            <trans-unit id="lvU0n1T">
+                <source>label.info_social_linkedin_page</source>
+                <target>Tämä LinkedIn-tili hallinnoi useita sivuja: valitse se, jolla sivusto julkaisee.</target>
+            </trans-unit>
+            <trans-unit id="RKLGNte">
+                <source>label.info_social_links</source>
+                <target>Alatunnisteessa näkyvät sosiaalisen median linkit: vain yksi linkkijoukko. Muokkaa luetteloa, jos haluat lisätä kanavan, poistaa sen tai muuttaa järjestystä.</target>
+            </trans-unit>
+            <trans-unit id="LYuSraW">
+                <source>label.info_social_media_pick</source>
+                <target>Valitse sivuston valokuvat tai videot, jotka lisätään julkaisuun ”%title%” sen medioiden perään. Valokuva kopioidaan julkaisua varten JPEG-muotoon, video pysyy sivuston videona. Tallenna julkaisu ensin: keskeneräiset muutokset eivät tule mukaan.</target>
+            </trans-unit>
+            <trans-unit id="eZ5rH.c">
+                <source>label.info_social_meta_page</source>
+                <target>Tämä Facebook-tili hallinnoi useita sivuja: valitse se, jolla sivusto julkaisee. Instagram-tili on se, jonka Meta on liittänyt sivuun; jos haluat vaihtaa sen, muuta liitosta Meta Business Suitessa ja yhdistä uudelleen.</target>
+            </trans-unit>
+            <trans-unit id="O2FzWfg">
+                <source>label.info_social_pinterest_board</source>
+                <target>Tilillä %name% on useita julkisia tauluja: valitse se, johon sivusto lisää pinnit.</target>
+            </trans-unit>
+            <trans-unit id="td4VA3T">
+                <source>label.info_social_post_prepare_url</source>
+                <target>Tämän tai toisen sivuston sivun osoite: sen otsikosta, tiivistelmästä ja jakokuvasta tehdään julkaisu, jonka tarkistat ennen julkaisemista.</target>
+            </trans-unit>
+            <trans-unit id="68T_uBv">
+                <source>label.info_social_series</source>
+                <target>Valmistelee kerralla sarjan luonnoksia säännöllisin välein. Ne näkyvät kalenterissa punaisina: tarkista ja korjaa ne ja hyväksy ne sitten yksitellen tai yhdessä sarjan sivulla. Kun sarja on lähtenyt, luo uusi.</target>
+            </trans-unit>
+            <trans-unit id="eC05Jip">
+                <source>label.info_social_series_delete</source>
+                <target>”%title%”: poistettavia julkaisuja, jotka eivät ole vielä lähteneet: %cancelled%; jo lähteneitä, jotka säilyvät sarjan ulkopuolella: %kept%. Poistoa ei voi kumota.</target>
+            </trans-unit>
+            <trans-unit id="UQgKT5o">
+                <source>label.info_social_series_prolong</source>
+                <target>”%title%”: lisää luonnoksia samoilla asetuksilla: %count%, viimeisen julkaisun jälkeen (%date%).</target>
+            </trans-unit>
+            <trans-unit id="6QJC8SM">
+                <source>label.info_social_series_review</source>
+                <target>Sarjan tulevat julkaisut rinnakkain: jokainen tarkistetaan, sen kanavat valitaan ja se hyväksytään yksin tai muiden kanssa.</target>
+            </trans-unit>
+            <trans-unit id="TwS1CzI">
+                <source>label.info_social_slots</source>
+                <target>Viikon julkaisuajat. Avaa julkaisuaika napsauttamalla sitä.</target>
+            </trans-unit>
+            <trans-unit id="WjZtbyj">
+                <source>label.info_tiktok_connect</source>
+                <target>Yhdistää sivuston TikTok-tiliin: jokaisen julkaisun video julkaistaan siellä, teksti kuvatekstinä ja TikTokin vaatimat valinnat julkaisun näkymässä tehtyinä. Tunnisteet uusiutuvat itsestään joka yö.</target>
+            </trans-unit>
+            <trans-unit id="Q9cY5V4">
+                <source>label.info_tiktok_not_configured</source>
+                <target>Anna ensin TikTok-sovelluksen avain ja salaisuus määrityksissä (”social-tiktok-client-key” ja ”social-tiktok-client-secret”).</target>
+            </trans-unit>
+            <trans-unit id="E9Dv0_T">
+                <source>label.info_youtube_connect</source>
+                <target>Yhdistää sivuston YouTube-kanavaan: videon sisältävä julkaisu lähetetään sinne, Short-videona, jos video on pystysuuntainen ja alle kolmen minuutin pituinen.</target>
+            </trans-unit>
+            <trans-unit id="04m7CjR">
+                <source>label.info_youtube_not_configured</source>
+                <target>Anna ensin Googlen OAuth-asiakkaan tunnus ja salaisuus määrityksissä (”social-google-oauth-client-id” ja ”social-google-oauth-client-secret”), sama asiakas kuin Google-yritysprofiilissa.</target>
+            </trans-unit>
+            <trans-unit id="YtqDGiK">
+                <source>label.intro</source>
+                <target>Johdantoteksti</target>
+            </trans-unit>
+            <trans-unit id="4f9lXsG">
+                <source>label.intro_help</source>
+                <target>Näytetään keskitettynä kuvakkeiden yläpuolella. Jos kenttä on tyhjä, mitään ei näytetä.</target>
+            </trans-unit>
+            <trans-unit id="y.9x3G.">
+                <source>label.label</source>
+                <target>Teksti</target>
+            </trans-unit>
+            <trans-unit id="FBmE4L8">
+                <source>label.link_copied</source>
+                <target>Linkki kopioitu</target>
+            </trans-unit>
+            <trans-unit id="qW0z.EV">
+                <source>label.network</source>
+                <target>Kanava</target>
+            </trans-unit>
+            <trans-unit id="duvrD74">
+                <source>label.network_bluesky</source>
+                <target>Bluesky</target>
+            </trans-unit>
+            <trans-unit id="D77Jgwt">
+                <source>label.network_google</source>
+                <target>Google-yritysprofiili</target>
+            </trans-unit>
+            <trans-unit id="CUspUFH">
+                <source>label.network_instagram</source>
+                <target>Instagram ilman sivua</target>
+            </trans-unit>
+            <trans-unit id="aMSshQf">
+                <source>label.network_linkedin</source>
+                <target>LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="BgAx0DX">
+                <source>label.network_meta</source>
+                <target>Facebook ja Instagram</target>
+            </trans-unit>
+            <trans-unit id="MnnG0dN">
+                <source>label.network_not_connected</source>
+                <target>%network% (ei yhdistetty)</target>
+            </trans-unit>
+            <trans-unit id="o71OlA1">
+                <source>label.network_off</source>
+                <target>ei yhdistetty</target>
+            </trans-unit>
+            <trans-unit id="tvLY2Yw">
+                <source>label.network_pinterest</source>
+                <target>Pinterest</target>
+            </trans-unit>
+            <trans-unit id="SBF0gXI">
+                <source>label.network_tiktok</source>
+                <target>TikTok</target>
+            </trans-unit>
+            <trans-unit id="ROhCU6T">
+                <source>label.network_youtube</source>
+                <target>YouTube</target>
+            </trans-unit>
+            <trans-unit id="NFkKnJC">
+                <source>label.networks</source>
+                <target>Kanavat</target>
+            </trans-unit>
+            <trans-unit id="Fa3jTj1">
+                <source>label.preview</source>
+                <target>Esikatselu</target>
+            </trans-unit>
+            <trans-unit id="TRS_z2w">
+                <source>label.shape</source>
+                <target>Muoto</target>
+            </trans-unit>
+            <trans-unit id="SUMjBUS">
+                <source>label.shape_circle</source>
+                <target>Ympyrä</target>
+            </trans-unit>
+            <trans-unit id="29fwXaP">
+                <source>label.shape_ellipse</source>
+                <target>Ellipsi</target>
+            </trans-unit>
+            <trans-unit id="OKH2tFU">
+                <source>label.shape_rounded</source>
+                <target>Pyöristetty</target>
+            </trans-unit>
+            <trans-unit id="5MAcXvo">
+                <source>label.shape_square</source>
+                <target>Neliö</target>
+            </trans-unit>
+            <trans-unit id=".NVRNIf">
+                <source>label.shape_wide</source>
+                <target>Leveä</target>
+            </trans-unit>
+            <trans-unit id="evThGHm">
+                <source>label.share_buttons_enable</source>
+                <target>Ota ne käyttöön</target>
+            </trans-unit>
+            <trans-unit id="QGQ5OoP">
+                <source>label.share_buttons_settings</source>
+                <target>Jakopainikkeet</target>
+            </trans-unit>
+            <trans-unit id="HxmLC3v">
+                <source>label.share_intro</source>
+                <target>Piditkö tästä sivusta? Jaa se!</target>
+            </trans-unit>
+            <trans-unit id="YKoIXTJ">
+                <source>label.share_on</source>
+                <target>Jaa kanavassa %network%</target>
+            </trans-unit>
+            <trans-unit id="ihLkvSa">
+                <source>label.social</source>
+                <target>Sosiaalinen media</target>
+            </trans-unit>
+            <trans-unit id="sEl8agd">
+                <source>label.social_calendar</source>
+                <target>Kalenteri</target>
+            </trans-unit>
+            <trans-unit id="s2WL6hD">
+                <source>label.social_calendar_approve_series</source>
+                <target>Hyväksy sarja (%count%)</target>
+            </trans-unit>
+            <trans-unit id="bSspzgN">
+                <source>label.social_calendar_close</source>
+                <target>Sulje</target>
+            </trans-unit>
+            <trans-unit id="7W.yGmo">
+                <source>label.social_calendar_day</source>
+                <target>Päivä</target>
+            </trans-unit>
+            <trans-unit id="sUdZ_OX">
+                <source>label.social_calendar_delete</source>
+                <target>Poista</target>
+            </trans-unit>
+            <trans-unit id="hYDcRDD">
+                <source>label.social_calendar_delete_confirm</source>
+                <target>Poistetaanko tämä julkaisu? Sitä ei lähetetä.</target>
+            </trans-unit>
+            <trans-unit id="Cc91PTx">
+                <source>label.social_calendar_dialog_cancel</source>
+                <target>Peruuta</target>
+            </trans-unit>
+            <trans-unit id="N.h9cl0">
+                <source>label.social_calendar_dialog_close</source>
+                <target>OK</target>
+            </trans-unit>
+            <trans-unit id="k7nV2Ju">
+                <source>label.social_calendar_dialog_confirm</source>
+                <target>Vahvista</target>
+            </trans-unit>
+            <trans-unit id="l0Dqa_D">
+                <source>label.social_calendar_drag_hint</source>
+                <target>Kirjoita julkaisu kaksoisnapsauttamalla tulevaa kellonaikaa tai kuukausinäkymässä päivää; siirrä julkaisu vetämällä se toiseen kellonaikaan tai toiselle päivälle, sen hyväksyntä ei muutu.</target>
+            </trans-unit>
+            <trans-unit id="6NlEPFx">
+                <source>label.social_calendar_drop</source>
+                <target>Pudota kuvia tai videoita tähän tai valitse ne napsauttamalla</target>
+            </trans-unit>
+            <trans-unit id="Pf81mFx">
+                <source>label.social_calendar_duplicate</source>
+                <target>Monista</target>
+            </trans-unit>
+            <trans-unit id="6zf3y2m">
+                <source>label.social_calendar_edit_texts</source>
+                <target>Koko näyttö</target>
+            </trans-unit>
+            <trans-unit id="mGq6bLy">
+                <source>label.social_calendar_feed</source>
+                <target>Tilaa kalenteriin (Outlook, Evolution, Google Kalenteri)</target>
+            </trans-unit>
+            <trans-unit id="xkmGyUz">
+                <source>label.social_calendar_feed_create</source>
+                <target>Luo osoite</target>
+            </trans-unit>
+            <trans-unit id="hK45uK1">
+                <source>label.social_calendar_feed_renew</source>
+                <target>Uusi osoite</target>
+            </trans-unit>
+            <trans-unit id="9jS6kqH">
+                <source>label.social_calendar_has_video</source>
+                <target>Mukana on video</target>
+            </trans-unit>
+            <trans-unit id="GP4H_YZ">
+                <source>label.social_calendar_media_play</source>
+                <target>Toista video</target>
+            </trans-unit>
+            <trans-unit id="ok5Kn2u">
+                <source>label.social_calendar_media_remove</source>
+                <target>Poista tämä media</target>
+            </trans-unit>
+            <trans-unit id="8DF.bv2">
+                <source>label.social_calendar_media_remove_confirm</source>
+                <target>Poistetaanko tämä media julkaisusta?</target>
+            </trans-unit>
+            <trans-unit id="I.gKrUL">
+                <source>label.social_calendar_media_zoom</source>
+                <target>Näytä suurena</target>
+            </trans-unit>
+            <trans-unit id="quz2fN2">
+                <source>label.social_calendar_month</source>
+                <target>Kuukausi</target>
+            </trans-unit>
+            <trans-unit id="o6LGnzr">
+                <source>label.social_calendar_move_failed</source>
+                <target>Siirtoa ei tallennettu. Sivu ladataan uudelleen.</target>
+            </trans-unit>
+            <trans-unit id="kH3__25">
+                <source>label.social_calendar_new</source>
+                <target>Uusi julkaisu</target>
+            </trans-unit>
+            <trans-unit id="NUU5AmN">
+                <source>label.social_calendar_next</source>
+                <target>Seuraava</target>
+            </trans-unit>
+            <trans-unit id="7xBlqmM">
+                <source>label.social_calendar_open_failed</source>
+                <target>Tätä julkaisua ei voitu avata: se on ehkä poistettu sillä välin.</target>
+            </trans-unit>
+            <trans-unit id="cr3425p">
+                <source>label.social_calendar_options_pending</source>
+                <target>Tee kanavan %network% valinnat julkaisun näkymässä</target>
+            </trans-unit>
+            <trans-unit id="m2MIvc9">
+                <source>label.social_calendar_panel_next</source>
+                <target>Sarjan seuraava julkaisu</target>
+            </trans-unit>
+            <trans-unit id="tHvvxwV">
+                <source>label.social_calendar_panel_previous</source>
+                <target>Sarjan edellinen julkaisu</target>
+            </trans-unit>
+            <trans-unit id="oZ_OaKV">
+                <source>label.social_calendar_plan</source>
+                <target>Ajoita uudelleen</target>
+            </trans-unit>
+            <trans-unit id="mVWRLZ8">
+                <source>label.social_calendar_plan_at</source>
+                <target>Julkaisu ajoitettu</target>
+            </trans-unit>
+            <trans-unit id="x_A7kw0">
+                <source>label.social_calendar_previous</source>
+                <target>Edellinen</target>
+            </trans-unit>
+            <trans-unit id="S_ODLRf">
+                <source>label.social_calendar_retry</source>
+                <target>Julkaise uudelleen kanavassa %network%</target>
+            </trans-unit>
+            <trans-unit id="ceizl1c">
+                <source>label.social_calendar_retry_comment</source>
+                <target>Lähetä kommentti uudelleen kanavaan %network%</target>
+            </trans-unit>
+            <trans-unit id="rQdsc_U">
+                <source>label.social_calendar_retry_failed</source>
+                <target>Julkaisua ei voitu lähettää uudelleen.</target>
+            </trans-unit>
+            <trans-unit id="3xEccVy">
+                <source>label.social_calendar_retry_nothing</source>
+                <target>Tähän kanavaan ei ole mitään lähetettävää uudelleen: lataa sivu uudelleen.</target>
+            </trans-unit>
+            <trans-unit id="IlTsjzj">
+                <source>label.social_calendar_retry_reshare</source>
+                <target>Lähetä jako uudelleen kanavaan %network%</target>
+            </trans-unit>
+            <trans-unit id="rVjecu_">
+                <source>label.social_calendar_retry_story</source>
+                <target>Lähetä tarina uudelleen kanavaan %network%</target>
+            </trans-unit>
+            <trans-unit id="Tbz6Hmi">
+                <source>label.social_calendar_save_networks</source>
+                <target>Tallenna kanavat</target>
+            </trans-unit>
+            <trans-unit id="D8RSkan">
+                <source>label.social_calendar_save_texts</source>
+                <target>Tallenna tekstit</target>
+            </trans-unit>
+            <trans-unit id="Oh3g0mi">
+                <source>label.social_calendar_series_view</source>
+                <target>Näytä sarja</target>
+            </trans-unit>
+            <trans-unit id="fjAINU5">
+                <source>label.social_calendar_shared_failed</source>
+                <target>Jaettuja kalentereita, joita ei voitu lukea: %count%</target>
+            </trans-unit>
+            <trans-unit id="Gtmv2ay">
+                <source>label.social_calendar_shared_invalid</source>
+                <target>Sivuston %site% syötettä ei voi lukea</target>
+            </trans-unit>
+            <trans-unit id="Yhxhwl0">
+                <source>label.social_calendar_shared_malformed</source>
+                <target>Kohdasta ”%site%” puuttuu kelvollinen syötteen osoite</target>
+            </trans-unit>
+            <trans-unit id="hr3egGJ">
+                <source>label.social_calendar_shared_refused</source>
+                <target>Sivuston %site% kalenteri: osoite hylätty, liitä se uudelleen sivustolta</target>
+            </trans-unit>
+            <trans-unit id="1SxQDNO">
+                <source>label.social_calendar_shared_unreachable</source>
+                <target>Sivuston %site% kalenteriin ei saada yhteyttä</target>
+            </trans-unit>
+            <trans-unit id="q59uuo1">
+                <source>label.social_calendar_state_approved</source>
+                <target>Hyväksytty</target>
+            </trans-unit>
+            <trans-unit id="XoPg4k5">
+                <source>label.social_calendar_state_draft</source>
+                <target>Hyväksyttävä</target>
+            </trans-unit>
+            <trans-unit id="T6Xt2Wg">
+                <source>label.social_calendar_state_failed</source>
+                <target>Epäonnistunut</target>
+            </trans-unit>
+            <trans-unit id="gifHQBY">
+                <source>label.social_calendar_state_failed_on</source>
+                <target>Epäonnistunut: %networks%</target>
+            </trans-unit>
+            <trans-unit id="1FWwu6R">
+                <source>label.social_calendar_state_published</source>
+                <target>Julkaistu</target>
+            </trans-unit>
+            <trans-unit id="yJ1wHuh">
+                <source>label.social_calendar_text_empty</source>
+                <target>teksti ei voi olla tyhjä.</target>
+            </trans-unit>
+            <trans-unit id=".wi1q9a">
+                <source>label.social_calendar_text_refused</source>
+                <target>%network%: %reason%</target>
+            </trans-unit>
+            <trans-unit id="Ai8R5VZ">
+                <source>label.social_calendar_texts_failed</source>
+                <target>Tekstejä ei tallennettu.</target>
+            </trans-unit>
+            <trans-unit id="PBdq0dl">
+                <source>label.social_calendar_texts_saved</source>
+                <target>Tekstit tallennettu.</target>
+            </trans-unit>
+            <trans-unit id="zGk8.GX">
+                <source>label.social_calendar_today</source>
+                <target>Tänään</target>
+            </trans-unit>
+            <trans-unit id="6sKyWv4">
+                <source>label.social_calendar_upload_refused</source>
+                <target>%name%: tiedosto ei ole hyväksytty kuva tai video, tai se ei tullut perille kokonaan. Mitään ei lisätty.</target>
+            </trans-unit>
+            <trans-unit id="X6hDpRL">
+                <source>label.social_calendar_uploading</source>
+                <target>Lähetetään…</target>
+            </trans-unit>
+            <trans-unit id="9cqH5Ke">
+                <source>label.social_calendar_week</source>
+                <target>Viikko</target>
+            </trans-unit>
+            <trans-unit id="J4QK2iR">
+                <source>label.social_connections</source>
+                <target>Yhteydet</target>
+            </trans-unit>
+            <trans-unit id="FPjmrw6">
+                <source>label.social_content_all_scopes</source>
+                <target>Kaikki kategoriat</target>
+            </trans-unit>
+            <trans-unit id="hFURYrF">
+                <source>label.social_content_change</source>
+                <target>Vaihda sisältö</target>
+            </trans-unit>
+            <trans-unit id="2RhuuI2">
+                <source>label.social_content_choose</source>
+                <target>Ota tämä</target>
+            </trans-unit>
+            <trans-unit id="uLb8Dsy">
+                <source>label.social_content_none</source>
+                <target>Täällä ei ole vapaita sisältöjä.</target>
+            </trans-unit>
+            <trans-unit id=".AP7YxM">
+                <source>label.social_content_redraw</source>
+                <target>Arvo toinen</target>
+            </trans-unit>
+            <trans-unit id="CPMj.aO">
+                <source>label.social_drafts_due</source>
+                <target>Seuraavien 24 tunnin julkaisuja, joista jokin kanava on yhä luonnoksena: %count%</target>
+            </trans-unit>
+            <trans-unit id="yjMBwsH">
+                <source>label.social_drafts_review</source>
+                <target>Hyväksyttävät luonnokset</target>
+            </trans-unit>
+            <trans-unit id="0fwXRbF">
+                <source>label.social_drafts_review_approve_all</source>
+                <target>Hyväksy kaikki (%count%)</target>
+            </trans-unit>
+            <trans-unit id="FJUYCpZ">
+                <source>label.social_drafts_review_approve_all_confirm</source>
+                <target>Hyväksytäänkö ajanjakson luonnokset (%count%), kukin omaan ajankohtaansa?</target>
+            </trans-unit>
+            <trans-unit id="DM20_Gv">
+                <source>label.social_drafts_review_empty</source>
+                <target>Tällä ajanjaksolla ei ole tulevia julkaisuja.</target>
+            </trans-unit>
+            <trans-unit id="U0MrjEY">
+                <source>label.social_drafts_review_menu</source>
+                <target>Hyväksyttävät luonnokset</target>
+            </trans-unit>
+            <trans-unit id="4x1kfEJ">
+                <source>label.social_drafts_review_period</source>
+                <target>%from% – %until%: hyväksyttäviä %to_approve%, hyväksyttyjä %approved%</target>
+            </trans-unit>
+            <trans-unit id="XGCvNAR">
+                <source>label.social_drafts_review_until</source>
+                <target>Päättyen</target>
+            </trans-unit>
+            <trans-unit id="FVl8DfW">
+                <source>label.social_drafts_review_until_submit</source>
+                <target>Näytä</target>
+            </trans-unit>
+            <trans-unit id="Uh22XWf">
+                <source>label.social_highlight_day</source>
+                <target>Päivä</target>
+            </trans-unit>
+            <trans-unit id="M0PKvaS">
+                <source>label.social_highlight_edit</source>
+                <target>Muokkaa kohokohtaa</target>
+            </trans-unit>
+            <trans-unit id="BFfb7um">
+                <source>label.social_highlight_instructions</source>
+                <target>Tehtävä</target>
+            </trans-unit>
+            <trans-unit id="eLPze79">
+                <source>label.social_highlight_new</source>
+                <target>Lisää kohokohta</target>
+            </trans-unit>
+            <trans-unit id="YrmUdSx">
+                <source>label.social_highlight_title</source>
+                <target>Otsikko</target>
+            </trans-unit>
+            <trans-unit id="MgRvbn5">
+                <source>label.social_highlight_yearly</source>
+                <target>Joka vuosi</target>
+            </trans-unit>
+            <trans-unit id="wuRGyoM">
+                <source>label.social_highlights</source>
+                <target>Kohokohdat</target>
+            </trans-unit>
+            <trans-unit id="Mo2pr83">
+                <source>label.social_highlights_none</source>
+                <target>Ei vielä kohokohtia.</target>
+            </trans-unit>
+            <trans-unit id="hqYGPbp">
+                <source>label.social_linkedin_page</source>
+                <target>Valitse LinkedIn-sivu</target>
+            </trans-unit>
+            <trans-unit id="XCvVrcB">
+                <source>label.social_linkedin_page_current</source>
+                <target>Nykyinen sivu</target>
+            </trans-unit>
+            <trans-unit id="MBLODuu">
+                <source>label.social_linkedin_page_pick</source>
+                <target>Valitse tämä sivu</target>
+            </trans-unit>
+            <trans-unit id="Eyn1gXP">
+                <source>label.social_links</source>
+                <target>Sosiaalinen media</target>
+            </trans-unit>
+            <trans-unit id="WW4VPUW">
+                <source>label.social_links_none</source>
+                <target>Ei vielä linkkejä</target>
+            </trans-unit>
+            <trans-unit id="w1pJ779">
+                <source>label.social_media_alt</source>
+                <target>Kuvaus (vaihtoehtoinen teksti)</target>
+            </trans-unit>
+            <trans-unit id="Z_lnag3">
+                <source>label.social_media_file</source>
+                <target>Tiedosto</target>
+            </trans-unit>
+            <trans-unit id="CbaMOYf">
+                <source>label.social_media_image_too_big</source>
+                <target>jonkin valokuvan koko ylittää rajan %max% Mt</target>
+            </trans-unit>
+            <trans-unit id="bJsgnXw">
+                <source>label.social_media_network</source>
+                <target>Kanava</target>
+            </trans-unit>
+            <trans-unit id="DDIce8Y">
+                <source>label.social_media_network_all</source>
+                <target>Kaikki kanavat</target>
+            </trans-unit>
+            <trans-unit id="LLCgoW3">
+                <source>label.social_media_network_unticked</source>
+                <target>ei enää valittu</target>
+            </trans-unit>
+            <trans-unit id="f6SQAxN">
+                <source>label.social_media_no_mix</source>
+                <target>samassa julkaisussa ei voi olla sekä valokuvia että videota</target>
+            </trans-unit>
+            <trans-unit id="yL9PkO5">
+                <source>label.social_media_no_video</source>
+                <target>ei videoita</target>
+            </trans-unit>
+            <trans-unit id="jAaAgEa">
+                <source>label.social_media_one_video</source>
+                <target>vain yksi video julkaisua kohti</target>
+            </trans-unit>
+            <trans-unit id="dEEIWOF">
+                <source>label.social_media_pick</source>
+                <target>Lisää sivustolta</target>
+            </trans-unit>
+            <trans-unit id="feTTKlo">
+                <source>label.social_media_pick_none</source>
+                <target>Ei medioita.</target>
+            </trans-unit>
+            <trans-unit id="t3sCURf">
+                <source>label.social_media_pick_search</source>
+                <target>Hae otsikolla</target>
+            </trans-unit>
+            <trans-unit id="4iYsdqL">
+                <source>label.social_media_pick_submit</source>
+                <target>Lisää julkaisuun</target>
+            </trans-unit>
+            <trans-unit id="wtfHnvu">
+                <source>label.social_media_position</source>
+                <target>Järjestys</target>
+            </trans-unit>
+            <trans-unit id="R0yQQrM">
+                <source>label.social_media_required</source>
+                <target>valokuva tai video on pakollinen</target>
+            </trans-unit>
+            <trans-unit id="QH5X4ep">
+                <source>label.social_media_too_many</source>
+                <target>enintään %max% valokuvaa</target>
+            </trans-unit>
+            <trans-unit id="RuMGVAu">
+                <source>label.social_media_video_required</source>
+                <target>Tämä kanava hyväksyy vain videoita: lisää julkaisuun video.</target>
+            </trans-unit>
+            <trans-unit id="kXejKxZ">
+                <source>label.social_media_video_too_big</source>
+                <target>videon koko ylittää rajan %max% Mt</target>
+            </trans-unit>
+            <trans-unit id="U70TJeB">
+                <source>label.social_media_video_too_long</source>
+                <target>video kestää yli %max% min</target>
+            </trans-unit>
+            <trans-unit id="aFKhq.k">
+                <source>label.social_media_video_too_short</source>
+                <target>video kestää alle %min% s</target>
+            </trans-unit>
+            <trans-unit id="Ehl11pZ">
+                <source>label.social_media_video_type</source>
+                <target>video hyväksytään vain muodossa %types%</target>
+            </trans-unit>
+            <trans-unit id="kbi4aVg">
+                <source>label.social_meta_page</source>
+                <target>Valitse sivu</target>
+            </trans-unit>
+            <trans-unit id="ywnN0CZ">
+                <source>label.social_meta_page_current</source>
+                <target>Nykyinen sivu</target>
+            </trans-unit>
+            <trans-unit id="Q9Z8sF0">
+                <source>label.social_meta_page_instagram_linked</source>
+                <target>Instagramin yritystili liitetty</target>
+            </trans-unit>
+            <trans-unit id="O.QWmc1">
+                <source>label.social_meta_page_pick</source>
+                <target>Valitse tämä sivu</target>
+            </trans-unit>
+            <trans-unit id="L3B3.jU">
+                <source>label.social_pinterest_board</source>
+                <target>Valitse Pinterest-taulu</target>
+            </trans-unit>
+            <trans-unit id="Ic7_UrU">
+                <source>label.social_pinterest_board_current</source>
+                <target>Nykyinen taulu</target>
+            </trans-unit>
+            <trans-unit id="iLpaHNv">
+                <source>label.social_pinterest_board_pick</source>
+                <target>Valitse tämä taulu</target>
+            </trans-unit>
+            <trans-unit id="z6GkQvQ">
+                <source>label.social_plan_tone</source>
+                <target>Sävy</target>
+            </trans-unit>
+            <trans-unit id="yn8Otuj">
+                <source>label.social_plan_tone_none</source>
+                <target>Sävyä ei ole määritetty: se asetetaan sivuston määrityksissä (social-ai-guidelines).</target>
+            </trans-unit>
+            <trans-unit id="tiqhi.Y">
+                <source>label.social_post</source>
+                <target>Julkaisu</target>
+            </trans-unit>
+            <trans-unit id="cCYS3xz">
+                <source>label.social_post_approve</source>
+                <target>Hyväksy</target>
+            </trans-unit>
+            <trans-unit id="1K_xpba">
+                <source>label.social_post_comment</source>
+                <target>Ensimmäinen kommentti</target>
+            </trans-unit>
+            <trans-unit id="BDnUgUx">
+                <source>label.social_post_created_at</source>
+                <target>Valmisteltu</target>
+            </trans-unit>
+            <trans-unit id="SKEd7Fa">
+                <source>label.social_post_failed_help</source>
+                <target>Kanava hylkäsi: %error%</target>
+            </trans-unit>
+            <trans-unit id="2vvsd7Y">
+                <source>label.social_post_locale</source>
+                <target>Kieli</target>
+            </trans-unit>
+            <trans-unit id="3pF3BRH">
+                <source>label.social_post_medias</source>
+                <target>Valokuvat ja videot</target>
+            </trans-unit>
+            <trans-unit id="kXR9uwq">
+                <source>label.social_post_minute_held</source>
+                <target>Tämän hetken on jo varannut ”%title%”: kaksi julkaisua ei koskaan lähde samalla minuutilla.</target>
+            </trans-unit>
+            <trans-unit id="6O9YNYV">
+                <source>label.social_post_networks</source>
+                <target>Kanavat</target>
+            </trans-unit>
+            <trans-unit id=".4ENbZd">
+                <source>label.social_post_planned_at</source>
+                <target>Ajoitettu</target>
+            </trans-unit>
+            <trans-unit id="1wEVf6X">
+                <source>label.social_post_prepare</source>
+                <target>Valmistele</target>
+            </trans-unit>
+            <trans-unit id="Ajfb2GE">
+                <source>label.social_post_prepare_url</source>
+                <target>Osoitteesta</target>
+            </trans-unit>
+            <trans-unit id="0b4w2zz">
+                <source>label.social_post_publish</source>
+                <target>Julkaise</target>
+            </trans-unit>
+            <trans-unit id="dW0chIk">
+                <source>label.social_post_repost_help</source>
+                <target>Jakaa uudelleen tilin %account% julkaisun, jossa on tämän julkaisun linkki: tätä tekstiä ei koskaan lähetetä.</target>
+            </trans-unit>
+            <trans-unit id="pvdNhMC">
+                <source>label.social_post_reshare</source>
+                <target>Jaa profiilissani</target>
+            </trans-unit>
+            <trans-unit id="k5F77xT">
+                <source>label.social_post_retry</source>
+                <target>Lähetä julkaisu uudelleen</target>
+            </trans-unit>
+            <trans-unit id="kOWAu6X">
+                <source>label.social_post_retry_edit</source>
+                <target>Avaa korjattavaksi</target>
+            </trans-unit>
+            <trans-unit id="Xl5hMfH">
+                <source>label.social_post_retry_none</source>
+                <target>Mikään kanava ei ole hylännyt sitä: uudelleen lähetettävää ei ole.</target>
+            </trans-unit>
+            <trans-unit id="mOYoCdT">
+                <source>label.social_post_retry_submit</source>
+                <target>Lähetä nyt uudelleen</target>
+            </trans-unit>
+            <trans-unit id="bFuD5Vi">
+                <source>label.social_post_send_on</source>
+                <target>Julkaise kanavissa</target>
+            </trans-unit>
+            <trans-unit id="3sXk__W">
+                <source>label.social_post_status_approved</source>
+                <target>Hyväksytty</target>
+            </trans-unit>
+            <trans-unit id="NEMzvnD">
+                <source>label.social_post_status_draft</source>
+                <target>Luonnos</target>
+            </trans-unit>
+            <trans-unit id="tucv7yH">
+                <source>label.social_post_status_failed</source>
+                <target>Virhe</target>
+            </trans-unit>
+            <trans-unit id="1TUVASP">
+                <source>label.social_post_status_published</source>
+                <target>Julkaistu</target>
+            </trans-unit>
+            <trans-unit id="LOFdBAg">
+                <source>label.social_post_story</source>
+                <target>Myös tarinana</target>
+            </trans-unit>
+            <trans-unit id="dlGt4a2">
+                <source>label.social_post_text</source>
+                <target>Teksti</target>
+            </trans-unit>
+            <trans-unit id="HcZTdf9">
+                <source>label.social_post_text_help</source>
+                <target>Enintään %max% merkkiä.</target>
+            </trans-unit>
+            <trans-unit id="bn7.hzs">
+                <source>label.social_post_title</source>
+                <target>Sisältö</target>
+            </trans-unit>
+            <trans-unit id="3.CrzT8">
+                <source>label.social_post_unapprove</source>
+                <target>Palauta luonnokseksi</target>
+            </trans-unit>
+            <trans-unit id="L40zOCk">
+                <source>label.social_post_url</source>
+                <target>Osoite</target>
+            </trans-unit>
+            <trans-unit id="ie73Hib">
+                <source>label.social_posts</source>
+                <target>Julkaisut</target>
+            </trans-unit>
+            <trans-unit id="BOri2_L">
+                <source>label.social_sample_review_answered_author</source>
+                <target>Nadia Berthomieu</target>
+            </trans-unit>
+            <trans-unit id="lnVv1gI">
+                <source>label.social_sample_review_answered_comment</source>
+                <target>Löysimme paikan sattumalta ohi kulkiessamme ja olemme iloisia, että pysähdyimme. Meille selitettiin kaikki rauhassa ostamaan painostamatta.</target>
+            </trans-unit>
+            <trans-unit id="Bbw1Ga1">
+                <source>label.social_sample_review_answered_reply</source>
+                <target>Kiitos, Nadia, toivottavasti näemme taas. Poikkea milloin haluat, vaikket ostaisikaan mitään.</target>
+            </trans-unit>
+            <trans-unit id="gAkADpU">
+                <source>label.social_sample_review_waiting_author</source>
+                <target>Thierry Combaz</target>
+            </trans-unit>
+            <trans-unit id="LlZoHrF">
+                <source>label.social_sample_review_waiting_comment</source>
+                <target>Työ on tehty kunnolla, siitä ei ole mitään sanottavaa. Pysäköinti oven edessä on sen sijaan lauantaisin hankalaa.</target>
+            </trans-unit>
+            <trans-unit id="xyJjbQD">
+                <source>label.social_series_all_sources</source>
+                <target>Sivuston sisällöt</target>
+            </trans-unit>
+            <trans-unit id="_olmR8R">
+                <source>label.social_series_count</source>
+                <target>Julkaisujen määrä</target>
+            </trans-unit>
+            <trans-unit id="P.6OKDc">
+                <source>label.social_series_delete</source>
+                <target>Poista sarja</target>
+            </trans-unit>
+            <trans-unit id="NMEQBct">
+                <source>label.social_series_frequency</source>
+                <target>Tahti</target>
+            </trans-unit>
+            <trans-unit id="oCTC_nE">
+                <source>label.social_series_frequency_days</source>
+                <target>Joka N. päivä</target>
+            </trans-unit>
+            <trans-unit id="rNFxPxN">
+                <source>label.social_series_frequency_month</source>
+                <target>Joka kuukausi</target>
+            </trans-unit>
+            <trans-unit id="OA845Cz">
+                <source>label.social_series_frequency_weekdays</source>
+                <target>Tiettyinä viikonpäivinä</target>
+            </trans-unit>
+            <trans-unit id="LZyHW4t">
+                <source>label.social_series_generate</source>
+                <target>Luo sarja</target>
+            </trans-unit>
+            <trans-unit id="D1GuluD">
+                <source>label.social_series_interval</source>
+                <target>Väli</target>
+            </trans-unit>
+            <trans-unit id="7rBrUdC">
+                <source>label.social_series_media</source>
+                <target>Valokuva tai video</target>
+            </trans-unit>
+            <trans-unit id="Iq_6JNH">
+                <source>label.social_series_mode</source>
+                <target>Tekstit</target>
+            </trans-unit>
+            <trans-unit id="W_3Bcge">
+                <source>label.social_series_mode_ai</source>
+                <target>Tekoäly kirjoittaa ohjeen perusteella</target>
+            </trans-unit>
+            <trans-unit id="HFEEXZa">
+                <source>label.social_series_mode_source</source>
+                <target>Sivuston seuraavat sisällöt (galleria, sivut…)</target>
+            </trans-unit>
+            <trans-unit id="Sm7UvXD">
+                <source>label.social_series_mode_text</source>
+                <target>Sama teksti kaikkiin</target>
+            </trans-unit>
+            <trans-unit id="UI867RG">
+                <source>label.social_series_prolong</source>
+                <target>Jatka sarjaa</target>
+            </trans-unit>
+            <trans-unit id="hCTzTyg">
+                <source>label.social_series_review_all</source>
+                <target>Kaikki (%count%)</target>
+            </trans-unit>
+            <trans-unit id="T.CHxdk">
+                <source>label.social_series_review_approve_picked</source>
+                <target>Hyväksy valitut</target>
+            </trans-unit>
+            <trans-unit id="faaOpFd">
+                <source>label.social_series_review_approved</source>
+                <target>Hyväksytyt (%count%)</target>
+            </trans-unit>
+            <trans-unit id="KlrVFwi">
+                <source>label.social_series_review_approved_button</source>
+                <target>Hyväksytty</target>
+            </trans-unit>
+            <trans-unit id="YJGoSRF">
+                <source>label.social_series_review_empty</source>
+                <target>Tässä sarjassa ei ole tulevia julkaisuja.</target>
+            </trans-unit>
+            <trans-unit id="tJaYuhR">
+                <source>label.social_series_review_ended</source>
+                <target>Päättyneet sarjat (%count%)</target>
+            </trans-unit>
+            <trans-unit id="d35TKuO">
+                <source>label.social_series_review_ended_at</source>
+                <target>päättynyt %date%</target>
+            </trans-unit>
+            <trans-unit id="kVjSgHZ">
+                <source>label.social_series_review_last</source>
+                <target>Viimeinen julkaisu %date%</target>
+            </trans-unit>
+            <trans-unit id="B075NnB">
+                <source>label.social_series_review_menu</source>
+                <target>Sarjat</target>
+            </trans-unit>
+            <trans-unit id="Uhp7wZ6">
+                <source>label.social_series_review_no_image</source>
+                <target>Ei kuvaa</target>
+            </trans-unit>
+            <trans-unit id="5ej7CCE">
+                <source>label.social_series_review_others</source>
+                <target>Käynnissä olevat sarjat</target>
+            </trans-unit>
+            <trans-unit id="mNaPyds">
+                <source>label.social_series_review_pick</source>
+                <target>Valitse ”%title%”</target>
+            </trans-unit>
+            <trans-unit id="vQDK.B_">
+                <source>label.social_series_review_pick_all</source>
+                <target>Valitse kaikki</target>
+            </trans-unit>
+            <trans-unit id="Rfyxs7q">
+                <source>label.social_series_review_repost</source>
+                <target>Uudelleenjako tililtä %account%</target>
+            </trans-unit>
+            <trans-unit id="ZZMxgeB">
+                <source>label.social_series_review_skipped</source>
+                <target>Julkaisuja, jotka eivät enää olleet tulevia luonnoksia ja jätettiin ennalleen: %count%.</target>
+            </trans-unit>
+            <trans-unit id="jgSzGJ0">
+                <source>label.social_series_review_text</source>
+                <target>Sarjan teksti, sama jokaisessa julkaisussa</target>
+            </trans-unit>
+            <trans-unit id="c6beyQV">
+                <source>label.social_series_review_to_approve</source>
+                <target>Hyväksyttävät (%count%)</target>
+            </trans-unit>
+            <trans-unit id="qCi9qFI">
+                <source>label.social_series_sources</source>
+                <target>Sisällöt</target>
+            </trans-unit>
+            <trans-unit id="IfcRk0.">
+                <source>label.social_series_start</source>
+                <target>Ensimmäinen julkaisu</target>
+            </trans-unit>
+            <trans-unit id="qsVRukQ">
+                <source>label.social_series_story</source>
+                <target>Myös tarinana</target>
+            </trans-unit>
+            <trans-unit id="UKWcsrC">
+                <source>label.social_series_submit</source>
+                <target>Luo luonnokset</target>
+            </trans-unit>
+            <trans-unit id="i7_9dBk">
+                <source>label.social_series_text</source>
+                <target>Teksti tai ohje</target>
+            </trans-unit>
+            <trans-unit id="tZ0rqIs">
+                <source>label.social_series_text_required</source>
+                <target>Kirjoita teksti tai ohje.</target>
+            </trans-unit>
+            <trans-unit id="q8ovzU6">
+                <source>label.social_series_weekday_1</source>
+                <target>maanantai</target>
+            </trans-unit>
+            <trans-unit id="SWNLeBx">
+                <source>label.social_series_weekday_2</source>
+                <target>tiistai</target>
+            </trans-unit>
+            <trans-unit id="bt1UcVO">
+                <source>label.social_series_weekday_3</source>
+                <target>keskiviikko</target>
+            </trans-unit>
+            <trans-unit id=".htUwlJ">
+                <source>label.social_series_weekday_4</source>
+                <target>torstai</target>
+            </trans-unit>
+            <trans-unit id="mSnumel">
+                <source>label.social_series_weekday_5</source>
+                <target>perjantai</target>
+            </trans-unit>
+            <trans-unit id="eoBgU68">
+                <source>label.social_series_weekday_6</source>
+                <target>lauantai</target>
+            </trans-unit>
+            <trans-unit id="OCRQTTx">
+                <source>label.social_series_weekday_7</source>
+                <target>sunnuntai</target>
+            </trans-unit>
+            <trans-unit id="ax51BiJ">
+                <source>label.social_series_weekdays</source>
+                <target>Päivät</target>
+            </trans-unit>
+            <trans-unit id="6prrGwu">
+                <source>label.social_series_weekdays_required</source>
+                <target>Valitse ainakin yksi viikonpäivä.</target>
+            </trans-unit>
+            <trans-unit id="vTSiaj4">
+                <source>label.social_slot_clash</source>
+                <target>Sama minuutti kuin: %slots%</target>
+            </trans-unit>
+            <trans-unit id="tIiuu1x">
+                <source>label.social_slot_edit</source>
+                <target>Muokkaa julkaisuaikaa</target>
+            </trans-unit>
+            <trans-unit id="EM5JfCR">
+                <source>label.social_slot_instructions</source>
+                <target>Tehtävä</target>
+            </trans-unit>
+            <trans-unit id="EgHh_wY">
+                <source>label.social_slot_key</source>
+                <target>Avain tuonteja varten</target>
+            </trans-unit>
+            <trans-unit id="0sfUu_U">
+                <source>label.social_slot_label</source>
+                <target>Julkaisuajan nimi</target>
+            </trans-unit>
+            <trans-unit id="c1ew3Vg">
+                <source>label.social_slot_missing</source>
+                <target>Valittu toistuvuus vaatii tämän kentän.</target>
+            </trans-unit>
+            <trans-unit id="DbfLLYb">
+                <source>label.social_slot_month_day</source>
+                <target>Kuukauden päivä</target>
+            </trans-unit>
+            <trans-unit id="zeuWXNa">
+                <source>label.social_slot_month_day_short</source>
+                <target>kuukauden %day%. päivä</target>
+            </trans-unit>
+            <trans-unit id="K3LNbJD">
+                <source>label.social_slot_new</source>
+                <target>Uusi julkaisuaika</target>
+            </trans-unit>
+            <trans-unit id="FDeiXkb">
+                <source>label.social_slot_pace</source>
+                <target>Toistuvuus</target>
+            </trans-unit>
+            <trans-unit id="gtCl62r">
+                <source>label.social_slot_pace_fortnight</source>
+                <target>Joka toinen viikko</target>
+            </trans-unit>
+            <trans-unit id="dDaQZPV">
+                <source>label.social_slot_pace_month_day</source>
+                <target>Kerran kuukaudessa, kiinteänä päivänä</target>
+            </trans-unit>
+            <trans-unit id="gZUmcel">
+                <source>label.social_slot_pace_month_rank</source>
+                <target>Kerran kuukaudessa, tiettynä viikonpäivänä</target>
+            </trans-unit>
+            <trans-unit id="RaGID0E">
+                <source>label.social_slot_pace_week</source>
+                <target>Joka viikko</target>
+            </trans-unit>
+            <trans-unit id="cJ8I9kO">
+                <source>label.social_slot_rank</source>
+                <target>Järjestys kuukaudessa</target>
+            </trans-unit>
+            <trans-unit id="WOG4hXo">
+                <source>label.social_slot_rank_1</source>
+                <target>1.</target>
+            </trans-unit>
+            <trans-unit id="D5algYP">
+                <source>label.social_slot_rank_2</source>
+                <target>2.</target>
+            </trans-unit>
+            <trans-unit id="D5aUYmt">
+                <source>label.social_slot_rank_3</source>
+                <target>3.</target>
+            </trans-unit>
+            <trans-unit id="Q7NTxkM">
+                <source>label.social_slot_rank_4</source>
+                <target>4.</target>
+            </trans-unit>
+            <trans-unit id="5x5ZV7K">
+                <source>label.social_slot_rank_last</source>
+                <target>Viimeinen</target>
+            </trans-unit>
+            <trans-unit id="Ezf3G30">
+                <source>label.social_slot_series</source>
+                <target>Tänä julkaisuaikana jatkettava sarja</target>
+            </trans-unit>
+            <trans-unit id="OnesdLu">
+                <source>label.social_slot_starts_on</source>
+                <target>Ensimmäinen viikko</target>
+            </trans-unit>
+            <trans-unit id="ufaZLKK">
+                <source>label.social_slot_time</source>
+                <target>Kellonaika</target>
+            </trans-unit>
+            <trans-unit id="AKl_Ij9">
+                <source>label.social_slot_weekday</source>
+                <target>Päivä</target>
+            </trans-unit>
+            <trans-unit id="y57XJtU">
+                <source>label.social_slots</source>
+                <target>Viestintäsuunnitelma</target>
+            </trans-unit>
+            <trans-unit id="GD6uz0h">
+                <source>label.social_slots_none</source>
+                <target>Ei vielä julkaisuaikoja: lisää ensimmäinen lomakkeella.</target>
+            </trans-unit>
+            <trans-unit id="auiEfOB">
+                <source>label.social_slots_off</source>
+                <target>Luonnoksia julkaisuaikojen ulkopuolella: %count%</target>
+            </trans-unit>
+            <trans-unit id="zJXlNFv">
+                <source>label.social_slots_on</source>
+                <target>Luonnokset julkaisuajoillaan</target>
+            </trans-unit>
+            <trans-unit id="caT4.08">
+                <source>label.social_slots_relay</source>
+                <target>Kohdista luonnokset uudelleen</target>
+            </trans-unit>
+            <trans-unit id="eO1TOZd">
+                <source>label.social_slots_series</source>
+                <target>Julkaisuaikojen mukaan jatkettavat sarjat</target>
+            </trans-unit>
+            <trans-unit id="OHJ769G">
+                <source>label.social_tiktok_brand_content</source>
+                <target>Brändisisältö</target>
+            </trans-unit>
+            <trans-unit id="PZCutA0">
+                <source>label.social_tiktok_brand_organic</source>
+                <target>Oma brändisi</target>
+            </trans-unit>
+            <trans-unit id="u4DoElc">
+                <source>label.social_tiktok_branded_private</source>
+                <target>Brändisisältö ei voi olla yksityistä TikTokissa.</target>
+            </trans-unit>
+            <trans-unit id="Pk9awg.">
+                <source>label.social_tiktok_cannot_post</source>
+                <target>TikTok ei salli tällä hetkellä julkaisemista tällä tilillä: %error%</target>
+            </trans-unit>
+            <trans-unit id="TQSdAwx">
+                <source>label.social_tiktok_comment</source>
+                <target>Salli kommentit</target>
+            </trans-unit>
+            <trans-unit id="RXOUwnj">
+                <source>label.social_tiktok_commercial</source>
+                <target>Ilmoita kaupallisesta sisällöstä</target>
+            </trans-unit>
+            <trans-unit id="8bqQfDZ">
+                <source>label.social_tiktok_commercial_required</source>
+                <target>Valitse ”Oma brändisi”, ”Brändisisältö” tai molemmat, tai poista kaupallisen sisällön ilmoituksen valinta.</target>
+            </trans-unit>
+            <trans-unit id="2PtEV.F">
+                <source>label.social_tiktok_consent</source>
+                <target>Julkaisemalla hyväksyn TikTokin &lt;a href="%music%" target="_blank" rel="noopener noreferrer"&gt;Music Usage Confirmation&lt;/a&gt; -ehdot ja brändisisällön osalta sen &lt;a href="%branded%" target="_blank" rel="noopener noreferrer"&gt;Branded Content Policy&lt;/a&gt; -käytännön.</target>
+            </trans-unit>
+            <trans-unit id="ymVqNgY">
+                <source>label.social_tiktok_consent_required</source>
+                <target>Valitse TikTok-suostumus.</target>
+            </trans-unit>
+            <trans-unit id="ErsI2fh">
+                <source>label.social_tiktok_duet</source>
+                <target>Salli duetot</target>
+            </trans-unit>
+            <trans-unit id="BHTiLZZ">
+                <source>label.social_tiktok_options</source>
+                <target>TikTok-valinnat</target>
+            </trans-unit>
+            <trans-unit id="Bni75m3">
+                <source>label.social_tiktok_privacy</source>
+                <target>Kuka voi nähdä tämän videon</target>
+            </trans-unit>
+            <trans-unit id="WmyP1L3">
+                <source>label.social_tiktok_privacy_follower_of_creator</source>
+                <target>Seuraajat</target>
+            </trans-unit>
+            <trans-unit id="xNEDPdU">
+                <source>label.social_tiktok_privacy_mutual_follow_friends</source>
+                <target>Kaverit</target>
+            </trans-unit>
+            <trans-unit id="6tBajV6">
+                <source>label.social_tiktok_privacy_pick</source>
+                <target>Valitse…</target>
+            </trans-unit>
+            <trans-unit id="JwGpP59">
+                <source>label.social_tiktok_privacy_public_to_everyone</source>
+                <target>Kaikki</target>
+            </trans-unit>
+            <trans-unit id="SEvvsxi">
+                <source>label.social_tiktok_privacy_required</source>
+                <target>Valitse, kuka voi nähdä videon TikTokissa.</target>
+            </trans-unit>
+            <trans-unit id="lqqTDCI">
+                <source>label.social_tiktok_privacy_self_only</source>
+                <target>Vain minä</target>
+            </trans-unit>
+            <trans-unit id="Uyi0lAE">
+                <source>label.social_tiktok_privacy_unavailable</source>
+                <target>TikTok-tili ei enää tarjoa tätä näkyvyysvalintaa: valitse toinen.</target>
+            </trans-unit>
+            <trans-unit id="IeKT3He">
+                <source>label.social_tiktok_stitch</source>
+                <target>Salli yhdistelmät (Stitch)</target>
+            </trans-unit>
+            <trans-unit id="8gwiHSV">
+                <source>label.social_tiktok_video_too_long</source>
+                <target>Tämä TikTok-tili hyväksyy enintään %max% sekunnin videoita.</target>
+            </trans-unit>
+            <trans-unit id="jSl6lvB">
+                <source>label.social_youtube_kids</source>
+                <target>Lapsille tarkoitettu video</target>
+            </trans-unit>
+            <trans-unit id="nxxT0SP">
+                <source>label.social_youtube_kids_default_no</source>
+                <target>Sivuston asetus: ei</target>
+            </trans-unit>
+            <trans-unit id="EGasBmz">
+                <source>label.social_youtube_kids_default_yes</source>
+                <target>Sivuston asetus: kyllä</target>
+            </trans-unit>
+            <trans-unit id="yfl7BhB">
+                <source>label.social_youtube_kids_no</source>
+                <target>Ei, se on suunnattu aikuisille</target>
+            </trans-unit>
+            <trans-unit id="Q71O6VX">
+                <source>label.social_youtube_kids_yes</source>
+                <target>Kyllä, se on suunnattu lapsille</target>
+            </trans-unit>
+            <trans-unit id="YcB96RE">
+                <source>label.social_youtube_options</source>
+                <target>YouTube-valinnat</target>
+            </trans-unit>
+            <trans-unit id="XWMpUxP">
+                <source>label.style</source>
+                <target>Tyyli</target>
+            </trans-unit>
+            <trans-unit id="kOYnrgC">
+                <source>label.style_preview</source>
+                <target>Esikatselu</target>
+            </trans-unit>
+            <trans-unit id="mcQ1Bzu">
+                <source>label.url</source>
+                <target>URL</target>
+            </trans-unit>
+            <trans-unit id="rau13w0">
+                <source>review.google_authorization_refused</source>
+                <target>Google-käyttölupa evättiin.</target>
+            </trans-unit>
+            <trans-unit id="R5rv6GX">
+                <source>review.google_connected</source>
+                <target>Sivusto yhdistetty Googleen: arvostelut tuodaan seuraavassa synkronoinnissa.</target>
+            </trans-unit>
+            <trans-unit id="TQ449uD">
+                <source>review.google_not_configured</source>
+                <target>Anna ensin Googlen OAuth-asiakastunnus ja -salaisuus.</target>
+            </trans-unit>
+            <trans-unit id="Vbjyj2g">
+                <source>review.google_state_mismatch</source>
+                <target>Google-yhteyden muodostus keskeytyi: aloita se uudelleen koontinäytöstä.</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

@@ -24,7 +24,7 @@
             </trans-unit>
             <trans-unit id="LV_GO1c">
                 <source>block.social_links_description</source>
-                <target>Icônes de réseaux sociaux, chacune vers l'URL de ton choix</target>
+                <target>Icônes de réseaux sociaux, chacune vers l'URL de votre choix</target>
             </trans-unit>
             <trans-unit id="Xdf5gBw">
                 <source>block.social_links_display</source>
@@ -196,7 +196,7 @@
             </trans-unit>
             <trans-unit id="2ldAs97">
                 <source>description.guided_step_social_instagram_credentials</source>
-                <target>Cherchez « social-instagram-app-id » et « social-instagram-app-secret » dans la liste, et collez l'ID et la clé secrète de l'application Instagram. La clé secrète ne s'affiche qu'avec le bouton « Afficher les données sensibles ». La tuile « Instagram sans Page » n'apparaît dans « Connexions » qu'une fois les deux clés renseignées. Le jeton et le compte se rempliront à l'étape suivante.</target>
+                <target>Cherchez « social-instagram-app-id » et « social-instagram-app-secret » dans la liste, et collez l'ID et la clé secrète de l'application Instagram. La clé secrète ne s'affiche qu'avec le bouton « Voir données sensibles ». La tuile « Instagram sans Page » n'apparaît dans « Connexions » qu'une fois les deux clés renseignées. Le jeton et le compte se rempliront à l'étape suivante.</target>
             </trans-unit>
             <trans-unit id="sP4YKFK">
                 <source>description.guided_step_social_instagram_prerequisites</source>
@@ -532,11 +532,11 @@
             </trans-unit>
             <trans-unit id="10Bz8lS">
                 <source>flash.bluesky_refused</source>
-                <target>Connexion Bluesky interrompue : relance-la depuis le tableau de bord.</target>
+                <target>Connexion Bluesky interrompue : relancez-la depuis le tableau de bord.</target>
             </trans-unit>
             <trans-unit id="JaWFl_W">
                 <source>flash.bluesky_unreachable</source>
-                <target>Les serveurs de Bluesky n'ont pas pu être joints : réessaie plus tard.</target>
+                <target>Les serveurs de Bluesky n'ont pas pu être joints : réessayez plus tard.</target>
             </trans-unit>
             <trans-unit id="4_w_WZC">
                 <source>flash.bluesky_wrong_host</source>
@@ -2804,11 +2804,11 @@
             </trans-unit>
             <trans-unit id="TQ449uD">
                 <source>review.google_not_configured</source>
-                <target>Renseigne d'abord l'identifiant et le secret client OAuth Google.</target>
+                <target>Renseignez d'abord l'identifiant et le secret client OAuth Google.</target>
             </trans-unit>
             <trans-unit id="Vbjyj2g">
                 <source>review.google_state_mismatch</source>
-                <target>Connexion Google interrompue : relance-la depuis le tableau de bord.</target>
+                <target>Connexion Google interrompue : relancez-la depuis le tableau de bord.</target>
             </trans-unit>
         </body>
     </file>

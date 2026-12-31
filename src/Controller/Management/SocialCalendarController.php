@@ -151,17 +151,17 @@ class SocialCalendarController extends AbstractController
             $anchor = $date->modify('first day of this month');
             $start = $this->monday($anchor);
             $end = $this->monday($anchor->modify('first day of next month')->modify('+6 days'));
-            $title = $this->format($anchor, 'LLLL y', $locale);
+            $title = $this->format($anchor, $this->pattern('yMMMM', $locale), $locale);
             [$previous, $next] = [$anchor->modify('-1 month'), $anchor->modify('+1 month')];
         } elseif (self::DAY === $view) {
             $anchor = $start = $date;
             $end = $start->modify('+1 day');
-            $title = $this->format($start, 'EEEE d MMMM y', $locale);
+            $title = $this->format($start, $this->pattern('yMMMMEEEEd', $locale), $locale);
             [$previous, $next] = [$start->modify('-1 day'), $end];
         } else {
             $anchor = $start = $this->monday($date);
             $end = $start->modify('+7 days');
-            $title = $this->format($start, 'd MMM', $locale) . ' - ' . $this->format($end->modify('-1 day'), 'd MMM y', $locale);
+            $title = $this->format($start, $this->pattern('MMMd', $locale), $locale) . ' - ' . $this->format($end->modify('-1 day'), $this->pattern('yMMMd', $locale), $locale);
             [$previous, $next] = [$start->modify('-7 days'), $end];
         }
 
@@ -320,7 +320,7 @@ class SocialCalendarController extends AbstractController
         $locale = $request->getLocale();
         $cards = array_map(fn (SocialPost $post): array => $this->reviewCard($post, self::DRAFTS) + [
             // The day heading the cards it starts, and the series the post comes from, none for a post off series
-            'day' => $this->format($post->getPlannedAt(), 'EEEE d MMMM', $locale),
+            'day' => $this->format($post->getPlannedAt(), $this->pattern('MMMMEEEEd', $locale), $locale),
             'series' => $post->getSeries()?->getTitle(),
         ], $this->comingUntil($until));
         $states = array_count_values(array_column($cards, 'state'));
@@ -1068,6 +1068,12 @@ class SocialCalendarController extends AbstractController
             'previous' => $sibling(false === $index ? null : $ids[$index - 1] ?? null),
             'next' => $sibling(false === $index ? null : $ids[$index + 1] ?? null),
         ];
+    }
+
+    // The order, dots and small words a language puts between the parts of a date, English keeping the day first
+    private function pattern(string $skeleton, string $locale): string
+    {
+        return (string) new \IntlDatePatternGenerator('en' === $locale ? 'en_GB' : $locale)->getBestPattern($skeleton);
     }
 
     // A date as the visitor's language writes it

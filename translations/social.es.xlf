@@ -196,7 +196,7 @@
             </trans-unit>
             <trans-unit id="2ldAs97">
                 <source>description.guided_step_social_instagram_credentials</source>
-                <target>Busque «social-instagram-app-id» y «social-instagram-app-secret» en la lista, y pegue el ID y la clave secreta de la aplicación de Instagram. La clave secreta solo se muestra con el botón «Mostrar los datos sensibles». El recuadro «Instagram sin página» solo aparece en «Conexiones» una vez definidas las dos claves. El token y la cuenta se rellenarán en el paso siguiente.</target>
+                <target>Busque «social-instagram-app-id» y «social-instagram-app-secret» en la lista, y pegue el ID y la clave secreta de la aplicación de Instagram. La clave secreta solo se muestra con el botón «Ver datos sensibles». El recuadro «Instagram sin página» solo aparece en «Conexiones» una vez definidas las dos claves. El token y la cuenta se rellenarán en el paso siguiente.</target>
             </trans-unit>
             <trans-unit id="sP4YKFK">
                 <source>description.guided_step_social_instagram_prerequisites</source>
@@ -1796,7 +1796,7 @@
             </trans-unit>
             <trans-unit id="6NlEPFx">
                 <source>label.social_calendar_drop</source>
-                <target>Suelta aquí imágenes o vídeos, o haz clic para elegirlos</target>
+                <target>Suelte aquí imágenes o vídeos, o haga clic para elegirlos</target>
             </trans-unit>
             <trans-unit id="Pf81mFx">
                 <source>label.social_calendar_duplicate</source>

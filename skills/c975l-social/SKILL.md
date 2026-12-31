@@ -197,7 +197,7 @@ the rest.
 
 **All the settings of this bundle are filed under a `social` group of its own**, not under ConfigBundle's
 shared `general`. A drawer named by a bundle is labelled by that bundle: `label.group_social` in the `config`
-domain, shipped in `translations/config.{en,es,fr}.xlf`. Unlabelled, the "pick a group" screen shows the raw
+domain, shipped in `translations/config.<locale>.xlf`. Unlabelled, the "pick a group" screen shows the raw
 key. `ConfigsJsonTest::testGroupsAreEitherSharedOrLabelledByThisBundle` locks that in. Needs
 `c975l/core-bundle` `^1.23`, which no longer refuses a bundle-named group, and a
 `c975l:config:load-all` for rows already in the database.
@@ -375,7 +375,7 @@ Google connection still answers - the import and the listing's posts being what 
 - **Do not send failed targets with `SocialPublisher::publish()`.** It sends drafts too; a retry goes
   through `retryFailed()`.
 - **Do not file a setting under a drawer without labelling it.** A `group` outside `Config::GROUPS` needs its
-  `label.group_<slug>` in `translations/config.*.xlf`, in each of the three locales, or the back office shows
+  `label.group_<slug>` in `translations/config.*.xlf`, in each of the locales the bundle ships, or the back office shows
   the key.
 - **Do not fetch an address an editor typed or a page named with the HTTP client directly.** `PublicWeb::get()`
   keeps the server on http and https and off the private network, redirects included; a client making several

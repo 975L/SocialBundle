@@ -1,0 +1,2815 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="nl" datatype="plaintext" original="social.fr.xlf">
+        <body>
+            <trans-unit id="H7R6pn9">
+                <source>block.google_reviews</source>
+                <target>Google-reviews</target>
+            </trans-unit>
+            <trans-unit id="Zc6TsoF">
+                <source>block.google_reviews_description</source>
+                <target>Carrousel met de reviews die uit het Google-bedrijfsprofiel zijn geïmporteerd, met hun gemiddelde beoordeling</target>
+            </trans-unit>
+            <trans-unit id="7SpI0nW">
+                <source>block.share_buttons_display</source>
+                <target>Deelknoppen</target>
+            </trans-unit>
+            <trans-unit id="5psnf9R">
+                <source>block.share_buttons_display_description</source>
+                <target>Voegt de deelknoppen van het dashboard in</target>
+            </trans-unit>
+            <trans-unit id="frNa1k9">
+                <source>block.social_links</source>
+                <target>Sociale netwerken</target>
+            </trans-unit>
+            <trans-unit id="LV_GO1c">
+                <source>block.social_links_description</source>
+                <target>Pictogrammen van sociale netwerken, elk naar een URL naar keuze</target>
+            </trans-unit>
+            <trans-unit id="Xdf5gBw">
+                <source>block.social_links_display</source>
+                <target>Sociale netwerken</target>
+            </trans-unit>
+            <trans-unit id="v3cHlpZ">
+                <source>block.social_links_display_description</source>
+                <target>Voegt de sociale netwerken van het dashboard in, met ongewijzigde links</target>
+            </trans-unit>
+            <trans-unit id="hc2yGuH">
+                <source>description.guided_project_social_bluesky_connect</source>
+                <target>De site aan uw Bluesky-account koppelen, zonder een app aan te maken of een wachtwoord in te voeren. Eén keer te doen, en opnieuw als de toegang wordt ingetrokken of als de tegel verouderde machtigingen meldt.</target>
+            </trans-unit>
+            <trans-unit id="DmlLCtb">
+                <source>description.guided_project_social_calendar</source>
+                <target>Elk bericht op zijn datum en tijd zien en het met slepen verplaatsen.</target>
+            </trans-unit>
+            <trans-unit id="iWPxVLo">
+                <source>description.guided_project_social_comments_alert</source>
+                <target>Een e-mail ontvangen wanneer er nieuwe reacties op uw berichten zijn, waar de netwerken er zelf geen sturen.</target>
+            </trans-unit>
+            <trans-unit id="Z4mtym8">
+                <source>description.guided_project_social_google_connect</source>
+                <target>Het deel voor het bureau: de toegang bij Google, de twee sleutels en de toestemming. Eén keer te doen, en opnieuw op de dag dat het token wordt ingetrokken.</target>
+            </trans-unit>
+            <trans-unit id="VNxe2Mo">
+                <source>description.guided_project_social_google_reviews</source>
+                <target>Lezen wat Google heeft opgehaald, erop antwoorden, een review verbergen en het reviewblok op een pagina plaatsen.</target>
+            </trans-unit>
+            <trans-unit id="yD3qstr">
+                <source>description.guided_project_social_instagram_connect</source>
+                <target>Het deel voor het bureau, voor een account dat Meta niet aan een pagina wil koppelen: de Instagram-instelling van de Meta-app, de twee sleutels ervan en de toestemming. Eén keer te doen: daarna wordt de toegang elke nacht vernieuwd.</target>
+            </trans-unit>
+            <trans-unit id="1Qxr9lg">
+                <source>description.guided_project_social_linkedin_connect</source>
+                <target>Het deel voor het bureau: de LinkedIn-app, de twee sleutels ervan en de toestemming. Eén keer te doen: bij een pagina wordt de toegang daarna een jaar lang vanzelf vernieuwd; bij een profiel moet u elke 60 dagen opnieuw verbinden.</target>
+            </trans-unit>
+            <trans-unit id="FrDtWdT">
+                <source>description.guided_project_social_links</source>
+                <target>Eén lijst voor de hele site, getoond overal waar het blok “Sociale netwerken” staat</target>
+            </trans-unit>
+            <trans-unit id="WjNRnbT">
+                <source>description.guided_project_social_meta_connect</source>
+                <target>Het deel voor het bureau: de Meta-app, de twee sleutels ervan en de toestemming. Eén keer te doen, en opnieuw als de toegang wordt ingetrokken.</target>
+            </trans-unit>
+            <trans-unit id="Vd8mLw7">
+                <source>description.guided_project_social_pinterest_connect</source>
+                <target>Het deel voor het bureau: de Pinterest-app, de twee sleutels ervan, de toestemming en het bord. Eén keer te doen: daarna wordt de toegang elke nacht vanzelf vernieuwd.</target>
+            </trans-unit>
+            <trans-unit id="osYKEjU">
+                <source>description.guided_project_social_posts</source>
+                <target>Uw berichten voor de netwerken: een reeks genereren of er één voorbereiden, de teksten en media nalezen, en het bericht daarna goedkeuren of verzenden.</target>
+            </trans-unit>
+            <trans-unit id="eIR76HP">
+                <source>description.guided_project_social_series</source>
+                <target>Meerdere concepten in één keer, in een vast ritme: het ritme kiezen en waar de teksten en de media vandaan komen, en daarna de concepten genereren om na te lezen.</target>
+            </trans-unit>
+            <trans-unit id="GjyFwm5">
+                <source>description.guided_project_social_share_buttons</source>
+                <target>De netwerken kiezen die uw bezoekers krijgen aangeboden, met hun volgorde en uiterlijk</target>
+            </trans-unit>
+            <trans-unit id="vXJnSyN">
+                <source>description.guided_project_social_slots</source>
+                <target>De tijdsloten van de site met hun instructie over een week verdelen, er reeksen aan koppelen, de hoogtepunten van het jaar noteren en de concepten bijstellen wanneer een tijdslot verschuift.</target>
+            </trans-unit>
+            <trans-unit id="ot1_rRx">
+                <source>description.guided_project_social_tiktok_connect</source>
+                <target>Het deel voor het bureau: de TikTok-app, de twee sleutels ervan en de toestemming. Eén keer te doen: daarna wordt de toegang elke nacht vanzelf vernieuwd.</target>
+            </trans-unit>
+            <trans-unit id="IsHF91L">
+                <source>description.guided_project_social_youtube_connect</source>
+                <target>Het deel voor het bureau: de Google-OAuth-client met toegang tot YouTube, daarna de toestemming van het kanaal. Eén keer te doen.</target>
+            </trans-unit>
+            <trans-unit id="0CvXFm7">
+                <source>description.guided_step_social_bluesky_connect</source>
+                <target>Klik op “Verbinden” (of “Opnieuw verbinden”) in de tegel “Bluesky” en sta de toegang toe op Bluesky. De site slaat de sessie zelf op.</target>
+            </trans-unit>
+            <trans-unit id="opsSET4">
+                <source>description.guided_step_social_bluesky_handle</source>
+                <target>Optioneel, in de configuratie: zoek “social-bluesky-handle” en vul de gebruikersnaam van het account in, bijvoorbeeld exemple.bsky.social, zodat de volgende verbinding die meteen voorstelt. Laat u dit leeg, dan kiest u het account op de pagina van Bluesky.</target>
+            </trans-unit>
+            <trans-unit id="pX_uYzK">
+                <source>description.guided_step_social_bluesky_outdated</source>
+                <target>Meldt de tegel “Bluesky” verouderde machtigingen (een e-mail herinnert u daar ook aan), of moet de site berichten opnieuw delen, een machtiging die alleen bij een nieuwe verbinding wordt gevraagd, doe dan de verbindingsstap opnieuw met “Opnieuw verbinden”.</target>
+            </trans-unit>
+            <trans-unit id="L8sqUEj">
+                <source>description.guided_step_social_calendar_drafts</source>
+                <target>“Goed te keuren concepten” toont alle komende berichten tot de 5e van de volgende maand, uit alle reeksen, dag voor dag: lees ze na en keur daarna de selectie of alles tegelijk goed.</target>
+            </trans-unit>
+            <trans-unit id="6i891bK">
+                <source>description.guided_step_social_calendar_feed</source>
+                <target>Klap “Abonneren vanuit een agenda” uit en maak het geheime adres aan: geplakt in Outlook, Evolution of Google Agenda toont het daar de geplande berichten. Vernieuwt u het, dan werkt het oude niet meer. Publiceren meerdere sites op dezelfde accounts? Plak hun adressen bij één ervan in “Kalender: gedeelde sites”: de kalender en de feed daarvan tonen dan alles.</target>
+            </trans-unit>
+            <trans-unit id="y3lKM_7">
+                <source>description.guided_step_social_calendar_move</source>
+                <target>Sleep een bericht naar een komend uur van de week of de dag, of naar een komende dag van de maand, waar het zijn uur behoudt: het is dan voor dat moment gepland, en de goedkeuring verandert niet.</target>
+            </trans-unit>
+            <trans-unit id="H0wxayG">
+                <source>description.guided_step_social_calendar_networks</source>
+                <target>In het paneel zijn de verbonden netwerken aangevinkt waar het bericht verschijnt: vink ze aan of uit en klik op “Netwerken opslaan”; een aangevinkt netwerk krijgt zijn tekst. Is het bericht eenmaal ergens verschenen, dan blijven de netwerken zoals ze zijn.</target>
+            </trans-unit>
+            <trans-unit id="QikFj7G">
+                <source>description.guided_step_social_calendar_new</source>
+                <target>“Nieuw bericht” opent een bericht om te schrijven, gepland op het eerstvolgende kwartier. Dubbelklikt u op een komend uur van de week of de dag, of op een dag van de maand, dan opent het meteen op dat moment.</target>
+            </trans-unit>
+            <trans-unit id="17dUjo3">
+                <source>description.guided_step_social_calendar_open</source>
+                <target>De berichten van de week: de verschenen berichten en alle komende op hun datum en uur, rood als ze nog goed te keuren zijn, groen als ze zijn goedgekeurd. “Dag” toont één dag, “Maand” de hele maand; klik op de datum van een dag om die te openen. De getoonde uren stelt u in de configuratie in.</target>
+            </trans-unit>
+            <trans-unit id="UA0SeWu">
+                <source>description.guided_step_social_calendar_panel</source>
+                <target>Klik op een bericht: in het paneel wijzigt u de datum en het uur, keurt u het goed of maakt u er weer een concept van, keurt u in één keer de hele reeks goed of opent u die om de berichten naast elkaar na te lezen, gaat u met de pijlen naar het vorige of volgende bericht, verandert u de volgorde van de media of verwijdert u ze, reserveert u er een voor één netwerk, vergroot u ze of speelt u de video’s met één klik af, voegt u er toe vanaf de site of door bestanden erin te slepen, wijzigt u de inhoud, verstuurt u het bericht meteen opnieuw naar een netwerk dat het heeft geweigerd, dupliceert u het naar de volgende dag of verwijdert u het.</target>
+            </trans-unit>
+            <trans-unit id="DKossy4">
+                <source>description.guided_step_social_calendar_texts</source>
+                <target>Het paneel toont de tekst van elk netwerk: verbeter die ter plaatse en klik op “Teksten opslaan”; een al gepubliceerde tekst blijft alleen-lezen. “Volledig scherm” opent het hele bericht, voor de gemeenschappelijke tekst of de herformulering.</target>
+            </trans-unit>
+            <trans-unit id="uqOW6UK">
+                <source>description.guided_step_social_comments_days</source>
+                <target>Zoek in de configuratie “social-comments-alert-days” en vul in hoeveel dagen een bericht wordt gevolgd. Bij 0 wordt niets gevolgd.</target>
+            </trans-unit>
+            <trans-unit id="LxI8f0T">
+                <source>description.guided_step_social_comments_email</source>
+                <target>Om de drie uur leest de site de reacties op Bluesky, Instagram en YouTube en stuurt ze één e-mail naar “email-to”, die elke nieuwe reactie citeert met haar adres, om erop te antwoorden of haar te verwijderen, en met het adres van het bericht. LinkedIn en Facebook waarschuwen zelf al.</target>
+            </trans-unit>
+            <trans-unit id="hLyq6N2">
+                <source>description.guided_step_social_connections_open</source>
+                <target>Het scherm “Verbindingen”, in het menu “Social” van de zijbalk: elk netwerk heeft er zijn tegel, met de status, de accounts die het bereikt (met één klik op het netwerk te openen) en de knop “Verbinden”.</target>
+            </trans-unit>
+            <trans-unit id="Q2.88W1">
+                <source>description.guided_step_social_google_connect</source>
+                <target>Klik op “Verbinden” in de tegel “Google-bedrijfsprofiel” en sta de toegang toe met het Google-account dat eigenaar is van het profiel. De site slaat het token, het account en het profiel zelf op.</target>
+            </trans-unit>
+            <trans-unit id="XzEU5fT">
+                <source>description.guided_step_social_google_credentials</source>
+                <target>Zoek “social-google-oauth-client-id” en “social-google-oauth-client-secret” in de lijst en plak daar de twee waarden uit de Google Cloud-console. Het geheim verschijnt alleen met de knop “Gevoelige gegevens tonen”. Het token, het account en het profiel worden in de volgende stap vanzelf ingevuld.</target>
+            </trans-unit>
+            <trans-unit id="RJQ_vuA">
+                <source>description.guided_step_social_google_display</source>
+                <target>Voeg op de gewenste pagina het blok “Google-reviews” toe: een carrousel met de weergegeven reviews, hun gemiddelde beoordeling en de link naar het Google-bedrijfsprofiel. Zonder reviews om te tonen verschijnt het niet. De knop “verbergen” in zijn balk haalt het van de pagina.</target>
+            </trans-unit>
+            <trans-unit id="a8hhPTh">
+                <source>description.guided_step_social_google_hide</source>
+                <target>De schakelaar Weergegeven van de regel verbergt de review op de site of toont haar weer, met één klik. Een verborgen review blijft verborgen: de nachtelijke import publiceert haar niet opnieuw. Het blok vermeldt dat de reviews van Google komen en verwijst naar alle andere.</target>
+            </trans-unit>
+            <trans-unit id="ae2tGGD">
+                <source>description.guided_step_social_google_posts</source>
+                <target>Het Google-bedrijfsprofiel hoort bij de netwerken van een bericht, maar is nooit vooraf aangevinkt: vink het aan bij de berichten die ertoe doen (iets nieuws, een aanbieding, een evenement), ongeveer één per week. De tekst verschijnt zonder link, met een knop “Meer informatie” die naar de pagina leidt.</target>
+            </trans-unit>
+            <trans-unit id="6xgYazB">
+                <source>description.guided_step_social_google_prerequisites</source>
+                <target>Dit eerste deel speelt zich bij Google af en duurt 7 tot 10 werkdagen: toegang tot de Business Profile API, daarna publicatie van de OAuth-app. De hulpprocedure “Google-reviews van uw bedrijf tonen” geeft de links en de exacte volgorde. Kom hier terug zodra de toegang is verleend.</target>
+            </trans-unit>
+            <trans-unit id="cFM7OuY">
+                <source>description.guided_step_social_google_reply</source>
+                <target>De knop in de vorm van een pijl opent het openbare antwoord, dat bij het opslaan meteen naar Google gaat. De tekst en de beoordeling van de review horen toe aan de auteur: u kunt ze niet wijzigen of verwijderen. Een ongepaste review meldt u bij Google.</target>
+            </trans-unit>
+            <trans-unit id="pu1hp1o">
+                <source>description.guided_step_social_google_reviews</source>
+                <target>Alle reviews van de site, van welk platform ook. Die van Google komen elke nacht vanzelf binnen: de lijst blijft leeg zolang de eerste synchronisatie niet is uitgevoerd.</target>
+            </trans-unit>
+            <trans-unit id="r_RYin.">
+                <source>description.guided_step_social_google_sync</source>
+                <target>De reviews komen elke nacht vanzelf binnen, want de taak “c975l:social:reviews:sync” wordt door de bundle ingepland. Er blijft één optionele sleutel over, “social-google-listing-url”: het openbare adres van het profiel, dat in de gestructureerde gegevens van de site wordt opgenomen.</target>
+            </trans-unit>
+            <trans-unit id="QOWDZgK">
+                <source>description.guided_step_social_instagram_connect</source>
+                <target>Klik op “Verbinden” in de tegel “Instagram zonder pagina”, log in met het account dat publiceert en sta de toegang toe. De site slaat het token en het account zelf op en publiceert er voortaan op.</target>
+            </trans-unit>
+            <trans-unit id="2ldAs97">
+                <source>description.guided_step_social_instagram_credentials</source>
+                <target>Zoek “social-instagram-app-id” en “social-instagram-app-secret” in de lijst en plak de ID en de geheime sleutel van de Instagram-app. De geheime sleutel verschijnt alleen met de knop “Gevoelige gegevens tonen”. De tegel “Instagram zonder pagina” verschijnt pas in “Verbindingen” als beide sleutels zijn ingevuld. Het token en het account worden in de volgende stap ingevuld.</target>
+            </trans-unit>
+            <trans-unit id="sP4YKFK">
+                <source>description.guided_step_social_instagram_prerequisites</source>
+                <target>Dit deel speelt zich af op developers.facebook.com, in de Meta-app, onder “API-configuratie met Instagram-login”: voeg de machtigingen instagram_business_basic, instagram_business_content_publish en instagram_business_manage_comments toe, geef als redirect-URI het adres van de site op, gevolgd door “/social/instagram/callback”, nodig het account uit als Instagram-tester en accepteer de uitnodiging in de Instagram-instellingen onder “Apps en websites”. Kom hier terug met de ID en de geheime sleutel van de Instagram-app.</target>
+            </trans-unit>
+            <trans-unit id="2BLT8wV">
+                <source>description.guided_step_social_linkedin_connect</source>
+                <target>Klik op “Profiel verbinden” in de tegel “LinkedIn”, of op “Pagina verbinden” als u een app voor een pagina hebt, en sta de toegang toe met het betreffende LinkedIn-account. De site slaat het token, het lid en eventueel de pagina zelf op; beheert het account er meerdere, dan kiest u de pagina op het volgende scherm.</target>
+            </trans-unit>
+            <trans-unit id="w.Eq8PT">
+                <source>description.guided_step_social_linkedin_credentials</source>
+                <target>Zoek “social-linkedin-client-id” en “social-linkedin-client-secret” in de lijst en plak daar de twee waarden van de app. Het geheim verschijnt alleen met de knop “Gevoelige gegevens tonen”. Het token en het account worden in de volgende stap vanzelf ingevuld.</target>
+            </trans-unit>
+            <trans-unit id="h8ze_vb">
+                <source>description.guided_step_social_linkedin_prerequisites</source>
+                <target>Dit deel speelt zich af op linkedin.com/developers: maak een app aan die is gekoppeld aan een LinkedIn-pagina die u beheert, voeg de producten “Share on LinkedIn” en “Sign In with LinkedIn using OpenID Connect” toe en geef als redirectadres dat van de site op, gevolgd door “/social/linkedin/callback”. Wilt u op een pagina publiceren in plaats van op een profiel, maak dan een aparte app aan met alleen het product “Community Management API”, dat LinkedIn na beoordeling van de aanvraag toekent. Kom hier terug met de ID en de geheime sleutel van de app.</target>
+            </trans-unit>
+            <trans-unit id="vgXH0gX">
+                <source>description.guided_step_social_links_display_label</source>
+                <target>Uitgevinkt wordt de naam nog steeds door schermlezers voorgelezen: hij verdwijnt van het scherm, nooit uit de toegankelijkheid.</target>
+            </trans-unit>
+            <trans-unit id="TOBz.H3">
+                <source>description.guided_step_social_links_edit</source>
+                <target>Maak de lijst aan als ze nog niet bestaat, open haar anders: er is er maar één voor de hele site.</target>
+            </trans-unit>
+            <trans-unit id="ajiJRR8">
+                <source>description.guided_step_social_links_entries</source>
+                <target>Eén regel per netwerk: het pictogram, het adres van uw pagina daar, en een label als u dat van het netwerk wilt vervangen. Sleep een regel aan de greep om de volgorde te wijzigen.</target>
+            </trans-unit>
+            <trans-unit id="CbQbxws">
+                <source>description.guided_step_social_links_icon_style</source>
+                <target>Alleen een pictogram, een gekleurde badge in de kleuren van het netwerk, een ring die zich vult als u eroverheen beweegt, of alleen tekst zonder pictogram. Het voorbeeld eronder toont het resultaat.</target>
+            </trans-unit>
+            <trans-unit id="XKnrijD">
+                <source>description.guided_step_social_links_intro</source>
+                <target>Optioneel: een regel boven de pictogrammen om bezoekers uit te nodigen u te volgen. Laat u dit leeg, dan verschijnt er helemaal niets.</target>
+            </trans-unit>
+            <trans-unit id="IiZiN6F">
+                <source>description.guided_step_social_links_open</source>
+                <target>Uw netwerken horen niet bij de inhoud van een pagina: u voert ze hier één keer in en de site neemt ze overal over.</target>
+            </trans-unit>
+            <trans-unit id="qTr5m1O">
+                <source>description.guided_step_social_links_place</source>
+                <target>Voeg het blok “Sociale netwerken” toe aan een pagina of aan de voettekst: het toont deze lijst, waar het ook staat.</target>
+            </trans-unit>
+            <trans-unit id="a4QkcYj">
+                <source>description.guided_step_social_meta_connect</source>
+                <target>Klik op “Verbinden” in de tegel “Facebook en Instagram” en sta de toegang toe met het Facebook-account dat de pagina beheert, waarbij u de pagina en haar Instagram-account aanvinkt onder “Toegang bewerken”. Beheert het account meerdere pagina’s, dan vraagt de site daarna welke u kiest. Ze slaat zelf de pagina, het token ervan en het Instagram-account op, die daarna met hun naam op de tegel staan.</target>
+            </trans-unit>
+            <trans-unit id="0xEpiaR">
+                <source>description.guided_step_social_meta_credentials</source>
+                <target>Zoek “social-meta-app-id” en “social-meta-app-secret” in de lijst en plak daar de twee waarden van de app. Het geheim verschijnt alleen met de knop “Gevoelige gegevens tonen”. Het token en het Instagram-account worden in de volgende stap vanzelf ingevuld.</target>
+            </trans-unit>
+            <trans-unit id="JCFGCmV">
+                <source>description.guided_step_social_meta_prerequisites</source>
+                <target>Dit deel speelt zich af op developers.facebook.com: maak een app aan, voeg Facebook-login toe met als redirectadres dat van de site, gevolgd door “/social/meta/callback”, en laat de app in ontwikkelingsmodus. De pagina moet aan het professionele Instagram-account zijn gekoppeld. Kom hier terug met de ID en de geheime sleutel van de app.</target>
+            </trans-unit>
+            <trans-unit id="r5uBYQS">
+                <source>description.guided_step_social_pinterest_board</source>
+                <target>Klik op het scherm dat na de toestemming opent op “Dit bord kiezen” onder het bord waar de pins naartoe gaan. Is er maar één openbaar bord, dan wordt dat automatisch gekozen. Is er geen openbaar bord, maak er dan eerst een aan op Pinterest. Wilt u later een ander bord, dan brengt de knop “Pinterest-bord kiezen” van de tegel u hier terug.</target>
+            </trans-unit>
+            <trans-unit id="OBOzS8E">
+                <source>description.guided_step_social_pinterest_connect</source>
+                <target>Klik op “Verbinden” in de tegel “Pinterest” en sta de toegang toe met het zakelijke account dat pint. De site slaat de tokens en het account zelf op en kiest daarna het bord als er maar één is.</target>
+            </trans-unit>
+            <trans-unit id="R_0tjWV">
+                <source>description.guided_step_social_pinterest_credentials</source>
+                <target>Zoek “social-pinterest-client-id” en “social-pinterest-client-secret” in de lijst en plak daar de App ID en de App secret key. Het geheim verschijnt alleen met de knop “Gevoelige gegevens tonen”. De tokens, het account en het bord worden in de volgende stappen vanzelf ingevuld.</target>
+            </trans-unit>
+            <trans-unit id="08tI43H">
+                <source>description.guided_step_social_pinterest_prerequisites</source>
+                <target>Dit deel speelt zich af op developers.pinterest.com, met een zakelijk Pinterest-account: maak een app aan en geef als redirectadres dat van de site op, gevolgd door “/social/pinterest/callback”. Met proeftoegang komen alleen de pins door van het account dat eigenaar is van de app, en alleen dat account ziet ze; de Standard-toegang vraagt u daarna aan met een demonstratievideo. Kom hier terug met de App ID en de App secret key.</target>
+            </trans-unit>
+            <trans-unit id="2_2asy8">
+                <source>description.guided_step_social_posts_approve</source>
+                <target>Open het bericht weer als u terug bent op de kalender: met “Goedkeuren” in het paneel is het klaar voor zijn geplande datum; het verschijnt dan vanzelf, in plaats van meteen te worden verzonden. Met “Goed te keuren concepten” keurt u er meerdere samen goed. Aan een concept wordt u elke ochtend per e-mail herinnerd, vanaf twee dagen vooraf en tot u het goedkeurt.</target>
+            </trans-unit>
+            <trans-unit id="cJ_J6x4">
+                <source>description.guided_step_social_posts_change_content</source>
+                <target>Bij een bericht dat vanaf de site is voorbereid, kiest “Inhoud wijzigen” een andere foto: opnieuw geloot uit dezelfde galerij, of gekozen uit de foto’s die nog vrij zijn. De teksten worden ervoor herschreven.</target>
+            </trans-unit>
+            <trans-unit id="hq1t6co">
+                <source>description.guided_step_social_posts_edit</source>
+                <target>Klik op een bericht en daarna op “Volledig scherm” in het paneel: één tekst per netwerk, elk beperkt tot de lengte die dat netwerk accepteert, onder de foto’s of de video die worden meegestuurd.</target>
+            </trans-unit>
+            <trans-unit id="xXIWC.O">
+                <source>description.guided_step_social_posts_open</source>
+                <target>Elk bericht heeft zijn plaats op de kalender, op zijn datum en uur. De concepten, in het rood, wachten tot u ze naleest en goedkeurt.</target>
+            </trans-unit>
+            <trans-unit id="hc6ecvb">
+                <source>description.guided_step_social_posts_prepare</source>
+                <target>“Vanaf een adres” bereidt een concept voor van een willekeurige pagina, van deze site of een andere, op basis van de Open Graph-tags ervan, op de gekozen datum.</target>
+            </trans-unit>
+            <trans-unit id="SvQRq5R">
+                <source>description.guided_step_social_posts_publish</source>
+                <target>“Publiceren”, in het paneel van het bericht, stuurt het meteen naar elk netwerk dat het nog niet heeft ontvangen. Een netwerk dat weigert, behoudt zijn foutmelding, en met “Publiceren” probeert u het opnieuw.</target>
+            </trans-unit>
+            <trans-unit id="QWFdKJe">
+                <source>description.guided_step_social_posts_series</source>
+                <target>Bereidt meerdere concepten in één keer voor, elke dag, week of maand: dezelfde tekst, teksten die de AI volgens een instructie schrijft, of de volgende inhoud van de site. Daarna leest u ze na en keurt u ze goed, één voor één of samen.</target>
+            </trans-unit>
+            <trans-unit id="6zlzogz">
+                <source>description.guided_step_social_posts_youtube_options</source>
+                <target>YouTube vraagt bij elke video of ze voor kinderen is gemaakt. Op het scherm van een bericht dat naar YouTube gaat, volgt het blok “YouTube-keuzes” de instelling van de site, tenzij u hier een antwoord geeft: zo kan een jeugdkanaal zich in een video tot de ouders richten. Een video die zich tot kinderen richt, blijft “gemaakt voor kinderen”.</target>
+            </trans-unit>
+            <trans-unit id="OFmbv9e">
+                <source>description.guided_step_social_series_approve_picked</source>
+                <target>In het begin zijn alle concepten aangevinkt: vink uit wat concept moet blijven, en “Selectie goedkeuren” keurt daarna de andere samen goed, elk op zijn eigen moment. “Alles selecteren” vinkt ze allemaal aan of uit.</target>
+            </trans-unit>
+            <trans-unit id="hdT6lTG">
+                <source>description.guided_step_social_series_delete</source>
+                <target>“Reeks verwijderen”, boven aan de pagina van de reeks, annuleert na bevestiging de berichten die nog niet zijn verschenen en behoudt de al verschenen berichten, los van de reeks.</target>
+            </trans-unit>
+            <trans-unit id="T.dB46C">
+                <source>description.guided_step_social_series_ended</source>
+                <target>Een beëindigde reeks verdwijnt uit de lijst met lopende reeksen: “Beëindigde reeksen”, ingeklapt op de pagina van een reeks, bewaart haar met haar einddatum, om haar na te lezen, te verlengen of te verwijderen.</target>
+            </trans-unit>
+            <trans-unit id="Sr07Dp3">
+                <source>description.guided_step_social_series_frequency</source>
+                <target>Eén concept om de N dagen (1 elke dag, 2 om de dag, 7 elke week), op bepaalde dagen van de week of elke maand, vanaf het gekozen moment.</target>
+            </trans-unit>
+            <trans-unit id="lAe7DDv">
+                <source>description.guided_step_social_series_generate</source>
+                <target>De concepten worden aangemaakt en de kalender opent op het eerste: lees ze na en keur ze daarna één voor één goed, of allemaal tegelijk met “Reeks goedkeuren” in het paneel van een ervan.</target>
+            </trans-unit>
+            <trans-unit id="3sBXLnS">
+                <source>description.guided_step_social_series_mode</source>
+                <target>Dezelfde tekst voor alle berichten, teksten die de AI volgens een instructie schrijft, of de volgende inhoud van de site, elk met zijn eigen tekst.</target>
+            </trans-unit>
+            <trans-unit id="9.bO7zc">
+                <source>description.guided_step_social_series_open</source>
+                <target>Het scherm van de reeks, dat “Reeks genereren” ook vanuit de kalender opent: hoeveel concepten, vanaf wanneer, op welke netwerken.</target>
+            </trans-unit>
+            <trans-unit id="bP6r1Lp">
+                <source>description.guided_step_social_series_open_panel</source>
+                <target>Klik op de afbeelding of de titel van een bericht: het paneel van de kalender opent op de pagina van de reeks, met pijlen naar het vorige of volgende bericht, en “Goedkeuren” opent meteen het volgende concept om na te lezen. Wat u er wijzigt, ziet u meteen op de kaart van het bericht.</target>
+            </trans-unit>
+            <trans-unit id="YQtvut9">
+                <source>description.guided_step_social_series_prolong</source>
+                <target>Een e-mail waarschuwt u wanneer de reeks haar einde nadert. “Reeks verlengen”, boven aan haar pagina (“Reeks bekijken” in het paneel van een van haar berichten) of op het scherm van een bericht, maakt er evenveel achteraan aan, in hetzelfde ritme - vanaf vandaag voor een reeks die al een tijd is afgelopen, nooit in het verleden.</target>
+            </trans-unit>
+            <trans-unit id="1LrVmDy">
+                <source>description.guided_step_social_series_review</source>
+                <target>“Reeksen”, boven aan de kalender, of “Reeks bekijken” in het paneel van een van haar berichten, toont alle komende berichten naast elkaar: keur ze één voor één goed, vink een netwerk aan of uit op zijn badge, speel een video met één klik af. Een bericht zonder afbeelding meldt dat. De filters scheiden de goed te keuren berichten van de goedgekeurde.</target>
+            </trans-unit>
+            <trans-unit id="i3T88kV">
+                <source>description.guided_step_social_share_buttons_anchor</source>
+                <target>Optioneel: een korte ID (“delen”) zodat een menu-item rechtstreeks naar de balk kan verwijzen. Zonder anker blijft hij bereikbaar door over de pagina te scrollen.</target>
+            </trans-unit>
+            <trans-unit id="qRGp6fm">
+                <source>description.guided_step_social_share_buttons_check</source>
+                <target>Open een willekeurige gepubliceerde pagina: de knoppen staan er, met het uiterlijk dat u ze net hebt gegeven. Beweegt u over de balk, dan brengt een knop u rechtstreeks hier terug.</target>
+            </trans-unit>
+            <trans-unit id="XoOi0Jd">
+                <source>description.guided_step_social_share_buttons_display_intro</source>
+                <target>De regel “deel deze pagina” boven de knoppen: de tekst is die van de site, alleen de weergave stelt u hier in.</target>
+            </trans-unit>
+            <trans-unit id="dcxhtln">
+                <source>description.guided_step_social_share_buttons_edit</source>
+                <target>Maak ze aan als ze nog niet bestaan, open ze anders: er is maar één set voor de hele site.</target>
+            </trans-unit>
+            <trans-unit id="k0_UuQi">
+                <source>description.guided_step_social_share_buttons_fill</source>
+                <target>Het voorbeeld direct eronder wordt bij elke wijziging bijgewerkt, nog vóór u opslaat.</target>
+            </trans-unit>
+            <trans-unit id="XwJ3XNI">
+                <source>description.guided_step_social_share_buttons_networks</source>
+                <target>Vink aan welke u wilt en versleep ze: de volgorde van de lijst is de getoonde volgorde.</target>
+            </trans-unit>
+            <trans-unit id="LxtX23p">
+                <source>description.guided_step_social_share_buttons_open</source>
+                <target>De deelknoppen staan op uw pagina’s: hier stelt u in welke het zijn en hoe ze eruitzien. Meldt een waarschuwing dat ze zijn uitgeschakeld, schakel ze dan eerst weer in.</target>
+            </trans-unit>
+            <trans-unit id="bRoisnG">
+                <source>description.guided_step_social_share_buttons_shape</source>
+                <target>Brede, vierkante of ronde knop: zo veel plaats nemen de knoppen onder uw pagina’s in.</target>
+            </trans-unit>
+            <trans-unit id="w9By57C">
+                <source>description.guided_step_social_slots_highlights</source>
+                <target>Klap “Hoogtepunten” uit en klik op “Hoogtepunt toevoegen”. Een hoogtepunt is een datum die telt, eenmalig of elk jaar, met wat u dan moet publiceren: het plan van de komende dagen meldt het zolang er geen bericht voor is.</target>
+            </trans-unit>
+            <trans-unit id="H2E3UgN">
+                <source>description.guided_step_social_slots_instructions</source>
+                <target>De instructie zegt wat er op het tijdslot verschijnt, waar de inhoud vandaan komt en hoe die wordt gemaakt: die leest u na voordat u de maand inplant.</target>
+            </trans-unit>
+            <trans-unit id="Yaw_48M">
+                <source>description.guided_step_social_slots_new</source>
+                <target>Klik op “Nieuw tijdslot” en geef het een naam, een frequentie (elke week, om de week, één keer per maand op rang of op een vaste datum) en een tijdstip op het kwartier.</target>
+            </trans-unit>
+            <trans-unit id="sJEZ3fW">
+                <source>description.guided_step_social_slots_open</source>
+                <target>Elk tijdslot staat onder zijn dag, op zijn tijdstip; een tijdslot dat op dezelfde minuut valt als een ander, wordt in het rood gemeld.</target>
+            </trans-unit>
+            <trans-unit id="lzMAB3p">
+                <source>description.guided_step_social_slots_relay</source>
+                <target>Hebt u een tijdslot verplaatst, dan zet “Concepten opnieuw uitlijnen” de komende concepten van de reeks weer op haar tijdsloten; een goedgekeurd bericht verschuift niet.</target>
+            </trans-unit>
+            <trans-unit id="uUlopHU">
+                <source>description.guided_step_social_slots_series</source>
+                <target>Een reeks die aan haar tijdsloten is gekoppeld, wordt daarop verlengd. Geef voor een geïmporteerd bestand het tijdslot liever een sleutel: het bestand noemt die met alleen de datum.</target>
+            </trans-unit>
+            <trans-unit id="UmUOu7_">
+                <source>description.guided_step_social_tiktok_connect</source>
+                <target>Klik op “Verbinden” in de tegel “TikTok” en sta de toegang toe met het account dat publiceert. De site slaat de tokens en de naam van het account zelf op.</target>
+            </trans-unit>
+            <trans-unit id="X4u3z5G">
+                <source>description.guided_step_social_tiktok_credentials</source>
+                <target>Zoek “social-tiktok-client-key” en “social-tiktok-client-secret” in de lijst en plak daar de Client key en het Client secret, die van de sandbox zolang de app niet is beoordeeld. Het geheim verschijnt alleen met de knop “Gevoelige gegevens tonen”. De tokens en het account worden in de volgende stap vanzelf ingevuld.</target>
+            </trans-unit>
+            <trans-unit id="0Gnq4vD">
+                <source>description.guided_step_social_tiktok_options</source>
+                <target>TikTok vraagt zijn keuzes per bericht: op het scherm van een bericht dat naar TikTok gaat, toont het blok “TikTok-keuzes” het account, wie de video kan zien, de toegestane interacties, de vermelding van commerciële inhoud en de toestemming. Zonder die keuzes kunt u het bericht niet goedkeuren. De video moet afkomstig zijn van een domein dat in de app is geverifieerd.</target>
+            </trans-unit>
+            <trans-unit id="253geAg">
+                <source>description.guided_step_social_tiktok_prerequisites</source>
+                <target>Dit deel speelt zich af op developers.tiktok.com: maak een app aan met de producten Login Kit en Content Posting API (rechtstreeks publiceren ingeschakeld), geef als redirectadres dat van de site op, gevolgd door “/social/tiktok/callback”, en verifieer het domein van de site, waar TikTok de video’s ophaalt. Zolang TikTok de app niet heeft beoordeeld, gebeurt alles in de sandbox: het account dat publiceert, wordt er als testgebruiker toegevoegd en op privé gezet, en zijn video’s blijven privé. Kom hier terug met de sleutel en het geheim.</target>
+            </trans-unit>
+            <trans-unit id="2LBFP3E">
+                <source>description.guided_step_social_youtube_connect</source>
+                <target>Klik op “Verbinden” in de tegel “YouTube”, kies het account dat eigenaar is van het kanaal (een merkkanaal kiest u in de lijst van Google) en sta de toegang toe. De tegel toont daarna de naam van het kanaal: controleer of het het juiste is.</target>
+            </trans-unit>
+            <trans-unit id="WMePrm1">
+                <source>description.guided_step_social_youtube_credentials</source>
+                <target>Hebt u dat nog niet gedaan voor het Google-bedrijfsprofiel, plak dan de twee waarden van de client in “social-google-oauth-client-id” en “social-google-oauth-client-secret”. Vink “social-youtube-made-for-kids” aan voor een jeugdkanaal. Het token en het kanaal worden in de volgende stap vanzelf ingevuld.</target>
+            </trans-unit>
+            <trans-unit id="7jaXTbn">
+                <source>description.guided_step_social_youtube_prerequisites</source>
+                <target>Dit deel speelt zich af op console.cloud.google.com, in het project van de Google-OAuth-client (die van het Google-bedrijfsprofiel, of een nieuwe): schakel “YouTube Data API v3” in, voeg de scopes youtube.upload, youtube.readonly en youtube.force-ssl toe aan het toestemmingsscherm en zet het op “In productie”, en geef daarna in de OAuth-client het adres van de site op, gevolgd door “/social/youtube/callback”.</target>
+            </trans-unit>
+            <trans-unit id="yuPeBS_">
+                <source>description.social_drafts_due</source>
+                <target>Een concept wordt niet verzonden: keur het goed vóór zijn tijdstip. Het eerste: “%title%”, op %time%.</target>
+            </trans-unit>
+            <trans-unit id="SPQyqak">
+                <source>email.social_bluesky_reminder_body</source>
+                <target>Bluesky vraagt voortaan machtigingen die de verbinding van de site niet heeft gekregen (het verzenden van video’s, bijvoorbeeld): berichten die ze nodig hebben, worden er geweigerd. Klik op “Opnieuw verbinden” in de Bluesky-tegel van “Verbindingen” en accepteer de nieuwe toestemming:</target>
+            </trans-unit>
+            <trans-unit id="StIQtBJ">
+                <source>email.social_bluesky_reminder_subject</source>
+                <target>Verbind Bluesky opnieuw</target>
+            </trans-unit>
+            <trans-unit id="08Si0qd">
+                <source>email.social_comments_body</source>
+                <target>Nieuwe reacties wachten op een antwoord. Het adres van een reactie opent haar om erop te antwoorden of haar te verwijderen, de knop opent het bericht waar ze bij hoort:</target>
+            </trans-unit>
+            <trans-unit id="eJCBQmL">
+                <source>email.social_comments_quote</source>
+                <target>“%text%”</target>
+            </trans-unit>
+            <trans-unit id="9p8rLGp">
+                <source>email.social_comments_subject</source>
+                <target>Nieuwe reacties op uw berichten: %count%</target>
+            </trans-unit>
+            <trans-unit id="D.UQAAl">
+                <source>email.social_comments_unread</source>
+                <target>Tekst niet gelezen: verbind dit netwerk opnieuw in “Verbindingen” om de tekst hier te citeren:</target>
+            </trans-unit>
+            <trans-unit id="h2bpfmG">
+                <source>email.social_drafts_reminder_body</source>
+                <target>Deze berichten zijn uiterlijk voor overmorgen gepland, maar wachten nog op uw goedkeuring op de vermelde netwerken: een concept wordt nooit verzonden. De link van elk bericht opent het paneel ervan in de kalender:</target>
+            </trans-unit>
+            <trans-unit id="V15sv54">
+                <source>email.social_drafts_reminder_subject</source>
+                <target>Uiterlijk overmorgen goed te keuren conceptberichten: %count%</target>
+            </trans-unit>
+            <trans-unit id="jdGTNCS">
+                <source>email.social_instagram_refresh_failed_body</source>
+                <target>Instagram heeft geweigerd de toegang van de site te vernieuwen (%error%). Zodra het token is verlopen, wordt er niets meer naartoe gestuurd zolang het account niet opnieuw is verbonden via “Verbindingen”:</target>
+            </trans-unit>
+            <trans-unit id="2Eb1h7d">
+                <source>email.social_instagram_refresh_failed_subject</source>
+                <target>Verbind Instagram opnieuw</target>
+            </trans-unit>
+            <trans-unit id="fcDzyeM">
+                <source>email.social_linkedin_reminder_body</source>
+                <target>De toegang van de site tot LinkedIn eindigt op %date%. Na die datum wordt er niets meer naartoe gestuurd. Klik in de LinkedIn-tegel van “Verbindingen” op “Profiel verbinden” of “Pagina verbinden”, naargelang het account waarop de site publiceert:</target>
+            </trans-unit>
+            <trans-unit id="D5AHhy9">
+                <source>email.social_linkedin_reminder_subject</source>
+                <target>Verbind LinkedIn opnieuw vóór %date%</target>
+            </trans-unit>
+            <trans-unit id="qmfkMYq">
+                <source>email.social_pinterest_refresh_failed_body</source>
+                <target>Pinterest heeft geweigerd de toegang van de site te vernieuwen (%error%). Er wordt niets meer gepind zolang het account niet opnieuw is verbonden via “Verbindingen”:</target>
+            </trans-unit>
+            <trans-unit id="Z4dMkeM">
+                <source>email.social_pinterest_refresh_failed_subject</source>
+                <target>Verbind Pinterest opnieuw</target>
+            </trans-unit>
+            <trans-unit id="Zcn3ppA">
+                <source>email.social_post_comment_failed</source>
+                <target>het bericht is verschenen, de eerste reactie erbij is geweigerd (%error%): alleen de reactie wordt opnieuw verzonden</target>
+            </trans-unit>
+            <trans-unit id="nVJ6Jbx">
+                <source>email.social_post_failed_body</source>
+                <target>Een netwerk heeft deze berichten op hun tijdstip geweigerd. Open de link om de reden te zien en het bericht opnieuw te verzenden, of het eerst te verbeteren:</target>
+            </trans-unit>
+            <trans-unit id="fKPJ625">
+                <source>email.social_post_failed_subject</source>
+                <target>Berichten geweigerd door een netwerk: %count%</target>
+            </trans-unit>
+            <trans-unit id="cEP13_X">
+                <source>email.social_post_reshare_failed</source>
+                <target>het bericht is verschenen, het opnieuw delen op uw profiel is geweigerd (%error%): alleen dat delen wordt opnieuw geprobeerd</target>
+            </trans-unit>
+            <trans-unit id="VNA_ep4">
+                <source>email.social_post_story_failed</source>
+                <target>het bericht is verschenen, de story ervan is geweigerd (%error%): alleen de story wordt opnieuw verzonden</target>
+            </trans-unit>
+            <trans-unit id="fFRxt4W">
+                <source>email.social_series_ending_body</source>
+                <target>Deze reeksen naderen hun laatste bericht. De link van elke reeks opent haar pagina, waar “Reeks verlengen” met dezelfde instellingen verdergaat:</target>
+            </trans-unit>
+            <trans-unit id="cV8_CqX">
+                <source>email.social_series_ending_import</source>
+                <target>geïmporteerde concepten: bereid de volgende voor</target>
+            </trans-unit>
+            <trans-unit id="KWHHNzs">
+                <source>email.social_series_ending_subject</source>
+                <target>Berichtenreeksen die bijna aflopen: %count%</target>
+            </trans-unit>
+            <trans-unit id="Coi_ugY">
+                <source>email.social_tiktok_refresh_failed_body</source>
+                <target>TikTok heeft geweigerd de toegang van de site te vernieuwen (%error%). Er wordt niets meer op TikTok gepubliceerd zolang het account niet opnieuw is verbonden via “Verbindingen”:</target>
+            </trans-unit>
+            <trans-unit id="9z3Zlp2">
+                <source>email.social_tiktok_refresh_failed_subject</source>
+                <target>Verbind TikTok opnieuw</target>
+            </trans-unit>
+            <trans-unit id="0h0NDdA">
+                <source>flash.bluesky_connected</source>
+                <target>Bluesky-account verbonden.</target>
+            </trans-unit>
+            <trans-unit id="10Bz8lS">
+                <source>flash.bluesky_refused</source>
+                <target>Verbinding met Bluesky onderbroken: start haar opnieuw vanuit het dashboard.</target>
+            </trans-unit>
+            <trans-unit id="JaWFl_W">
+                <source>flash.bluesky_unreachable</source>
+                <target>De servers van Bluesky waren niet bereikbaar: probeer het later opnieuw.</target>
+            </trans-unit>
+            <trans-unit id="4_w_WZC">
+                <source>flash.bluesky_wrong_host</source>
+                <target>Bluesky kan alleen worden verbonden vanaf %url%, het adres waaronder het de site kent.</target>
+            </trans-unit>
+            <trans-unit id="AUZjEja">
+                <source>flash.instagram_connected</source>
+                <target>Instagram is verbonden met het account %name%.</target>
+            </trans-unit>
+            <trans-unit id="8TQgf3S">
+                <source>flash.instagram_not_configured</source>
+                <target>Vul eerst de ID en de geheime sleutel van uw Instagram-app in de configuratie in.</target>
+            </trans-unit>
+            <trans-unit id="Pcga9Dd">
+                <source>flash.instagram_refused</source>
+                <target>De verbinding met Instagram is geweigerd of onderbroken.</target>
+            </trans-unit>
+            <trans-unit id="ZAt717E">
+                <source>flash.linkedin_connected</source>
+                <target>LinkedIn-profiel van %name% verbonden, tot %date%.</target>
+            </trans-unit>
+            <trans-unit id="JwEE9Ar">
+                <source>flash.linkedin_no_page</source>
+                <target>Het LinkedIn-account van %name% beheert geen enkele pagina: er is niets gewijzigd.</target>
+            </trans-unit>
+            <trans-unit id="r5XMty8">
+                <source>flash.linkedin_not_configured</source>
+                <target>Vul eerst de ID en het geheim van uw LinkedIn-app in de configuratie in.</target>
+            </trans-unit>
+            <trans-unit id="O5Ratfy">
+                <source>flash.linkedin_page_connected</source>
+                <target>LinkedIn-pagina %name% verbonden, tot %date%.</target>
+            </trans-unit>
+            <trans-unit id="8bBT9e3">
+                <source>flash.linkedin_page_invalid</source>
+                <target>Deze keuze kon niet worden opgeslagen: laad de pagina opnieuw en kies nog eens.</target>
+            </trans-unit>
+            <trans-unit id="kYVRLNI">
+                <source>flash.linkedin_refused</source>
+                <target>De verbinding met LinkedIn is geweigerd of onderbroken.</target>
+            </trans-unit>
+            <trans-unit id="yx.oG_O">
+                <source>flash.linkedin_wrong_app</source>
+                <target>De geconfigureerde LinkedIn-app staat dit type verbinding niet toe: gebruik de andere knop, of de app die ervoor bedoeld is.</target>
+            </trans-unit>
+            <trans-unit id="iOFL8AK">
+                <source>flash.meta_connected</source>
+                <target>Facebook-pagina en Instagram-account verbonden.</target>
+            </trans-unit>
+            <trans-unit id="YHOn7V4">
+                <source>flash.meta_connected_without_instagram</source>
+                <target>Facebook-pagina verbonden. Er is geen professioneel Instagram-account aan deze pagina gekoppeld.</target>
+            </trans-unit>
+            <trans-unit id="im1osly">
+                <source>flash.meta_not_configured</source>
+                <target>Vul eerst de ID en de geheime sleutel van uw Meta-app in de configuratie in.</target>
+            </trans-unit>
+            <trans-unit id="VUEJdjL">
+                <source>flash.meta_page_invalid</source>
+                <target>Deze keuze kon niet worden opgeslagen: laad de pagina opnieuw en kies nog eens.</target>
+            </trans-unit>
+            <trans-unit id="XAjNZmW">
+                <source>flash.meta_refused</source>
+                <target>De verbinding met Meta is geweigerd of onderbroken.</target>
+            </trans-unit>
+            <trans-unit id="UFJQCAs">
+                <source>flash.pinterest_board_invalid</source>
+                <target>Dit bord kon niet worden gekozen: laad de pagina opnieuw en probeer het nog eens.</target>
+            </trans-unit>
+            <trans-unit id="MMzQZm4">
+                <source>flash.pinterest_board_picked</source>
+                <target>De pins gaan naar het bord “%name%”.</target>
+            </trans-unit>
+            <trans-unit id="jiRwSLU">
+                <source>flash.pinterest_connected</source>
+                <target>Pinterest is verbonden met het account %name%.</target>
+            </trans-unit>
+            <trans-unit id="R3wxs8E">
+                <source>flash.pinterest_no_board</source>
+                <target>Dit Pinterest-account heeft geen openbaar bord: maak er een aan op Pinterest en kies het daarna hier.</target>
+            </trans-unit>
+            <trans-unit id="aKOIwUl">
+                <source>flash.pinterest_not_configured</source>
+                <target>Vul eerst de ID en het geheim van uw Pinterest-app in de configuratie in.</target>
+            </trans-unit>
+            <trans-unit id="SEFk2aH">
+                <source>flash.pinterest_refused</source>
+                <target>De verbinding met Pinterest is geweigerd of onderbroken.</target>
+            </trans-unit>
+            <trans-unit id="sgZ4.jB">
+                <source>flash.social_calendar_feed_created</source>
+                <target>Nieuw abonnementsadres aangemaakt: het oude werkt niet meer.</target>
+            </trans-unit>
+            <trans-unit id="iZFVnLR">
+                <source>flash.social_content_changed</source>
+                <target>Het bericht is aan andere inhoud gekoppeld, de oude is vrijgegeven.</target>
+            </trans-unit>
+            <trans-unit id="XKmpGCm">
+                <source>flash.social_content_unchanged</source>
+                <target>Geen andere vrije inhoud: het bericht behoudt de zijne.</target>
+            </trans-unit>
+            <trans-unit id="j31Wjl1">
+                <source>flash.social_highlight_deleted</source>
+                <target>Hoogtepunt verwijderd.</target>
+            </trans-unit>
+            <trans-unit id="dGPaQBa">
+                <source>flash.social_highlight_saved</source>
+                <target>Hoogtepunt opgeslagen.</target>
+            </trans-unit>
+            <trans-unit id="IAy1Rxc">
+                <source>flash.social_media_picked</source>
+                <target>Media toegevoegd: %count%.</target>
+            </trans-unit>
+            <trans-unit id="87Pcbcr">
+                <source>flash.social_post_draft</source>
+                <target>Voorbereid voor %network%, in afwachting van uw nalezing.</target>
+            </trans-unit>
+            <trans-unit id="k5cHJcN">
+                <source>flash.social_post_failed</source>
+                <target>%network% heeft het bericht geweigerd: %error%</target>
+            </trans-unit>
+            <trans-unit id="oa5njhM">
+                <source>flash.social_post_gone_out</source>
+                <target>Dit bericht is al verschenen: het blijft bewaard als spoor van wat is verzonden.</target>
+            </trans-unit>
+            <trans-unit id="14WGC.k">
+                <source>flash.social_post_nothing</source>
+                <target>Niets voor te bereiden: er is geen netwerk geconfigureerd, of er is geen inhoud meer om te publiceren.</target>
+            </trans-unit>
+            <trans-unit id="WiyMFq7">
+                <source>flash.social_post_published</source>
+                <target>Gepubliceerd op %network%.</target>
+            </trans-unit>
+            <trans-unit id="CfxlZSK">
+                <source>flash.social_post_publishing</source>
+                <target>Dit bericht wordt al verzonden: wacht tot dat klaar is.</target>
+            </trans-unit>
+            <trans-unit id="1ZZu95h">
+                <source>flash.social_series_delete_sending</source>
+                <target>Een bericht van de reeks wordt nu verzonden: probeer het zo meteen opnieuw.</target>
+            </trans-unit>
+            <trans-unit id="rf6o3Oc">
+                <source>flash.social_series_deleted</source>
+                <target>Reeks “%title%” verwijderd: %cancelled% bericht(en) geannuleerd, %kept% behouden.</target>
+            </trans-unit>
+            <trans-unit id="BmODYyf">
+                <source>flash.social_series_generated</source>
+                <target>Aangemaakte concepten om na te lezen en goed te keuren: %count%.</target>
+            </trans-unit>
+            <trans-unit id="wGkF9zA">
+                <source>flash.social_series_none</source>
+                <target>Geen lopende reeks: maak er een aan met “Reeks genereren”.</target>
+            </trans-unit>
+            <trans-unit id="sHVtxBx">
+                <source>flash.social_series_skipped</source>
+                <target>Overgeslagen tijdsloten, al bezet door een ander bericht: %moments%.</target>
+            </trans-unit>
+            <trans-unit id="zXemgpG">
+                <source>flash.social_slot_deleted</source>
+                <target>Tijdslot verwijderd.</target>
+            </trans-unit>
+            <trans-unit id="Dwd77pE">
+                <source>flash.social_slot_relayed</source>
+                <target>Concepten opnieuw uitgelijnd op de tijdsloten van de reeks: %count%.</target>
+            </trans-unit>
+            <trans-unit id="RH00bQq">
+                <source>flash.social_slot_saved</source>
+                <target>Tijdslot opgeslagen.</target>
+            </trans-unit>
+            <trans-unit id="K4CZlG4">
+                <source>flash.tiktok_connected</source>
+                <target>TikTok is verbonden met het account %name%.</target>
+            </trans-unit>
+            <trans-unit id="D4sXXDX">
+                <source>flash.tiktok_not_configured</source>
+                <target>Vul eerst de sleutel en het geheim van uw TikTok-app in de configuratie in.</target>
+            </trans-unit>
+            <trans-unit id="a4J.l97">
+                <source>flash.tiktok_refused</source>
+                <target>De verbinding met TikTok is geweigerd of onderbroken.</target>
+            </trans-unit>
+            <trans-unit id="cjgig6f">
+                <source>flash.youtube_connected</source>
+                <target>YouTube-kanaal “%name%” verbonden.</target>
+            </trans-unit>
+            <trans-unit id="zdX6Mym">
+                <source>flash.youtube_not_configured</source>
+                <target>Vul eerst de ID en het geheim van de Google-OAuth-client in de configuratie in.</target>
+            </trans-unit>
+            <trans-unit id="CQahOw1">
+                <source>flash.youtube_refused</source>
+                <target>De verbinding met YouTube is geweigerd of onderbroken.</target>
+            </trans-unit>
+            <trans-unit id="r8RnTTk">
+                <source>help.social_calendar_drop</source>
+                <target>Ze komen na de media van het bericht. JPEG, PNG, WebP, GIF, MP4 of MOV.</target>
+            </trans-unit>
+            <trans-unit id="MtGVTQR">
+                <source>help.social_calendar_feed</source>
+                <target>Kopieer dit adres naar uw agenda: Evolution, Nieuw en dan Agenda “Op het web”; Google Agenda, Andere agenda’s en dan “Via URL” (daarna zichtbaar op Android); Outlook, Agenda toevoegen en dan “Abonneren vanaf het web”. Alleen-lezen, door de agenda op zijn eigen tempo bijgewerkt. Houd het geheim: als u het vernieuwt, werkt het oude niet meer. Voor een gemeenschappelijke kalender van meerdere sites plakt u het adres van elke site in “Kalender: gedeelde sites” van de site die ze samenbrengt.</target>
+            </trans-unit>
+            <trans-unit id="hs5kZPn">
+                <source>help.social_calendar_feed_none</source>
+                <target>Maak een geheim adres aan om de berichten in uw agenda te zien, alleen-lezen.</target>
+            </trans-unit>
+            <trans-unit id="8ZHKXrI">
+                <source>help.social_calendar_medias</source>
+                <target>Sleep een mediabestand op een ander om de volgorde te wijzigen.</target>
+            </trans-unit>
+            <trans-unit id="ab2SmZ5">
+                <source>help.social_calendar_plan</source>
+                <target>Kies de datum en het tijdstip (op het kwartier) en klik op Opnieuw inplannen.</target>
+            </trans-unit>
+            <trans-unit id="g2.GYCB">
+                <source>help.social_highlight_instructions</source>
+                <target>Wat u die dag moet publiceren, op welke netwerken en op basis van welke inhoud.</target>
+            </trans-unit>
+            <trans-unit id="DK6lXje">
+                <source>help.social_media_network</source>
+                <target>Voor dit netwerk gereserveerd vervangt het daar de media van alle netwerken; de andere netwerken krijgen het niet.</target>
+            </trans-unit>
+            <trans-unit id="TRKXywk">
+                <source>help.social_media_reference</source>
+                <target>Bestand van de site (mediabibliotheek, galerij): u wijzigt het op de plaats waar het is opgeborgen, en het wordt nooit samen met het bericht verwijderd.</target>
+            </trans-unit>
+            <trans-unit id="pIwpMTT">
+                <source>help.social_post_comment</source>
+                <target>Direct na het bericht geplaatst, in uw naam. Is dit ingevuld, dan verschijnt het bericht zonder zijn linkkaart: zet de link hier, na een korte zin.</target>
+            </trans-unit>
+            <trans-unit id="eLp064i">
+                <source>help.social_post_locale</source>
+                <target>De taal waarin het bericht is geschreven. Bluesky rangschikt het onder die taal; leeg, die van de site.</target>
+            </trans-unit>
+            <trans-unit id="MzBnBYd">
+                <source>help.social_post_medias</source>
+                <target>In de volgorde waarin ze worden verzonden. Een foto wordt opgeslagen als JPEG, het enige formaat dat alle netwerken accepteren. “Toevoegen vanaf de site” neemt een foto of video uit de mediabibliotheek, of uit de galerij als de site er een heeft. Zonder foto of video verschijnt een bericht dat op basis van inhoud is voorbereid, met de afbeelding van die inhoud. De regels van elk aangevinkt netwerk worden bij het opslaan gecontroleerd, en goedkeuren wordt geweigerd zolang een netwerk de media niet accepteert. Een mediabestand dat voor één netwerk is gereserveerd, vervangt daar de andere: één afbeelding voor het ene, een carrousel voor het andere.</target>
+            </trans-unit>
+            <trans-unit id="6dpEFVs">
+                <source>help.social_post_planned_at</source>
+                <target>De datum en het tijdstip waarop het bericht na goedkeuring verschijnt, op het kwartier nauwkeurig.</target>
+            </trans-unit>
+            <trans-unit id="SXWNZZj">
+                <source>help.social_post_reshare</source>
+                <target>Het bericht verschijnt op de pagina en wordt daarna op uw profiel opnieuw gedeeld met deze tekst erboven. Is dit leeg, dan gebeurt dat niet.</target>
+            </trans-unit>
+            <trans-unit id="PoY.WA0">
+                <source>help.social_post_send_on</source>
+                <target>Vink een netwerk uit om dit bericht daar niet te publiceren; vink er een aan om er een tekst voor te schrijven, die verschijnt bij de volgende keer openen. Een grijs netwerk is niet verbonden: zie “Verbindingen”.</target>
+            </trans-unit>
+            <trans-unit id="UvEM6_l">
+                <source>help.social_post_story</source>
+                <target>Direct na het bericht verschijnt het ook als story, 24 uur zichtbaar, zonder link naar het bericht, want dat staat de API niet toe: de video als er een is (verticaal, hoogstens 60 s), anders de eerste afbeelding of die van de inhoud, in 9:16 (1080 × 1920) op de achtergrond van de site, met de titel en de naam van de site in de lettertypen van het thema. De standaardafbeelding van de site verschijnt niet als story, en een afbeelding die het scherm al vult, draagt deze teksten in een balk.</target>
+            </trans-unit>
+            <trans-unit id="BPzQBuz">
+                <source>help.social_post_text</source>
+                <target>De tekst van het bericht, met Donovan geherformuleerd of vertaald. Elk netwerk krijgt er een kopie van, ingekort tot zijn lengte en daarna per netwerk te wijzigen; wijzigt u deze tekst, dan worden ze allemaal herschreven.</target>
+            </trans-unit>
+            <trans-unit id="6EH5xQL">
+                <source>help.social_series_interval</source>
+                <target>In dagen, voor “Om de N dagen”: 1 elke dag, 2 om de dag, 7 elke week.</target>
+            </trans-unit>
+            <trans-unit id="OixUWN1">
+                <source>help.social_series_media</source>
+                <target>Optioneel: toegevoegd aan elk bericht dat hier wordt geschreven, één keer opgeslagen, in plaats van de foto’s van de aangevinkte inhoud.</target>
+            </trans-unit>
+            <trans-unit id="a1xocww">
+                <source>help.social_series_sources</source>
+                <target>Bij inhoud van de site geldt: is niets aangevinkt, dan wordt alles gebruikt, om de beurt. Bij een tekst of de AI krijgt elk bericht een willekeurige foto uit de aangevinkte inhoud, gereserveerd tot de publicatie en te wijzigen in de fiche ervan. Inhoud die aan een datum is gekoppeld, verschijnt alleen op die dag; een dag zonder inhoud wordt overgeslagen. Inhoud zonder afbeelding wordt ook overgeslagen, behalve als de reeks een eigen mediabestand heeft.</target>
+            </trans-unit>
+            <trans-unit id="J69dshv">
+                <source>help.social_series_story</source>
+                <target>Elk bericht van de reeks, en van de verlengingen ervan, verschijnt ook als story op Facebook en Instagram: de video, anders de afbeelding.</target>
+            </trans-unit>
+            <trans-unit id="4h1xjIz">
+                <source>help.social_series_text</source>
+                <target>De tekst van elk bericht of, met de AI, waar de berichten over gaan: de AI schrijft voor elk bericht een andere versie, op de lengte van het kortste aangevinkte netwerk. Niet nodig voor inhoud van de site.</target>
+            </trans-unit>
+            <trans-unit id="ID5.WEL">
+                <source>help.social_slot_instructions</source>
+                <target>Wat er op dit tijdslot verschijnt, waar de inhoud vandaan komt en hoe die wordt gemaakt.</target>
+            </trans-unit>
+            <trans-unit id="pg.lFOS">
+                <source>help.social_slot_key</source>
+                <target>De naam die een geïmporteerd bestand geeft (“slot”), in kleine letters, cijfers en koppeltekens.</target>
+            </trans-unit>
+            <trans-unit id="4akQ51G">
+                <source>help.social_slot_month_day</source>
+                <target>Voor “één keer per maand, op een vaste datum”: de laatste dag van de maand als die korter is.</target>
+            </trans-unit>
+            <trans-unit id="Vo194QS">
+                <source>help.social_slot_rank</source>
+                <target>Voor “één keer per maand, op rang”: de 1e, 2e, 3e, 4e of laatste gekozen dag van de maand.</target>
+            </trans-unit>
+            <trans-unit id="gkhKT6j">
+                <source>help.social_slot_series</source>
+                <target>De reeks wordt op haar tijdsloten verlengd in plaats van op het tijdstip van haar laatste bericht.</target>
+            </trans-unit>
+            <trans-unit id="DJg9Zl7">
+                <source>help.social_slot_starts_on</source>
+                <target>Voor “om de week”: een dag van de eerste week waarin het tijdslot valt.</target>
+            </trans-unit>
+            <trans-unit id="cp157Z.">
+                <source>help.social_slot_weekday</source>
+                <target>Niet gebruikt voor een vaste datum in de maand.</target>
+            </trans-unit>
+            <trans-unit id="I8AKzzK">
+                <source>help.social_tiktok_account</source>
+                <target>Gepubliceerd op het TikTok-account %name%.</target>
+            </trans-unit>
+            <trans-unit id="A798mEK">
+                <source>help.social_tiktok_brand_content</source>
+                <target>U maakt reclame voor een ander merk of voor een derde. De video krijgt het label “Betaald partnerschap” en kan niet privé zijn: ze gaat zo nodig naar “Iedereen”.</target>
+            </trans-unit>
+            <trans-unit id="Chxpur_">
+                <source>help.social_tiktok_brand_organic</source>
+                <target>U maakt reclame voor uzelf of voor uw eigen bedrijf. De video krijgt het label “Promotionele inhoud”.</target>
+            </trans-unit>
+            <trans-unit id="aPHYhn1">
+                <source>help.social_tiktok_commercial</source>
+                <target>Geef aan of deze video reclame maakt voor uzelf, voor een derde of voor beide.</target>
+            </trans-unit>
+            <trans-unit id="Z23.ypc">
+                <source>help.social_tiktok_interaction_disabled</source>
+                <target>Uitgeschakeld in de instellingen van het TikTok-account.</target>
+            </trans-unit>
+            <trans-unit id="Em2VFga">
+                <source>help.social_tiktok_processing</source>
+                <target>Na het verzenden verwerkt TikTok de video enkele minuten: ze verschijnt mogelijk niet meteen op het profiel.</target>
+            </trans-unit>
+            <trans-unit id="eqiNMyu">
+                <source>help.social_youtube_kids</source>
+                <target>“Nee” voor een video die zich tot de ouders richt (applicatie, boeken, achter de schermen): ze behoudt reacties en meldingen. Een video die zich tot kinderen richt, moet op “Ja” blijven staan, dat eist YouTube.</target>
+            </trans-unit>
+            <trans-unit id="PmT6SQr">
+                <source>label.anchor</source>
+                <target>Anker</target>
+            </trans-unit>
+            <trans-unit id="ufovuez">
+                <source>label.anchor_help</source>
+                <target>Korte ID om een menu-item aan deze balk te koppelen (bv. “delen”). Zonder anker is hij niet bereikbaar vanuit een menu.</target>
+            </trans-unit>
+            <trans-unit id="tKFuD86">
+                <source>label.category_navigation</source>
+                <target>Navigatie</target>
+            </trans-unit>
+            <trans-unit id="h7bW5vi">
+                <source>label.connection_connect</source>
+                <target>Verbinden</target>
+            </trans-unit>
+            <trans-unit id="gzBt7O4">
+                <source>label.connection_connect_page</source>
+                <target>Pagina verbinden</target>
+            </trans-unit>
+            <trans-unit id="DBPgQhx">
+                <source>label.connection_connect_profile</source>
+                <target>Profiel verbinden</target>
+            </trans-unit>
+            <trans-unit id="aIBoIFC">
+                <source>label.connection_connected</source>
+                <target>Verbonden</target>
+            </trans-unit>
+            <trans-unit id="vlvWStb">
+                <source>label.connection_expires</source>
+                <target>Geldig tot %date%.</target>
+            </trans-unit>
+            <trans-unit id="eYUcNRk">
+                <source>label.connection_instagram_missing</source>
+                <target>Er is geen professioneel Instagram-account aan de Facebook-pagina gekoppeld: alleen Facebook ontvangt de berichten.</target>
+            </trans-unit>
+            <trans-unit id="UxBN9pJ">
+                <source>label.connection_not_configured</source>
+                <target>App nog te configureren</target>
+            </trans-unit>
+            <trans-unit id="ovlfB2H">
+                <source>label.connection_not_connected</source>
+                <target>Niet verbonden</target>
+            </trans-unit>
+            <trans-unit id="JOD96Pj">
+                <source>label.connection_pinterest_board_missing</source>
+                <target>Geen bord gekozen: er wordt niets gepind zolang er geen is.</target>
+            </trans-unit>
+            <trans-unit id="B8XG1pX">
+                <source>label.connection_reconnect</source>
+                <target>Opnieuw verbinden</target>
+            </trans-unit>
+            <trans-unit id="bc8ME_G">
+                <source>label.connection_scope_outdated</source>
+                <target>De verbinding dateert van vóór de huidige machtigingen (inclusief video’s): verbind opnieuw, zodat alles kan worden verzonden.</target>
+            </trans-unit>
+            <trans-unit id="JQ_3soN">
+                <source>label.connection_wrong_host</source>
+                <target>Bluesky kent de site alleen onder zijn adres: verbind hem vanaf %url%.</target>
+            </trans-unit>
+            <trans-unit id="QVohPpC">
+                <source>label.copy_link</source>
+                <target>Link kopiëren</target>
+            </trans-unit>
+            <trans-unit id="cnGpTz.">
+                <source>label.display_label</source>
+                <target>Label tonen</target>
+            </trans-unit>
+            <trans-unit id="rw_F3pR">
+                <source>label.display_share_intro</source>
+                <target>Uitnodigingstekst tonen</target>
+            </trans-unit>
+            <trans-unit id="K89VtQk">
+                <source>label.display_share_intro_help</source>
+                <target>Regel boven de knoppen - zie het voorbeeld hieronder.</target>
+            </trans-unit>
+            <trans-unit id="ShygsJr">
+                <source>label.fill</source>
+                <target>Opvulling</target>
+            </trans-unit>
+            <trans-unit id="5qL7rY1">
+                <source>label.fill_help</source>
+                <target>“Transparant” heeft geen eigen kleur: het is alleen zichtbaar op een balk die via --social-share-background is gekleurd</target>
+            </trans-unit>
+            <trans-unit id="aCKBcFm">
+                <source>label.fill_minimal</source>
+                <target>Minimalistisch</target>
+            </trans-unit>
+            <trans-unit id="qgzorvj">
+                <source>label.fill_outline</source>
+                <target>Omtrek</target>
+            </trans-unit>
+            <trans-unit id="jF.QrcU">
+                <source>label.fill_solid</source>
+                <target>Merkkleur</target>
+            </trans-unit>
+            <trans-unit id="p42povi">
+                <source>label.fill_transparent</source>
+                <target>Transparant</target>
+            </trans-unit>
+            <trans-unit id="2Lwfwsw">
+                <source>label.gallery_showcase_google_reviews</source>
+                <target>Google-reviews</target>
+            </trans-unit>
+            <trans-unit id="EtUmQgH">
+                <source>label.gallery_showcase_google_reviews_description</source>
+                <target>De reviews van het Google-bedrijfsprofiel in een carrousel, met hun gemiddelde beoordeling en herkomst.</target>
+            </trans-unit>
+            <trans-unit id="hZcDv5c">
+                <source>label.gallery_showcase_google_reviews_sample_1</source>
+                <target>Hartelijke ontvangst en verzorgd werk, ik beveel het zonder aarzelen aan.</target>
+            </trans-unit>
+            <trans-unit id="4rcDWYJ">
+                <source>label.gallery_showcase_google_reviews_sample_2</source>
+                <target>Snel, duidelijk over de prijzen, en het resultaat is perfect.</target>
+            </trans-unit>
+            <trans-unit id="BZjPMO7">
+                <source>label.gallery_showcase_google_reviews_sample_3</source>
+                <target>Heel goede service, even wachten op de afspraak.</target>
+            </trans-unit>
+            <trans-unit id="iWUyO.e">
+                <source>label.gallery_showcase_google_reviews_sample_4</source>
+                <target>Altijd goed advies, we komen er blindelings terug.</target>
+            </trans-unit>
+            <trans-unit id="QI77jSF">
+                <source>label.gallery_showcase_share_buttons</source>
+                <target>Deelknoppen</target>
+            </trans-unit>
+            <trans-unit id="1oW5S0c">
+                <source>label.gallery_showcase_share_buttons_description</source>
+                <target>Beschikbare stijlen voor de deelknoppen.</target>
+            </trans-unit>
+            <trans-unit id="nhQVvug">
+                <source>label.gallery_showcase_social_links</source>
+                <target>Sociale netwerken</target>
+            </trans-unit>
+            <trans-unit id="nECqDP1">
+                <source>label.gallery_showcase_social_links_description</source>
+                <target>Beschikbare stijlen voor de links naar sociale netwerken.</target>
+            </trans-unit>
+            <trans-unit id="uPwqG0b">
+                <source>label.google_reviews_average</source>
+                <target>Gemiddelde beoordeling: %average% van 5, op basis van %count% review|Gemiddelde beoordeling: %average% van 5, op basis van %count% reviews</target>
+            </trans-unit>
+            <trans-unit id="RfNflLq">
+                <source>label.google_reviews_count</source>
+                <target>%count% review|%count% reviews</target>
+            </trans-unit>
+            <trans-unit id="sFFqrHJ">
+                <source>label.google_reviews_duration</source>
+                <target>Seconden tussen twee verschuivingen</target>
+            </trans-unit>
+            <trans-unit id=".Q7GrOI">
+                <source>label.google_reviews_duration_help</source>
+                <target>0 om met de hand te bladeren, met de pijlen.</target>
+            </trans-unit>
+            <trans-unit id="IhVUFIX">
+                <source>label.google_reviews_limit</source>
+                <target>Aantal reviews</target>
+            </trans-unit>
+            <trans-unit id=".Qlrbbe">
+                <source>label.google_reviews_limit_help</source>
+                <target>De recentste eerst. Laat u dit leeg, dan worden alle weergegeven reviews getoond.</target>
+            </trans-unit>
+            <trans-unit id="qSa3Ka2">
+                <source>label.google_reviews_see_all</source>
+                <target>Alle reviews op Google bekijken</target>
+            </trans-unit>
+            <trans-unit id="1zdyp5b">
+                <source>label.google_reviews_slider</source>
+                <target>Google-reviews</target>
+            </trans-unit>
+            <trans-unit id="REMQqyu">
+                <source>label.google_reviews_source</source>
+                <target>Reviews afkomstig van ons Google-bedrijfsprofiel.</target>
+            </trans-unit>
+            <trans-unit id="wgImOkz">
+                <source>label.google_reviews_title</source>
+                <target>Titel</target>
+            </trans-unit>
+            <trans-unit id="tf7xOaW">
+                <source>label.guided_project_social_bluesky_connect</source>
+                <target>Bluesky-account verbinden</target>
+            </trans-unit>
+            <trans-unit id="4Y81vK8">
+                <source>label.guided_project_social_calendar</source>
+                <target>Uw berichten op de kalender plannen</target>
+            </trans-unit>
+            <trans-unit id="lSKhzC_">
+                <source>label.guided_project_social_comments_alert</source>
+                <target>Gewaarschuwd worden bij reacties</target>
+            </trans-unit>
+            <trans-unit id="viNLaDg">
+                <source>label.guided_project_social_google_connect</source>
+                <target>Google-bedrijfsprofiel van de zaak verbinden</target>
+            </trans-unit>
+            <trans-unit id="9gMwOTb">
+                <source>label.guided_project_social_google_reviews</source>
+                <target>Google-reviews lezen en tonen</target>
+            </trans-unit>
+            <trans-unit id="VIajr34">
+                <source>label.guided_project_social_instagram_connect</source>
+                <target>Instagram zonder pagina verbinden</target>
+            </trans-unit>
+            <trans-unit id="M.lArB1">
+                <source>label.guided_project_social_linkedin_connect</source>
+                <target>LinkedIn verbinden</target>
+            </trans-unit>
+            <trans-unit id="__S_HiT">
+                <source>label.guided_project_social_links</source>
+                <target>Links naar uw netwerken plaatsen</target>
+            </trans-unit>
+            <trans-unit id="vmn9fNr">
+                <source>label.guided_project_social_meta_connect</source>
+                <target>Facebook-pagina en Instagram verbinden</target>
+            </trans-unit>
+            <trans-unit id="gd7_sA.">
+                <source>label.guided_project_social_pinterest_connect</source>
+                <target>Pinterest verbinden</target>
+            </trans-unit>
+            <trans-unit id="Wh.sgxE">
+                <source>label.guided_project_social_posts</source>
+                <target>Nalezen en publiceren op uw netwerken</target>
+            </trans-unit>
+            <trans-unit id="xnZAeX8">
+                <source>label.guided_project_social_series</source>
+                <target>Berichtenreeks genereren</target>
+            </trans-unit>
+            <trans-unit id="QAWYjtj">
+                <source>label.guided_project_social_share_buttons</source>
+                <target>Deelknoppen instellen</target>
+            </trans-unit>
+            <trans-unit id="FWLJ19H">
+                <source>label.guided_project_social_slots</source>
+                <target>Communicatieplan bijhouden</target>
+            </trans-unit>
+            <trans-unit id="K_sxbNO">
+                <source>label.guided_project_social_tiktok_connect</source>
+                <target>TikTok verbinden</target>
+            </trans-unit>
+            <trans-unit id="iENBvgq">
+                <source>label.guided_project_social_youtube_connect</source>
+                <target>YouTube-kanaal verbinden</target>
+            </trans-unit>
+            <trans-unit id="FCqhtF4">
+                <source>label.guided_step_social_bluesky_connect</source>
+                <target>Start de verbinding</target>
+            </trans-unit>
+            <trans-unit id="WAKi3s4">
+                <source>label.guided_step_social_bluesky_handle</source>
+                <target>Geef het account op</target>
+            </trans-unit>
+            <trans-unit id="AU4DMuj">
+                <source>label.guided_step_social_bluesky_outdated</source>
+                <target>Verbind zo nodig opnieuw</target>
+            </trans-unit>
+            <trans-unit id="lfXvHb6">
+                <source>label.guided_step_social_calendar_drafts</source>
+                <target>Keur alles in één keer goed</target>
+            </trans-unit>
+            <trans-unit id="TL21sYA">
+                <source>label.guided_step_social_calendar_feed</source>
+                <target>Abonneren vanuit een agenda</target>
+            </trans-unit>
+            <trans-unit id="CF6D8_T">
+                <source>label.guided_step_social_calendar_move</source>
+                <target>Verplaats een bericht</target>
+            </trans-unit>
+            <trans-unit id="vTQDiCm">
+                <source>label.guided_step_social_calendar_networks</source>
+                <target>Kies de netwerken</target>
+            </trans-unit>
+            <trans-unit id="k.rSJli">
+                <source>label.guided_step_social_calendar_new</source>
+                <target>Schrijf een bericht</target>
+            </trans-unit>
+            <trans-unit id="a8cneSW">
+                <source>label.guided_step_social_calendar_open</source>
+                <target>Open de kalender</target>
+            </trans-unit>
+            <trans-unit id="9fHDZ.c">
+                <source>label.guided_step_social_calendar_panel</source>
+                <target>Open een bericht</target>
+            </trans-unit>
+            <trans-unit id="7.d72qh">
+                <source>label.guided_step_social_calendar_texts</source>
+                <target>Verbeter de teksten</target>
+            </trans-unit>
+            <trans-unit id="cDFiImd">
+                <source>label.guided_step_social_comments_days</source>
+                <target>Stel de duur van het volgen in</target>
+            </trans-unit>
+            <trans-unit id="VxEP_J1">
+                <source>label.guided_step_social_comments_email</source>
+                <target>Lees de e-mail</target>
+            </trans-unit>
+            <trans-unit id="tVdTpfQ">
+                <source>label.guided_step_social_connections_open</source>
+                <target>Open de verbindingen</target>
+            </trans-unit>
+            <trans-unit id="WWlxIlv">
+                <source>label.guided_step_social_google_connect</source>
+                <target>Start de verbinding</target>
+            </trans-unit>
+            <trans-unit id="mAuOzTf">
+                <source>label.guided_step_social_google_credentials</source>
+                <target>Vul de twee OAuth-sleutels in</target>
+            </trans-unit>
+            <trans-unit id="jO4qa1.">
+                <source>label.guided_step_social_google_display</source>
+                <target>Toon de reviews op een pagina</target>
+            </trans-unit>
+            <trans-unit id="zE1MrrB">
+                <source>label.guided_step_social_google_hide</source>
+                <target>Verberg een review</target>
+            </trans-unit>
+            <trans-unit id="drgfQ6H">
+                <source>label.guided_step_social_google_posts</source>
+                <target>Publiceer op het profiel, bericht per bericht</target>
+            </trans-unit>
+            <trans-unit id="ilGA6aD">
+                <source>label.guided_step_social_google_prerequisites</source>
+                <target>Bereid de toegang bij Google voor</target>
+            </trans-unit>
+            <trans-unit id="cZJLDf8">
+                <source>label.guided_step_social_google_reply</source>
+                <target>Antwoord op een review</target>
+            </trans-unit>
+            <trans-unit id="SupTUqT">
+                <source>label.guided_step_social_google_reviews</source>
+                <target>Lees de geïmporteerde reviews</target>
+            </trans-unit>
+            <trans-unit id="oqWYK8u">
+                <source>label.guided_step_social_google_sync</source>
+                <target>Laat de synchronisatie de rest doen</target>
+            </trans-unit>
+            <trans-unit id="m2ayELo">
+                <source>label.guided_step_social_instagram_connect</source>
+                <target>Machtig het account</target>
+            </trans-unit>
+            <trans-unit id=".CR3q_I">
+                <source>label.guided_step_social_instagram_credentials</source>
+                <target>Voer de twee sleutels in</target>
+            </trans-unit>
+            <trans-unit id="Ja1bSVB">
+                <source>label.guided_step_social_instagram_prerequisites</source>
+                <target>Stel Instagram in de Meta-app in</target>
+            </trans-unit>
+            <trans-unit id="Qr2OOFV">
+                <source>label.guided_step_social_linkedin_connect</source>
+                <target>Start de verbinding</target>
+            </trans-unit>
+            <trans-unit id="vKAjE7P">
+                <source>label.guided_step_social_linkedin_credentials</source>
+                <target>Vul de twee sleutels van de app in</target>
+            </trans-unit>
+            <trans-unit id="n1.S19b">
+                <source>label.guided_step_social_linkedin_prerequisites</source>
+                <target>Maak de LinkedIn-app aan</target>
+            </trans-unit>
+            <trans-unit id="xNJPblz">
+                <source>label.guided_step_social_links_display_label</source>
+                <target>Kies of de naam van het netwerk wordt getoond</target>
+            </trans-unit>
+            <trans-unit id="PjuQ1t4">
+                <source>label.guided_step_social_links_edit</source>
+                <target>Open de lijst</target>
+            </trans-unit>
+            <trans-unit id="bVVoZ2.">
+                <source>label.guided_step_social_links_entries</source>
+                <target>Voeg een netwerk toe</target>
+            </trans-unit>
+            <trans-unit id="3ATLUxM">
+                <source>label.guided_step_social_links_icon_style</source>
+                <target>Kies de stijl van de pictogrammen</target>
+            </trans-unit>
+            <trans-unit id="Hvrgr.T">
+                <source>label.guided_step_social_links_intro</source>
+                <target>Voeg een inleidende zin toe</target>
+            </trans-unit>
+            <trans-unit id="X38SgbN">
+                <source>label.guided_step_social_links_open</source>
+                <target>Open de sociale netwerken</target>
+            </trans-unit>
+            <trans-unit id="pHgHpAK">
+                <source>label.guided_step_social_links_place</source>
+                <target>Plaats ze op de site</target>
+            </trans-unit>
+            <trans-unit id="VwEvHxL">
+                <source>label.guided_step_social_links_save</source>
+                <target>Opslaan</target>
+            </trans-unit>
+            <trans-unit id="hkmOdgD">
+                <source>label.guided_step_social_meta_connect</source>
+                <target>Start de verbinding</target>
+            </trans-unit>
+            <trans-unit id="Ahhq3XF">
+                <source>label.guided_step_social_meta_credentials</source>
+                <target>Vul de twee sleutels van de app in</target>
+            </trans-unit>
+            <trans-unit id="BzznW61">
+                <source>label.guided_step_social_meta_prerequisites</source>
+                <target>Maak de Meta-app aan</target>
+            </trans-unit>
+            <trans-unit id="3zgWo9F">
+                <source>label.guided_step_social_pinterest_board</source>
+                <target>Kies het bord</target>
+            </trans-unit>
+            <trans-unit id="Jgkpl7L">
+                <source>label.guided_step_social_pinterest_connect</source>
+                <target>Start de verbinding</target>
+            </trans-unit>
+            <trans-unit id="Em24tUV">
+                <source>label.guided_step_social_pinterest_credentials</source>
+                <target>Vul de twee sleutels van de app in</target>
+            </trans-unit>
+            <trans-unit id="VXe0gNo">
+                <source>label.guided_step_social_pinterest_prerequisites</source>
+                <target>Maak de Pinterest-app aan</target>
+            </trans-unit>
+            <trans-unit id="bIP872E">
+                <source>label.guided_step_social_posts_approve</source>
+                <target>Goedkeuren</target>
+            </trans-unit>
+            <trans-unit id="XkyAGQR">
+                <source>label.guided_step_social_posts_change_content</source>
+                <target>Inhoud wijzigen</target>
+            </trans-unit>
+            <trans-unit id="cC4fId_">
+                <source>label.guided_step_social_posts_comment</source>
+                <target>Voeg een eerste reactie toe</target>
+            </trans-unit>
+            <trans-unit id="9zRMIWa">
+                <source>label.guided_step_social_posts_edit</source>
+                <target>Lees de teksten na</target>
+            </trans-unit>
+            <trans-unit id="fvKKV3M">
+                <source>label.guided_step_social_posts_medias</source>
+                <target>Voeg foto’s of een video toe</target>
+            </trans-unit>
+            <trans-unit id="P_m5tZm">
+                <source>label.guided_step_social_posts_networks</source>
+                <target>Kies de netwerken</target>
+            </trans-unit>
+            <trans-unit id="WTphy6s">
+                <source>label.guided_step_social_posts_open</source>
+                <target>Open de kalender</target>
+            </trans-unit>
+            <trans-unit id="P0gG9kM">
+                <source>label.guided_step_social_posts_planned_at</source>
+                <target>Kies de datum</target>
+            </trans-unit>
+            <trans-unit id="2IN5mPN">
+                <source>label.guided_step_social_posts_prepare</source>
+                <target>Bereid voor vanaf een adres</target>
+            </trans-unit>
+            <trans-unit id="SPmUXau">
+                <source>label.guided_step_social_posts_publish</source>
+                <target>Publiceren</target>
+            </trans-unit>
+            <trans-unit id="P5REh5X">
+                <source>label.guided_step_social_posts_reshare</source>
+                <target>Deel opnieuw op uw profiel</target>
+            </trans-unit>
+            <trans-unit id="M9j6s0Y">
+                <source>label.guided_step_social_posts_save</source>
+                <target>Opslaan</target>
+            </trans-unit>
+            <trans-unit id="IhPZtGG">
+                <source>label.guided_step_social_posts_series</source>
+                <target>Reeks genereren</target>
+            </trans-unit>
+            <trans-unit id="8rAjvT7">
+                <source>label.guided_step_social_posts_story</source>
+                <target>Publiceer ook als story</target>
+            </trans-unit>
+            <trans-unit id="JFghIOt">
+                <source>label.guided_step_social_posts_youtube_options</source>
+                <target>Geef aan of de YouTube-video voor kinderen is</target>
+            </trans-unit>
+            <trans-unit id="OSuwsuF">
+                <source>label.guided_step_social_series_approve_picked</source>
+                <target>Selectie goedkeuren</target>
+            </trans-unit>
+            <trans-unit id="zOe8TYJ">
+                <source>label.guided_step_social_series_delete</source>
+                <target>Reeks verwijderen</target>
+            </trans-unit>
+            <trans-unit id="KrkNKln">
+                <source>label.guided_step_social_series_ended</source>
+                <target>Vind een beëindigde reeks terug</target>
+            </trans-unit>
+            <trans-unit id="auA9NI7">
+                <source>label.guided_step_social_series_frequency</source>
+                <target>Kies het ritme</target>
+            </trans-unit>
+            <trans-unit id="2T0pkTO">
+                <source>label.guided_step_social_series_generate</source>
+                <target>Concepten genereren</target>
+            </trans-unit>
+            <trans-unit id="7D1JXLf">
+                <source>label.guided_step_social_series_media</source>
+                <target>Voeg een foto of een video toe</target>
+            </trans-unit>
+            <trans-unit id="_PTnfm9">
+                <source>label.guided_step_social_series_mode</source>
+                <target>Kies de teksten</target>
+            </trans-unit>
+            <trans-unit id="MrMnSQv">
+                <source>label.guided_step_social_series_open</source>
+                <target>Open het genereren</target>
+            </trans-unit>
+            <trans-unit id="K1iVkKH">
+                <source>label.guided_step_social_series_open_panel</source>
+                <target>Open een bericht van de reeks</target>
+            </trans-unit>
+            <trans-unit id="T2cR_XR">
+                <source>label.guided_step_social_series_prolong</source>
+                <target>Reeks verlengen</target>
+            </trans-unit>
+            <trans-unit id="hccR_22">
+                <source>label.guided_step_social_series_review</source>
+                <target>Lees de reeks na</target>
+            </trans-unit>
+            <trans-unit id="G5A1L8U">
+                <source>label.guided_step_social_series_text</source>
+                <target>Schrijf de tekst</target>
+            </trans-unit>
+            <trans-unit id="GHatm_S">
+                <source>label.guided_step_social_share_buttons_anchor</source>
+                <target>Geef de balk een naam</target>
+            </trans-unit>
+            <trans-unit id="eSKLNGw">
+                <source>label.guided_step_social_share_buttons_check</source>
+                <target>Controleer op een pagina</target>
+            </trans-unit>
+            <trans-unit id="Vk569UO">
+                <source>label.guided_step_social_share_buttons_display_intro</source>
+                <target>Kies of de uitnodigingszin wordt getoond</target>
+            </trans-unit>
+            <trans-unit id="mMv1zf_">
+                <source>label.guided_step_social_share_buttons_edit</source>
+                <target>Open de instellingen</target>
+            </trans-unit>
+            <trans-unit id="pTxyhi3">
+                <source>label.guided_step_social_share_buttons_fill</source>
+                <target>Kies de opvulling</target>
+            </trans-unit>
+            <trans-unit id="88vw93b">
+                <source>label.guided_step_social_share_buttons_networks</source>
+                <target>Kies de netwerken</target>
+            </trans-unit>
+            <trans-unit id="WKTLxCm">
+                <source>label.guided_step_social_share_buttons_open</source>
+                <target>Open de deelinstellingen</target>
+            </trans-unit>
+            <trans-unit id="YIUIIz9">
+                <source>label.guided_step_social_share_buttons_save</source>
+                <target>Opslaan</target>
+            </trans-unit>
+            <trans-unit id="YskjhFu">
+                <source>label.guided_step_social_share_buttons_shape</source>
+                <target>Kies de vorm</target>
+            </trans-unit>
+            <trans-unit id="xWe8GeB">
+                <source>label.guided_step_social_slots_highlights</source>
+                <target>Hoogtepunt toevoegen</target>
+            </trans-unit>
+            <trans-unit id="EFL00Z1">
+                <source>label.guided_step_social_slots_instructions</source>
+                <target>Schrijf de instructie</target>
+            </trans-unit>
+            <trans-unit id="gQpCmqi">
+                <source>label.guided_step_social_slots_new</source>
+                <target>Voeg een tijdslot toe</target>
+            </trans-unit>
+            <trans-unit id="hf7HiQU">
+                <source>label.guided_step_social_slots_open</source>
+                <target>Open het communicatieplan</target>
+            </trans-unit>
+            <trans-unit id="FgWbhhH">
+                <source>label.guided_step_social_slots_relay</source>
+                <target>Lijn de concepten opnieuw uit</target>
+            </trans-unit>
+            <trans-unit id="A1NoepV">
+                <source>label.guided_step_social_slots_series</source>
+                <target>Koppel een reeks</target>
+            </trans-unit>
+            <trans-unit id="a5R1HzE">
+                <source>label.guided_step_social_tiktok_connect</source>
+                <target>Start de verbinding</target>
+            </trans-unit>
+            <trans-unit id="2jIg5Ds">
+                <source>label.guided_step_social_tiktok_credentials</source>
+                <target>Vul de twee sleutels van de app in</target>
+            </trans-unit>
+            <trans-unit id="h_KwCrF">
+                <source>label.guided_step_social_tiktok_options</source>
+                <target>Maak de TikTok-keuzes van elk bericht</target>
+            </trans-unit>
+            <trans-unit id="v9cLa_x">
+                <source>label.guided_step_social_tiktok_prerequisites</source>
+                <target>Maak de TikTok-app aan</target>
+            </trans-unit>
+            <trans-unit id="DYt2MRn">
+                <source>label.guided_step_social_youtube_connect</source>
+                <target>Start de verbinding</target>
+            </trans-unit>
+            <trans-unit id="ZjuJYl5">
+                <source>label.guided_step_social_youtube_credentials</source>
+                <target>Vul de client en de instelling voor kinderen in</target>
+            </trans-unit>
+            <trans-unit id=".diy02V">
+                <source>label.guided_step_social_youtube_prerequisites</source>
+                <target>Open de Google-client voor YouTube</target>
+            </trans-unit>
+            <trans-unit id="lqEFtzf">
+                <source>label.icon</source>
+                <target>Pictogram</target>
+            </trans-unit>
+            <trans-unit id="6oOiQbB">
+                <source>label.icon_style</source>
+                <target>Stijl van de pictogrammen</target>
+            </trans-unit>
+            <trans-unit id="JYZqOsl">
+                <source>label.icon_style_colored</source>
+                <target>Gekleurde versie</target>
+            </trans-unit>
+            <trans-unit id="M_AiKSK">
+                <source>label.icon_style_minimal</source>
+                <target>Minimalistisch (neutraal pictogram)</target>
+            </trans-unit>
+            <trans-unit id="eu0IPxW">
+                <source>label.icon_style_outline</source>
+                <target>Omtrek</target>
+            </trans-unit>
+            <trans-unit id="eTKzqbN">
+                <source>label.icon_style_text</source>
+                <target>Alleen tekst</target>
+            </trans-unit>
+            <trans-unit id="KowqnWD">
+                <source>label.info_bluesky_connect</source>
+                <target>Koppelt de site aan uw Bluesky-account: u staat de toegang toe op Bluesky, zonder een app aan te maken of een wachtwoord in te voeren. Eén keer te doen, en opnieuw als de toegang wordt ingetrokken.</target>
+            </trans-unit>
+            <trans-unit id="stDBjT.">
+                <source>label.info_google_connect</source>
+                <target>Machtigt de site om de reviews van uw Google-bedrijfsprofiel te lezen, erop te antwoorden en er de berichten te publiceren waarbij u het aanvinkt.</target>
+            </trans-unit>
+            <trans-unit id="8MsrPrS">
+                <source>label.info_google_not_configured</source>
+                <target>Vul eerst de ID en het geheim van de Google-OAuth-client in de configuratie in (“social-google-oauth-client-id” en “social-google-oauth-client-secret”).</target>
+            </trans-unit>
+            <trans-unit id="jhpef3t">
+                <source>label.info_instagram_connect</source>
+                <target>Koppelt de site aan een professioneel Instagram-account zonder Facebook-pagina, voor een account dat Meta niet aan een pagina wil koppelen. Eenmaal verbonden vervangt het het account dat aan de pagina is gekoppeld. Het token wordt elke nacht vernieuwd.</target>
+            </trans-unit>
+            <trans-unit id="0cTMFAS">
+                <source>label.info_linkedin_connect</source>
+                <target>Koppelt de site aan uw persoonlijke LinkedIn-profiel, of aan een pagina die u beheert met een aparte app. Bij een pagina wordt de toegang een jaar lang vanzelf vernieuwd; bij een profiel duurt hij 60 dagen: verbind opnieuw voordat hij verloopt.</target>
+            </trans-unit>
+            <trans-unit id="95gY_Ya">
+                <source>label.info_linkedin_not_configured</source>
+                <target>Vul eerst de ID en het geheim van de LinkedIn-app in de configuratie in (“social-linkedin-client-id” en “social-linkedin-client-secret”).</target>
+            </trans-unit>
+            <trans-unit id="QtqwtAv">
+                <source>label.info_meta_connect</source>
+                <target>Koppelt de site aan uw Facebook-pagina en het bijbehorende professionele Instagram-account: één keer te doen, en opnieuw als de toegang wordt ingetrokken. Is de naam van het Instagram-account gewijzigd, verbind dan opnieuw om de link bij te werken.</target>
+            </trans-unit>
+            <trans-unit id="to_3wK2">
+                <source>label.info_meta_not_configured</source>
+                <target>Vul eerst de ID en het geheim van de Meta-app in de configuratie in (“social-meta-app-id” en “social-meta-app-secret”).</target>
+            </trans-unit>
+            <trans-unit id="C_Ulqfe">
+                <source>label.info_no_connected_network</source>
+                <target>Er is nog geen netwerk verbonden: zolang dat zo is, wordt er niets gepubliceerd.</target>
+            </trans-unit>
+            <trans-unit id="QGfKhEv">
+                <source>label.info_pinterest_connect</source>
+                <target>Koppelt de site aan een zakelijk Pinterest-account: elk bericht wordt een pin, met zijn afbeelding of video en zijn link, op het gekozen bord. De tokens worden elke nacht vanzelf vernieuwd.</target>
+            </trans-unit>
+            <trans-unit id="tu1qmPl">
+                <source>label.info_pinterest_not_configured</source>
+                <target>Vul eerst de ID en het geheim van de Pinterest-app in de configuratie in (“social-pinterest-client-id” en “social-pinterest-client-secret”).</target>
+            </trans-unit>
+            <trans-unit id="lZ1hyGi">
+                <source>label.info_share_buttons_disabled</source>
+                <target>De deelknoppen zijn voor de hele site uitgeschakeld: geen enkele pagina toont ze, deze instellingen hebben dus voorlopig geen effect.</target>
+            </trans-unit>
+            <trans-unit id="AuLTjz5">
+                <source>label.info_share_buttons_settings</source>
+                <target>Standaardnetwerken en -stijl van de deelknoppen - één enkele set, per pagina te overschrijven met het blok “share_buttons_display”. Wijzig de actieve netwerken, hun volgorde en de weergavestijl.</target>
+            </trans-unit>
+            <trans-unit id="k1q7HYe">
+                <source>label.info_social_calendar</source>
+                <target>De kalender van de berichten: wat is verschenen, en elk komend bericht op zijn datum en tijdstip. Klik op een bericht om het te openen, goed te keuren of meteen te publiceren; de knoppen bovenaan maken er een aan, bereiden het voor vanaf een adres, genereren een reeks, openen de reeksen of de goed te keuren concepten.</target>
+            </trans-unit>
+            <trans-unit id="G03WcyU">
+                <source>label.info_social_connections</source>
+                <target>De netwerken waarmee de site verbinding maakt. Eenmaal verbonden ontvangen ze de berichten die in de “Kalender” zijn voorbereid, zonder dat u nog iets hoeft in te schakelen. Google geeft toegang tot de reviews van uw bedrijfsprofiel.</target>
+            </trans-unit>
+            <trans-unit id="CJ1xpE7">
+                <source>label.info_social_content_change</source>
+                <target>“%title%”: laat andere inhoud uit dezelfde categorie loten, of kies er een uit wat niet gereserveerd of gepubliceerd is. De oude wordt vrijgegeven.</target>
+            </trans-unit>
+            <trans-unit id="Rj7wVTQ">
+                <source>label.info_social_drafts_review</source>
+                <target>Alle komende berichten tot de gekozen dag, uit alle reeksen, dag voor dag: elk nagelezen, de netwerken aangevinkt, en daarna apart, met de selectie of allemaal samen goedgekeurd.</target>
+            </trans-unit>
+            <trans-unit id="UuyJ_zq">
+                <source>label.info_social_highlights</source>
+                <target>De datums die tellen voor de site, eenmalig of elk jaar: het plan van de komende dagen meldt welke nog geen bericht hebben.</target>
+            </trans-unit>
+            <trans-unit id="lvU0n1T">
+                <source>label.info_social_linkedin_page</source>
+                <target>Dit LinkedIn-account beheert meerdere pagina’s: kies die waarop de site publiceert.</target>
+            </trans-unit>
+            <trans-unit id="RKLGNte">
+                <source>label.info_social_links</source>
+                <target>Sociale netwerken in de voettekst van de pagina’s - één enkele set links. Bewerk de lijst om een sociaal netwerk toe te voegen, te verwijderen of te verplaatsen.</target>
+            </trans-unit>
+            <trans-unit id="LYuSraW">
+                <source>label.info_social_media_pick</source>
+                <target>Vink de foto’s of video’s van de site aan die u na de media van “%title%” wilt toevoegen. Een foto wordt als JPEG voor het bericht gekopieerd, een video blijft die van de site. Sla het bericht eerst op: wijzigingen die nog openstaan, worden niet overgenomen.</target>
+            </trans-unit>
+            <trans-unit id="eZ5rH.c">
+                <source>label.info_social_meta_page</source>
+                <target>Dit Facebook-account beheert meerdere pagina’s: kies die waarop de site publiceert. Het Instagram-account is dat wat Meta aan de pagina koppelt; wilt u een ander, wijzig dan die koppeling in Meta Business Suite en verbind daarna opnieuw.</target>
+            </trans-unit>
+            <trans-unit id="O2FzWfg">
+                <source>label.info_social_pinterest_board</source>
+                <target>Het account %name% heeft meerdere openbare borden: kies dat waarop de site pint.</target>
+            </trans-unit>
+            <trans-unit id="td4VA3T">
+                <source>label.info_social_post_prepare_url</source>
+                <target>Het adres van een pagina, van deze site of een andere: de titel, de samenvatting en de deelafbeelding ervan worden een bericht, om na te lezen voordat u publiceert.</target>
+            </trans-unit>
+            <trans-unit id="68T_uBv">
+                <source>label.info_social_series</source>
+                <target>Bereidt in één keer een reeks concepten voor, met een vaste tussentijd. Ze verschijnen in het rood op de kalender: lees ze na, verbeter ze en keur ze daarna één voor één of samen goed vanaf de pagina van de reeks. Is de reeks verschenen, genereer dan een nieuwe.</target>
+            </trans-unit>
+            <trans-unit id="eC05Jip">
+                <source>label.info_social_series_delete</source>
+                <target>“%title%”: %cancelled% nog niet verschenen bericht(en) verwijderd, %kept% al verschenen bericht(en) behouden buiten de reeks. Verwijderen is definitief.</target>
+            </trans-unit>
+            <trans-unit id="UQgKT5o">
+                <source>label.info_social_series_prolong</source>
+                <target>“%title%”: %count% concept(en) extra, met dezelfde instellingen, na het laatste bericht van %date%.</target>
+            </trans-unit>
+            <trans-unit id="6QJC8SM">
+                <source>label.info_social_series_review</source>
+                <target>De komende berichten van een reeks naast elkaar: elk nagelezen, de netwerken aangevinkt, en daarna apart of samen met de andere goedgekeurd.</target>
+            </trans-unit>
+            <trans-unit id="TwS1CzI">
+                <source>label.info_social_slots</source>
+                <target>De publicatietijdsloten van de week. Klik op een tijdslot om het te openen.</target>
+            </trans-unit>
+            <trans-unit id="WjZtbyj">
+                <source>label.info_tiktok_connect</source>
+                <target>Koppelt de site aan een TikTok-account: de video van elk bericht wordt er gepubliceerd, met de tekst als bijschrift en met de keuzes die TikTok op het scherm van het bericht vraagt. De tokens worden elke nacht vanzelf vernieuwd.</target>
+            </trans-unit>
+            <trans-unit id="Q9cY5V4">
+                <source>label.info_tiktok_not_configured</source>
+                <target>Vul eerst de sleutel en het geheim van de TikTok-app in de configuratie in (“social-tiktok-client-key” en “social-tiktok-client-secret”).</target>
+            </trans-unit>
+            <trans-unit id="E9Dv0_T">
+                <source>label.info_youtube_connect</source>
+                <target>Koppelt de site aan een YouTube-kanaal: een bericht met een video wordt er naartoe gestuurd, als Short wanneer de video verticaal is en minder dan drie minuten duurt.</target>
+            </trans-unit>
+            <trans-unit id="04m7CjR">
+                <source>label.info_youtube_not_configured</source>
+                <target>Vul eerst de ID en het geheim van de Google-OAuth-client in de configuratie in (“social-google-oauth-client-id” en “social-google-oauth-client-secret”), dezelfde client als voor het Google-bedrijfsprofiel.</target>
+            </trans-unit>
+            <trans-unit id="YtqDGiK">
+                <source>label.intro</source>
+                <target>Inleidende tekst</target>
+            </trans-unit>
+            <trans-unit id="4f9lXsG">
+                <source>label.intro_help</source>
+                <target>Gecentreerd boven de pictogrammen getoond. Laat u dit leeg, dan wordt er niets getoond.</target>
+            </trans-unit>
+            <trans-unit id="y.9x3G.">
+                <source>label.label</source>
+                <target>Label</target>
+            </trans-unit>
+            <trans-unit id="FBmE4L8">
+                <source>label.link_copied</source>
+                <target>Link gekopieerd</target>
+            </trans-unit>
+            <trans-unit id="qW0z.EV">
+                <source>label.network</source>
+                <target>Netwerk</target>
+            </trans-unit>
+            <trans-unit id="duvrD74">
+                <source>label.network_bluesky</source>
+                <target>Bluesky</target>
+            </trans-unit>
+            <trans-unit id="D77Jgwt">
+                <source>label.network_google</source>
+                <target>Google-bedrijfsprofiel</target>
+            </trans-unit>
+            <trans-unit id="CUspUFH">
+                <source>label.network_instagram</source>
+                <target>Instagram zonder pagina</target>
+            </trans-unit>
+            <trans-unit id="aMSshQf">
+                <source>label.network_linkedin</source>
+                <target>LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="BgAx0DX">
+                <source>label.network_meta</source>
+                <target>Facebook en Instagram</target>
+            </trans-unit>
+            <trans-unit id="MnnG0dN">
+                <source>label.network_not_connected</source>
+                <target>%network% (niet verbonden)</target>
+            </trans-unit>
+            <trans-unit id="o71OlA1">
+                <source>label.network_off</source>
+                <target>niet verbonden</target>
+            </trans-unit>
+            <trans-unit id="tvLY2Yw">
+                <source>label.network_pinterest</source>
+                <target>Pinterest</target>
+            </trans-unit>
+            <trans-unit id="SBF0gXI">
+                <source>label.network_tiktok</source>
+                <target>TikTok</target>
+            </trans-unit>
+            <trans-unit id="ROhCU6T">
+                <source>label.network_youtube</source>
+                <target>YouTube</target>
+            </trans-unit>
+            <trans-unit id="NFkKnJC">
+                <source>label.networks</source>
+                <target>Netwerken</target>
+            </trans-unit>
+            <trans-unit id="Fa3jTj1">
+                <source>label.preview</source>
+                <target>Voorbeeld</target>
+            </trans-unit>
+            <trans-unit id="TRS_z2w">
+                <source>label.shape</source>
+                <target>Vorm</target>
+            </trans-unit>
+            <trans-unit id="SUMjBUS">
+                <source>label.shape_circle</source>
+                <target>Cirkel</target>
+            </trans-unit>
+            <trans-unit id="29fwXaP">
+                <source>label.shape_ellipse</source>
+                <target>Ellips</target>
+            </trans-unit>
+            <trans-unit id="OKH2tFU">
+                <source>label.shape_rounded</source>
+                <target>Afgerond</target>
+            </trans-unit>
+            <trans-unit id="5MAcXvo">
+                <source>label.shape_square</source>
+                <target>Vierkant</target>
+            </trans-unit>
+            <trans-unit id=".NVRNIf">
+                <source>label.shape_wide</source>
+                <target>Breed</target>
+            </trans-unit>
+            <trans-unit id="evThGHm">
+                <source>label.share_buttons_enable</source>
+                <target>Inschakelen</target>
+            </trans-unit>
+            <trans-unit id="QGQ5OoP">
+                <source>label.share_buttons_settings</source>
+                <target>Deelknoppen</target>
+            </trans-unit>
+            <trans-unit id="HxmLC3v">
+                <source>label.share_intro</source>
+                <target>Vond u deze pagina leuk? Deel hem!</target>
+            </trans-unit>
+            <trans-unit id="YKoIXTJ">
+                <source>label.share_on</source>
+                <target>Delen op %network%</target>
+            </trans-unit>
+            <trans-unit id="ihLkvSa">
+                <source>label.social</source>
+                <target>Social</target>
+            </trans-unit>
+            <trans-unit id="sEl8agd">
+                <source>label.social_calendar</source>
+                <target>Kalender</target>
+            </trans-unit>
+            <trans-unit id="s2WL6hD">
+                <source>label.social_calendar_approve_series</source>
+                <target>Reeks goedkeuren (%count%)</target>
+            </trans-unit>
+            <trans-unit id="bSspzgN">
+                <source>label.social_calendar_close</source>
+                <target>Sluiten</target>
+            </trans-unit>
+            <trans-unit id="7W.yGmo">
+                <source>label.social_calendar_day</source>
+                <target>Dag</target>
+            </trans-unit>
+            <trans-unit id="sUdZ_OX">
+                <source>label.social_calendar_delete</source>
+                <target>Verwijderen</target>
+            </trans-unit>
+            <trans-unit id="hYDcRDD">
+                <source>label.social_calendar_delete_confirm</source>
+                <target>Dit bericht verwijderen? Het wordt dan niet verzonden.</target>
+            </trans-unit>
+            <trans-unit id="Cc91PTx">
+                <source>label.social_calendar_dialog_cancel</source>
+                <target>Annuleren</target>
+            </trans-unit>
+            <trans-unit id="N.h9cl0">
+                <source>label.social_calendar_dialog_close</source>
+                <target>OK</target>
+            </trans-unit>
+            <trans-unit id="k7nV2Ju">
+                <source>label.social_calendar_dialog_confirm</source>
+                <target>Bevestigen</target>
+            </trans-unit>
+            <trans-unit id="l0Dqa_D">
+                <source>label.social_calendar_drag_hint</source>
+                <target>Dubbelklik op een komend uur, of op een dag in de maandweergave, om er een bericht te schrijven; sleep een bericht naar een ander uur of een andere dag om het te verplaatsen, de goedkeuring verandert niet.</target>
+            </trans-unit>
+            <trans-unit id="6NlEPFx">
+                <source>label.social_calendar_drop</source>
+                <target>Zet hier afbeeldingen of video’s neer, of klik om ze te kiezen</target>
+            </trans-unit>
+            <trans-unit id="Pf81mFx">
+                <source>label.social_calendar_duplicate</source>
+                <target>Dupliceren</target>
+            </trans-unit>
+            <trans-unit id="6zf3y2m">
+                <source>label.social_calendar_edit_texts</source>
+                <target>Volledig scherm</target>
+            </trans-unit>
+            <trans-unit id="mGq6bLy">
+                <source>label.social_calendar_feed</source>
+                <target>Abonneren vanuit een agenda (Outlook, Evolution, Google Agenda)</target>
+            </trans-unit>
+            <trans-unit id="xkmGyUz">
+                <source>label.social_calendar_feed_create</source>
+                <target>Adres aanmaken</target>
+            </trans-unit>
+            <trans-unit id="hK45uK1">
+                <source>label.social_calendar_feed_renew</source>
+                <target>Adres vernieuwen</target>
+            </trans-unit>
+            <trans-unit id="9jS6kqH">
+                <source>label.social_calendar_has_video</source>
+                <target>Er hoort een video bij</target>
+            </trans-unit>
+            <trans-unit id="GP4H_YZ">
+                <source>label.social_calendar_media_play</source>
+                <target>Video afspelen</target>
+            </trans-unit>
+            <trans-unit id="ok5Kn2u">
+                <source>label.social_calendar_media_remove</source>
+                <target>Dit mediabestand verwijderen</target>
+            </trans-unit>
+            <trans-unit id="8DF.bv2">
+                <source>label.social_calendar_media_remove_confirm</source>
+                <target>Dit mediabestand uit het bericht verwijderen?</target>
+            </trans-unit>
+            <trans-unit id="I.gKrUL">
+                <source>label.social_calendar_media_zoom</source>
+                <target>Groter bekijken</target>
+            </trans-unit>
+            <trans-unit id="quz2fN2">
+                <source>label.social_calendar_month</source>
+                <target>Maand</target>
+            </trans-unit>
+            <trans-unit id="o6LGnzr">
+                <source>label.social_calendar_move_failed</source>
+                <target>De verplaatsing is niet opgeslagen. De pagina wordt opnieuw geladen.</target>
+            </trans-unit>
+            <trans-unit id="kH3__25">
+                <source>label.social_calendar_new</source>
+                <target>Nieuw bericht</target>
+            </trans-unit>
+            <trans-unit id="NUU5AmN">
+                <source>label.social_calendar_next</source>
+                <target>Volgende</target>
+            </trans-unit>
+            <trans-unit id="7xBlqmM">
+                <source>label.social_calendar_open_failed</source>
+                <target>Dit bericht kon niet worden geopend: misschien is het ondertussen verwijderd.</target>
+            </trans-unit>
+            <trans-unit id="cr3425p">
+                <source>label.social_calendar_options_pending</source>
+                <target>De %network%-keuzes op het scherm van het bericht instellen</target>
+            </trans-unit>
+            <trans-unit id="m2MIvc9">
+                <source>label.social_calendar_panel_next</source>
+                <target>Volgend bericht van de reeks</target>
+            </trans-unit>
+            <trans-unit id="tHvvxwV">
+                <source>label.social_calendar_panel_previous</source>
+                <target>Vorig bericht van de reeks</target>
+            </trans-unit>
+            <trans-unit id="oZ_OaKV">
+                <source>label.social_calendar_plan</source>
+                <target>Opnieuw inplannen</target>
+            </trans-unit>
+            <trans-unit id="mVWRLZ8">
+                <source>label.social_calendar_plan_at</source>
+                <target>Bericht gepland op</target>
+            </trans-unit>
+            <trans-unit id="x_A7kw0">
+                <source>label.social_calendar_previous</source>
+                <target>Vorige</target>
+            </trans-unit>
+            <trans-unit id="S_ODLRf">
+                <source>label.social_calendar_retry</source>
+                <target>Opnieuw publiceren op %network%</target>
+            </trans-unit>
+            <trans-unit id="ceizl1c">
+                <source>label.social_calendar_retry_comment</source>
+                <target>Reactie opnieuw verzenden naar %network%</target>
+            </trans-unit>
+            <trans-unit id="rQdsc_U">
+                <source>label.social_calendar_retry_failed</source>
+                <target>Het bericht kon niet opnieuw worden verzonden.</target>
+            </trans-unit>
+            <trans-unit id="3xEccVy">
+                <source>label.social_calendar_retry_nothing</source>
+                <target>Niets opnieuw te verzenden naar dit netwerk: laad de pagina opnieuw.</target>
+            </trans-unit>
+            <trans-unit id="IlTsjzj">
+                <source>label.social_calendar_retry_reshare</source>
+                <target>Opnieuw delen op %network% nogmaals proberen</target>
+            </trans-unit>
+            <trans-unit id="rVjecu_">
+                <source>label.social_calendar_retry_story</source>
+                <target>Story opnieuw verzenden naar %network%</target>
+            </trans-unit>
+            <trans-unit id="Tbz6Hmi">
+                <source>label.social_calendar_save_networks</source>
+                <target>Netwerken opslaan</target>
+            </trans-unit>
+            <trans-unit id="D8RSkan">
+                <source>label.social_calendar_save_texts</source>
+                <target>Teksten opslaan</target>
+            </trans-unit>
+            <trans-unit id="Oh3g0mi">
+                <source>label.social_calendar_series_view</source>
+                <target>Reeks bekijken</target>
+            </trans-unit>
+            <trans-unit id="fjAINU5">
+                <source>label.social_calendar_shared_failed</source>
+                <target>Niet gelezen gedeelde kalenders: %count%</target>
+            </trans-unit>
+            <trans-unit id="Gtmv2ay">
+                <source>label.social_calendar_shared_invalid</source>
+                <target>Feed van %site% onleesbaar</target>
+            </trans-unit>
+            <trans-unit id="Yhxhwl0">
+                <source>label.social_calendar_shared_malformed</source>
+                <target>Item “%site%” zonder geldig feedadres</target>
+            </trans-unit>
+            <trans-unit id="hr3egGJ">
+                <source>label.social_calendar_shared_refused</source>
+                <target>Kalender van %site%: adres geweigerd, opnieuw te kopiëren vanaf die site</target>
+            </trans-unit>
+            <trans-unit id="1SxQDNO">
+                <source>label.social_calendar_shared_unreachable</source>
+                <target>Kalender van %site% onbereikbaar</target>
+            </trans-unit>
+            <trans-unit id="q59uuo1">
+                <source>label.social_calendar_state_approved</source>
+                <target>Goedgekeurd</target>
+            </trans-unit>
+            <trans-unit id="XoPg4k5">
+                <source>label.social_calendar_state_draft</source>
+                <target>Goed te keuren</target>
+            </trans-unit>
+            <trans-unit id="T6Xt2Wg">
+                <source>label.social_calendar_state_failed</source>
+                <target>Mislukt</target>
+            </trans-unit>
+            <trans-unit id="gifHQBY">
+                <source>label.social_calendar_state_failed_on</source>
+                <target>Mislukt: %networks%</target>
+            </trans-unit>
+            <trans-unit id="1FWwu6R">
+                <source>label.social_calendar_state_published</source>
+                <target>Gepubliceerd</target>
+            </trans-unit>
+            <trans-unit id="yJ1wHuh">
+                <source>label.social_calendar_text_empty</source>
+                <target>de tekst mag niet leeg zijn.</target>
+            </trans-unit>
+            <trans-unit id=".wi1q9a">
+                <source>label.social_calendar_text_refused</source>
+                <target>%network%: %reason%</target>
+            </trans-unit>
+            <trans-unit id="Ai8R5VZ">
+                <source>label.social_calendar_texts_failed</source>
+                <target>De teksten zijn niet opgeslagen.</target>
+            </trans-unit>
+            <trans-unit id="PBdq0dl">
+                <source>label.social_calendar_texts_saved</source>
+                <target>Teksten opgeslagen.</target>
+            </trans-unit>
+            <trans-unit id="zGk8.GX">
+                <source>label.social_calendar_today</source>
+                <target>Vandaag</target>
+            </trans-unit>
+            <trans-unit id="6sKyWv4">
+                <source>label.social_calendar_upload_refused</source>
+                <target>%name%: dit bestand is geen geaccepteerde afbeelding of video, of het is niet volledig aangekomen. Er is niets toegevoegd.</target>
+            </trans-unit>
+            <trans-unit id="X6hDpRL">
+                <source>label.social_calendar_uploading</source>
+                <target>Bezig met uploaden…</target>
+            </trans-unit>
+            <trans-unit id="9cqH5Ke">
+                <source>label.social_calendar_week</source>
+                <target>Week</target>
+            </trans-unit>
+            <trans-unit id="J4QK2iR">
+                <source>label.social_connections</source>
+                <target>Verbindingen</target>
+            </trans-unit>
+            <trans-unit id="FPjmrw6">
+                <source>label.social_content_all_scopes</source>
+                <target>Alle categorieën</target>
+            </trans-unit>
+            <trans-unit id="hFURYrF">
+                <source>label.social_content_change</source>
+                <target>Inhoud wijzigen</target>
+            </trans-unit>
+            <trans-unit id="2RhuuI2">
+                <source>label.social_content_choose</source>
+                <target>Deze nemen</target>
+            </trans-unit>
+            <trans-unit id="uLb8Dsy">
+                <source>label.social_content_none</source>
+                <target>Geen vrije inhoud hier.</target>
+            </trans-unit>
+            <trans-unit id=".AP7YxM">
+                <source>label.social_content_redraw</source>
+                <target>Een andere loten</target>
+            </trans-unit>
+            <trans-unit id="CPMj.aO">
+                <source>label.social_drafts_due</source>
+                <target>Berichten binnen 24 uur met een netwerk dat nog concept is: %count%</target>
+            </trans-unit>
+            <trans-unit id="yjMBwsH">
+                <source>label.social_drafts_review</source>
+                <target>Goed te keuren concepten</target>
+            </trans-unit>
+            <trans-unit id="0fwXRbF">
+                <source>label.social_drafts_review_approve_all</source>
+                <target>Alles goedkeuren (%count%)</target>
+            </trans-unit>
+            <trans-unit id="FJUYCpZ">
+                <source>label.social_drafts_review_approve_all_confirm</source>
+                <target>Alle concepten van deze periode (%count%) goedkeuren, elk op zijn eigen moment?</target>
+            </trans-unit>
+            <trans-unit id="DM20_Gv">
+                <source>label.social_drafts_review_empty</source>
+                <target>Geen komend bericht in deze periode.</target>
+            </trans-unit>
+            <trans-unit id="U0MrjEY">
+                <source>label.social_drafts_review_menu</source>
+                <target>Goed te keuren concepten</target>
+            </trans-unit>
+            <trans-unit id="4x1kfEJ">
+                <source>label.social_drafts_review_period</source>
+                <target>Van %from% tot %until%: %to_approve% goed te keuren, %approved% goedgekeurd</target>
+            </trans-unit>
+            <trans-unit id="XGCvNAR">
+                <source>label.social_drafts_review_until</source>
+                <target>Tot en met</target>
+            </trans-unit>
+            <trans-unit id="FVl8DfW">
+                <source>label.social_drafts_review_until_submit</source>
+                <target>Tonen</target>
+            </trans-unit>
+            <trans-unit id="Uh22XWf">
+                <source>label.social_highlight_day</source>
+                <target>Dag</target>
+            </trans-unit>
+            <trans-unit id="M0PKvaS">
+                <source>label.social_highlight_edit</source>
+                <target>Hoogtepunt bewerken</target>
+            </trans-unit>
+            <trans-unit id="BFfb7um">
+                <source>label.social_highlight_instructions</source>
+                <target>Opdracht</target>
+            </trans-unit>
+            <trans-unit id="eLPze79">
+                <source>label.social_highlight_new</source>
+                <target>Hoogtepunt toevoegen</target>
+            </trans-unit>
+            <trans-unit id="YrmUdSx">
+                <source>label.social_highlight_title</source>
+                <target>Titel</target>
+            </trans-unit>
+            <trans-unit id="MgRvbn5">
+                <source>label.social_highlight_yearly</source>
+                <target>Elk jaar</target>
+            </trans-unit>
+            <trans-unit id="wuRGyoM">
+                <source>label.social_highlights</source>
+                <target>Hoogtepunten</target>
+            </trans-unit>
+            <trans-unit id="Mo2pr83">
+                <source>label.social_highlights_none</source>
+                <target>Nog geen hoogtepunt.</target>
+            </trans-unit>
+            <trans-unit id="hqYGPbp">
+                <source>label.social_linkedin_page</source>
+                <target>LinkedIn-pagina kiezen</target>
+            </trans-unit>
+            <trans-unit id="XCvVrcB">
+                <source>label.social_linkedin_page_current</source>
+                <target>Huidige pagina</target>
+            </trans-unit>
+            <trans-unit id="MBLODuu">
+                <source>label.social_linkedin_page_pick</source>
+                <target>Deze pagina kiezen</target>
+            </trans-unit>
+            <trans-unit id="Eyn1gXP">
+                <source>label.social_links</source>
+                <target>Sociale netwerken</target>
+            </trans-unit>
+            <trans-unit id="WW4VPUW">
+                <source>label.social_links_none</source>
+                <target>Nog geen link</target>
+            </trans-unit>
+            <trans-unit id="w1pJ779">
+                <source>label.social_media_alt</source>
+                <target>Beschrijving (alternatieve tekst)</target>
+            </trans-unit>
+            <trans-unit id="Z_lnag3">
+                <source>label.social_media_file</source>
+                <target>Bestand</target>
+            </trans-unit>
+            <trans-unit id="CbaMOYf">
+                <source>label.social_media_image_too_big</source>
+                <target>een foto is groter dan %max% MB</target>
+            </trans-unit>
+            <trans-unit id="bJsgnXw">
+                <source>label.social_media_network</source>
+                <target>Netwerk</target>
+            </trans-unit>
+            <trans-unit id="DDIce8Y">
+                <source>label.social_media_network_all</source>
+                <target>Alle netwerken</target>
+            </trans-unit>
+            <trans-unit id="LLCgoW3">
+                <source>label.social_media_network_unticked</source>
+                <target>niet meer aangevinkt</target>
+            </trans-unit>
+            <trans-unit id="f6SQAxN">
+                <source>label.social_media_no_mix</source>
+                <target>foto’s en video gaan niet samen in één bericht</target>
+            </trans-unit>
+            <trans-unit id="yL9PkO5">
+                <source>label.social_media_no_video</source>
+                <target>geen video</target>
+            </trans-unit>
+            <trans-unit id="jAaAgEa">
+                <source>label.social_media_one_video</source>
+                <target>één video per bericht</target>
+            </trans-unit>
+            <trans-unit id="dEEIWOF">
+                <source>label.social_media_pick</source>
+                <target>Toevoegen vanaf de site</target>
+            </trans-unit>
+            <trans-unit id="feTTKlo">
+                <source>label.social_media_pick_none</source>
+                <target>Geen media.</target>
+            </trans-unit>
+            <trans-unit id="t3sCURf">
+                <source>label.social_media_pick_search</source>
+                <target>Zoeken op titel</target>
+            </trans-unit>
+            <trans-unit id="4iYsdqL">
+                <source>label.social_media_pick_submit</source>
+                <target>Toevoegen aan het bericht</target>
+            </trans-unit>
+            <trans-unit id="wtfHnvu">
+                <source>label.social_media_position</source>
+                <target>Volgorde</target>
+            </trans-unit>
+            <trans-unit id="R0yQQrM">
+                <source>label.social_media_required</source>
+                <target>een foto of een video is verplicht</target>
+            </trans-unit>
+            <trans-unit id="QH5X4ep">
+                <source>label.social_media_too_many</source>
+                <target>hoogstens %max% foto’s</target>
+            </trans-unit>
+            <trans-unit id="RuMGVAu">
+                <source>label.social_media_video_required</source>
+                <target>Dit netwerk neemt alleen video’s aan: voeg er een toe aan het bericht.</target>
+            </trans-unit>
+            <trans-unit id="kXejKxZ">
+                <source>label.social_media_video_too_big</source>
+                <target>de video is groter dan %max% MB</target>
+            </trans-unit>
+            <trans-unit id="U70TJeB">
+                <source>label.social_media_video_too_long</source>
+                <target>de video duurt langer dan %max% min</target>
+            </trans-unit>
+            <trans-unit id="aFKhq.k">
+                <source>label.social_media_video_too_short</source>
+                <target>de video duurt korter dan %min% s</target>
+            </trans-unit>
+            <trans-unit id="Ehl11pZ">
+                <source>label.social_media_video_type</source>
+                <target>video alleen geaccepteerd als %types%</target>
+            </trans-unit>
+            <trans-unit id="kbi4aVg">
+                <source>label.social_meta_page</source>
+                <target>Pagina kiezen</target>
+            </trans-unit>
+            <trans-unit id="ywnN0CZ">
+                <source>label.social_meta_page_current</source>
+                <target>Huidige pagina</target>
+            </trans-unit>
+            <trans-unit id="Q9Z8sF0">
+                <source>label.social_meta_page_instagram_linked</source>
+                <target>Professioneel Instagram-account gekoppeld</target>
+            </trans-unit>
+            <trans-unit id="O.QWmc1">
+                <source>label.social_meta_page_pick</source>
+                <target>Deze pagina kiezen</target>
+            </trans-unit>
+            <trans-unit id="L3B3.jU">
+                <source>label.social_pinterest_board</source>
+                <target>Pinterest-bord kiezen</target>
+            </trans-unit>
+            <trans-unit id="Ic7_UrU">
+                <source>label.social_pinterest_board_current</source>
+                <target>Huidig bord</target>
+            </trans-unit>
+            <trans-unit id="iLpaHNv">
+                <source>label.social_pinterest_board_pick</source>
+                <target>Dit bord kiezen</target>
+            </trans-unit>
+            <trans-unit id="z6GkQvQ">
+                <source>label.social_plan_tone</source>
+                <target>Toon</target>
+            </trans-unit>
+            <trans-unit id="yn8Otuj">
+                <source>label.social_plan_tone_none</source>
+                <target>Geen toon bepaald: u stelt hem in de configuratie van de site in (social-ai-guidelines).</target>
+            </trans-unit>
+            <trans-unit id="tiqhi.Y">
+                <source>label.social_post</source>
+                <target>Bericht</target>
+            </trans-unit>
+            <trans-unit id="cCYS3xz">
+                <source>label.social_post_approve</source>
+                <target>Goedkeuren</target>
+            </trans-unit>
+            <trans-unit id="1K_xpba">
+                <source>label.social_post_comment</source>
+                <target>Eerste reactie</target>
+            </trans-unit>
+            <trans-unit id="BDnUgUx">
+                <source>label.social_post_created_at</source>
+                <target>Voorbereid op</target>
+            </trans-unit>
+            <trans-unit id="SKEd7Fa">
+                <source>label.social_post_failed_help</source>
+                <target>Geweigerd door het netwerk: %error%</target>
+            </trans-unit>
+            <trans-unit id="2vvsd7Y">
+                <source>label.social_post_locale</source>
+                <target>Taal</target>
+            </trans-unit>
+            <trans-unit id="3pF3BRH">
+                <source>label.social_post_medias</source>
+                <target>Foto’s en video’s</target>
+            </trans-unit>
+            <trans-unit id="kXR9uwq">
+                <source>label.social_post_minute_held</source>
+                <target>Dit moment is al bezet door “%title%”: twee berichten verschijnen nooit op dezelfde minuut.</target>
+            </trans-unit>
+            <trans-unit id="6O9YNYV">
+                <source>label.social_post_networks</source>
+                <target>Netwerken</target>
+            </trans-unit>
+            <trans-unit id=".4ENbZd">
+                <source>label.social_post_planned_at</source>
+                <target>Gepland op</target>
+            </trans-unit>
+            <trans-unit id="1wEVf6X">
+                <source>label.social_post_prepare</source>
+                <target>Voorbereiden</target>
+            </trans-unit>
+            <trans-unit id="Ajfb2GE">
+                <source>label.social_post_prepare_url</source>
+                <target>Vanaf een adres</target>
+            </trans-unit>
+            <trans-unit id="0b4w2zz">
+                <source>label.social_post_publish</source>
+                <target>Publiceren</target>
+            </trans-unit>
+            <trans-unit id="dW0chIk">
+                <source>label.social_post_repost_help</source>
+                <target>Deelt het bericht van %account% met de link van dit bericht opnieuw: deze tekst wordt nooit verzonden.</target>
+            </trans-unit>
+            <trans-unit id="pvdNhMC">
+                <source>label.social_post_reshare</source>
+                <target>Opnieuw delen op mijn profiel</target>
+            </trans-unit>
+            <trans-unit id="k5F77xT">
+                <source>label.social_post_retry</source>
+                <target>Bericht opnieuw verzenden</target>
+            </trans-unit>
+            <trans-unit id="kOWAu6X">
+                <source>label.social_post_retry_edit</source>
+                <target>Openen om te verbeteren</target>
+            </trans-unit>
+            <trans-unit id="Xl5hMfH">
+                <source>label.social_post_retry_none</source>
+                <target>Geen enkel netwerk heeft het geweigerd: niets opnieuw te verzenden.</target>
+            </trans-unit>
+            <trans-unit id="mOYoCdT">
+                <source>label.social_post_retry_submit</source>
+                <target>Nu opnieuw verzenden</target>
+            </trans-unit>
+            <trans-unit id="bFuD5Vi">
+                <source>label.social_post_send_on</source>
+                <target>Publiceren op</target>
+            </trans-unit>
+            <trans-unit id="3sXk__W">
+                <source>label.social_post_status_approved</source>
+                <target>Goedgekeurd</target>
+            </trans-unit>
+            <trans-unit id="NEMzvnD">
+                <source>label.social_post_status_draft</source>
+                <target>Concept</target>
+            </trans-unit>
+            <trans-unit id="tucv7yH">
+                <source>label.social_post_status_failed</source>
+                <target>Mislukt</target>
+            </trans-unit>
+            <trans-unit id="1TUVASP">
+                <source>label.social_post_status_published</source>
+                <target>Gepubliceerd</target>
+            </trans-unit>
+            <trans-unit id="LOFdBAg">
+                <source>label.social_post_story</source>
+                <target>Ook als story</target>
+            </trans-unit>
+            <trans-unit id="dlGt4a2">
+                <source>label.social_post_text</source>
+                <target>Tekst</target>
+            </trans-unit>
+            <trans-unit id="HcZTdf9">
+                <source>label.social_post_text_help</source>
+                <target>Hoogstens %max% tekens.</target>
+            </trans-unit>
+            <trans-unit id="bn7.hzs">
+                <source>label.social_post_title</source>
+                <target>Inhoud</target>
+            </trans-unit>
+            <trans-unit id="3.CrzT8">
+                <source>label.social_post_unapprove</source>
+                <target>Weer concept maken</target>
+            </trans-unit>
+            <trans-unit id="L40zOCk">
+                <source>label.social_post_url</source>
+                <target>Adres</target>
+            </trans-unit>
+            <trans-unit id="ie73Hib">
+                <source>label.social_posts</source>
+                <target>Berichten</target>
+            </trans-unit>
+            <trans-unit id="BOri2_L">
+                <source>label.social_sample_review_answered_author</source>
+                <target>Nadia Berthomieu</target>
+            </trans-unit>
+            <trans-unit id="lnVv1gI">
+                <source>label.social_sample_review_answered_comment</source>
+                <target>Toevallig gevonden toen we erlangs liepen, en blij dat we zijn gestopt. Ze namen de tijd om ons alles uit te leggen, zonder ons iets op te dringen.</target>
+            </trans-unit>
+            <trans-unit id="Bbw1Ga1">
+                <source>label.social_sample_review_answered_reply</source>
+                <target>Dank u, Nadia, graag tot ziens. Kom langs wanneer u wilt, ook zonder iets te kopen.</target>
+            </trans-unit>
+            <trans-unit id="gAkADpU">
+                <source>label.social_sample_review_waiting_author</source>
+                <target>Thierry Combaz</target>
+            </trans-unit>
+            <trans-unit id="LlZoHrF">
+                <source>label.social_sample_review_waiting_comment</source>
+                <target>Het werk is degelijk, daar valt niets op aan te merken. Parkeren voor de deur is op zaterdag wel lastig.</target>
+            </trans-unit>
+            <trans-unit id="xyJjbQD">
+                <source>label.social_series_all_sources</source>
+                <target>Inhoud van de site</target>
+            </trans-unit>
+            <trans-unit id="_olmR8R">
+                <source>label.social_series_count</source>
+                <target>Aantal berichten</target>
+            </trans-unit>
+            <trans-unit id="P.6OKDc">
+                <source>label.social_series_delete</source>
+                <target>Reeks verwijderen</target>
+            </trans-unit>
+            <trans-unit id="NMEQBct">
+                <source>label.social_series_frequency</source>
+                <target>Ritme</target>
+            </trans-unit>
+            <trans-unit id="oCTC_nE">
+                <source>label.social_series_frequency_days</source>
+                <target>Om de N dagen</target>
+            </trans-unit>
+            <trans-unit id="rNFxPxN">
+                <source>label.social_series_frequency_month</source>
+                <target>Elke maand</target>
+            </trans-unit>
+            <trans-unit id="OA845Cz">
+                <source>label.social_series_frequency_weekdays</source>
+                <target>Bepaalde dagen van de week</target>
+            </trans-unit>
+            <trans-unit id="LZyHW4t">
+                <source>label.social_series_generate</source>
+                <target>Reeks genereren</target>
+            </trans-unit>
+            <trans-unit id="D1GuluD">
+                <source>label.social_series_interval</source>
+                <target>Elke</target>
+            </trans-unit>
+            <trans-unit id="7rBrUdC">
+                <source>label.social_series_media</source>
+                <target>Foto of video</target>
+            </trans-unit>
+            <trans-unit id="Iq_6JNH">
+                <source>label.social_series_mode</source>
+                <target>Teksten</target>
+            </trans-unit>
+            <trans-unit id="W_3Bcge">
+                <source>label.social_series_mode_ai</source>
+                <target>Door de AI geschreven volgens een instructie</target>
+            </trans-unit>
+            <trans-unit id="HFEEXZa">
+                <source>label.social_series_mode_source</source>
+                <target>De volgende inhoud van de site (galerij, pagina’s…)</target>
+            </trans-unit>
+            <trans-unit id="Sm7UvXD">
+                <source>label.social_series_mode_text</source>
+                <target>Dezelfde tekst voor alle berichten</target>
+            </trans-unit>
+            <trans-unit id="UI867RG">
+                <source>label.social_series_prolong</source>
+                <target>Reeks verlengen</target>
+            </trans-unit>
+            <trans-unit id="hCTzTyg">
+                <source>label.social_series_review_all</source>
+                <target>Alle (%count%)</target>
+            </trans-unit>
+            <trans-unit id="T.CHxdk">
+                <source>label.social_series_review_approve_picked</source>
+                <target>Selectie goedkeuren</target>
+            </trans-unit>
+            <trans-unit id="faaOpFd">
+                <source>label.social_series_review_approved</source>
+                <target>Goedgekeurd (%count%)</target>
+            </trans-unit>
+            <trans-unit id="KlrVFwi">
+                <source>label.social_series_review_approved_button</source>
+                <target>Goedgekeurd</target>
+            </trans-unit>
+            <trans-unit id="YJGoSRF">
+                <source>label.social_series_review_empty</source>
+                <target>Geen komend bericht in deze reeks.</target>
+            </trans-unit>
+            <trans-unit id="tJaYuhR">
+                <source>label.social_series_review_ended</source>
+                <target>Beëindigde reeksen (%count%)</target>
+            </trans-unit>
+            <trans-unit id="d35TKuO">
+                <source>label.social_series_review_ended_at</source>
+                <target>beëindigd op %date%</target>
+            </trans-unit>
+            <trans-unit id="kVjSgHZ">
+                <source>label.social_series_review_last</source>
+                <target>Laatste bericht op %date%</target>
+            </trans-unit>
+            <trans-unit id="B075NnB">
+                <source>label.social_series_review_menu</source>
+                <target>Reeksen</target>
+            </trans-unit>
+            <trans-unit id="Uhp7wZ6">
+                <source>label.social_series_review_no_image</source>
+                <target>Zonder afbeelding</target>
+            </trans-unit>
+            <trans-unit id="5ej7CCE">
+                <source>label.social_series_review_others</source>
+                <target>Lopende reeksen</target>
+            </trans-unit>
+            <trans-unit id="mNaPyds">
+                <source>label.social_series_review_pick</source>
+                <target>“%title%” selecteren</target>
+            </trans-unit>
+            <trans-unit id="vQDK.B_">
+                <source>label.social_series_review_pick_all</source>
+                <target>Alles selecteren</target>
+            </trans-unit>
+            <trans-unit id="Rfyxs7q">
+                <source>label.social_series_review_repost</source>
+                <target>Repost van %account%</target>
+            </trans-unit>
+            <trans-unit id="ZZMxgeB">
+                <source>label.social_series_review_skipped</source>
+                <target>%count% bericht(en) waren geen komende concepten meer: ongewijzigd gelaten.</target>
+            </trans-unit>
+            <trans-unit id="jgSzGJ0">
+                <source>label.social_series_review_text</source>
+                <target>Tekst van de reeks, op elk bericht gebruikt</target>
+            </trans-unit>
+            <trans-unit id="c6beyQV">
+                <source>label.social_series_review_to_approve</source>
+                <target>Goed te keuren (%count%)</target>
+            </trans-unit>
+            <trans-unit id="qCi9qFI">
+                <source>label.social_series_sources</source>
+                <target>Inhoud</target>
+            </trans-unit>
+            <trans-unit id="IfcRk0.">
+                <source>label.social_series_start</source>
+                <target>Eerste bericht</target>
+            </trans-unit>
+            <trans-unit id="qsVRukQ">
+                <source>label.social_series_story</source>
+                <target>Ook als story</target>
+            </trans-unit>
+            <trans-unit id="UKWcsrC">
+                <source>label.social_series_submit</source>
+                <target>Concepten genereren</target>
+            </trans-unit>
+            <trans-unit id="i7_9dBk">
+                <source>label.social_series_text</source>
+                <target>Tekst of instructie</target>
+            </trans-unit>
+            <trans-unit id="tZ0rqIs">
+                <source>label.social_series_text_required</source>
+                <target>Schrijf de tekst of de instructie.</target>
+            </trans-unit>
+            <trans-unit id="q8ovzU6">
+                <source>label.social_series_weekday_1</source>
+                <target>maandag</target>
+            </trans-unit>
+            <trans-unit id="SWNLeBx">
+                <source>label.social_series_weekday_2</source>
+                <target>dinsdag</target>
+            </trans-unit>
+            <trans-unit id="bt1UcVO">
+                <source>label.social_series_weekday_3</source>
+                <target>woensdag</target>
+            </trans-unit>
+            <trans-unit id=".htUwlJ">
+                <source>label.social_series_weekday_4</source>
+                <target>donderdag</target>
+            </trans-unit>
+            <trans-unit id="mSnumel">
+                <source>label.social_series_weekday_5</source>
+                <target>vrijdag</target>
+            </trans-unit>
+            <trans-unit id="eoBgU68">
+                <source>label.social_series_weekday_6</source>
+                <target>zaterdag</target>
+            </trans-unit>
+            <trans-unit id="OCRQTTx">
+                <source>label.social_series_weekday_7</source>
+                <target>zondag</target>
+            </trans-unit>
+            <trans-unit id="ax51BiJ">
+                <source>label.social_series_weekdays</source>
+                <target>Dagen</target>
+            </trans-unit>
+            <trans-unit id="6prrGwu">
+                <source>label.social_series_weekdays_required</source>
+                <target>Vink minstens één dag van de week aan.</target>
+            </trans-unit>
+            <trans-unit id="vTSiaj4">
+                <source>label.social_slot_clash</source>
+                <target>Zelfde minuut als: %slots%</target>
+            </trans-unit>
+            <trans-unit id="tIiuu1x">
+                <source>label.social_slot_edit</source>
+                <target>Tijdslot bewerken</target>
+            </trans-unit>
+            <trans-unit id="EM5JfCR">
+                <source>label.social_slot_instructions</source>
+                <target>Opdracht</target>
+            </trans-unit>
+            <trans-unit id="EgHh_wY">
+                <source>label.social_slot_key</source>
+                <target>Sleutel voor imports</target>
+            </trans-unit>
+            <trans-unit id="0sfUu_U">
+                <source>label.social_slot_label</source>
+                <target>Naam van het tijdslot</target>
+            </trans-unit>
+            <trans-unit id="c1ew3Vg">
+                <source>label.social_slot_missing</source>
+                <target>Dit veld is vereist voor de gekozen frequentie.</target>
+            </trans-unit>
+            <trans-unit id="DbfLLYb">
+                <source>label.social_slot_month_day</source>
+                <target>Dag van de maand</target>
+            </trans-unit>
+            <trans-unit id="zeuWXNa">
+                <source>label.social_slot_month_day_short</source>
+                <target>op dag %day% van de maand</target>
+            </trans-unit>
+            <trans-unit id="K3LNbJD">
+                <source>label.social_slot_new</source>
+                <target>Nieuw tijdslot</target>
+            </trans-unit>
+            <trans-unit id="FDeiXkb">
+                <source>label.social_slot_pace</source>
+                <target>Frequentie</target>
+            </trans-unit>
+            <trans-unit id="gtCl62r">
+                <source>label.social_slot_pace_fortnight</source>
+                <target>Om de week</target>
+            </trans-unit>
+            <trans-unit id="dDaQZPV">
+                <source>label.social_slot_pace_month_day</source>
+                <target>Eén keer per maand, op een vaste datum</target>
+            </trans-unit>
+            <trans-unit id="gZUmcel">
+                <source>label.social_slot_pace_month_rank</source>
+                <target>Eén keer per maand, op rang</target>
+            </trans-unit>
+            <trans-unit id="RaGID0E">
+                <source>label.social_slot_pace_week</source>
+                <target>Elke week</target>
+            </trans-unit>
+            <trans-unit id="cJ8I9kO">
+                <source>label.social_slot_rank</source>
+                <target>Rang in de maand</target>
+            </trans-unit>
+            <trans-unit id="WOG4hXo">
+                <source>label.social_slot_rank_1</source>
+                <target>1e</target>
+            </trans-unit>
+            <trans-unit id="D5algYP">
+                <source>label.social_slot_rank_2</source>
+                <target>2e</target>
+            </trans-unit>
+            <trans-unit id="D5aUYmt">
+                <source>label.social_slot_rank_3</source>
+                <target>3e</target>
+            </trans-unit>
+            <trans-unit id="Q7NTxkM">
+                <source>label.social_slot_rank_4</source>
+                <target>4e</target>
+            </trans-unit>
+            <trans-unit id="5x5ZV7K">
+                <source>label.social_slot_rank_last</source>
+                <target>Laatste</target>
+            </trans-unit>
+            <trans-unit id="Ezf3G30">
+                <source>label.social_slot_series</source>
+                <target>Reeks verlengd op dit tijdslot</target>
+            </trans-unit>
+            <trans-unit id="OnesdLu">
+                <source>label.social_slot_starts_on</source>
+                <target>Eerste week</target>
+            </trans-unit>
+            <trans-unit id="ufaZLKK">
+                <source>label.social_slot_time</source>
+                <target>Tijdstip</target>
+            </trans-unit>
+            <trans-unit id="AKl_Ij9">
+                <source>label.social_slot_weekday</source>
+                <target>Dag</target>
+            </trans-unit>
+            <trans-unit id="y57XJtU">
+                <source>label.social_slots</source>
+                <target>Communicatieplan</target>
+            </trans-unit>
+            <trans-unit id="GD6uz0h">
+                <source>label.social_slots_none</source>
+                <target>Nog geen tijdslot: voeg het eerste toe met het formulier.</target>
+            </trans-unit>
+            <trans-unit id="auiEfOB">
+                <source>label.social_slots_off</source>
+                <target>Concepten buiten hun tijdslot: %count%</target>
+            </trans-unit>
+            <trans-unit id="zJXlNFv">
+                <source>label.social_slots_on</source>
+                <target>Concepten op hun tijdslot</target>
+            </trans-unit>
+            <trans-unit id="caT4.08">
+                <source>label.social_slots_relay</source>
+                <target>Concepten opnieuw uitlijnen</target>
+            </trans-unit>
+            <trans-unit id="eO1TOZd">
+                <source>label.social_slots_series</source>
+                <target>Reeksen verlengd op de tijdsloten</target>
+            </trans-unit>
+            <trans-unit id="OHJ769G">
+                <source>label.social_tiktok_brand_content</source>
+                <target>Merkinhoud</target>
+            </trans-unit>
+            <trans-unit id="PZCutA0">
+                <source>label.social_tiktok_brand_organic</source>
+                <target>Uw merk</target>
+            </trans-unit>
+            <trans-unit id="u4DoElc">
+                <source>label.social_tiktok_branded_private</source>
+                <target>Merkinhoud kan op TikTok niet privé zijn.</target>
+            </trans-unit>
+            <trans-unit id="Pk9awg.">
+                <source>label.social_tiktok_cannot_post</source>
+                <target>TikTok staat op dit moment niet toe op dit account te publiceren: %error%</target>
+            </trans-unit>
+            <trans-unit id="TQSdAwx">
+                <source>label.social_tiktok_comment</source>
+                <target>Reacties toestaan</target>
+            </trans-unit>
+            <trans-unit id="RXOUwnj">
+                <source>label.social_tiktok_commercial</source>
+                <target>Commerciële inhoud vermelden</target>
+            </trans-unit>
+            <trans-unit id="8bqQfDZ">
+                <source>label.social_tiktok_commercial_required</source>
+                <target>Kies “Uw merk”, “Merkinhoud” of beide, of vink de vermelding van commerciële inhoud uit.</target>
+            </trans-unit>
+            <trans-unit id="2PtEV.F">
+                <source>label.social_tiktok_consent</source>
+                <target>Door te publiceren ga ik akkoord met de &lt;a href="%music%" target="_blank" rel="noopener noreferrer"&gt;Music Usage Confirmation&lt;/a&gt; van TikTok, en voor merkinhoud met de &lt;a href="%branded%" target="_blank" rel="noopener noreferrer"&gt;Branded Content Policy&lt;/a&gt;.</target>
+            </trans-unit>
+            <trans-unit id="ymVqNgY">
+                <source>label.social_tiktok_consent_required</source>
+                <target>Vink de TikTok-toestemming aan.</target>
+            </trans-unit>
+            <trans-unit id="ErsI2fh">
+                <source>label.social_tiktok_duet</source>
+                <target>Duetten toestaan</target>
+            </trans-unit>
+            <trans-unit id="BHTiLZZ">
+                <source>label.social_tiktok_options</source>
+                <target>TikTok-keuzes</target>
+            </trans-unit>
+            <trans-unit id="Bni75m3">
+                <source>label.social_tiktok_privacy</source>
+                <target>Wie deze video kan zien</target>
+            </trans-unit>
+            <trans-unit id="WmyP1L3">
+                <source>label.social_tiktok_privacy_follower_of_creator</source>
+                <target>Volgers</target>
+            </trans-unit>
+            <trans-unit id="xNEDPdU">
+                <source>label.social_tiktok_privacy_mutual_follow_friends</source>
+                <target>Vrienden</target>
+            </trans-unit>
+            <trans-unit id="6tBajV6">
+                <source>label.social_tiktok_privacy_pick</source>
+                <target>Kiezen…</target>
+            </trans-unit>
+            <trans-unit id="JwGpP59">
+                <source>label.social_tiktok_privacy_public_to_everyone</source>
+                <target>Iedereen</target>
+            </trans-unit>
+            <trans-unit id="SEvvsxi">
+                <source>label.social_tiktok_privacy_required</source>
+                <target>Kies wie de video op TikTok kan zien.</target>
+            </trans-unit>
+            <trans-unit id="lqqTDCI">
+                <source>label.social_tiktok_privacy_self_only</source>
+                <target>Alleen ik</target>
+            </trans-unit>
+            <trans-unit id="Uyi0lAE">
+                <source>label.social_tiktok_privacy_unavailable</source>
+                <target>Het TikTok-account biedt deze privacy-instelling niet meer aan: kies een andere.</target>
+            </trans-unit>
+            <trans-unit id="IeKT3He">
+                <source>label.social_tiktok_stitch</source>
+                <target>Stitches toestaan</target>
+            </trans-unit>
+            <trans-unit id="8gwiHSV">
+                <source>label.social_tiktok_video_too_long</source>
+                <target>Dit TikTok-account accepteert video’s van hoogstens %max% seconden.</target>
+            </trans-unit>
+            <trans-unit id="jSl6lvB">
+                <source>label.social_youtube_kids</source>
+                <target>Video gemaakt voor kinderen</target>
+            </trans-unit>
+            <trans-unit id="nxxT0SP">
+                <source>label.social_youtube_kids_default_no</source>
+                <target>Instelling van de site: nee</target>
+            </trans-unit>
+            <trans-unit id="EGasBmz">
+                <source>label.social_youtube_kids_default_yes</source>
+                <target>Instelling van de site: ja</target>
+            </trans-unit>
+            <trans-unit id="yfl7BhB">
+                <source>label.social_youtube_kids_no</source>
+                <target>Nee, ze richt zich tot volwassenen</target>
+            </trans-unit>
+            <trans-unit id="Q71O6VX">
+                <source>label.social_youtube_kids_yes</source>
+                <target>Ja, ze richt zich tot kinderen</target>
+            </trans-unit>
+            <trans-unit id="YcB96RE">
+                <source>label.social_youtube_options</source>
+                <target>YouTube-keuzes</target>
+            </trans-unit>
+            <trans-unit id="XWMpUxP">
+                <source>label.style</source>
+                <target>Stijl</target>
+            </trans-unit>
+            <trans-unit id="kOYnrgC">
+                <source>label.style_preview</source>
+                <target>Voorbeeld</target>
+            </trans-unit>
+            <trans-unit id="mcQ1Bzu">
+                <source>label.url</source>
+                <target>URL</target>
+            </trans-unit>
+            <trans-unit id="rau13w0">
+                <source>review.google_authorization_refused</source>
+                <target>De Google-autorisatie is geweigerd.</target>
+            </trans-unit>
+            <trans-unit id="R5rv6GX">
+                <source>review.google_connected</source>
+                <target>Site verbonden met Google: de reviews worden bij de volgende synchronisatie geïmporteerd.</target>
+            </trans-unit>
+            <trans-unit id="TQ449uD">
+                <source>review.google_not_configured</source>
+                <target>Vul eerst de Google-OAuth-client-ID en het clientgeheim in.</target>
+            </trans-unit>
+            <trans-unit id="Vbjyj2g">
+                <source>review.google_state_mismatch</source>
+                <target>Verbinding met Google onderbroken: start haar opnieuw vanuit het dashboard.</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

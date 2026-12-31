@@ -1,0 +1,527 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="no" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="ynVdtEb">
+                <source>description.social_ai_guidelines</source>
+                <target>Det nettstedets KI må vite for å skrive innleggene dine: målgruppe, tone, emojier, ord som bør unngås. Den bruker nøkkelen for omformulering; uten nøkkel er det tekstmalen ovenfor som skriver innleggene.</target>
+            </trans-unit>
+            <trans-unit id="kmlwOk1">
+                <source>description.social_bluesky_handle</source>
+                <target>Brukernavnet til kontoen det skal publiseres på, for eksempel exemple.bsky.social.</target>
+            </trans-unit>
+            <trans-unit id="cjp8vim">
+                <source>description.social_bluesky_label</source>
+                <target>Etiketten på hvert Bluesky-innlegg, slik at appene gjør det uskarpt for dem som ikke ønsker slikt innhold: none (ingen), sexual (antydende), nudity (nakenhet), porn (pornografisk) eller graphic-media (voldelig eller støtende). Reglene til Bluesky krever den for innhold for voksne.</target>
+            </trans-unit>
+            <trans-unit id="LYr0t5Y">
+                <source>description.social_bluesky_oauth_key</source>
+                <target>Genereres av nettstedet ved første tilkobling. Endrer du den, må Bluesky kobles til på nytt.</target>
+            </trans-unit>
+            <trans-unit id="4Q5pl6G">
+                <source>description.social_bluesky_oauth_session</source>
+                <target>Fylles ut av «Koble til Bluesky», aldri for hånd. Tømmer du den, kobles kontoen fra.</target>
+            </trans-unit>
+            <trans-unit id="r0wZwja">
+                <source>description.social_calendar_hour_end</source>
+                <target>Klokkeslettet nederst i rutenettet i ukesvisningen (23 som standard). Et innlegg utenfor disse timene vises i kanten av rutenettet.</target>
+            </trans-unit>
+            <trans-unit id="lp2codY">
+                <source>description.social_calendar_hour_start</source>
+                <target>Klokkeslettet øverst i rutenettet i ukesvisningen (6 som standard).</target>
+            </trans-unit>
+            <trans-unit id="qEOm5mf">
+                <source>description.social_calendar_ics_token</source>
+                <target>Den hemmelige delen av adressen til iCal-strømmen med innleggene, opprettes eller fornyes fra kalenderen. Tomt: ingen strøm.</target>
+            </trans-unit>
+            <trans-unit id="MS1ymuK">
+                <source>description.social_calendar_shared_feeds</source>
+                <target>De andre nettstedene som publiserer på de samme kontoene, i JSON: {"Navn": "adressen til iCal-strømmen"}. Innleggene deres vises i grått i kalenderen og legges til i strømmen til dette nettstedet.</target>
+            </trans-unit>
+            <trans-unit id="7bNFF92">
+                <source>description.social_comments_alert_days</source>
+                <target>Antall dager kommentarene til et innlegg overvåkes, hver tredje time, på Bluesky, Instagram og YouTube: en e-post til «email-to» melder fra om de nye. 0 overvåker ingenting.</target>
+            </trans-unit>
+            <trans-unit id="qi3JaGX">
+                <source>description.social_enable_share_buttons</source>
+                <target>Viser delingsknappene automatisk på hver side (innstillinger under "Delingsknapper").</target>
+            </trans-unit>
+            <trans-unit id="TELuAM2">
+                <source>description.social_google_business_account_id</source>
+                <target>Google Business Profile-kontoen som eier oppføringen, velges etter tilkoblingen.</target>
+            </trans-unit>
+            <trans-unit id="E7lJkTq">
+                <source>description.social_google_business_location_id</source>
+                <target>Bedriftsoppføringen som anmeldelsene importeres fra, velges etter tilkoblingen.</target>
+            </trans-unit>
+            <trans-unit id="R3dEfsB">
+                <source>description.social_google_listing_url</source>
+                <target>Den offentlige adressen til oppføringen, for eksempel https://www.google.com/maps?cid=...: den publiseres som sameAs i blokken med kontaktopplysninger og knytter nettstedet og oppføringen sammen som én og samme bedrift, og vises sist blant lenkene til sosiale medier.</target>
+            </trans-unit>
+            <trans-unit id="3Uz1NWR">
+                <source>description.social_google_oauth_client_id</source>
+                <target>OAuth-klient-ID opprettet i Google Cloud-konsollen.</target>
+            </trans-unit>
+            <trans-unit id="pgmScSU">
+                <source>description.social_google_oauth_client_secret</source>
+                <target>OAuth-klienthemmeligheten som hører til ID-en ovenfor.</target>
+            </trans-unit>
+            <trans-unit id="5Phnt3P">
+                <source>description.social_google_oauth_refresh_token</source>
+                <target>Token fra tilkoblingen til Google. Bytter du det ut, stopper importen av anmeldelser.</target>
+            </trans-unit>
+            <trans-unit id="00x9orl">
+                <source>description.social_image_format</source>
+                <target>framed: bildet som det er, med ramme bare for det nettverket som trenger det (Instagram). square: samme kvadrat på 1080 x 1080 på alle nettverk, med bildet sentrert på bakgrunnsfargen til nettstedet.</target>
+            </trans-unit>
+            <trans-unit id="70DFApE">
+                <source>description.social_instagram_access_token</source>
+                <target>Fylles ut av tilkoblingen i flisen «Instagram uten side» under «Tilkoblinger», og fornyes hver natt av c975l:social:instagram:refresh. Gyldig i 60 dager. Når det er fylt ut, går innleggene til denne kontoen i stedet for den som er knyttet til siden.</target>
+            </trans-unit>
+            <trans-unit id="bjTI92W">
+                <source>description.social_instagram_app_id</source>
+                <target>Instagram-app-ID som vises under «API-oppsett med Instagram-innlogging» i Meta-appen, med omdirigerings-URI-en /social/instagram/callback på nettstedet. Bare for en konto uten Facebook-side.</target>
+            </trans-unit>
+            <trans-unit id="y1sdAol">
+                <source>description.social_instagram_app_secret</source>
+                <target>Hemmelig Instagram-appnøkkel fra samme skjermbilde.</target>
+            </trans-unit>
+            <trans-unit id="8nRvkBE">
+                <source>description.social_instagram_token_expires_at</source>
+                <target>Fylles ut av tilkoblingen: datoen da Instagram må kobles til på nytt hvis den nattlige fornyelsen ikke har kjørt.</target>
+            </trans-unit>
+            <trans-unit id="pdfpkOP">
+                <source>description.social_instagram_user_id</source>
+                <target>Fylles ut av tilkoblingen: ID-en til den tilkoblede Instagram-kontoen.</target>
+            </trans-unit>
+            <trans-unit id="3LzvpF6">
+                <source>description.social_instagram_username</source>
+                <target>Fylles ut av tilkoblingen: navnet på den tilkoblede Instagram-kontoen.</target>
+            </trans-unit>
+            <trans-unit id="BANWhG0">
+                <source>description.social_linkedin_access_token</source>
+                <target>Fylles ut av tilkoblingen i LinkedIn-flisen under «Tilkoblinger». Gyldig i 60 dager: fornyes automatisk for en side, men må kobles til på nytt før utløp for en profil.</target>
+            </trans-unit>
+            <trans-unit id="XIOiN6Y">
+                <source>description.social_linkedin_client_id</source>
+                <target>Client ID for appen som er opprettet på linkedin.com/developers: med produktene «Share on LinkedIn» og «Sign In with LinkedIn using OpenID Connect» for en profil, med bare «Community Management API» for en side.</target>
+            </trans-unit>
+            <trans-unit id="2nDJLVA">
+                <source>description.social_linkedin_client_secret</source>
+                <target>Primary Client Secret for appen, fanen Auth.</target>
+            </trans-unit>
+            <trans-unit id="hNZKcg8">
+                <source>description.social_linkedin_member_id</source>
+                <target>Fylles ut av tilkoblingen: det tilkoblede medlemmet, som får innleggene på profilen sin når ingen side er koblet til.</target>
+            </trans-unit>
+            <trans-unit id="gcgVIxi">
+                <source>description.social_linkedin_organization_id</source>
+                <target>Fylles ut av «Koble til en side»: siden innleggene sendes til, velges ved tilkoblingen når kontoen administrerer flere. Tomt: de sendes til profilen til medlemmet.</target>
+            </trans-unit>
+            <trans-unit id="eGCpWt7">
+                <source>description.social_linkedin_organization_name</source>
+                <target>Fylles ut av tilkoblingen: navnet på siden, vises på LinkedIn-flisen under «Tilkoblinger».</target>
+            </trans-unit>
+            <trans-unit id="QeAxBQh">
+                <source>description.social_linkedin_refresh_token</source>
+                <target>Fylles ut når en side kobles til: LinkedIn-appen for en profil får ikke dette. Gyldig i ett år.</target>
+            </trans-unit>
+            <trans-unit id="SFW30on">
+                <source>description.social_linkedin_refresh_token_expires_at</source>
+                <target>Fylles ut av tilkoblingen: datoen da LinkedIn må kobles til på nytt.</target>
+            </trans-unit>
+            <trans-unit id="36ObS3d">
+                <source>description.social_linkedin_token_expires_at</source>
+                <target>Fylles ut av tilkoblingen: datoen da LinkedIn begynner å avvise tokenet.</target>
+            </trans-unit>
+            <trans-unit id="kjb5dLd">
+                <source>description.social_media_retention_days</source>
+                <target>Bilder og videoer lagt inn for et innlegg som er sendt til alle nettverkene sine, slettes etter så mange dager, mens innlegget blir stående som spor. Nettverkene beholder sin egen kopi. 0 beholder alt.</target>
+            </trans-unit>
+            <trans-unit id="vdijy68">
+                <source>description.social_meta_app_id</source>
+                <target>App opprettet på developers.facebook.com, i utviklingsmodus: den trenger verken gjennomgang eller verifisering så lenge bare du bruker den.</target>
+            </trans-unit>
+            <trans-unit id="yUDu_eU">
+                <source>description.social_meta_app_secret</source>
+                <target>Innstillinger &gt; Generelt for appen, på developers.facebook.com.</target>
+            </trans-unit>
+            <trans-unit id="L9TwCh5">
+                <source>description.social_meta_instagram_id</source>
+                <target>Fylles ut av «Koble til Meta»: den profesjonelle Instagram-kontoen som er knyttet til siden.</target>
+            </trans-unit>
+            <trans-unit id="JO8h3d6">
+                <source>description.social_meta_instagram_username</source>
+                <target>Fylles ut av «Koble til Meta»: navnet på Instagram-kontoen som er knyttet til siden, vises under «Tilkoblinger».</target>
+            </trans-unit>
+            <trans-unit id="u6Xslj2">
+                <source>description.social_meta_page_id</source>
+                <target>Fylles ut av «Koble til Meta»: siden innleggene sendes til. Velges ved tilkoblingen når kontoen administrerer flere sider.</target>
+            </trans-unit>
+            <trans-unit id="4scQM3r">
+                <source>description.social_meta_page_name</source>
+                <target>Fylles ut av «Koble til Meta»: navnet på siden, vises under «Tilkoblinger».</target>
+            </trans-unit>
+            <trans-unit id="_0D94rb">
+                <source>description.social_meta_page_token</source>
+                <target>Fylles ut av «Koble til Meta». Det utløper ikke, med mindre passordet endres eller appen fjernes.</target>
+            </trans-unit>
+            <trans-unit id="Eg.B5hh">
+                <source>description.social_pinterest_access_token</source>
+                <target>Fylles ut av tilkoblingen i Pinterest-flisen under «Tilkoblinger», og fornyes hver natt av c975l:social:pinterest:refresh. Gyldig i 30 dager.</target>
+            </trans-unit>
+            <trans-unit id="7fvIquZ">
+                <source>description.social_pinterest_board_id</source>
+                <target>Fylles ut av «Velg Pinterest-tavle»: ID-en til tavlen der nettstedet lager pins.</target>
+            </trans-unit>
+            <trans-unit id="PRj9tx_">
+                <source>description.social_pinterest_board_name</source>
+                <target>Fylles ut sammen med tavlen: navnet på den, vises under «Tilkoblinger».</target>
+            </trans-unit>
+            <trans-unit id="0_ccaPt">
+                <source>description.social_pinterest_client_id</source>
+                <target>App ID for appen opprettet på developers.pinterest.com, fra en bedriftskonto, med tilbakekallsadressen /social/pinterest/callback på nettstedet.</target>
+            </trans-unit>
+            <trans-unit id="qo_o3nU">
+                <source>description.social_pinterest_client_secret</source>
+                <target>App secret key for samme Pinterest-app.</target>
+            </trans-unit>
+            <trans-unit id="sdzXBsQ">
+                <source>description.social_pinterest_refresh_token</source>
+                <target>Fylles ut av tilkoblingen, byttes ut ved hver fornyelse. Gyldig i 60 dager.</target>
+            </trans-unit>
+            <trans-unit id="1hfQEQj">
+                <source>description.social_pinterest_refresh_token_expires_at</source>
+                <target>Fylles ut av tilkoblingen: datoen da Pinterest må kobles til på nytt hvis den nattlige fornyelsen ikke har kjørt.</target>
+            </trans-unit>
+            <trans-unit id="JF0EDkE">
+                <source>description.social_pinterest_sandbox</source>
+                <target>Kryss av så lenge Pinterest-appen bare har prøvetilgang (Trial): pinsene sendes til sandkassen hos Pinterest, synlige bare for deg, på en tavle kalt «Sandbox» som opprettes når du velger tavle. Koble til Pinterest på nytt etter hver endring: et token fra sandkassen er verdiløst i produksjon, og omvendt. Fjern avkrysningen når Standard-tilgangen er innvilget, koble deretter til på nytt og velg tavlen igjen.</target>
+            </trans-unit>
+            <trans-unit id="IuQbtES">
+                <source>description.social_pinterest_token_expires_at</source>
+                <target>Fylles ut av tilkoblingen: datoen da Pinterest begynner å avvise tilgangstokenet.</target>
+            </trans-unit>
+            <trans-unit id="0Wm6h8_">
+                <source>description.social_pinterest_username</source>
+                <target>Fylles ut av tilkoblingen: navnet på den tilkoblede Pinterest-kontoen.</target>
+            </trans-unit>
+            <trans-unit id="KPbdz0r">
+                <source>description.social_publish_template</source>
+                <target>Mal for teksten som publiseres. Variabler: {title}, {url} og dem som hører til innholdet ({category}, {description}...). En variabel uten verdi fjernes.</target>
+            </trans-unit>
+            <trans-unit id="CNtk6sR">
+                <source>description.social_series_ending_days</source>
+                <target>Antall dager før det siste innlegget i en serie da det sendes en e-post til «email-to» for å forlenge den. 0 sender ingenting.</target>
+            </trans-unit>
+            <trans-unit id="PV535Z9">
+                <source>description.social_tiktok_access_token</source>
+                <target>Fylles ut av tilkoblingen i TikTok-flisen under «Tilkoblinger», og fornyes hver natt av c975l:social:tiktok:refresh. Gyldig i 2 timer.</target>
+            </trans-unit>
+            <trans-unit id="GI90rUs">
+                <source>description.social_tiktok_client_key</source>
+                <target>Client key for appen opprettet på developers.tiktok.com (Login Kit og Content Posting API), med tilbakekallsadressen /social/tiktok/callback på nettstedet. Bruk den fra sandkassen så lenge TikTok ikke har gjennomgått appen.</target>
+            </trans-unit>
+            <trans-unit id="KSZU0on">
+                <source>description.social_tiktok_client_secret</source>
+                <target>Client secret for samme TikTok-app.</target>
+            </trans-unit>
+            <trans-unit id="nu.tkms">
+                <source>description.social_tiktok_display_name</source>
+                <target>Fylles ut av tilkoblingen: navnet på den tilkoblede TikTok-kontoen, vises under «Tilkoblinger».</target>
+            </trans-unit>
+            <trans-unit id="IPvqSFH">
+                <source>description.social_tiktok_open_id</source>
+                <target>Fylles ut av tilkoblingen: ID-en TikTok gir den tilkoblede kontoen for denne appen.</target>
+            </trans-unit>
+            <trans-unit id="ygs8BW8">
+                <source>description.social_tiktok_refresh_token</source>
+                <target>Fylles ut av tilkoblingen, byttes ut ved hver fornyelse. Gyldig i 180 dager.</target>
+            </trans-unit>
+            <trans-unit id="C0FKBx.">
+                <source>description.social_tiktok_refresh_token_expires_at</source>
+                <target>Fylles ut av tilkoblingen: datoen da TikTok må kobles til på nytt hvis den nattlige fornyelsen ikke har kjørt.</target>
+            </trans-unit>
+            <trans-unit id="Q8eJDTF">
+                <source>description.social_tiktok_token_expires_at</source>
+                <target>Fylles ut av tilkoblingen: datoen da TikTok begynner å avvise tilgangstokenet.</target>
+            </trans-unit>
+            <trans-unit id="..3_lm_">
+                <source>description.social_youtube_channel_id</source>
+                <target>Fylles ut av tilkoblingen: kanalen videoene sendes til.</target>
+            </trans-unit>
+            <trans-unit id="8rXof4B">
+                <source>description.social_youtube_channel_title</source>
+                <target>Fylles ut av tilkoblingen: navnet som vises på YouTube-flisen.</target>
+            </trans-unit>
+            <trans-unit id="ZmDlFm6">
+                <source>description.social_youtube_made_for_kids</source>
+                <target>Når det er krysset av, oppgis hver video som sendes til YouTube, som «laget for barn», slik YouTube krever av en barnekanal. YouTube slår da av kommentarer og varsler for videoen. Hvert innlegg kan svare noe annet på sitt eget skjermbilde.</target>
+            </trans-unit>
+            <trans-unit id=".bHuPqM">
+                <source>description.social_youtube_oauth_refresh_token</source>
+                <target>Fylles ut av «Koble til» på YouTube-flisen under «Tilkoblinger».</target>
+            </trans-unit>
+            <trans-unit id="cqh6P23">
+                <source>label.social_ai_guidelines</source>
+                <target>Tone i innleggene (KI)</target>
+            </trans-unit>
+            <trans-unit id="EXIzXnl">
+                <source>label.social_bluesky_handle</source>
+                <target>Bluesky-brukernavn</target>
+            </trans-unit>
+            <trans-unit id="MQtLh67">
+                <source>label.social_bluesky_label</source>
+                <target>Bluesky-etikett</target>
+            </trans-unit>
+            <trans-unit id="lyX1njK">
+                <source>label.social_bluesky_oauth_key</source>
+                <target>Bluesky-klientnøkkel</target>
+            </trans-unit>
+            <trans-unit id="2MtcXuy">
+                <source>label.social_bluesky_oauth_session</source>
+                <target>Bluesky-økt</target>
+            </trans-unit>
+            <trans-unit id="cQjSQul">
+                <source>label.social_calendar_hour_end</source>
+                <target>Kalender: siste time</target>
+            </trans-unit>
+            <trans-unit id="ijmz2OX">
+                <source>label.social_calendar_hour_start</source>
+                <target>Kalender: første time</target>
+            </trans-unit>
+            <trans-unit id="zo6BSQn">
+                <source>label.social_calendar_ics_token</source>
+                <target>Kalender: nøkkel for iCal-abonnementet</target>
+            </trans-unit>
+            <trans-unit id="mvJRLvP">
+                <source>label.social_calendar_shared_feeds</source>
+                <target>Kalender: delte nettsteder</target>
+            </trans-unit>
+            <trans-unit id="sV2pRlV">
+                <source>label.social_comments_alert_days</source>
+                <target>Nye kommentarer: overvåk (dager)</target>
+            </trans-unit>
+            <trans-unit id="Dfr17Uy">
+                <source>label.social_enable_share_buttons</source>
+                <target>Slå på delingsknappene</target>
+            </trans-unit>
+            <trans-unit id="9BLGp.J">
+                <source>label.social_google_business_account_id</source>
+                <target>Google Business Profile-konto</target>
+            </trans-unit>
+            <trans-unit id="yO2l7Ek">
+                <source>label.social_google_business_location_id</source>
+                <target>Bedriftsoppføring på Google</target>
+            </trans-unit>
+            <trans-unit id="g3YkJT5">
+                <source>label.social_google_listing_url</source>
+                <target>Lenke til Google-oppføringen</target>
+            </trans-unit>
+            <trans-unit id="hZffD1Y">
+                <source>label.social_google_oauth_client_id</source>
+                <target>Google OAuth-klient-ID (anmeldelser)</target>
+            </trans-unit>
+            <trans-unit id="iJJMfbS">
+                <source>label.social_google_oauth_client_secret</source>
+                <target>Google OAuth-klienthemmelighet (anmeldelser)</target>
+            </trans-unit>
+            <trans-unit id="sWcVVas">
+                <source>label.social_google_oauth_refresh_token</source>
+                <target>Google-fornyelsestoken (anmeldelser)</target>
+            </trans-unit>
+            <trans-unit id="NHvPdOc">
+                <source>label.social_image_format</source>
+                <target>Format på bildet</target>
+            </trans-unit>
+            <trans-unit id="9WLZmkD">
+                <source>label.social_instagram_access_token</source>
+                <target>Tilgangstoken for Instagram</target>
+            </trans-unit>
+            <trans-unit id="nPZEN4z">
+                <source>label.social_instagram_app_id</source>
+                <target>Instagram-app-ID</target>
+            </trans-unit>
+            <trans-unit id="76eSgtv">
+                <source>label.social_instagram_app_secret</source>
+                <target>Hemmelig nøkkel for Instagram-appen</target>
+            </trans-unit>
+            <trans-unit id="yvfcO5e">
+                <source>label.social_instagram_token_expires_at</source>
+                <target>Utløp for Instagram-tokenet</target>
+            </trans-unit>
+            <trans-unit id="sj.ahHT">
+                <source>label.social_instagram_user_id</source>
+                <target>ID for Instagram-kontoen</target>
+            </trans-unit>
+            <trans-unit id="5A9eXZQ">
+                <source>label.social_instagram_username</source>
+                <target>Instagram-konto</target>
+            </trans-unit>
+            <trans-unit id="MIY6APF">
+                <source>label.social_linkedin_access_token</source>
+                <target>LinkedIn-token</target>
+            </trans-unit>
+            <trans-unit id="NNCAytt">
+                <source>label.social_linkedin_client_id</source>
+                <target>ID for LinkedIn-appen</target>
+            </trans-unit>
+            <trans-unit id="zzm_PBk">
+                <source>label.social_linkedin_client_secret</source>
+                <target>Hemmelighet for LinkedIn-appen</target>
+            </trans-unit>
+            <trans-unit id="W6z9srG">
+                <source>label.social_linkedin_member_id</source>
+                <target>LinkedIn-medlem</target>
+            </trans-unit>
+            <trans-unit id="6Jue2Sy">
+                <source>label.social_linkedin_organization_id</source>
+                <target>LinkedIn-side</target>
+            </trans-unit>
+            <trans-unit id="cTdwkFS">
+                <source>label.social_linkedin_organization_name</source>
+                <target>Navn på LinkedIn-siden</target>
+            </trans-unit>
+            <trans-unit id="b2hgyvv">
+                <source>label.social_linkedin_refresh_token</source>
+                <target>LinkedIn-fornyelsestoken</target>
+            </trans-unit>
+            <trans-unit id="TUJgLwv">
+                <source>label.social_linkedin_refresh_token_expires_at</source>
+                <target>Utløp for LinkedIn-tilkoblingen</target>
+            </trans-unit>
+            <trans-unit id="VNIF16G">
+                <source>label.social_linkedin_token_expires_at</source>
+                <target>Utløp for LinkedIn-tokenet</target>
+            </trans-unit>
+            <trans-unit id="Ijbvg0M">
+                <source>label.social_media_retention_days</source>
+                <target>Hvor lenge mediefilene til innleggene beholdes (dager)</target>
+            </trans-unit>
+            <trans-unit id="5EmIqzw">
+                <source>label.social_meta_app_id</source>
+                <target>ID for Meta-appen</target>
+            </trans-unit>
+            <trans-unit id="tU2YyQe">
+                <source>label.social_meta_app_secret</source>
+                <target>Hemmelig nøkkel for Meta-appen</target>
+            </trans-unit>
+            <trans-unit id="88Fds2N">
+                <source>label.social_meta_instagram_id</source>
+                <target>Instagram-konto</target>
+            </trans-unit>
+            <trans-unit id="W31l07z">
+                <source>label.social_meta_instagram_username</source>
+                <target>Navn på Instagram-kontoen</target>
+            </trans-unit>
+            <trans-unit id="mfEfNnJ">
+                <source>label.social_meta_page_id</source>
+                <target>Facebook-side</target>
+            </trans-unit>
+            <trans-unit id="nImbsSp">
+                <source>label.social_meta_page_name</source>
+                <target>Navn på Facebook-siden</target>
+            </trans-unit>
+            <trans-unit id="q7doyNI">
+                <source>label.social_meta_page_token</source>
+                <target>Token for Facebook-siden</target>
+            </trans-unit>
+            <trans-unit id="RruQ2jU">
+                <source>label.social_pinterest_access_token</source>
+                <target>Tilgangstoken for Pinterest</target>
+            </trans-unit>
+            <trans-unit id="9ctlrw9">
+                <source>label.social_pinterest_board_id</source>
+                <target>Pinterest-tavle</target>
+            </trans-unit>
+            <trans-unit id="JvWgqMq">
+                <source>label.social_pinterest_board_name</source>
+                <target>Navn på Pinterest-tavlen</target>
+            </trans-unit>
+            <trans-unit id="gfMTpV2">
+                <source>label.social_pinterest_client_id</source>
+                <target>Client ID for Pinterest-appen</target>
+            </trans-unit>
+            <trans-unit id="q.6Gr0O">
+                <source>label.social_pinterest_client_secret</source>
+                <target>Hemmelighet for Pinterest-appen</target>
+            </trans-unit>
+            <trans-unit id="is9XTiL">
+                <source>label.social_pinterest_refresh_token</source>
+                <target>Pinterest-fornyelsestoken</target>
+            </trans-unit>
+            <trans-unit id="Oe0aDiG">
+                <source>label.social_pinterest_refresh_token_expires_at</source>
+                <target>Utløp for Pinterest-tilkoblingen</target>
+            </trans-unit>
+            <trans-unit id="ev_6FUG">
+                <source>label.social_pinterest_sandbox</source>
+                <target>Pinterest i sandkasse</target>
+            </trans-unit>
+            <trans-unit id="mEuSNqN">
+                <source>label.social_pinterest_token_expires_at</source>
+                <target>Utløp for Pinterest-tokenet</target>
+            </trans-unit>
+            <trans-unit id="9ym1oNy">
+                <source>label.social_pinterest_username</source>
+                <target>Pinterest-konto</target>
+            </trans-unit>
+            <trans-unit id="XYTOV4b">
+                <source>label.social_publish_template</source>
+                <target>Tekst i innleggene</target>
+            </trans-unit>
+            <trans-unit id="icVmnRG">
+                <source>label.social_series_ending_days</source>
+                <target>Slutten på en serie: varsle (dager før)</target>
+            </trans-unit>
+            <trans-unit id="fTG7nuq">
+                <source>label.social_tiktok_access_token</source>
+                <target>Tilgangstoken for TikTok</target>
+            </trans-unit>
+            <trans-unit id="opsLofJ">
+                <source>label.social_tiktok_client_key</source>
+                <target>Client key for TikTok-appen</target>
+            </trans-unit>
+            <trans-unit id="VL51E21">
+                <source>label.social_tiktok_client_secret</source>
+                <target>Hemmelighet for TikTok-appen</target>
+            </trans-unit>
+            <trans-unit id="IO60Y9P">
+                <source>label.social_tiktok_display_name</source>
+                <target>TikTok-konto</target>
+            </trans-unit>
+            <trans-unit id="o.v6aUf">
+                <source>label.social_tiktok_open_id</source>
+                <target>ID for TikTok-kontoen</target>
+            </trans-unit>
+            <trans-unit id="GUBlYxo">
+                <source>label.social_tiktok_refresh_token</source>
+                <target>TikTok-fornyelsestoken</target>
+            </trans-unit>
+            <trans-unit id="u35vYB5">
+                <source>label.social_tiktok_refresh_token_expires_at</source>
+                <target>Utløp for TikTok-tilkoblingen</target>
+            </trans-unit>
+            <trans-unit id="Ee7LYIn">
+                <source>label.social_tiktok_token_expires_at</source>
+                <target>Utløp for TikTok-tokenet</target>
+            </trans-unit>
+            <trans-unit id="xz.l018">
+                <source>label.social_youtube_channel_id</source>
+                <target>ID for YouTube-kanalen</target>
+            </trans-unit>
+            <trans-unit id="9oAMtMh">
+                <source>label.social_youtube_channel_title</source>
+                <target>Navn på YouTube-kanalen</target>
+            </trans-unit>
+            <trans-unit id="hQ4tTEu">
+                <source>label.social_youtube_made_for_kids</source>
+                <target>YouTube-videoer laget for barn</target>
+            </trans-unit>
+            <trans-unit id="RLCbNst">
+                <source>label.social_youtube_oauth_refresh_token</source>
+                <target>YouTube-token</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>
