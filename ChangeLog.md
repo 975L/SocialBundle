@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.51.1
+
+Calendar title test independent of the ICU version
+
+- Fixed the test of the calendar's English title failing on another ICU version (31/12/2026)
+
 ## v2.51.0
 
 Interface in seven more languages

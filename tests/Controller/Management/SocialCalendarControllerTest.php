@@ -418,7 +418,6 @@ class SocialCalendarControllerTest extends TestCase
     }
 
     // The title puts the parts of its date in the order and with the marks of the language
-    #[TestWith(['en', 'day', 'Thursday 22 October 2026'])]
     #[TestWith(['fr', 'day', 'Jeudi 22 octobre 2026'])]
     #[TestWith(['de', 'day', 'Donnerstag, 22. Oktober 2026'])]
     #[TestWith(['pt', 'day', 'Quinta-feira, 22 de outubro de 2026'])]
@@ -433,6 +432,16 @@ class SocialCalendarControllerTest extends TestCase
         $this->createController($request)->index($request);
 
         $this->assertSame(mb_strtolower($title), mb_strtolower((string) $this->rendered['title']));
+    }
+
+    // English puts the day before the month, the comma after the weekday depending on the ICU version
+    public function testTheEnglishTitlePutsTheDayBeforeTheMonth(): void
+    {
+        $request = Request::create('/', 'GET', ['view' => 'day', 'date' => '2026-10-22']);
+        $request->setLocale('en');
+        $this->createController($request)->index($request);
+
+        $this->assertMatchesRegularExpression('/^Thursday,? 22 October 2026$/i', (string) $this->rendered['title']);
     }
 
     // Another site's post sits on its day at the server's own time, read only: its site and link, and nothing that drags or opens the panel - a feed unread is said, the calendar still shown
