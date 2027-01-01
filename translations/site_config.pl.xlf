@@ -20,7 +20,7 @@
             </trans-unit>
             <trans-unit id="4Q5pl6G">
                 <source>description.social_bluesky_oauth_session</source>
-                <target>Wypełniana przez „Połącz Bluesky”, nigdy ręcznie. Jej wyczyszczenie rozłącza konto.</target>
+                <target>Wypełniana przez „Połącz” na kafelku „Bluesky” ekranu „Połączenia”, nigdy ręcznie. Jej wyczyszczenie rozłącza konto.</target>
             </trans-unit>
             <trans-unit id="r0wZwja">
                 <source>description.social_calendar_hour_end</source>
@@ -148,23 +148,23 @@
             </trans-unit>
             <trans-unit id="L9TwCh5">
                 <source>description.social_meta_instagram_id</source>
-                <target>Wypełniane przez „Połącz Meta”: profesjonalne konto Instagram powiązane ze stroną.</target>
+                <target>Wypełniane przez „Połącz” na kafelku „Facebook i Instagram” ekranu „Połączenia”: profesjonalne konto Instagram powiązane ze stroną.</target>
             </trans-unit>
             <trans-unit id="JO8h3d6">
                 <source>description.social_meta_instagram_username</source>
-                <target>Wypełniana przez „Połącz Meta”: nazwa konta Instagram powiązanego ze stroną, wyświetlana na ekranie „Połączenia”.</target>
+                <target>Wypełniana przez „Połącz” na kafelku „Facebook i Instagram”: nazwa konta Instagram powiązanego ze stroną, wyświetlana na ekranie „Połączenia”.</target>
             </trans-unit>
             <trans-unit id="u6Xslj2">
                 <source>description.social_meta_page_id</source>
-                <target>Wypełniana przez „Połącz Meta”: strona, na której ukazują się wpisy. Wybierana przy połączeniu, gdy konto zarządza kilkoma stronami.</target>
+                <target>Wypełniana przez „Połącz” na kafelku „Facebook i Instagram” ekranu „Połączenia”: strona, na której ukazują się wpisy. Wybierana przy połączeniu, gdy konto zarządza kilkoma stronami.</target>
             </trans-unit>
             <trans-unit id="4scQM3r">
                 <source>description.social_meta_page_name</source>
-                <target>Wypełniana przez „Połącz Meta”: nazwa strony, wyświetlana na ekranie „Połączenia”.</target>
+                <target>Wypełniana przez „Połącz” na kafelku „Facebook i Instagram”: nazwa strony, wyświetlana na ekranie „Połączenia”.</target>
             </trans-unit>
             <trans-unit id="_0D94rb">
                 <source>description.social_meta_page_token</source>
-                <target>Wypełniany przez „Połącz Meta”. Nie wygasa, chyba że zmieni się hasło lub aplikacja zostanie usunięta.</target>
+                <target>Wypełniany przez „Połącz” na kafelku „Facebook i Instagram” ekranu „Połączenia”. Nie wygasa, chyba że zmieni się hasło lub aplikacja zostanie usunięta.</target>
             </trans-unit>
             <trans-unit id="Eg.B5hh">
                 <source>description.social_pinterest_access_token</source>

@@ -176,7 +176,7 @@
             </trans-unit>
             <trans-unit id="6xgYazB">
                 <source>description.guided_step_social_google_prerequisites</source>
-                <target>Dieser erste Teil findet bei Google statt und dauert 7 bis 10 Werktage: Zugang zur Business Profile API, dann Veröffentlichung der OAuth-App. Die Hilfeanleitung „Google-Bewertungen Ihres Unternehmens anzeigen“ enthält die Links und die genaue Reihenfolge. Hierher zurückkehren, sobald der Zugang gewährt ist.</target>
+                <target>Dieser erste Teil findet bei Google statt und dauert 7 bis 10 Werktage: Zugang zur Business Profile API, dann Veröffentlichung der OAuth-App. Die Hilfeanleitung „Die Google-Bewertungen Ihres Unternehmens anzeigen“ enthält die Links und die genaue Reihenfolge. Hierher zurückkehren, sobald der Zugang gewährt ist.</target>
             </trans-unit>
             <trans-unit id="cFM7OuY">
                 <source>description.guided_step_social_google_reply</source>

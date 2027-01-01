@@ -1,0 +1,2815 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="ro" datatype="plaintext" original="social.fr.xlf">
+        <body>
+            <trans-unit id="H7R6pn9">
+                <source>block.google_reviews</source>
+                <target>Recenzii Google</target>
+            </trans-unit>
+            <trans-unit id="Zc6TsoF">
+                <source>block.google_reviews_description</source>
+                <target>Carusel cu recenziile importate din profilul companiei pe Google, cu nota lor medie</target>
+            </trans-unit>
+            <trans-unit id="7SpI0nW">
+                <source>block.share_buttons_display</source>
+                <target>Butoane de distribuire</target>
+            </trans-unit>
+            <trans-unit id="5psnf9R">
+                <source>block.share_buttons_display_description</source>
+                <target>Inserează butoanele de distribuire din panoul de control</target>
+            </trans-unit>
+            <trans-unit id="frNa1k9">
+                <source>block.social_links</source>
+                <target>Rețele sociale</target>
+            </trans-unit>
+            <trans-unit id="LV_GO1c">
+                <source>block.social_links_description</source>
+                <target>Pictograme de rețele sociale, fiecare către URL-ul ales de dumneavoastră</target>
+            </trans-unit>
+            <trans-unit id="Xdf5gBw">
+                <source>block.social_links_display</source>
+                <target>Rețele sociale</target>
+            </trans-unit>
+            <trans-unit id="v3cHlpZ">
+                <source>block.social_links_display_description</source>
+                <target>Inserează rețelele sociale din panoul de control, fără a redefini linkurile</target>
+            </trans-unit>
+            <trans-unit id="hc2yGuH">
+                <source>description.guided_project_social_bluesky_connect</source>
+                <target>Legați site-ul de contul dumneavoastră Bluesky, fără aplicație de creat și fără parolă de introdus. De făcut o singură dată, apoi din nou dacă accesul este retras sau dacă dala semnalează permisiuni învechite.</target>
+            </trans-unit>
+            <trans-unit id="DmlLCtb">
+                <source>description.guided_project_social_calendar</source>
+                <target>Vedeți fiecare postare la data și ora ei și mutați-o prin glisare și plasare.</target>
+            </trans-unit>
+            <trans-unit id="iWPxVLo">
+                <source>description.guided_project_social_comments_alert</source>
+                <target>Primiți un e-mail când postările dumneavoastră au comentarii noi, acolo unde rețelele nu trimit unul.</target>
+            </trans-unit>
+            <trans-unit id="Z4mtym8">
+                <source>description.guided_project_social_google_connect</source>
+                <target>Partea agenției: accesul la Google, cele două chei și consimțământul. De făcut o singură dată, apoi în ziua în care tokenul este revocat.</target>
+            </trans-unit>
+            <trans-unit id="VNxe2Mo">
+                <source>description.guided_project_social_google_reviews</source>
+                <target>Citiți ce a adus Google, răspundeți, ascundeți o recenzie și puneți blocul de recenzii pe o pagină.</target>
+            </trans-unit>
+            <trans-unit id="yD3qstr">
+                <source>description.guided_project_social_instagram_connect</source>
+                <target>Partea agenției, pentru un cont pe care Meta refuză să îl lege de o Pagină: configurarea Instagram a aplicației Meta, cele două chei ale ei și consimțământul. De făcut o singură dată: accesul se reînnoiește apoi în fiecare noapte.</target>
+            </trans-unit>
+            <trans-unit id="1Qxr9lg">
+                <source>description.guided_project_social_linkedin_connect</source>
+                <target>Partea agenției: aplicația LinkedIn, cele două chei ale ei și consimțământul. De făcut o singură dată: pe o Pagină, accesul se reînnoiește apoi singur timp de un an; pe un profil, reconectarea este necesară la fiecare 60 de zile.</target>
+            </trans-unit>
+            <trans-unit id="FrDtWdT">
+                <source>description.guided_project_social_links</source>
+                <target>O singură listă pentru tot site-ul, afișată oriunde este pus blocul „linkuri sociale”</target>
+            </trans-unit>
+            <trans-unit id="WjNRnbT">
+                <source>description.guided_project_social_meta_connect</source>
+                <target>Partea agenției: aplicația Meta, cele două chei ale ei și consimțământul. De făcut o singură dată, apoi din nou dacă accesul este retras.</target>
+            </trans-unit>
+            <trans-unit id="Vd8mLw7">
+                <source>description.guided_project_social_pinterest_connect</source>
+                <target>Partea agenției: aplicația Pinterest, cele două chei ale ei, consimțământul și panoul. De făcut o singură dată: accesul se reînnoiește apoi singur în fiecare noapte.</target>
+            </trans-unit>
+            <trans-unit id="osYKEjU">
+                <source>description.guided_project_social_posts</source>
+                <target>Postările dumneavoastră pentru rețele: generați o serie sau pregătiți una singură, recitiți-i textele și fișierele media, apoi aprobați-o sau trimiteți-o.</target>
+            </trans-unit>
+            <trans-unit id="eIR76HP">
+                <source>description.guided_project_social_series</source>
+                <target>Mai multe ciorne deodată, cu o frecvență regulată: alegeți frecvența, de unde vin textele și fișierul media, apoi generați ciornele de recitit.</target>
+            </trans-unit>
+            <trans-unit id="GjyFwm5">
+                <source>description.guided_project_social_share_buttons</source>
+                <target>Alegeți rețelele propuse vizitatorilor, ordinea și aspectul lor</target>
+            </trans-unit>
+            <trans-unit id="vXJnSyN">
+                <source>description.guided_project_social_slots</source>
+                <target>Puneți intervalele orare ale site-ului pe o săptămână, cu instrucțiunile lor, legați seriile de ele, notați momentele importante ale anului și realiniați ciornele când un interval se mută.</target>
+            </trans-unit>
+            <trans-unit id="ot1_rRx">
+                <source>description.guided_project_social_tiktok_connect</source>
+                <target>Partea agenției: aplicația TikTok, cele două chei ale ei și consimțământul. De făcut o singură dată: accesul se reînnoiește apoi singur în fiecare noapte.</target>
+            </trans-unit>
+            <trans-unit id="IsHF91L">
+                <source>description.guided_project_social_youtube_connect</source>
+                <target>Partea agenției: clientul OAuth Google deschis pentru YouTube, apoi consimțământul canalului. De făcut o singură dată.</target>
+            </trans-unit>
+            <trans-unit id="0CvXFm7">
+                <source>description.guided_step_social_bluesky_connect</source>
+                <target>Faceți clic pe „Conectează” (sau „Reconectează”) în dala „Bluesky”, apoi autorizați accesul pe Bluesky. Site-ul salvează singur sesiunea.</target>
+            </trans-unit>
+            <trans-unit id="opsSET4">
+                <source>description.guided_step_social_bluesky_handle</source>
+                <target>Opțional, în configurare: căutați „social-bluesky-handle” și puneți acolo identificatorul contului, de exemplu exemple.bsky.social, pentru ca următoarea conectare să îl propună direct. Dacă este gol, contul se alege pe pagina Bluesky.</target>
+            </trans-unit>
+            <trans-unit id="pX_uYzK">
+                <source>description.guided_step_social_bluesky_outdated</source>
+                <target>Dacă dala „Bluesky” semnalează permisiuni învechite (o amintește și un e-mail) sau dacă site-ul trebuie să redistribuie postări, permisiune cerută doar la o nouă conectare, reluați pasul de conectare cu „Reconectează”.</target>
+            </trans-unit>
+            <trans-unit id="L8sqUEj">
+                <source>description.guided_step_social_calendar_drafts</source>
+                <target>„Ciorne de aprobat” listează toate postările viitoare până în ziua de 5 a lunii următoare, din toate seriile, zi cu zi: recitiți-le, apoi aprobați selecția sau totul deodată.</target>
+            </trans-unit>
+            <trans-unit id="6i891bK">
+                <source>description.guided_step_social_calendar_feed</source>
+                <target>Extindeți „Abonare dintr-un calendar” și creați adresa secretă: lipită în Outlook, Evolution sau Google Calendar, arată acolo postările planificate. Reînnoirea ei o dezactivează pe cea veche. Mai multe site-uri publică pe aceleași conturi? Lipiți adresele lor în „Calendar: site-uri partajate” al unuia singur: calendarul și fluxul lui arată atunci totul.</target>
+            </trans-unit>
+            <trans-unit id="y3lKM_7">
+                <source>description.guided_step_social_calendar_move</source>
+                <target>Trageți o postare pe o oră viitoare din săptămână sau din zi, ori pe o zi viitoare din lună, unde își păstrează ora: este planificată acolo, iar aprobarea ei nu se schimbă.</target>
+            </trans-unit>
+            <trans-unit id="H0wxayG">
+                <source>description.guided_step_social_calendar_networks</source>
+                <target>Panoul bifează rețelele conectate pe care pleacă postarea: bifați sau debifați, apoi „Salvează rețelele”; o rețea bifată își primește textul. Odată plecată undeva, rețelele ei rămân așa cum sunt.</target>
+            </trans-unit>
+            <trans-unit id="QikFj7G">
+                <source>description.guided_step_social_calendar_new</source>
+                <target>„Postare nouă” deschide o postare de scris, planificată la următorul sfert de oră. Un dublu clic pe o oră viitoare din săptămână sau din zi, ori pe o zi din lună, o deschide direct la acel moment.</target>
+            </trans-unit>
+            <trans-unit id="17dUjo3">
+                <source>description.guided_step_social_calendar_open</source>
+                <target>Săptămâna postărilor: cele plecate și toate cele viitoare la data și ora lor, cu roșu cele de aprobat, cu verde cele aprobate. „Zi” arată o singură zi, „Lună” luna întreagă; faceți clic pe data unei zile pentru a o deschide. Orele afișate se stabilesc în configurare.</target>
+            </trans-unit>
+            <trans-unit id="UA0SeWu">
+                <source>description.guided_step_social_calendar_panel</source>
+                <target>Faceți clic pe o postare: panoul ei îi schimbă data și ora, o aprobă sau o readuce la ciornă, aprobă dintr-odată toată seria ei sau o deschide pentru recitirea postărilor una lângă alta, trece cu săgețile la postarea precedentă sau următoare, reordonează sau elimină fișierele media, rezervă unul pentru o singură rețea, le mărește sau redă videoclipurile cu un clic, adaugă altele de pe site sau prin plasarea fișierelor în panou, schimbă conținutul, retrimite pe loc către o rețea care a refuzat-o, o duplică pentru a doua zi sau o șterge.</target>
+            </trans-unit>
+            <trans-unit id="DKossy4">
+                <source>description.guided_step_social_calendar_texts</source>
+                <target>Panoul arată textul fiecărei rețele: corectați-l pe loc, apoi „Salvează textele”; un text deja publicat rămâne doar pentru citire. „Ecran complet” deschide postarea întreagă, pentru textul ei comun sau reformularea lui.</target>
+            </trans-unit>
+            <trans-unit id="uqOW6UK">
+                <source>description.guided_step_social_comments_days</source>
+                <target>În configurare, căutați „social-comments-alert-days” și puneți acolo numărul de zile în care o postare este urmărită. Cu 0 nu se urmărește nimic.</target>
+            </trans-unit>
+            <trans-unit id="LxI8f0T">
+                <source>description.guided_step_social_comments_email</source>
+                <target>La fiecare trei ore, site-ul citește comentariile de pe Bluesky, Instagram și YouTube și trimite la „email-to” un singur e-mail, care citează fiecare comentariu nou cu adresa lui, pentru a răspunde sau a-l șterge, și cu adresa postării. LinkedIn și Facebook anunță deja singure.</target>
+            </trans-unit>
+            <trans-unit id="hLyq6N2">
+                <source>description.guided_step_social_connections_open</source>
+                <target>Ecranul „Conexiuni”, în meniul „Rețele sociale” din bara laterală: fiecare rețea are acolo dala ei, cu starea, conturile la care ajunge (deschise pe rețea cu un clic) și butonul „Conectează”.</target>
+            </trans-unit>
+            <trans-unit id="Q2.88W1">
+                <source>description.guided_step_social_google_connect</source>
+                <target>Faceți clic pe „Conectează” în dala „Profilul companiei pe Google”, apoi autorizați accesul cu contul Google care deține profilul. Site-ul salvează singur tokenul, contul și profilul.</target>
+            </trans-unit>
+            <trans-unit id="XzEU5fT">
+                <source>description.guided_step_social_google_credentials</source>
+                <target>Căutați „social-google-oauth-client-id” și „social-google-oauth-client-secret” în listă și lipiți acolo cele două valori luate din consola Google Cloud. Secretul se vede doar cu butonul „Afișează datele sensibile”. Tokenul, contul și profilul se completează singure la pasul următor.</target>
+            </trans-unit>
+            <trans-unit id="RJQ_vuA">
+                <source>description.guided_step_social_google_display</source>
+                <target>Pe pagina dorită, adăugați blocul „Recenzii Google”: un carusel cu recenziile afișate, cu nota lor medie și linkul către profilul companiei pe Google. Fără recenzii de arătat, blocul nu apare. Butonul „ascunde” din bara lui îl scoate de pe pagină.</target>
+            </trans-unit>
+            <trans-unit id="a8hhPTh">
+                <source>description.guided_step_social_google_hide</source>
+                <target>Comutatorul Afișat de pe rând ascunde recenzia pe site sau o afișează din nou, cu un clic. O recenzie ascunsă rămâne așa: importul de noapte nu o republică. Blocul amintește că recenziile vin de la Google și trimite la toate celelalte.</target>
+            </trans-unit>
+            <trans-unit id="ae2tGGD">
+                <source>description.guided_step_social_google_posts</source>
+                <target>Profilul companiei pe Google se alătură rețelelor unei postări, fără să fie bifat vreodată automat: bifați-l la postările care contează (o noutate, o ofertă, un eveniment), cam una pe săptămână. Textul pleacă fără link, iar un buton „Află mai multe” duce la pagină.</target>
+            </trans-unit>
+            <trans-unit id="6xgYazB">
+                <source>description.guided_step_social_google_prerequisites</source>
+                <target>Această primă parte se desfășoară la Google și durează între 7 și 10 zile lucrătoare: accesul la API-ul Business Profile, apoi publicarea aplicației OAuth. Procedura de ajutor „Afișează recenziile Google ale companiei dumneavoastră” dă linkurile și ordinea exactă. Reveniți aici după acordarea accesului.</target>
+            </trans-unit>
+            <trans-unit id="cFM7OuY">
+                <source>description.guided_step_social_google_reply</source>
+                <target>Butonul în formă de săgeată deschide răspunsul public, care pleacă pe Google imediat după salvare. Textul și nota recenziei aparțin autorului ei: nu pot fi nici modificate, nici șterse. O recenzie abuzivă se raportează la Google.</target>
+            </trans-unit>
+            <trans-unit id="pu1hp1o">
+                <source>description.guided_step_social_google_reviews</source>
+                <target>Toate recenziile site-ului, indiferent de platformă. Cele de pe Google sosesc singure în fiecare noapte: lista rămâne goală până la prima sincronizare.</target>
+            </trans-unit>
+            <trans-unit id="r_RYin.">
+                <source>description.guided_step_social_google_sync</source>
+                <target>Recenziile sosesc singure în fiecare noapte, sarcina „c975l:social:reviews:sync” fiind programată de bundle. Rămâne o cheie opțională, „social-google-listing-url”: adresa publică a profilului companiei, preluată în datele structurate ale site-ului.</target>
+            </trans-unit>
+            <trans-unit id="QOWDZgK">
+                <source>description.guided_step_social_instagram_connect</source>
+                <target>Faceți clic pe „Conectează” în dala „Instagram fără Pagină”, apoi identificați-vă cu contul care publică și autorizați accesul. Site-ul salvează singur tokenul și contul și publică de acum acolo.</target>
+            </trans-unit>
+            <trans-unit id="2ldAs97">
+                <source>description.guided_step_social_instagram_credentials</source>
+                <target>Căutați „social-instagram-app-id” și „social-instagram-app-secret” în listă și lipiți ID-ul și cheia secretă ale aplicației Instagram. Cheia secretă se vede doar cu butonul „Afișează datele sensibile”. Dala „Instagram fără Pagină” apare în „Conexiuni” doar după completarea celor două chei. Tokenul și contul se vor completa la pasul următor.</target>
+            </trans-unit>
+            <trans-unit id="sP4YKFK">
+                <source>description.guided_step_social_instagram_prerequisites</source>
+                <target>Această parte se desfășoară pe developers.facebook.com, în aplicația Meta, sub „Configurarea API cu conectare prin Instagram”: adăugați permisiunile instagram_business_basic, instagram_business_content_publish și instagram_business_manage_comments, declarați ca URI de redirecționare adresa site-ului urmată de „/social/instagram/callback”, apoi invitați contul ca tester Instagram și acceptați invitația în setările „Aplicații și site-uri web” din Instagram. Reveniți aici cu ID-ul și cheia secretă ale aplicației Instagram.</target>
+            </trans-unit>
+            <trans-unit id="2BLT8wV">
+                <source>description.guided_step_social_linkedin_connect</source>
+                <target>Faceți clic pe „Conectează un profil” în dala „LinkedIn” sau pe „Conectează o Pagină” cu o aplicație de Pagină, apoi autorizați accesul cu contul LinkedIn respectiv. Site-ul salvează singur tokenul, membrul și, dacă este cazul, Pagina, de ales pe ecranul următor când contul administrează mai multe.</target>
+            </trans-unit>
+            <trans-unit id="w.Eq8PT">
+                <source>description.guided_step_social_linkedin_credentials</source>
+                <target>Căutați „social-linkedin-client-id” și „social-linkedin-client-secret” în listă și lipiți acolo cele două valori ale aplicației. Secretul se vede doar cu butonul „Afișează datele sensibile”. Tokenul și contul se completează singure la pasul următor.</target>
+            </trans-unit>
+            <trans-unit id="h8ze_vb">
+                <source>description.guided_step_social_linkedin_prerequisites</source>
+                <target>Această parte se desfășoară pe linkedin.com/developers: creați o aplicație atașată unei Pagini LinkedIn pe care o administrați, adăugați-i produsele „Share on LinkedIn” și „Sign In with LinkedIn using OpenID Connect” și declarați acolo ca adresă de redirecționare adresa site-ului urmată de „/social/linkedin/callback”. Pentru a publica pe o Pagină, nu pe un profil, creați o aplicație separată doar cu produsul „Community Management API”, pe care LinkedIn îl acordă după examinarea cererii. Reveniți aici cu identificatorul și cheia secretă ale aplicației.</target>
+            </trans-unit>
+            <trans-unit id="vgXH0gX">
+                <source>description.guided_step_social_links_display_label</source>
+                <target>Dacă este debifat, numele este citit în continuare de cititoarele de ecran: dispare de pe ecran, niciodată din accesibilitate.</target>
+            </trans-unit>
+            <trans-unit id="TOBz.H3">
+                <source>description.guided_step_social_links_edit</source>
+                <target>Creați-o dacă nu există încă, altfel deschideți-o: există una singură pentru tot site-ul.</target>
+            </trans-unit>
+            <trans-unit id="ajiJRR8">
+                <source>description.guided_step_social_links_entries</source>
+                <target>Un rând pentru fiecare rețea: pictograma ei, adresa paginii dumneavoastră de acolo și o etichetă, dacă doriți să o înlocuiți pe cea a rețelei. Trageți un rând de mânerul lui pentru a schimba ordinea de afișare.</target>
+            </trans-unit>
+            <trans-unit id="CbQbxws">
+                <source>description.guided_step_social_links_icon_style</source>
+                <target>Doar pictogramă, pastilă colorată în culorile rețelei, inel care se umple la trecerea cursorului sau doar text, fără pictogramă. Previzualizarea aflată imediat dedesubt arată rezultatul.</target>
+            </trans-unit>
+            <trans-unit id="XKnrijD">
+                <source>description.guided_step_social_links_intro</source>
+                <target>Opțional: un rând deasupra pictogramelor, care invită vizitatorii să vă urmărească. Dacă este gol, nu se afișează absolut nimic.</target>
+            </trans-unit>
+            <trans-unit id="IiZiN6F">
+                <source>description.guided_step_social_links_open</source>
+                <target>Rețelele dumneavoastră nu sunt un conținut de pagină: se introduc o singură dată aici, iar site-ul le preia peste tot.</target>
+            </trans-unit>
+            <trans-unit id="qTr5m1O">
+                <source>description.guided_step_social_links_place</source>
+                <target>Adăugați blocul „linkuri sociale” pe o pagină sau în subsol: afișează această listă oriunde s-ar afla.</target>
+            </trans-unit>
+            <trans-unit id="a4QkcYj">
+                <source>description.guided_step_social_meta_connect</source>
+                <target>Faceți clic pe „Conectează” în dala „Facebook și Instagram”, apoi autorizați accesul cu contul Facebook care gestionează Pagina, bifând Pagina și contul ei Instagram la „Modifică accesul”. Dacă contul gestionează mai multe Pagini, site-ul întreabă apoi pe care să o aleagă. Salvează singur Pagina, tokenul ei și contul Instagram, afișate apoi pe dală cu numele lor.</target>
+            </trans-unit>
+            <trans-unit id="0xEpiaR">
+                <source>description.guided_step_social_meta_credentials</source>
+                <target>Căutați „social-meta-app-id” și „social-meta-app-secret” în listă și lipiți acolo cele două valori ale aplicației. Secretul se vede doar cu butonul „Afișează datele sensibile”. Tokenul și contul Instagram se completează singure la pasul următor.</target>
+            </trans-unit>
+            <trans-unit id="JCFGCmV">
+                <source>description.guided_step_social_meta_prerequisites</source>
+                <target>Această parte se desfășoară pe developers.facebook.com: creați o aplicație, adăugați-i conectarea prin Facebook, având ca adresă de redirecționare adresa site-ului urmată de „/social/meta/callback”, și lăsați-o în modul de dezvoltare. Pagina trebuie să fie legată de contul Instagram profesional. Reveniți aici cu identificatorul și cheia secretă ale aplicației.</target>
+            </trans-unit>
+            <trans-unit id="r5uBYQS">
+                <source>description.guided_step_social_pinterest_board</source>
+                <target>Pe ecranul care se deschide după autorizare, faceți clic pe „Alege acest panou” sub cel pe care merg pinurile. Dacă există un singur panou public, este ales automat. Dacă nu există niciun panou public, creați mai întâi unul pe Pinterest. Pentru a-l schimba mai târziu, butonul „Alege panoul Pinterest” de pe dală duce înapoi aici.</target>
+            </trans-unit>
+            <trans-unit id="OBOzS8E">
+                <source>description.guided_step_social_pinterest_connect</source>
+                <target>Faceți clic pe „Conectează” în dala „Pinterest”, apoi autorizați accesul cu contul de companie care fixează pinurile. Site-ul salvează singur tokenurile și contul, apoi alege panoul dacă există doar unul.</target>
+            </trans-unit>
+            <trans-unit id="R_0tjWV">
+                <source>description.guided_step_social_pinterest_credentials</source>
+                <target>Căutați „social-pinterest-client-id” și „social-pinterest-client-secret” în listă și lipiți acolo App ID și App secret key. Secretul se vede doar cu butonul „Afișează datele sensibile”. Tokenurile, contul și panoul se completează singure la pașii următori.</target>
+            </trans-unit>
+            <trans-unit id="08tI43H">
+                <source>description.guided_step_social_pinterest_prerequisites</source>
+                <target>Această parte se desfășoară pe developers.pinterest.com, cu un cont de companie Pinterest: creați o aplicație și declarați acolo ca adresă de redirecționare adresa site-ului urmată de „/social/pinterest/callback”. Cu accesul de probă, trec doar pinurile contului care deține aplicația, vizibile doar pentru el; accesul Standard se cere apoi cu un videoclip demonstrativ. Reveniți aici cu App ID și App secret key.</target>
+            </trans-unit>
+            <trans-unit id="2_2asy8">
+                <source>description.guided_step_social_posts_approve</source>
+                <target>Înapoi în calendar, deschideți din nou postarea: „Aprobă”, din panoul ei, o programează la data prevăzută: va pleca singură, în loc să fie trimisă imediat. „Ciorne de aprobat” aprobă mai multe împreună. O ciornă vă este amintită prin e-mail în fiecare dimineață, începând cu două zile înainte și până la aprobarea ei.</target>
+            </trans-unit>
+            <trans-unit id="cJ_J6x4">
+                <source>description.guided_step_social_posts_change_content</source>
+                <target>Pentru o postare pregătită de pe site, „Schimbă conținutul” ia altă fotografie: trasă din nou la sorți din aceeași galerie sau aleasă dintre cele încă libere. Textele postării sunt rescrise pentru ea.</target>
+            </trans-unit>
+            <trans-unit id="hq1t6co">
+                <source>description.guided_step_social_posts_edit</source>
+                <target>Faceți clic pe o postare, apoi pe „Ecran complet” în panoul ei: un text pentru fiecare rețea, limitat la lungimea acceptată de acea rețea, sub fotografiile sau videoclipul care vor pleca odată cu el.</target>
+            </trans-unit>
+            <trans-unit id="xXIWC.O">
+                <source>description.guided_step_social_posts_open</source>
+                <target>Fiecare postare își are locul în calendar, la data și ora ei. Cele în ciornă, cu roșu, așteaptă să le recitiți, apoi să le aprobați.</target>
+            </trans-unit>
+            <trans-unit id="hc6ecvb">
+                <source>description.guided_step_social_posts_prepare</source>
+                <target>„De la o adresă” pregătește o ciornă pentru orice pagină, de pe acest site sau de pe altul, pornind de la etichetele ei Open Graph, la data aleasă.</target>
+            </trans-unit>
+            <trans-unit id="SvQRq5R">
+                <source>description.guided_step_social_posts_publish</source>
+                <target>„Publică”, din panoul postării, o trimite imediat pe fiecare rețea care nu a primit-o încă. O rețea care refuză își păstrează mesajul de eroare, iar „Publică” încearcă din nou.</target>
+            </trans-unit>
+            <trans-unit id="QWFdKJe">
+                <source>description.guided_step_social_posts_series</source>
+                <target>Pregătește mai multe ciorne deodată, în fiecare zi, săptămână sau lună: același text, texte scrise de IA pe baza unor instrucțiuni sau următoarele conținuturi ale site-ului. Ele sunt apoi recitite și aprobate, una câte una sau împreună.</target>
+            </trans-unit>
+            <trans-unit id="6zlzogz">
+                <source>description.guided_step_social_posts_youtube_options</source>
+                <target>YouTube întreabă pentru fiecare videoclip dacă este conceput pentru copii. Pe ecranul unei postări care pleacă pe YouTube, blocul „Alegeri YouTube” urmează setarea site-ului, dacă nu răspundeți altfel aici: un canal pentru copii se poate adresa astfel părinților într-un videoclip. Un videoclip destinat copiilor rămâne „conceput pentru copii”.</target>
+            </trans-unit>
+            <trans-unit id="OFmbv9e">
+                <source>description.guided_step_social_series_approve_picked</source>
+                <target>La început toate ciornele sunt bifate: debifați-le pe cele de păstrat în ciornă, apoi „Aprobă selecția” le aprobă pe celelalte împreună, fiecare la momentul ei. „Selectează tot” le bifează sau le debifează pe toate.</target>
+            </trans-unit>
+            <trans-unit id="hdT6lTG">
+                <source>description.guided_step_social_series_delete</source>
+                <target>„Șterge seria”, în partea de sus a paginii ei, anulează postările care nu au plecat încă și le păstrează pe cele deja plecate, în afara seriei, după confirmare.</target>
+            </trans-unit>
+            <trans-unit id="T.dB46C">
+                <source>description.guided_step_social_series_ended</source>
+                <target>O serie terminată iese din lista seriilor în curs: „Serii încheiate”, secțiune restrânsă pe pagina unei serii, o păstrează cu data ei de sfârșit, pentru a o reciti, a o prelungi sau a o șterge.</target>
+            </trans-unit>
+            <trans-unit id="Sr07Dp3">
+                <source>description.guided_step_social_series_frequency</source>
+                <target>O ciornă la fiecare N zile (1 în fiecare zi, 2 o dată la două zile, 7 în fiecare săptămână), în anumite zile ale săptămânii sau în fiecare lună, începând cu momentul ales.</target>
+            </trans-unit>
+            <trans-unit id="lAe7DDv">
+                <source>description.guided_step_social_series_generate</source>
+                <target>Ciornele sunt create, iar calendarul se deschide la prima: recitiți-le, apoi aprobați-le una câte una sau pe toate deodată prin „Aprobă seria”, din panoul oricăreia dintre ele.</target>
+            </trans-unit>
+            <trans-unit id="3sBXLnS">
+                <source>description.guided_step_social_series_mode</source>
+                <target>Același text pentru toate, texte scrise de IA pe baza unor instrucțiuni sau următoarele conținuturi ale site-ului, fiecare cu propriul text.</target>
+            </trans-unit>
+            <trans-unit id="9.bO7zc">
+                <source>description.guided_step_social_series_open</source>
+                <target>Ecranul seriei, pe care „Generează o serie” îl deschide și din calendar: câte ciorne, de când, pe ce rețele.</target>
+            </trans-unit>
+            <trans-unit id="bP6r1Lp">
+                <source>description.guided_step_social_series_open_panel</source>
+                <target>Faceți clic pe imaginea sau pe titlul unei postări: panoul calendarului se deschide pe pagina seriei, săgețile lui trec la postarea precedentă sau următoare, iar „Aprobă” deschide imediat următoarea ciornă de recitit. Ce se schimbă acolo se vede imediat pe cardul ei.</target>
+            </trans-unit>
+            <trans-unit id="YQtvut9">
+                <source>description.guided_step_social_series_prolong</source>
+                <target>Un e-mail anunță când seria se apropie de sfârșit. „Prelungește seria”, în partea de sus a paginii ei („Vezi seria” în panoul uneia dintre postările ei) sau pe ecranul unei postări, creează tot atâtea în continuare, cu aceeași frecvență – începând de astăzi pentru o serie încheiată de ceva timp, niciodată în trecut.</target>
+            </trans-unit>
+            <trans-unit id="1LrVmDy">
+                <source>description.guided_step_social_series_review</source>
+                <target>„Serii”, în partea de sus a calendarului, sau „Vezi seria”, în panoul uneia dintre postările ei, arată toate postările ei viitoare una lângă alta: aprobați-le una câte una, bifați sau debifați o rețea pe insigna ei, redați un videoclip cu un clic. O postare fără imagine semnalează acest lucru. Filtrele le separă pe cele de aprobat de cele aprobate.</target>
+            </trans-unit>
+            <trans-unit id="i3T88kV">
+                <source>description.guided_step_social_share_buttons_anchor</source>
+                <target>Opțional: un identificator scurt („distribuire”) pentru ca o intrare de meniu să poată trimite direct la banner. Fără ancoră, se ajunge la el derulând pagina.</target>
+            </trans-unit>
+            <trans-unit id="qRGp6fm">
+                <source>description.guided_step_social_share_buttons_check</source>
+                <target>Deschideți orice pagină publicată: butoanele sunt acolo, cu aspectul pe care tocmai li l-ați dat. La trecerea cursorului peste banner, un buton vă aduce direct înapoi aici.</target>
+            </trans-unit>
+            <trans-unit id="XoOi0Jd">
+                <source>description.guided_step_social_share_buttons_display_intro</source>
+                <target>Rândul „distribuiți această pagină” de deasupra butoanelor: textul lui este cel al site-ului, aici se stabilește doar afișarea lui.</target>
+            </trans-unit>
+            <trans-unit id="dcxhtln">
+                <source>description.guided_step_social_share_buttons_edit</source>
+                <target>Creați-le dacă nu există încă, altfel deschideți-le: există un singur set pentru tot site-ul.</target>
+            </trans-unit>
+            <trans-unit id="k0_UuQi">
+                <source>description.guided_step_social_share_buttons_fill</source>
+                <target>Previzualizarea aflată imediat dedesubt se actualizează la fiecare schimbare, chiar înainte de salvare.</target>
+            </trans-unit>
+            <trans-unit id="XwJ3XNI">
+                <source>description.guided_step_social_share_buttons_networks</source>
+                <target>Bifați-le pe cele dorite și trageți-le: ordinea din listă este ordinea afișată.</target>
+            </trans-unit>
+            <trans-unit id="LxtX23p">
+                <source>description.guided_step_social_share_buttons_open</source>
+                <target>Butoanele de distribuire apar pe paginile dumneavoastră: aici se stabilește care anume și cum arată. Dacă un avertisment indică faptul că sunt dezactivate, reactivați-le mai întâi.</target>
+            </trans-unit>
+            <trans-unit id="bRoisnG">
+                <source>description.guided_step_social_share_buttons_shape</source>
+                <target>Buton lat, pătrat sau rotund: este locul pe care butoanele îl ocupă sub paginile dumneavoastră.</target>
+            </trans-unit>
+            <trans-unit id="w9By57C">
+                <source>description.guided_step_social_slots_highlights</source>
+                <target>Extindeți „Momente importante”, apoi faceți clic pe „Adaugă un moment important”. Un moment important este o dată care contează, o singură dată sau în fiecare an, împreună cu ce trebuie publicat: planul zilelor următoare îl semnalează cât timp nu are o postare.</target>
+            </trans-unit>
+            <trans-unit id="H2E3UgN">
+                <source>description.guided_step_social_slots_instructions</source>
+                <target>Instrucțiunile spun ce pleacă în intervalul orar, de unde vine conținutul și cum este făcut: ele se recitesc înainte de programarea lunii.</target>
+            </trans-unit>
+            <trans-unit id="Yaw_48M">
+                <source>description.guided_step_social_slots_new</source>
+                <target>Faceți clic pe „Interval orar nou”, apoi dați-i un nume, o frecvență (în fiecare săptămână, o săptămână din două, o dată pe lună după rang sau la dată fixă) și o oră, la sfert de oră.</target>
+            </trans-unit>
+            <trans-unit id="sJEZ3fW">
+                <source>description.guided_step_social_slots_open</source>
+                <target>Fiecare interval orar este așezat sub ziua lui, la ora lui; un interval care cade în același minut cu altul este semnalat cu roșu.</target>
+            </trans-unit>
+            <trans-unit id="lzMAB3p">
+                <source>description.guided_step_social_slots_relay</source>
+                <target>După mutarea unui interval orar, „Realiniază ciornele” readuce ciornele viitoare ale seriei pe intervalele ei; o postare aprobată nu se mută.</target>
+            </trans-unit>
+            <trans-unit id="uUlopHU">
+                <source>description.guided_step_social_slots_series</source>
+                <target>O serie legată de intervalele ei orare este prelungită pe ele. Pentru un fișier importat, dați mai degrabă intervalului o cheie: fișierul o menționează doar cu data.</target>
+            </trans-unit>
+            <trans-unit id="UmUOu7_">
+                <source>description.guided_step_social_tiktok_connect</source>
+                <target>Faceți clic pe „Conectează” în dala „TikTok”, apoi autorizați accesul cu contul care publică. Site-ul salvează singur tokenurile și numele contului.</target>
+            </trans-unit>
+            <trans-unit id="X4u3z5G">
+                <source>description.guided_step_social_tiktok_credentials</source>
+                <target>Căutați „social-tiktok-client-key” și „social-tiktok-client-secret” în listă și lipiți acolo Client key și Client secret, cele din sandbox cât timp aplicația nu este auditată. Secretul se vede doar cu butonul „Afișează datele sensibile”. Tokenurile și contul se completează singure la pasul următor.</target>
+            </trans-unit>
+            <trans-unit id="0Gnq4vD">
+                <source>description.guided_step_social_tiktok_options</source>
+                <target>TikTok își cere alegerile postare cu postare: pe ecranul unei postări care pleacă pe TikTok, blocul „Alegeri TikTok” arată contul, cine poate vedea videoclipul, interacțiunile permise, declararea unui conținut comercial și consimțământul. Postarea nu se aprobă fără ele. Videoclipul trebuie să fie servit de un domeniu verificat în aplicație.</target>
+            </trans-unit>
+            <trans-unit id="253geAg">
+                <source>description.guided_step_social_tiktok_prerequisites</source>
+                <target>Această parte se desfășoară pe developers.tiktok.com: creați o aplicație cu produsele Login Kit și Content Posting API (cu publicarea directă activată), declarați acolo ca adresă de redirecționare adresa site-ului urmată de „/social/tiktok/callback” și verificați domeniul site-ului, de unde TikTok preia videoclipurile. Cât timp TikTok nu a auditat aplicația, totul se face în sandboxul ei: contul care publică este adăugat acolo ca utilizator de test, trecut pe privat, iar videoclipurile lui rămân private. Reveniți aici cu cheia și secretul.</target>
+            </trans-unit>
+            <trans-unit id="2LBFP3E">
+                <source>description.guided_step_social_youtube_connect</source>
+                <target>Faceți clic pe „Conectează” în dala „YouTube”, alegeți contul care deține canalul (un canal de marcă se alege din lista Google), apoi autorizați accesul. Dala afișează apoi numele canalului: verificați că este cel corect.</target>
+            </trans-unit>
+            <trans-unit id="WMePrm1">
+                <source>description.guided_step_social_youtube_credentials</source>
+                <target>Dacă nu ați făcut-o deja pentru profilul companiei pe Google, lipiți cele două valori ale clientului în „social-google-oauth-client-id” și „social-google-oauth-client-secret”. Bifați „social-youtube-made-for-kids” pentru un canal destinat copiilor. Tokenul și canalul se completează singure la pasul următor.</target>
+            </trans-unit>
+            <trans-unit id="7jaXTbn">
+                <source>description.guided_step_social_youtube_prerequisites</source>
+                <target>Această parte se desfășoară pe console.cloud.google.com, în proiectul clientului OAuth Google (cel al profilului companiei pe Google sau unul nou): activați „YouTube Data API v3”, adăugați scopurile youtube.upload, youtube.readonly și youtube.force-ssl pe ecranul de consimțământ și treceți-l „În producție”, apoi declarați în clientul OAuth adresa site-ului urmată de „/social/youtube/callback”.</target>
+            </trans-unit>
+            <trans-unit id="yuPeBS_">
+                <source>description.social_drafts_due</source>
+                <target>O ciornă nu pleacă: aprobați-o înainte de ora ei. Prima: „%title%”, la %time%.</target>
+            </trans-unit>
+            <trans-unit id="SPQyqak">
+                <source>email.social_bluesky_reminder_body</source>
+                <target>Bluesky cere de acum permisiuni pe care conexiunea site-ului nu le-a primit (trimiterea de videoclipuri, de exemplu): postările care au nevoie de ele sunt refuzate acolo. Faceți clic pe „Reconectează” în dala Bluesky din „Conexiuni” și acceptați noul consimțământ:</target>
+            </trans-unit>
+            <trans-unit id="StIQtBJ">
+                <source>email.social_bluesky_reminder_subject</source>
+                <target>Reconectați Bluesky</target>
+            </trans-unit>
+            <trans-unit id="08Si0qd">
+                <source>email.social_comments_body</source>
+                <target>Comentarii noi așteaptă un răspuns. Adresa unui comentariu îl deschide pentru a-i răspunde sau a-l șterge, iar butonul deschide postarea lui:</target>
+            </trans-unit>
+            <trans-unit id="eJCBQmL">
+                <source>email.social_comments_quote</source>
+                <target>„%text%”</target>
+            </trans-unit>
+            <trans-unit id="9p8rLGp">
+                <source>email.social_comments_subject</source>
+                <target>Comentarii noi la postările dumneavoastră: %count%</target>
+            </trans-unit>
+            <trans-unit id="D.UQAAl">
+                <source>email.social_comments_unread</source>
+                <target>Text necitit: reconectați această rețea în „Conexiuni” pentru ca textul să fie citat aici:</target>
+            </trans-unit>
+            <trans-unit id="h2bpfmG">
+                <source>email.social_drafts_reminder_body</source>
+                <target>Aceste postări sunt planificate până poimâine, dar încă așteaptă aprobarea dumneavoastră pe rețelele indicate: o ciornă nu pleacă niciodată. Linkul fiecăreia îi deschide panoul în calendar:</target>
+            </trans-unit>
+            <trans-unit id="V15sv54">
+                <source>email.social_drafts_reminder_subject</source>
+                <target>Postări în ciornă de aprobat până poimâine: %count%</target>
+            </trans-unit>
+            <trans-unit id="jdGTNCS">
+                <source>email.social_instagram_refresh_failed_body</source>
+                <target>Instagram a refuzat să reînnoiască accesul site-ului (%error%). După expirarea tokenului, nu va mai pleca nimic acolo până când contul nu este reconectat din „Conexiuni”:</target>
+            </trans-unit>
+            <trans-unit id="2Eb1h7d">
+                <source>email.social_instagram_refresh_failed_subject</source>
+                <target>Reconectați Instagram</target>
+            </trans-unit>
+            <trans-unit id="fcDzyeM">
+                <source>email.social_linkedin_reminder_body</source>
+                <target>Accesul site-ului la LinkedIn se încheie la %date%. După această dată, nu mai pleacă nimic acolo. În dala LinkedIn din „Conexiuni”, faceți clic pe „Conectează un profil” sau pe „Conectează o Pagină”, în funcție de contul pe care publică site-ul:</target>
+            </trans-unit>
+            <trans-unit id="D5AHhy9">
+                <source>email.social_linkedin_reminder_subject</source>
+                <target>Reconectați LinkedIn înainte de %date%</target>
+            </trans-unit>
+            <trans-unit id="qmfkMYq">
+                <source>email.social_pinterest_refresh_failed_body</source>
+                <target>Pinterest a refuzat să reînnoiască accesul site-ului (%error%). Nu se mai fixează niciun pin până când contul nu este reconectat din „Conexiuni”:</target>
+            </trans-unit>
+            <trans-unit id="Z4dMkeM">
+                <source>email.social_pinterest_refresh_failed_subject</source>
+                <target>Reconectați Pinterest</target>
+            </trans-unit>
+            <trans-unit id="Zcn3ppA">
+                <source>email.social_post_comment_failed</source>
+                <target>postarea a plecat, primul ei comentariu a fost refuzat (%error%): doar comentariul va fi retrimis</target>
+            </trans-unit>
+            <trans-unit id="nVJ6Jbx">
+                <source>email.social_post_failed_body</source>
+                <target>O rețea a refuzat aceste postări la ora lor. Deschideți linkul pentru a vedea motivul și a o relua sau pentru a o corecta mai întâi:</target>
+            </trans-unit>
+            <trans-unit id="fKPJ625">
+                <source>email.social_post_failed_subject</source>
+                <target>Postări refuzate de o rețea: %count%</target>
+            </trans-unit>
+            <trans-unit id="cEP13_X">
+                <source>email.social_post_reshare_failed</source>
+                <target>postarea a plecat, redistribuirea ei pe profilul dumneavoastră a fost refuzată (%error%): doar redistribuirea va fi retrimisă</target>
+            </trans-unit>
+            <trans-unit id="VNA_ep4">
+                <source>email.social_post_story_failed</source>
+                <target>postarea a plecat, story-ul ei a fost refuzat (%error%): doar story-ul va fi retrimis</target>
+            </trans-unit>
+            <trans-unit id="fFRxt4W">
+                <source>email.social_series_ending_body</source>
+                <target>Aceste serii ajung la ultima lor postare. Linkul fiecăreia îi deschide pagina, unde „Prelungește seria” continuă cu aceleași setări:</target>
+            </trans-unit>
+            <trans-unit id="cV8_CqX">
+                <source>email.social_series_ending_import</source>
+                <target>ciorne importate: pregătiți-le pe următoarele</target>
+            </trans-unit>
+            <trans-unit id="KWHHNzs">
+                <source>email.social_series_ending_subject</source>
+                <target>Serii de postări care se încheie în curând: %count%</target>
+            </trans-unit>
+            <trans-unit id="Coi_ugY">
+                <source>email.social_tiktok_refresh_failed_body</source>
+                <target>TikTok a refuzat să reînnoiască accesul site-ului (%error%). Nu se mai publică nimic pe TikTok până când contul nu este reconectat din „Conexiuni”:</target>
+            </trans-unit>
+            <trans-unit id="9z3Zlp2">
+                <source>email.social_tiktok_refresh_failed_subject</source>
+                <target>Reconectați TikTok</target>
+            </trans-unit>
+            <trans-unit id="0h0NDdA">
+                <source>flash.bluesky_connected</source>
+                <target>Cont Bluesky conectat.</target>
+            </trans-unit>
+            <trans-unit id="10Bz8lS">
+                <source>flash.bluesky_refused</source>
+                <target>Conectarea la Bluesky a fost întreruptă: reluați-o din panoul de control.</target>
+            </trans-unit>
+            <trans-unit id="JaWFl_W">
+                <source>flash.bluesky_unreachable</source>
+                <target>Serverele Bluesky nu au putut fi contactate: încercați din nou mai târziu.</target>
+            </trans-unit>
+            <trans-unit id="4_w_WZC">
+                <source>flash.bluesky_wrong_host</source>
+                <target>Bluesky poate fi conectat doar de la %url%, adresa după care cunoaște site-ul.</target>
+            </trans-unit>
+            <trans-unit id="AUZjEja">
+                <source>flash.instagram_connected</source>
+                <target>Instagram este conectat cu contul %name%.</target>
+            </trans-unit>
+            <trans-unit id="8TQgf3S">
+                <source>flash.instagram_not_configured</source>
+                <target>Completați mai întâi ID-ul și cheia secretă ale aplicației dumneavoastră Instagram în configurare.</target>
+            </trans-unit>
+            <trans-unit id="Pcga9Dd">
+                <source>flash.instagram_refused</source>
+                <target>Conectarea la Instagram a fost refuzată sau întreruptă.</target>
+            </trans-unit>
+            <trans-unit id="ZAt717E">
+                <source>flash.linkedin_connected</source>
+                <target>Profil LinkedIn conectat: %name%, până la %date%.</target>
+            </trans-unit>
+            <trans-unit id="JwEE9Ar">
+                <source>flash.linkedin_no_page</source>
+                <target>Contul LinkedIn %name% nu administrează nicio Pagină: nu s-a modificat nimic.</target>
+            </trans-unit>
+            <trans-unit id="r5XMty8">
+                <source>flash.linkedin_not_configured</source>
+                <target>Completați mai întâi identificatorul și secretul aplicației dumneavoastră LinkedIn în configurare.</target>
+            </trans-unit>
+            <trans-unit id="O5Ratfy">
+                <source>flash.linkedin_page_connected</source>
+                <target>Pagină LinkedIn conectată: %name%, până la %date%.</target>
+            </trans-unit>
+            <trans-unit id="8bBT9e3">
+                <source>flash.linkedin_page_invalid</source>
+                <target>Această alegere nu a putut fi salvată: reîncărcați pagina și alegeți din nou.</target>
+            </trans-unit>
+            <trans-unit id="kYVRLNI">
+                <source>flash.linkedin_refused</source>
+                <target>Conectarea la LinkedIn a fost refuzată sau întreruptă.</target>
+            </trans-unit>
+            <trans-unit id="yx.oG_O">
+                <source>flash.linkedin_wrong_app</source>
+                <target>Aplicația LinkedIn configurată nu permite acest tip de conectare: folosiți celălalt buton sau aplicația prevăzută pentru el.</target>
+            </trans-unit>
+            <trans-unit id="iOFL8AK">
+                <source>flash.meta_connected</source>
+                <target>Pagina Facebook și contul Instagram sunt conectate.</target>
+            </trans-unit>
+            <trans-unit id="YHOn7V4">
+                <source>flash.meta_connected_without_instagram</source>
+                <target>Pagină Facebook conectată. Niciun cont Instagram profesional nu este legat de această Pagină.</target>
+            </trans-unit>
+            <trans-unit id="im1osly">
+                <source>flash.meta_not_configured</source>
+                <target>Completați mai întâi identificatorul și cheia secretă ale aplicației dumneavoastră Meta în configurare.</target>
+            </trans-unit>
+            <trans-unit id="VUEJdjL">
+                <source>flash.meta_page_invalid</source>
+                <target>Această alegere nu a putut fi salvată: reîncărcați pagina și alegeți din nou.</target>
+            </trans-unit>
+            <trans-unit id="XAjNZmW">
+                <source>flash.meta_refused</source>
+                <target>Conectarea la Meta a fost refuzată sau întreruptă.</target>
+            </trans-unit>
+            <trans-unit id="UFJQCAs">
+                <source>flash.pinterest_board_invalid</source>
+                <target>Acest panou nu a putut fi ales: reîncărcați pagina și încercați din nou.</target>
+            </trans-unit>
+            <trans-unit id="MMzQZm4">
+                <source>flash.pinterest_board_picked</source>
+                <target>Pinurile vor merge pe panoul „%name%”.</target>
+            </trans-unit>
+            <trans-unit id="jiRwSLU">
+                <source>flash.pinterest_connected</source>
+                <target>Pinterest este conectat cu contul %name%.</target>
+            </trans-unit>
+            <trans-unit id="R3wxs8E">
+                <source>flash.pinterest_no_board</source>
+                <target>Acest cont Pinterest nu are niciun panou public: creați unul pe Pinterest, apoi alegeți-l aici.</target>
+            </trans-unit>
+            <trans-unit id="aKOIwUl">
+                <source>flash.pinterest_not_configured</source>
+                <target>Completați mai întâi identificatorul și secretul aplicației dumneavoastră Pinterest în configurare.</target>
+            </trans-unit>
+            <trans-unit id="SEFk2aH">
+                <source>flash.pinterest_refused</source>
+                <target>Conectarea la Pinterest a fost refuzată sau întreruptă.</target>
+            </trans-unit>
+            <trans-unit id="sgZ4.jB">
+                <source>flash.social_calendar_feed_created</source>
+                <target>Adresă nouă de abonare creată: cea veche nu mai funcționează.</target>
+            </trans-unit>
+            <trans-unit id="iZFVnLR">
+                <source>flash.social_content_changed</source>
+                <target>Postarea este atașată altui conținut, iar cel vechi este eliberat.</target>
+            </trans-unit>
+            <trans-unit id="XKmpGCm">
+                <source>flash.social_content_unchanged</source>
+                <target>Niciun alt conținut liber: postarea îl păstrează pe al ei.</target>
+            </trans-unit>
+            <trans-unit id="j31Wjl1">
+                <source>flash.social_highlight_deleted</source>
+                <target>Moment important șters.</target>
+            </trans-unit>
+            <trans-unit id="dGPaQBa">
+                <source>flash.social_highlight_saved</source>
+                <target>Moment important salvat.</target>
+            </trans-unit>
+            <trans-unit id="IAy1Rxc">
+                <source>flash.social_media_picked</source>
+                <target>Fișiere media adăugate: %count%.</target>
+            </trans-unit>
+            <trans-unit id="87Pcbcr">
+                <source>flash.social_post_draft</source>
+                <target>Pregătită pentru %network%, așteaptă să fie recitită.</target>
+            </trans-unit>
+            <trans-unit id="k5cHJcN">
+                <source>flash.social_post_failed</source>
+                <target>%network% a refuzat postarea: %error%</target>
+            </trans-unit>
+            <trans-unit id="oa5njhM">
+                <source>flash.social_post_gone_out</source>
+                <target>Această postare a plecat deja: rămâne ca urmă a ceea ce a fost trimis.</target>
+            </trans-unit>
+            <trans-unit id="14WGC.k">
+                <source>flash.social_post_nothing</source>
+                <target>Nimic de pregătit: nicio rețea configurată sau niciun conținut rămas de publicat.</target>
+            </trans-unit>
+            <trans-unit id="WiyMFq7">
+                <source>flash.social_post_published</source>
+                <target>Publicată pe %network%.</target>
+            </trans-unit>
+            <trans-unit id="CfxlZSK">
+                <source>flash.social_post_publishing</source>
+                <target>Această postare este deja în curs de trimitere: așteptați să se termine.</target>
+            </trans-unit>
+            <trans-unit id="1ZZu95h">
+                <source>flash.social_series_delete_sending</source>
+                <target>O postare din serie este în curs de trimitere: încercați din nou peste o clipă.</target>
+            </trans-unit>
+            <trans-unit id="rf6o3Oc">
+                <source>flash.social_series_deleted</source>
+                <target>Seria „%title%” a fost ștearsă. Postări anulate: %cancelled%, păstrate: %kept%.</target>
+            </trans-unit>
+            <trans-unit id="BmODYyf">
+                <source>flash.social_series_generated</source>
+                <target>Ciorne create, de recitit și aprobat: %count%.</target>
+            </trans-unit>
+            <trans-unit id="wGkF9zA">
+                <source>flash.social_series_none</source>
+                <target>Nicio serie în curs: creați una cu „Generează o serie”.</target>
+            </trans-unit>
+            <trans-unit id="sHVtxBx">
+                <source>flash.social_series_skipped</source>
+                <target>Intervale orare sărite, deja ocupate de altă postare: %moments%.</target>
+            </trans-unit>
+            <trans-unit id="zXemgpG">
+                <source>flash.social_slot_deleted</source>
+                <target>Interval orar șters.</target>
+            </trans-unit>
+            <trans-unit id="Dwd77pE">
+                <source>flash.social_slot_relayed</source>
+                <target>Ciorne realiniate pe intervalele orare ale seriei: %count%.</target>
+            </trans-unit>
+            <trans-unit id="RH00bQq">
+                <source>flash.social_slot_saved</source>
+                <target>Interval orar salvat.</target>
+            </trans-unit>
+            <trans-unit id="K4CZlG4">
+                <source>flash.tiktok_connected</source>
+                <target>TikTok este conectat cu contul %name%.</target>
+            </trans-unit>
+            <trans-unit id="D4sXXDX">
+                <source>flash.tiktok_not_configured</source>
+                <target>Completați mai întâi cheia și secretul aplicației dumneavoastră TikTok în configurare.</target>
+            </trans-unit>
+            <trans-unit id="a4J.l97">
+                <source>flash.tiktok_refused</source>
+                <target>Conectarea la TikTok a fost refuzată sau întreruptă.</target>
+            </trans-unit>
+            <trans-unit id="cjgig6f">
+                <source>flash.youtube_connected</source>
+                <target>Canalul YouTube „%name%” este conectat.</target>
+            </trans-unit>
+            <trans-unit id="zdX6Mym">
+                <source>flash.youtube_not_configured</source>
+                <target>Completați mai întâi identificatorul și secretul clientului OAuth Google în configurare.</target>
+            </trans-unit>
+            <trans-unit id="CQahOw1">
+                <source>flash.youtube_refused</source>
+                <target>Conectarea la YouTube a fost refuzată sau întreruptă.</target>
+            </trans-unit>
+            <trans-unit id="r8RnTTk">
+                <source>help.social_calendar_drop</source>
+                <target>Se adaugă după fișierele media ale postării. JPEG, PNG, WebP, GIF, MP4 sau MOV.</target>
+            </trans-unit>
+            <trans-unit id="MtGVTQR">
+                <source>help.social_calendar_feed</source>
+                <target>Copiați această adresă în calendarul dumneavoastră: Evolution, Nou, apoi calendar „Pe web”; Google Calendar, Alte calendare, apoi „De la adresa URL” (vizibil apoi pe Android); Outlook, Adăugare calendar, apoi „Abonare de pe web”. Doar pentru citire, actualizat de calendar în ritmul lui. Păstrați-o secretă: reînnoirea ei o dezactivează pe cea veche. Pentru un calendar comun mai multor site-uri, lipiți adresa fiecăruia în „Calendar: site-uri partajate” al site-ului care le reunește.</target>
+            </trans-unit>
+            <trans-unit id="hs5kZPn">
+                <source>help.social_calendar_feed_none</source>
+                <target>Creați o adresă secretă pentru a vedea postările în calendarul dumneavoastră, doar pentru citire.</target>
+            </trans-unit>
+            <trans-unit id="8ZHKXrI">
+                <source>help.social_calendar_medias</source>
+                <target>Trageți un fișier media peste altul pentru a le schimba ordinea.</target>
+            </trans-unit>
+            <trans-unit id="ab2SmZ5">
+                <source>help.social_calendar_plan</source>
+                <target>Alegeți data și ora (la sfert de oră), apoi faceți clic pe Replanifică.</target>
+            </trans-unit>
+            <trans-unit id="g2.GYCB">
+                <source>help.social_highlight_instructions</source>
+                <target>Ce trebuie publicat în acea zi, pe ce rețele și pornind de la ce conținut.</target>
+            </trans-unit>
+            <trans-unit id="DK6lXje">
+                <source>help.social_media_network</source>
+                <target>Rezervat acestei rețele, înlocuiește pe ea fișierele media ale tuturor rețelelor; celelalte rețele nu îl primesc.</target>
+            </trans-unit>
+            <trans-unit id="TRKXywk">
+                <source>help.social_media_reference</source>
+                <target>Fișier al site-ului (bibliotecă media, galerie): se modifică acolo unde este păstrat și nu este șters niciodată odată cu postarea.</target>
+            </trans-unit>
+            <trans-unit id="pIwpMTT">
+                <source>help.social_post_comment</source>
+                <target>Publicat imediat după postare, în numele dumneavoastră. Dacă este completat, postarea pleacă fără cardul ei de link: scrieți linkul aici, după o frază scurtă.</target>
+            </trans-unit>
+            <trans-unit id="eLp064i">
+                <source>help.social_post_locale</source>
+                <target>Limba în care este scrisă postarea. Bluesky o clasează în această limbă; dacă este gol, cea a site-ului.</target>
+            </trans-unit>
+            <trans-unit id="MzBnBYd">
+                <source>help.social_post_medias</source>
+                <target>În ordinea în care pleacă. O fotografie este salvată în JPEG, singurul format acceptat de toate rețelele. „Adaugă de pe site” preia o fotografie sau un videoclip din biblioteca media sau din galerie, când site-ul are una. Fără fotografie sau videoclip, o postare pregătită dintr-un conținut pleacă cu imaginea acestui conținut. Regulile fiecărei rețele bifate sunt verificate la salvare, iar aprobarea este refuzată cât timp o rețea nu acceptă fișierele media. Un fișier media rezervat unei rețele le înlocuiește acolo pe celelalte: o singură imagine pentru una, un carusel pentru alta.</target>
+            </trans-unit>
+            <trans-unit id="6dpEFVs">
+                <source>help.social_post_planned_at</source>
+                <target>Data și ora la care pleacă postarea după aprobare, cu precizie de un sfert de oră.</target>
+            </trans-unit>
+            <trans-unit id="SXWNZZj">
+                <source>help.social_post_reshare</source>
+                <target>Postarea pleacă pe Pagină, apoi este redistribuită pe profilul dumneavoastră cu acest text deasupra. Dacă textul este gol, nu este redistribuită.</target>
+            </trans-unit>
+            <trans-unit id="PoY.WA0">
+                <source>help.social_post_send_on</source>
+                <target>Debifați o rețea pentru a nu publica această postare pe ea; bifați una pentru a i se scrie un text, care va apărea la următoarea deschidere. O rețea afișată cu gri nu este conectată: vedeți „Conexiuni”.</target>
+            </trans-unit>
+            <trans-unit id="UvEM6_l">
+                <source>help.social_post_story</source>
+                <target>Imediat după publicare, postarea pleacă și ca story, vizibil 24 de ore, fără link către postare, pe care API-ul nu îl permite: videoclipul ei, dacă are unul (vertical, cel mult 60 s), altfel prima ei imagine sau cea a conținutului, în 9:16 (1080 × 1920) pe fundalul site-ului, cu titlul și numele site-ului în fonturile temei. Imaginea implicită a site-ului nu pleacă în story, iar o imagine care umple deja ecranul poartă aceste texte într-o bandă.</target>
+            </trans-unit>
+            <trans-unit id="BPzQBuz">
+                <source>help.social_post_text</source>
+                <target>Textul postării, reformulat sau tradus cu Donovan. Fiecare rețea primește o copie scurtată la lungimea ei, care poate fi modificată apoi rețea cu rețea; schimbarea acestui text le rescrie pe toate.</target>
+            </trans-unit>
+            <trans-unit id="6EH5xQL">
+                <source>help.social_series_interval</source>
+                <target>În zile, pentru „La fiecare N zile”: 1 în fiecare zi, 2 o dată la două zile, 7 în fiecare săptămână.</target>
+            </trans-unit>
+            <trans-unit id="OixUWN1">
+                <source>help.social_series_media</source>
+                <target>Opțional: atașat fiecărei postări scrise aici, salvat o singură dată, în locul fotografiilor conținuturilor bifate.</target>
+            </trans-unit>
+            <trans-unit id="a1xocww">
+                <source>help.social_series_sources</source>
+                <target>Cu conținuturile site-ului, dacă nu bifați nimic, sunt luate toate, pe rând. Cu un text sau cu IA, fiecare postare ia la întâmplare o fotografie dintre cele bifate, rezervată până la publicare și modificabilă pe ecranul ei. Un conținut legat de o dată apare doar în ziua respectivă, iar o zi fără conținut este sărită. Un conținut fără imagine este sărit și el, cu excepția cazului în care seria are propriul fișier media.</target>
+            </trans-unit>
+            <trans-unit id="J69dshv">
+                <source>help.social_series_story</source>
+                <target>Fiecare postare a seriei și a prelungirilor ei pleacă și ca story pe Facebook și Instagram: videoclipul ei, altfel imaginea ei.</target>
+            </trans-unit>
+            <trans-unit id="4h1xjIz">
+                <source>help.social_series_text</source>
+                <target>Textul fiecărei postări sau, cu IA, subiectul lor: IA scrie o versiune diferită pentru fiecare, la lungimea celei mai scurte rețele bifate. Inutil pentru conținuturile site-ului.</target>
+            </trans-unit>
+            <trans-unit id="ID5.WEL">
+                <source>help.social_slot_instructions</source>
+                <target>Ce pleacă în acest interval orar, de unde vine conținutul și cum este făcut.</target>
+            </trans-unit>
+            <trans-unit id="pg.lFOS">
+                <source>help.social_slot_key</source>
+                <target>Numele dat de un fișier importat („slot”), cu litere mici, cifre și cratime.</target>
+            </trans-unit>
+            <trans-unit id="4akQ51G">
+                <source>help.social_slot_month_day</source>
+                <target>Pentru „O dată pe lună, la dată fixă”: ultima zi a lunii când aceasta este mai scurtă.</target>
+            </trans-unit>
+            <trans-unit id="Vo194QS">
+                <source>help.social_slot_rank</source>
+                <target>Pentru „O dată pe lună, după rang”: prima, a 2-a, a 3-a, a 4-a sau ultima zi aleasă din lună.</target>
+            </trans-unit>
+            <trans-unit id="gkhKT6j">
+                <source>help.social_slot_series</source>
+                <target>Seria este prelungită pe intervalele ei orare, nu la ora ultimei sale postări.</target>
+            </trans-unit>
+            <trans-unit id="DJg9Zl7">
+                <source>help.social_slot_starts_on</source>
+                <target>Pentru „O săptămână din două”: o zi din prima săptămână în care cade intervalul orar.</target>
+            </trans-unit>
+            <trans-unit id="cp157Z.">
+                <source>help.social_slot_weekday</source>
+                <target>Nefolosit pentru o dată fixă din lună.</target>
+            </trans-unit>
+            <trans-unit id="I8AKzzK">
+                <source>help.social_tiktok_account</source>
+                <target>Publicat pe contul TikTok %name%.</target>
+            </trans-unit>
+            <trans-unit id="A798mEK">
+                <source>help.social_tiktok_brand_content</source>
+                <target>Promovați o altă marcă sau o terță parte. Videoclipul va fi etichetat „Parteneriat plătit” și nu poate fi privat: trece la „Toată lumea” dacă este nevoie.</target>
+            </trans-unit>
+            <trans-unit id="Chxpur_">
+                <source>help.social_tiktok_brand_organic</source>
+                <target>Vă promovați pe dumneavoastră sau propria companie. Videoclipul va fi etichetat „Conținut promoțional”.</target>
+            </trans-unit>
+            <trans-unit id="aPHYhn1">
+                <source>help.social_tiktok_commercial</source>
+                <target>Indicați dacă acest videoclip vă promovează pe dumneavoastră, o terță parte sau ambele.</target>
+            </trans-unit>
+            <trans-unit id="Z23.ypc">
+                <source>help.social_tiktok_interaction_disabled</source>
+                <target>Dezactivat în setările contului TikTok.</target>
+            </trans-unit>
+            <trans-unit id="Em2VFga">
+                <source>help.social_tiktok_processing</source>
+                <target>După trimitere, TikTok procesează videoclipul câteva minute: este posibil să nu apară imediat pe profil.</target>
+            </trans-unit>
+            <trans-unit id="eqiNMyu">
+                <source>help.social_youtube_kids</source>
+                <target>„Nu” pentru un videoclip care se adresează părinților (aplicație, cărți, culise): păstrează comentariile și notificările. Un videoclip destinat copiilor trebuie să rămână pe „Da”, YouTube cere acest lucru.</target>
+            </trans-unit>
+            <trans-unit id="PmT6SQr">
+                <source>label.anchor</source>
+                <target>Ancoră</target>
+            </trans-unit>
+            <trans-unit id="ufovuez">
+                <source>label.anchor_help</source>
+                <target>Identificator scurt pentru a lega o intrare de meniu de acest banner (de ex. „distribuire”). Fără ancoră, nu se poate ajunge la el dintr-un meniu.</target>
+            </trans-unit>
+            <trans-unit id="tKFuD86">
+                <source>label.category_navigation</source>
+                <target>Navigare</target>
+            </trans-unit>
+            <trans-unit id="h7bW5vi">
+                <source>label.connection_connect</source>
+                <target>Conectează</target>
+            </trans-unit>
+            <trans-unit id="gzBt7O4">
+                <source>label.connection_connect_page</source>
+                <target>Conectează o Pagină</target>
+            </trans-unit>
+            <trans-unit id="DBPgQhx">
+                <source>label.connection_connect_profile</source>
+                <target>Conectează un profil</target>
+            </trans-unit>
+            <trans-unit id="aIBoIFC">
+                <source>label.connection_connected</source>
+                <target>Conectat</target>
+            </trans-unit>
+            <trans-unit id="vlvWStb">
+                <source>label.connection_expires</source>
+                <target>Valabil până la %date%.</target>
+            </trans-unit>
+            <trans-unit id="eYUcNRk">
+                <source>label.connection_instagram_missing</source>
+                <target>Niciun cont Instagram profesional nu este legat de Pagina Facebook: doar Facebook va primi postările.</target>
+            </trans-unit>
+            <trans-unit id="UxBN9pJ">
+                <source>label.connection_not_configured</source>
+                <target>Aplicație de configurat</target>
+            </trans-unit>
+            <trans-unit id="ovlfB2H">
+                <source>label.connection_not_connected</source>
+                <target>Neconectat</target>
+            </trans-unit>
+            <trans-unit id="JOD96Pj">
+                <source>label.connection_pinterest_board_missing</source>
+                <target>Niciun panou ales: nu se fixează niciun pin până nu este ales unul.</target>
+            </trans-unit>
+            <trans-unit id="B8XG1pX">
+                <source>label.connection_reconnect</source>
+                <target>Reconectează</target>
+            </trans-unit>
+            <trans-unit id="bc8ME_G">
+                <source>label.connection_scope_outdated</source>
+                <target>Conexiunea este anterioară permisiunilor actuale (inclusiv videoclipurile): reconectați-o pentru ca totul să poată pleca acolo.</target>
+            </trans-unit>
+            <trans-unit id="JQ_3soN">
+                <source>label.connection_wrong_host</source>
+                <target>Bluesky cunoaște site-ul doar după adresa lui: conectați-l de la %url%.</target>
+            </trans-unit>
+            <trans-unit id="QVohPpC">
+                <source>label.copy_link</source>
+                <target>Copiază linkul</target>
+            </trans-unit>
+            <trans-unit id="cnGpTz.">
+                <source>label.display_label</source>
+                <target>Afișează eticheta</target>
+            </trans-unit>
+            <trans-unit id="rw_F3pR">
+                <source>label.display_share_intro</source>
+                <target>Afișează textul de invitație</target>
+            </trans-unit>
+            <trans-unit id="K89VtQk">
+                <source>label.display_share_intro_help</source>
+                <target>Rând afișat deasupra butoanelor – vedeți previzualizarea de mai jos.</target>
+            </trans-unit>
+            <trans-unit id="ShygsJr">
+                <source>label.fill</source>
+                <target>Umplere</target>
+            </trans-unit>
+            <trans-unit id="5qL7rY1">
+                <source>label.fill_help</source>
+                <target>„Transparent” nu are culoare proprie: apare doar pe un banner colorat prin --social-share-background</target>
+            </trans-unit>
+            <trans-unit id="aCKBcFm">
+                <source>label.fill_minimal</source>
+                <target>Minimalist</target>
+            </trans-unit>
+            <trans-unit id="qgzorvj">
+                <source>label.fill_outline</source>
+                <target>Contur</target>
+            </trans-unit>
+            <trans-unit id="jF.QrcU">
+                <source>label.fill_solid</source>
+                <target>Culoarea mărcii</target>
+            </trans-unit>
+            <trans-unit id="p42povi">
+                <source>label.fill_transparent</source>
+                <target>Transparent</target>
+            </trans-unit>
+            <trans-unit id="2Lwfwsw">
+                <source>label.gallery_showcase_google_reviews</source>
+                <target>Recenzii Google</target>
+            </trans-unit>
+            <trans-unit id="EtUmQgH">
+                <source>label.gallery_showcase_google_reviews_description</source>
+                <target>Recenziile din profilul companiei pe Google în carusel, cu nota lor medie și proveniența lor.</target>
+            </trans-unit>
+            <trans-unit id="hZcDv5c">
+                <source>label.gallery_showcase_google_reviews_sample_1</source>
+                <target>Primire călduroasă și lucrare îngrijită, recomand fără ezitare.</target>
+            </trans-unit>
+            <trans-unit id="4rcDWYJ">
+                <source>label.gallery_showcase_google_reviews_sample_2</source>
+                <target>Rapid, clar în privința prețurilor, iar rezultatul este perfect.</target>
+            </trans-unit>
+            <trans-unit id="BZjPMO7">
+                <source>label.gallery_showcase_google_reviews_sample_3</source>
+                <target>Servicii foarte bune, puțin de așteptat pentru programare.</target>
+            </trans-unit>
+            <trans-unit id="iWUyO.e">
+                <source>label.gallery_showcase_google_reviews_sample_4</source>
+                <target>Mereu sfaturi bune, revenim cu ochii închiși.</target>
+            </trans-unit>
+            <trans-unit id="QI77jSF">
+                <source>label.gallery_showcase_share_buttons</source>
+                <target>Butoane de distribuire</target>
+            </trans-unit>
+            <trans-unit id="1oW5S0c">
+                <source>label.gallery_showcase_share_buttons_description</source>
+                <target>Stiluri disponibile pentru butoanele de distribuire.</target>
+            </trans-unit>
+            <trans-unit id="nhQVvug">
+                <source>label.gallery_showcase_social_links</source>
+                <target>Rețele sociale</target>
+            </trans-unit>
+            <trans-unit id="nECqDP1">
+                <source>label.gallery_showcase_social_links_description</source>
+                <target>Stiluri disponibile pentru linkurile către rețelele sociale.</target>
+            </trans-unit>
+            <trans-unit id="uPwqG0b">
+                <source>label.google_reviews_average</source>
+                <target>Nota medie: %average% din 5, dintr-o recenzie|Nota medie: %average% din 5, din %count% recenzii|Nota medie: %average% din 5, din %count% de recenzii</target>
+            </trans-unit>
+            <trans-unit id="RfNflLq">
+                <source>label.google_reviews_count</source>
+                <target>%count% recenzie|%count% recenzii|%count% de recenzii</target>
+            </trans-unit>
+            <trans-unit id="sFFqrHJ">
+                <source>label.google_reviews_duration</source>
+                <target>Secunde între două derulări</target>
+            </trans-unit>
+            <trans-unit id=".Q7GrOI">
+                <source>label.google_reviews_duration_help</source>
+                <target>0 pentru derulare manuală, cu săgețile.</target>
+            </trans-unit>
+            <trans-unit id="IhVUFIX">
+                <source>label.google_reviews_limit</source>
+                <target>Număr de recenzii</target>
+            </trans-unit>
+            <trans-unit id=".Qlrbbe">
+                <source>label.google_reviews_limit_help</source>
+                <target>Cele mai recente primele. Dacă este gol, sunt arătate toate recenziile afișate.</target>
+            </trans-unit>
+            <trans-unit id="qSa3Ka2">
+                <source>label.google_reviews_see_all</source>
+                <target>Vezi toate recenziile pe Google</target>
+            </trans-unit>
+            <trans-unit id="1zdyp5b">
+                <source>label.google_reviews_slider</source>
+                <target>Recenzii Google</target>
+            </trans-unit>
+            <trans-unit id="REMQqyu">
+                <source>label.google_reviews_source</source>
+                <target>Recenzii preluate din profilul companiei noastre pe Google.</target>
+            </trans-unit>
+            <trans-unit id="wgImOkz">
+                <source>label.google_reviews_title</source>
+                <target>Titlu</target>
+            </trans-unit>
+            <trans-unit id="tf7xOaW">
+                <source>label.guided_project_social_bluesky_connect</source>
+                <target>Conectează contul Bluesky</target>
+            </trans-unit>
+            <trans-unit id="4Y81vK8">
+                <source>label.guided_project_social_calendar</source>
+                <target>Planifică postările în calendar</target>
+            </trans-unit>
+            <trans-unit id="lSKhzC_">
+                <source>label.guided_project_social_comments_alert</source>
+                <target>Primește alerte pentru comentarii</target>
+            </trans-unit>
+            <trans-unit id="viNLaDg">
+                <source>label.guided_project_social_google_connect</source>
+                <target>Conectează profilul companiei pe Google</target>
+            </trans-unit>
+            <trans-unit id="9gMwOTb">
+                <source>label.guided_project_social_google_reviews</source>
+                <target>Consultă și afișează recenziile Google</target>
+            </trans-unit>
+            <trans-unit id="VIajr34">
+                <source>label.guided_project_social_instagram_connect</source>
+                <target>Conectează Instagram fără Pagină</target>
+            </trans-unit>
+            <trans-unit id="M.lArB1">
+                <source>label.guided_project_social_linkedin_connect</source>
+                <target>Conectează LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="__S_HiT">
+                <source>label.guided_project_social_links</source>
+                <target>Pune linkurile către rețelele tale sociale</target>
+            </trans-unit>
+            <trans-unit id="vmn9fNr">
+                <source>label.guided_project_social_meta_connect</source>
+                <target>Conectează Pagina Facebook și Instagram</target>
+            </trans-unit>
+            <trans-unit id="gd7_sA.">
+                <source>label.guided_project_social_pinterest_connect</source>
+                <target>Conectează Pinterest</target>
+            </trans-unit>
+            <trans-unit id="Wh.sgxE">
+                <source>label.guided_project_social_posts</source>
+                <target>Recitește și publică pe rețelele tale</target>
+            </trans-unit>
+            <trans-unit id="xnZAeX8">
+                <source>label.guided_project_social_series</source>
+                <target>Generează o serie de postări</target>
+            </trans-unit>
+            <trans-unit id="QAWYjtj">
+                <source>label.guided_project_social_share_buttons</source>
+                <target>Configurează butoanele de distribuire</target>
+            </trans-unit>
+            <trans-unit id="FWLJ19H">
+                <source>label.guided_project_social_slots</source>
+                <target>Ține la zi planul de comunicare</target>
+            </trans-unit>
+            <trans-unit id="K_sxbNO">
+                <source>label.guided_project_social_tiktok_connect</source>
+                <target>Conectează TikTok</target>
+            </trans-unit>
+            <trans-unit id="iENBvgq">
+                <source>label.guided_project_social_youtube_connect</source>
+                <target>Conectează canalul YouTube</target>
+            </trans-unit>
+            <trans-unit id="FCqhtF4">
+                <source>label.guided_step_social_bluesky_connect</source>
+                <target>Pornește conectarea</target>
+            </trans-unit>
+            <trans-unit id="WAKi3s4">
+                <source>label.guided_step_social_bluesky_handle</source>
+                <target>Indică contul</target>
+            </trans-unit>
+            <trans-unit id="AU4DMuj">
+                <source>label.guided_step_social_bluesky_outdated</source>
+                <target>Reconectează dacă este nevoie</target>
+            </trans-unit>
+            <trans-unit id="lfXvHb6">
+                <source>label.guided_step_social_calendar_drafts</source>
+                <target>Aprobă totul deodată</target>
+            </trans-unit>
+            <trans-unit id="TL21sYA">
+                <source>label.guided_step_social_calendar_feed</source>
+                <target>Abonare dintr-un calendar</target>
+            </trans-unit>
+            <trans-unit id="CF6D8_T">
+                <source>label.guided_step_social_calendar_move</source>
+                <target>Mută o postare</target>
+            </trans-unit>
+            <trans-unit id="vTQDiCm">
+                <source>label.guided_step_social_calendar_networks</source>
+                <target>Alege rețelele</target>
+            </trans-unit>
+            <trans-unit id="k.rSJli">
+                <source>label.guided_step_social_calendar_new</source>
+                <target>Scrie o postare</target>
+            </trans-unit>
+            <trans-unit id="a8cneSW">
+                <source>label.guided_step_social_calendar_open</source>
+                <target>Deschide calendarul</target>
+            </trans-unit>
+            <trans-unit id="9fHDZ.c">
+                <source>label.guided_step_social_calendar_panel</source>
+                <target>Deschide o postare</target>
+            </trans-unit>
+            <trans-unit id="7.d72qh">
+                <source>label.guided_step_social_calendar_texts</source>
+                <target>Corectează textele</target>
+            </trans-unit>
+            <trans-unit id="cDFiImd">
+                <source>label.guided_step_social_comments_days</source>
+                <target>Stabilește durata urmăririi</target>
+            </trans-unit>
+            <trans-unit id="VxEP_J1">
+                <source>label.guided_step_social_comments_email</source>
+                <target>Citește e-mailul</target>
+            </trans-unit>
+            <trans-unit id="tVdTpfQ">
+                <source>label.guided_step_social_connections_open</source>
+                <target>Deschide conexiunile</target>
+            </trans-unit>
+            <trans-unit id="WWlxIlv">
+                <source>label.guided_step_social_google_connect</source>
+                <target>Pornește conectarea</target>
+            </trans-unit>
+            <trans-unit id="mAuOzTf">
+                <source>label.guided_step_social_google_credentials</source>
+                <target>Completează cele două chei OAuth</target>
+            </trans-unit>
+            <trans-unit id="jO4qa1.">
+                <source>label.guided_step_social_google_display</source>
+                <target>Afișează recenziile pe o pagină</target>
+            </trans-unit>
+            <trans-unit id="zE1MrrB">
+                <source>label.guided_step_social_google_hide</source>
+                <target>Ascunde o recenzie</target>
+            </trans-unit>
+            <trans-unit id="drgfQ6H">
+                <source>label.guided_step_social_google_posts</source>
+                <target>Publică pe profilul companiei, postare cu postare</target>
+            </trans-unit>
+            <trans-unit id="ilGA6aD">
+                <source>label.guided_step_social_google_prerequisites</source>
+                <target>Pregătește accesul la Google</target>
+            </trans-unit>
+            <trans-unit id="cZJLDf8">
+                <source>label.guided_step_social_google_reply</source>
+                <target>Răspunde la o recenzie</target>
+            </trans-unit>
+            <trans-unit id="SupTUqT">
+                <source>label.guided_step_social_google_reviews</source>
+                <target>Consultă recenziile importate</target>
+            </trans-unit>
+            <trans-unit id="oqWYK8u">
+                <source>label.guided_step_social_google_sync</source>
+                <target>Lasă sincronizarea să facă restul</target>
+            </trans-unit>
+            <trans-unit id="m2ayELo">
+                <source>label.guided_step_social_instagram_connect</source>
+                <target>Autorizează contul</target>
+            </trans-unit>
+            <trans-unit id=".CR3q_I">
+                <source>label.guided_step_social_instagram_credentials</source>
+                <target>Introdu cele două chei</target>
+            </trans-unit>
+            <trans-unit id="Ja1bSVB">
+                <source>label.guided_step_social_instagram_prerequisites</source>
+                <target>Configurează Instagram în aplicația Meta</target>
+            </trans-unit>
+            <trans-unit id="Qr2OOFV">
+                <source>label.guided_step_social_linkedin_connect</source>
+                <target>Pornește conectarea</target>
+            </trans-unit>
+            <trans-unit id="vKAjE7P">
+                <source>label.guided_step_social_linkedin_credentials</source>
+                <target>Completează cele două chei ale aplicației</target>
+            </trans-unit>
+            <trans-unit id="n1.S19b">
+                <source>label.guided_step_social_linkedin_prerequisites</source>
+                <target>Creează aplicația LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="xNJPblz">
+                <source>label.guided_step_social_links_display_label</source>
+                <target>Afișează sau nu numele rețelei</target>
+            </trans-unit>
+            <trans-unit id="PjuQ1t4">
+                <source>label.guided_step_social_links_edit</source>
+                <target>Deschide lista</target>
+            </trans-unit>
+            <trans-unit id="bVVoZ2.">
+                <source>label.guided_step_social_links_entries</source>
+                <target>Adaugă o rețea</target>
+            </trans-unit>
+            <trans-unit id="3ATLUxM">
+                <source>label.guided_step_social_links_icon_style</source>
+                <target>Alege stilul pictogramelor</target>
+            </trans-unit>
+            <trans-unit id="Hvrgr.T">
+                <source>label.guided_step_social_links_intro</source>
+                <target>Adaugă o frază introductivă</target>
+            </trans-unit>
+            <trans-unit id="X38SgbN">
+                <source>label.guided_step_social_links_open</source>
+                <target>Deschide linkurile sociale</target>
+            </trans-unit>
+            <trans-unit id="pHgHpAK">
+                <source>label.guided_step_social_links_place</source>
+                <target>Pune-le pe site</target>
+            </trans-unit>
+            <trans-unit id="VwEvHxL">
+                <source>label.guided_step_social_links_save</source>
+                <target>Salvează</target>
+            </trans-unit>
+            <trans-unit id="hkmOdgD">
+                <source>label.guided_step_social_meta_connect</source>
+                <target>Pornește conectarea</target>
+            </trans-unit>
+            <trans-unit id="Ahhq3XF">
+                <source>label.guided_step_social_meta_credentials</source>
+                <target>Completează cele două chei ale aplicației</target>
+            </trans-unit>
+            <trans-unit id="BzznW61">
+                <source>label.guided_step_social_meta_prerequisites</source>
+                <target>Creează aplicația Meta</target>
+            </trans-unit>
+            <trans-unit id="3zgWo9F">
+                <source>label.guided_step_social_pinterest_board</source>
+                <target>Alege panoul</target>
+            </trans-unit>
+            <trans-unit id="Jgkpl7L">
+                <source>label.guided_step_social_pinterest_connect</source>
+                <target>Pornește conectarea</target>
+            </trans-unit>
+            <trans-unit id="Em24tUV">
+                <source>label.guided_step_social_pinterest_credentials</source>
+                <target>Completează cele două chei ale aplicației</target>
+            </trans-unit>
+            <trans-unit id="VXe0gNo">
+                <source>label.guided_step_social_pinterest_prerequisites</source>
+                <target>Creează aplicația Pinterest</target>
+            </trans-unit>
+            <trans-unit id="bIP872E">
+                <source>label.guided_step_social_posts_approve</source>
+                <target>Aprobă</target>
+            </trans-unit>
+            <trans-unit id="XkyAGQR">
+                <source>label.guided_step_social_posts_change_content</source>
+                <target>Schimbă conținutul</target>
+            </trans-unit>
+            <trans-unit id="cC4fId_">
+                <source>label.guided_step_social_posts_comment</source>
+                <target>Adaugă un prim comentariu</target>
+            </trans-unit>
+            <trans-unit id="9zRMIWa">
+                <source>label.guided_step_social_posts_edit</source>
+                <target>Recitește textele</target>
+            </trans-unit>
+            <trans-unit id="fvKKV3M">
+                <source>label.guided_step_social_posts_medias</source>
+                <target>Adaugă fotografii sau un videoclip</target>
+            </trans-unit>
+            <trans-unit id="P_m5tZm">
+                <source>label.guided_step_social_posts_networks</source>
+                <target>Alege rețelele</target>
+            </trans-unit>
+            <trans-unit id="WTphy6s">
+                <source>label.guided_step_social_posts_open</source>
+                <target>Deschide calendarul</target>
+            </trans-unit>
+            <trans-unit id="P0gG9kM">
+                <source>label.guided_step_social_posts_planned_at</source>
+                <target>Alege data</target>
+            </trans-unit>
+            <trans-unit id="2IN5mPN">
+                <source>label.guided_step_social_posts_prepare</source>
+                <target>Pregătește de la o adresă</target>
+            </trans-unit>
+            <trans-unit id="SPmUXau">
+                <source>label.guided_step_social_posts_publish</source>
+                <target>Publică</target>
+            </trans-unit>
+            <trans-unit id="P5REh5X">
+                <source>label.guided_step_social_posts_reshare</source>
+                <target>Redistribuie pe profilul tău</target>
+            </trans-unit>
+            <trans-unit id="M9j6s0Y">
+                <source>label.guided_step_social_posts_save</source>
+                <target>Salvează</target>
+            </trans-unit>
+            <trans-unit id="IhPZtGG">
+                <source>label.guided_step_social_posts_series</source>
+                <target>Generează o serie</target>
+            </trans-unit>
+            <trans-unit id="8rAjvT7">
+                <source>label.guided_step_social_posts_story</source>
+                <target>Publică și ca story</target>
+            </trans-unit>
+            <trans-unit id="JFghIOt">
+                <source>label.guided_step_social_posts_youtube_options</source>
+                <target>Spune dacă videoclipul YouTube este pentru copii</target>
+            </trans-unit>
+            <trans-unit id="OSuwsuF">
+                <source>label.guided_step_social_series_approve_picked</source>
+                <target>Aprobă selecția</target>
+            </trans-unit>
+            <trans-unit id="zOe8TYJ">
+                <source>label.guided_step_social_series_delete</source>
+                <target>Șterge seria</target>
+            </trans-unit>
+            <trans-unit id="KrkNKln">
+                <source>label.guided_step_social_series_ended</source>
+                <target>Regăsește o serie încheiată</target>
+            </trans-unit>
+            <trans-unit id="auA9NI7">
+                <source>label.guided_step_social_series_frequency</source>
+                <target>Alege frecvența</target>
+            </trans-unit>
+            <trans-unit id="2T0pkTO">
+                <source>label.guided_step_social_series_generate</source>
+                <target>Generează ciornele</target>
+            </trans-unit>
+            <trans-unit id="7D1JXLf">
+                <source>label.guided_step_social_series_media</source>
+                <target>Adaugă o fotografie sau un videoclip</target>
+            </trans-unit>
+            <trans-unit id="_PTnfm9">
+                <source>label.guided_step_social_series_mode</source>
+                <target>Alege textele</target>
+            </trans-unit>
+            <trans-unit id="MrMnSQv">
+                <source>label.guided_step_social_series_open</source>
+                <target>Deschide generarea</target>
+            </trans-unit>
+            <trans-unit id="K1iVkKH">
+                <source>label.guided_step_social_series_open_panel</source>
+                <target>Deschide o postare din serie</target>
+            </trans-unit>
+            <trans-unit id="T2cR_XR">
+                <source>label.guided_step_social_series_prolong</source>
+                <target>Prelungește seria</target>
+            </trans-unit>
+            <trans-unit id="hccR_22">
+                <source>label.guided_step_social_series_review</source>
+                <target>Recitește seria</target>
+            </trans-unit>
+            <trans-unit id="G5A1L8U">
+                <source>label.guided_step_social_series_text</source>
+                <target>Scrie textul</target>
+            </trans-unit>
+            <trans-unit id="GHatm_S">
+                <source>label.guided_step_social_share_buttons_anchor</source>
+                <target>Denumește bannerul</target>
+            </trans-unit>
+            <trans-unit id="eSKLNGw">
+                <source>label.guided_step_social_share_buttons_check</source>
+                <target>Verifică pe o pagină</target>
+            </trans-unit>
+            <trans-unit id="Vk569UO">
+                <source>label.guided_step_social_share_buttons_display_intro</source>
+                <target>Afișează sau nu fraza de invitație</target>
+            </trans-unit>
+            <trans-unit id="mMv1zf_">
+                <source>label.guided_step_social_share_buttons_edit</source>
+                <target>Deschide setările</target>
+            </trans-unit>
+            <trans-unit id="pTxyhi3">
+                <source>label.guided_step_social_share_buttons_fill</source>
+                <target>Alege umplerea</target>
+            </trans-unit>
+            <trans-unit id="88vw93b">
+                <source>label.guided_step_social_share_buttons_networks</source>
+                <target>Alege rețelele</target>
+            </trans-unit>
+            <trans-unit id="WKTLxCm">
+                <source>label.guided_step_social_share_buttons_open</source>
+                <target>Deschide setările de distribuire</target>
+            </trans-unit>
+            <trans-unit id="YIUIIz9">
+                <source>label.guided_step_social_share_buttons_save</source>
+                <target>Salvează</target>
+            </trans-unit>
+            <trans-unit id="YskjhFu">
+                <source>label.guided_step_social_share_buttons_shape</source>
+                <target>Alege forma</target>
+            </trans-unit>
+            <trans-unit id="xWe8GeB">
+                <source>label.guided_step_social_slots_highlights</source>
+                <target>Adaugă un moment important</target>
+            </trans-unit>
+            <trans-unit id="EFL00Z1">
+                <source>label.guided_step_social_slots_instructions</source>
+                <target>Scrie instrucțiunile</target>
+            </trans-unit>
+            <trans-unit id="gQpCmqi">
+                <source>label.guided_step_social_slots_new</source>
+                <target>Adaugă un interval orar</target>
+            </trans-unit>
+            <trans-unit id="hf7HiQU">
+                <source>label.guided_step_social_slots_open</source>
+                <target>Deschide planul de comunicare</target>
+            </trans-unit>
+            <trans-unit id="FgWbhhH">
+                <source>label.guided_step_social_slots_relay</source>
+                <target>Realiniază ciornele</target>
+            </trans-unit>
+            <trans-unit id="A1NoepV">
+                <source>label.guided_step_social_slots_series</source>
+                <target>Leagă o serie</target>
+            </trans-unit>
+            <trans-unit id="a5R1HzE">
+                <source>label.guided_step_social_tiktok_connect</source>
+                <target>Pornește conectarea</target>
+            </trans-unit>
+            <trans-unit id="2jIg5Ds">
+                <source>label.guided_step_social_tiktok_credentials</source>
+                <target>Completează cele două chei ale aplicației</target>
+            </trans-unit>
+            <trans-unit id="h_KwCrF">
+                <source>label.guided_step_social_tiktok_options</source>
+                <target>Fă alegerile TikTok pentru fiecare postare</target>
+            </trans-unit>
+            <trans-unit id="v9cLa_x">
+                <source>label.guided_step_social_tiktok_prerequisites</source>
+                <target>Creează aplicația TikTok</target>
+            </trans-unit>
+            <trans-unit id="DYt2MRn">
+                <source>label.guided_step_social_youtube_connect</source>
+                <target>Pornește conectarea</target>
+            </trans-unit>
+            <trans-unit id="ZjuJYl5">
+                <source>label.guided_step_social_youtube_credentials</source>
+                <target>Completează clientul și setarea pentru copii</target>
+            </trans-unit>
+            <trans-unit id=".diy02V">
+                <source>label.guided_step_social_youtube_prerequisites</source>
+                <target>Deschide clientul Google pentru YouTube</target>
+            </trans-unit>
+            <trans-unit id="lqEFtzf">
+                <source>label.icon</source>
+                <target>Pictogramă</target>
+            </trans-unit>
+            <trans-unit id="6oOiQbB">
+                <source>label.icon_style</source>
+                <target>Stilul pictogramelor</target>
+            </trans-unit>
+            <trans-unit id="JYZqOsl">
+                <source>label.icon_style_colored</source>
+                <target>Versiune colorată</target>
+            </trans-unit>
+            <trans-unit id="M_AiKSK">
+                <source>label.icon_style_minimal</source>
+                <target>Minimalist (pictogramă neutră)</target>
+            </trans-unit>
+            <trans-unit id="eu0IPxW">
+                <source>label.icon_style_outline</source>
+                <target>Contur</target>
+            </trans-unit>
+            <trans-unit id="eTKzqbN">
+                <source>label.icon_style_text</source>
+                <target>Doar text</target>
+            </trans-unit>
+            <trans-unit id="KowqnWD">
+                <source>label.info_bluesky_connect</source>
+                <target>Leagă site-ul de contul dumneavoastră Bluesky: autorizați accesul pe Bluesky, fără aplicație de creat și fără parolă de introdus. De făcut o singură dată, apoi din nou dacă accesul este retras.</target>
+            </trans-unit>
+            <trans-unit id="stDBjT.">
+                <source>label.info_google_connect</source>
+                <target>Autorizează site-ul să citească recenziile din profilul companiei pe Google, să răspundă la ele și să publice acolo postările la care îl bifați.</target>
+            </trans-unit>
+            <trans-unit id="8MsrPrS">
+                <source>label.info_google_not_configured</source>
+                <target>Completați mai întâi identificatorul și secretul clientului OAuth Google în configurare („social-google-oauth-client-id” și „social-google-oauth-client-secret”).</target>
+            </trans-unit>
+            <trans-unit id="jhpef3t">
+                <source>label.info_instagram_connect</source>
+                <target>Leagă site-ul de un cont Instagram profesional fără Pagină Facebook, pentru un cont pe care Meta refuză să îl lege de o Pagină. Odată conectat, înlocuiește contul legat de Pagină. Tokenul se reînnoiește în fiecare noapte.</target>
+            </trans-unit>
+            <trans-unit id="0cTMFAS">
+                <source>label.info_linkedin_connect</source>
+                <target>Leagă site-ul de profilul dumneavoastră LinkedIn personal sau de o Pagină pe care o administrați, cu o aplicație dedicată. Pe o Pagină, accesul se reînnoiește singur timp de un an; pe un profil, durează 60 de zile: reconectați-l înainte de expirare.</target>
+            </trans-unit>
+            <trans-unit id="95gY_Ya">
+                <source>label.info_linkedin_not_configured</source>
+                <target>Completați mai întâi identificatorul și secretul aplicației LinkedIn în configurare („social-linkedin-client-id” și „social-linkedin-client-secret”).</target>
+            </trans-unit>
+            <trans-unit id="QtqwtAv">
+                <source>label.info_meta_connect</source>
+                <target>Leagă site-ul de Pagina dumneavoastră Facebook și de contul Instagram profesional asociat ei: de făcut o singură dată, apoi din nou dacă accesul este retras. După schimbarea numelui contului Instagram, reconectați pentru a actualiza linkul.</target>
+            </trans-unit>
+            <trans-unit id="to_3wK2">
+                <source>label.info_meta_not_configured</source>
+                <target>Completați mai întâi identificatorul și secretul aplicației Meta în configurare („social-meta-app-id” și „social-meta-app-secret”).</target>
+            </trans-unit>
+            <trans-unit id="C_Ulqfe">
+                <source>label.info_no_connected_network</source>
+                <target>Nicio rețea nu este încă conectată: nu se va publica nimic până nu este conectată una.</target>
+            </trans-unit>
+            <trans-unit id="QGfKhEv">
+                <source>label.info_pinterest_connect</source>
+                <target>Leagă site-ul de un cont de companie Pinterest: fiecare postare devine un pin, cu imaginea sau videoclipul și linkul ei, pe panoul ales. Tokenurile se reînnoiesc singure în fiecare noapte.</target>
+            </trans-unit>
+            <trans-unit id="tu1qmPl">
+                <source>label.info_pinterest_not_configured</source>
+                <target>Completați mai întâi identificatorul și secretul aplicației Pinterest în configurare („social-pinterest-client-id” și „social-pinterest-client-secret”).</target>
+            </trans-unit>
+            <trans-unit id="lZ1hyGi">
+                <source>label.info_share_buttons_disabled</source>
+                <target>Butoanele de distribuire sunt dezactivate pentru tot site-ul: nicio pagină nu le afișează, deci aceste setări nu au deocamdată niciun efect.</target>
+            </trans-unit>
+            <trans-unit id="AuLTjz5">
+                <source>label.info_share_buttons_settings</source>
+                <target>Rețelele și stilul implicite ale butoanelor de distribuire – singleton, care poate fi suprascris pe fiecare pagină prin blocul „share_buttons_display”. Modificați rețelele active, ordinea lor și stilul de afișare.</target>
+            </trans-unit>
+            <trans-unit id="k1q7HYe">
+                <source>label.info_social_calendar</source>
+                <target>Calendarul postărilor: ce a plecat și fiecare postare viitoare la data și ora ei. Faceți clic pe o postare pentru a o deschide, a o aproba sau a o publica imediat; butoanele de sus creează una, o pregătesc de la o adresă, generează o serie, deschid seriile sau ciornele de aprobat.</target>
+            </trans-unit>
+            <trans-unit id="G03WcyU">
+                <source>label.info_social_connections</source>
+                <target>Rețelele la care se conectează site-ul. Odată conectate, primesc postările pregătite în „Calendar”, fără altă setare de activat. Google dă acces la recenziile din profilul companiei.</target>
+            </trans-unit>
+            <trans-unit id="CJ1xpE7">
+                <source>label.info_social_content_change</source>
+                <target>„%title%”: trageți la sorți alt conținut din aceeași categorie sau alegeți unul dintre cele care nu sunt nici rezervate, nici publicate. Cel vechi este eliberat.</target>
+            </trans-unit>
+            <trans-unit id="Rj7wVTQ">
+                <source>label.info_social_drafts_review</source>
+                <target>Toate postările viitoare până în ziua aleasă, din toate seriile, zi cu zi: fiecare recitită, cu rețelele ei bifate, apoi aprobată singură, cu selecția sau toate împreună.</target>
+            </trans-unit>
+            <trans-unit id="UuyJ_zq">
+                <source>label.info_social_highlights</source>
+                <target>Datele care contează pentru site, o singură dată sau în fiecare an: planul zilelor următoare le semnalează pe cele fără postare.</target>
+            </trans-unit>
+            <trans-unit id="lvU0n1T">
+                <source>label.info_social_linkedin_page</source>
+                <target>Acest cont LinkedIn administrează mai multe Pagini: alegeți-o pe cea pe care publică site-ul.</target>
+            </trans-unit>
+            <trans-unit id="RKLGNte">
+                <source>label.info_social_links</source>
+                <target>Linkuri sociale afișate în subsol – singleton, un singur set de linkuri. Modificați lista pentru a adăuga, elimina sau reordona o rețea socială.</target>
+            </trans-unit>
+            <trans-unit id="LYuSraW">
+                <source>label.info_social_media_pick</source>
+                <target>Bifați fotografiile sau videoclipurile site-ului de adăugat la „%title%”, după fișierele ei media. O fotografie este copiată în JPEG pentru postare, un videoclip rămâne cel al site-ului. Salvați mai întâi postarea: modificările ei în curs nu sunt preluate.</target>
+            </trans-unit>
+            <trans-unit id="eZ5rH.c">
+                <source>label.info_social_meta_page</source>
+                <target>Acest cont Facebook gestionează mai multe Pagini: alegeți-o pe cea pe care publică site-ul. Contul Instagram este cel pe care Meta îl leagă de Pagină; pentru a-l schimba, modificați această legătură în Meta Business Suite, apoi reconectați.</target>
+            </trans-unit>
+            <trans-unit id="O2FzWfg">
+                <source>label.info_social_pinterest_board</source>
+                <target>Contul %name% are mai multe panouri publice: alegeți-l pe cel pe care site-ul fixează pinuri.</target>
+            </trans-unit>
+            <trans-unit id="td4VA3T">
+                <source>label.info_social_post_prepare_url</source>
+                <target>Adresa unei pagini, de pe acest site sau de pe altul: titlul, rezumatul și imaginea ei de distribuire devin o postare, de recitit înainte de publicare.</target>
+            </trans-unit>
+            <trans-unit id="68T_uBv">
+                <source>label.info_social_series</source>
+                <target>Pregătește dintr-odată o serie de ciorne, la intervale regulate. Ele apar cu roșu în calendar: recitiți-le, corectați-le, apoi aprobați-le una câte una sau împreună din pagina seriei. După ce seria a plecat, generați una nouă.</target>
+            </trans-unit>
+            <trans-unit id="eC05Jip">
+                <source>label.info_social_series_delete</source>
+                <target>„%title%”: postări neplecate încă, șterse: %cancelled%; postări deja plecate, păstrate în afara seriei: %kept%. Ștergerea este definitivă.</target>
+            </trans-unit>
+            <trans-unit id="UQgKT5o">
+                <source>label.info_social_series_prolong</source>
+                <target>„%title%”: ciorne în plus, cu aceleași setări, după ultima postare din %date%: %count%.</target>
+            </trans-unit>
+            <trans-unit id="6QJC8SM">
+                <source>label.info_social_series_review</source>
+                <target>Postările viitoare ale unei serii, una lângă alta: fiecare recitită, cu rețelele ei bifate, apoi aprobată singură sau cu celelalte.</target>
+            </trans-unit>
+            <trans-unit id="TwS1CzI">
+                <source>label.info_social_slots</source>
+                <target>Intervalele orare de publicare ale săptămânii. Faceți clic pe un interval pentru a-l deschide.</target>
+            </trans-unit>
+            <trans-unit id="WjZtbyj">
+                <source>label.info_tiktok_connect</source>
+                <target>Leagă site-ul de un cont TikTok: videoclipul fiecărei postări este publicat acolo, cu textul ei ca descriere și cu alegerile pe care TikTok le cere pe ecranul postării. Tokenurile se reînnoiesc singure în fiecare noapte.</target>
+            </trans-unit>
+            <trans-unit id="Q9cY5V4">
+                <source>label.info_tiktok_not_configured</source>
+                <target>Completați mai întâi cheia și secretul aplicației TikTok în configurare („social-tiktok-client-key” și „social-tiktok-client-secret”).</target>
+            </trans-unit>
+            <trans-unit id="E9Dv0_T">
+                <source>label.info_youtube_connect</source>
+                <target>Leagă site-ul de un canal YouTube: o postare care conține un videoclip este trimisă acolo, ca Short când videoclipul este vertical și durează mai puțin de trei minute.</target>
+            </trans-unit>
+            <trans-unit id="04m7CjR">
+                <source>label.info_youtube_not_configured</source>
+                <target>Completați mai întâi identificatorul și secretul clientului OAuth Google în configurare („social-google-oauth-client-id” și „social-google-oauth-client-secret”), același client ca pentru profilul companiei pe Google.</target>
+            </trans-unit>
+            <trans-unit id="YtqDGiK">
+                <source>label.intro</source>
+                <target>Text introductiv</target>
+            </trans-unit>
+            <trans-unit id="4f9lXsG">
+                <source>label.intro_help</source>
+                <target>Afișat centrat deasupra pictogramelor. Dacă este gol, nu se afișează nimic.</target>
+            </trans-unit>
+            <trans-unit id="y.9x3G.">
+                <source>label.label</source>
+                <target>Etichetă</target>
+            </trans-unit>
+            <trans-unit id="FBmE4L8">
+                <source>label.link_copied</source>
+                <target>Link copiat</target>
+            </trans-unit>
+            <trans-unit id="qW0z.EV">
+                <source>label.network</source>
+                <target>Rețea</target>
+            </trans-unit>
+            <trans-unit id="duvrD74">
+                <source>label.network_bluesky</source>
+                <target>Bluesky</target>
+            </trans-unit>
+            <trans-unit id="D77Jgwt">
+                <source>label.network_google</source>
+                <target>Profilul companiei pe Google</target>
+            </trans-unit>
+            <trans-unit id="CUspUFH">
+                <source>label.network_instagram</source>
+                <target>Instagram fără Pagină</target>
+            </trans-unit>
+            <trans-unit id="aMSshQf">
+                <source>label.network_linkedin</source>
+                <target>LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="BgAx0DX">
+                <source>label.network_meta</source>
+                <target>Facebook și Instagram</target>
+            </trans-unit>
+            <trans-unit id="MnnG0dN">
+                <source>label.network_not_connected</source>
+                <target>%network% (neconectat)</target>
+            </trans-unit>
+            <trans-unit id="o71OlA1">
+                <source>label.network_off</source>
+                <target>neconectat</target>
+            </trans-unit>
+            <trans-unit id="tvLY2Yw">
+                <source>label.network_pinterest</source>
+                <target>Pinterest</target>
+            </trans-unit>
+            <trans-unit id="SBF0gXI">
+                <source>label.network_tiktok</source>
+                <target>TikTok</target>
+            </trans-unit>
+            <trans-unit id="ROhCU6T">
+                <source>label.network_youtube</source>
+                <target>YouTube</target>
+            </trans-unit>
+            <trans-unit id="NFkKnJC">
+                <source>label.networks</source>
+                <target>Rețele</target>
+            </trans-unit>
+            <trans-unit id="Fa3jTj1">
+                <source>label.preview</source>
+                <target>Previzualizare</target>
+            </trans-unit>
+            <trans-unit id="TRS_z2w">
+                <source>label.shape</source>
+                <target>Formă</target>
+            </trans-unit>
+            <trans-unit id="SUMjBUS">
+                <source>label.shape_circle</source>
+                <target>Cerc</target>
+            </trans-unit>
+            <trans-unit id="29fwXaP">
+                <source>label.shape_ellipse</source>
+                <target>Elipsă</target>
+            </trans-unit>
+            <trans-unit id="OKH2tFU">
+                <source>label.shape_rounded</source>
+                <target>Rotunjit</target>
+            </trans-unit>
+            <trans-unit id="5MAcXvo">
+                <source>label.shape_square</source>
+                <target>Pătrat</target>
+            </trans-unit>
+            <trans-unit id=".NVRNIf">
+                <source>label.shape_wide</source>
+                <target>Lat</target>
+            </trans-unit>
+            <trans-unit id="evThGHm">
+                <source>label.share_buttons_enable</source>
+                <target>Activează-le</target>
+            </trans-unit>
+            <trans-unit id="QGQ5OoP">
+                <source>label.share_buttons_settings</source>
+                <target>Butoane de distribuire</target>
+            </trans-unit>
+            <trans-unit id="HxmLC3v">
+                <source>label.share_intro</source>
+                <target>V-a plăcut această pagină? Distribuiți-o!</target>
+            </trans-unit>
+            <trans-unit id="YKoIXTJ">
+                <source>label.share_on</source>
+                <target>Distribuie pe %network%</target>
+            </trans-unit>
+            <trans-unit id="ihLkvSa">
+                <source>label.social</source>
+                <target>Rețele sociale</target>
+            </trans-unit>
+            <trans-unit id="sEl8agd">
+                <source>label.social_calendar</source>
+                <target>Calendar</target>
+            </trans-unit>
+            <trans-unit id="s2WL6hD">
+                <source>label.social_calendar_approve_series</source>
+                <target>Aprobă seria (%count%)</target>
+            </trans-unit>
+            <trans-unit id="bSspzgN">
+                <source>label.social_calendar_close</source>
+                <target>Închide</target>
+            </trans-unit>
+            <trans-unit id="7W.yGmo">
+                <source>label.social_calendar_day</source>
+                <target>Zi</target>
+            </trans-unit>
+            <trans-unit id="sUdZ_OX">
+                <source>label.social_calendar_delete</source>
+                <target>Șterge</target>
+            </trans-unit>
+            <trans-unit id="hYDcRDD">
+                <source>label.social_calendar_delete_confirm</source>
+                <target>Ștergeți această postare? Nu va mai pleca.</target>
+            </trans-unit>
+            <trans-unit id="Cc91PTx">
+                <source>label.social_calendar_dialog_cancel</source>
+                <target>Anulează</target>
+            </trans-unit>
+            <trans-unit id="N.h9cl0">
+                <source>label.social_calendar_dialog_close</source>
+                <target>OK</target>
+            </trans-unit>
+            <trans-unit id="k7nV2Ju">
+                <source>label.social_calendar_dialog_confirm</source>
+                <target>Confirmă</target>
+            </trans-unit>
+            <trans-unit id="l0Dqa_D">
+                <source>label.social_calendar_drag_hint</source>
+                <target>Faceți dublu clic pe o oră viitoare sau, în vizualizarea pe lună, pe o zi, pentru a scrie acolo o postare; trageți o postare pe altă oră sau în altă zi pentru a o muta, aprobarea ei nu se schimbă.</target>
+            </trans-unit>
+            <trans-unit id="6NlEPFx">
+                <source>label.social_calendar_drop</source>
+                <target>Plasați aici imagini sau videoclipuri ori faceți clic pentru a le alege</target>
+            </trans-unit>
+            <trans-unit id="Pf81mFx">
+                <source>label.social_calendar_duplicate</source>
+                <target>Duplică</target>
+            </trans-unit>
+            <trans-unit id="6zf3y2m">
+                <source>label.social_calendar_edit_texts</source>
+                <target>Ecran complet</target>
+            </trans-unit>
+            <trans-unit id="mGq6bLy">
+                <source>label.social_calendar_feed</source>
+                <target>Abonare dintr-un calendar (Outlook, Evolution, Google Calendar)</target>
+            </trans-unit>
+            <trans-unit id="xkmGyUz">
+                <source>label.social_calendar_feed_create</source>
+                <target>Creează adresa</target>
+            </trans-unit>
+            <trans-unit id="hK45uK1">
+                <source>label.social_calendar_feed_renew</source>
+                <target>Reînnoiește adresa</target>
+            </trans-unit>
+            <trans-unit id="9jS6kqH">
+                <source>label.social_calendar_has_video</source>
+                <target>Însoțită de un videoclip</target>
+            </trans-unit>
+            <trans-unit id="GP4H_YZ">
+                <source>label.social_calendar_media_play</source>
+                <target>Redă videoclipul</target>
+            </trans-unit>
+            <trans-unit id="ok5Kn2u">
+                <source>label.social_calendar_media_remove</source>
+                <target>Elimină acest fișier media</target>
+            </trans-unit>
+            <trans-unit id="8DF.bv2">
+                <source>label.social_calendar_media_remove_confirm</source>
+                <target>Eliminați acest fișier media din postare?</target>
+            </trans-unit>
+            <trans-unit id="I.gKrUL">
+                <source>label.social_calendar_media_zoom</source>
+                <target>Vezi mărit</target>
+            </trans-unit>
+            <trans-unit id="quz2fN2">
+                <source>label.social_calendar_month</source>
+                <target>Lună</target>
+            </trans-unit>
+            <trans-unit id="o6LGnzr">
+                <source>label.social_calendar_move_failed</source>
+                <target>Mutarea nu a fost salvată. Pagina se va reîncărca.</target>
+            </trans-unit>
+            <trans-unit id="kH3__25">
+                <source>label.social_calendar_new</source>
+                <target>Postare nouă</target>
+            </trans-unit>
+            <trans-unit id="NUU5AmN">
+                <source>label.social_calendar_next</source>
+                <target>Înainte</target>
+            </trans-unit>
+            <trans-unit id="7xBlqmM">
+                <source>label.social_calendar_open_failed</source>
+                <target>Această postare nu a putut fi deschisă: este posibil să fi fost ștearsă între timp.</target>
+            </trans-unit>
+            <trans-unit id="cr3425p">
+                <source>label.social_calendar_options_pending</source>
+                <target>Fă alegerile %network% pe ecranul postării</target>
+            </trans-unit>
+            <trans-unit id="m2MIvc9">
+                <source>label.social_calendar_panel_next</source>
+                <target>Postarea următoare din serie</target>
+            </trans-unit>
+            <trans-unit id="tHvvxwV">
+                <source>label.social_calendar_panel_previous</source>
+                <target>Postarea precedentă din serie</target>
+            </trans-unit>
+            <trans-unit id="oZ_OaKV">
+                <source>label.social_calendar_plan</source>
+                <target>Replanifică</target>
+            </trans-unit>
+            <trans-unit id="mVWRLZ8">
+                <source>label.social_calendar_plan_at</source>
+                <target>Publicare planificată la</target>
+            </trans-unit>
+            <trans-unit id="x_A7kw0">
+                <source>label.social_calendar_previous</source>
+                <target>Înapoi</target>
+            </trans-unit>
+            <trans-unit id="S_ODLRf">
+                <source>label.social_calendar_retry</source>
+                <target>Republică pe %network%</target>
+            </trans-unit>
+            <trans-unit id="ceizl1c">
+                <source>label.social_calendar_retry_comment</source>
+                <target>Retrimite comentariul pe %network%</target>
+            </trans-unit>
+            <trans-unit id="rQdsc_U">
+                <source>label.social_calendar_retry_failed</source>
+                <target>Postarea nu a putut fi retrimisă.</target>
+            </trans-unit>
+            <trans-unit id="3xEccVy">
+                <source>label.social_calendar_retry_nothing</source>
+                <target>Nimic de retrimis pe această rețea: reîncărcați pagina.</target>
+            </trans-unit>
+            <trans-unit id="IlTsjzj">
+                <source>label.social_calendar_retry_reshare</source>
+                <target>Retrimite redistribuirea pe %network%</target>
+            </trans-unit>
+            <trans-unit id="rVjecu_">
+                <source>label.social_calendar_retry_story</source>
+                <target>Retrimite story-ul pe %network%</target>
+            </trans-unit>
+            <trans-unit id="Tbz6Hmi">
+                <source>label.social_calendar_save_networks</source>
+                <target>Salvează rețelele</target>
+            </trans-unit>
+            <trans-unit id="D8RSkan">
+                <source>label.social_calendar_save_texts</source>
+                <target>Salvează textele</target>
+            </trans-unit>
+            <trans-unit id="Oh3g0mi">
+                <source>label.social_calendar_series_view</source>
+                <target>Vezi seria</target>
+            </trans-unit>
+            <trans-unit id="fjAINU5">
+                <source>label.social_calendar_shared_failed</source>
+                <target>Calendare partajate necitite: %count%</target>
+            </trans-unit>
+            <trans-unit id="Gtmv2ay">
+                <source>label.social_calendar_shared_invalid</source>
+                <target>Flux ilizibil pentru site-ul %site%</target>
+            </trans-unit>
+            <trans-unit id="Yhxhwl0">
+                <source>label.social_calendar_shared_malformed</source>
+                <target>Intrarea „%site%” nu are o adresă de flux validă</target>
+            </trans-unit>
+            <trans-unit id="hr3egGJ">
+                <source>label.social_calendar_shared_refused</source>
+                <target>Calendarul site-ului %site%: adresă refuzată, de lipit din nou de pe site-ul lui</target>
+            </trans-unit>
+            <trans-unit id="1SxQDNO">
+                <source>label.social_calendar_shared_unreachable</source>
+                <target>Calendarul site-ului %site% nu poate fi accesat</target>
+            </trans-unit>
+            <trans-unit id="q59uuo1">
+                <source>label.social_calendar_state_approved</source>
+                <target>Aprobată</target>
+            </trans-unit>
+            <trans-unit id="XoPg4k5">
+                <source>label.social_calendar_state_draft</source>
+                <target>De aprobat</target>
+            </trans-unit>
+            <trans-unit id="T6Xt2Wg">
+                <source>label.social_calendar_state_failed</source>
+                <target>Eșuată</target>
+            </trans-unit>
+            <trans-unit id="gifHQBY">
+                <source>label.social_calendar_state_failed_on</source>
+                <target>Eșuată: %networks%</target>
+            </trans-unit>
+            <trans-unit id="1FWwu6R">
+                <source>label.social_calendar_state_published</source>
+                <target>Publicată</target>
+            </trans-unit>
+            <trans-unit id="yJ1wHuh">
+                <source>label.social_calendar_text_empty</source>
+                <target>textul nu poate fi gol.</target>
+            </trans-unit>
+            <trans-unit id=".wi1q9a">
+                <source>label.social_calendar_text_refused</source>
+                <target>%network%: %reason%</target>
+            </trans-unit>
+            <trans-unit id="Ai8R5VZ">
+                <source>label.social_calendar_texts_failed</source>
+                <target>Textele nu au fost salvate.</target>
+            </trans-unit>
+            <trans-unit id="PBdq0dl">
+                <source>label.social_calendar_texts_saved</source>
+                <target>Texte salvate.</target>
+            </trans-unit>
+            <trans-unit id="zGk8.GX">
+                <source>label.social_calendar_today</source>
+                <target>Astăzi</target>
+            </trans-unit>
+            <trans-unit id="6sKyWv4">
+                <source>label.social_calendar_upload_refused</source>
+                <target>%name%: acest fișier nu este nici o imagine, nici un videoclip acceptat sau nu a sosit complet. Nu s-a adăugat nimic.</target>
+            </trans-unit>
+            <trans-unit id="X6hDpRL">
+                <source>label.social_calendar_uploading</source>
+                <target>Se încarcă…</target>
+            </trans-unit>
+            <trans-unit id="9cqH5Ke">
+                <source>label.social_calendar_week</source>
+                <target>Săptămână</target>
+            </trans-unit>
+            <trans-unit id="J4QK2iR">
+                <source>label.social_connections</source>
+                <target>Conexiuni</target>
+            </trans-unit>
+            <trans-unit id="FPjmrw6">
+                <source>label.social_content_all_scopes</source>
+                <target>Toate categoriile</target>
+            </trans-unit>
+            <trans-unit id="hFURYrF">
+                <source>label.social_content_change</source>
+                <target>Schimbă conținutul</target>
+            </trans-unit>
+            <trans-unit id="2RhuuI2">
+                <source>label.social_content_choose</source>
+                <target>Alege acest conținut</target>
+            </trans-unit>
+            <trans-unit id="uLb8Dsy">
+                <source>label.social_content_none</source>
+                <target>Niciun conținut liber aici.</target>
+            </trans-unit>
+            <trans-unit id=".AP7YxM">
+                <source>label.social_content_redraw</source>
+                <target>Trage la sorți altul</target>
+            </trans-unit>
+            <trans-unit id="CPMj.aO">
+                <source>label.social_drafts_due</source>
+                <target>Postări cu o rețea încă în ciornă în următoarele 24 de ore: %count%</target>
+            </trans-unit>
+            <trans-unit id="yjMBwsH">
+                <source>label.social_drafts_review</source>
+                <target>Ciorne de aprobat</target>
+            </trans-unit>
+            <trans-unit id="0fwXRbF">
+                <source>label.social_drafts_review_approve_all</source>
+                <target>Aprobă tot (%count%)</target>
+            </trans-unit>
+            <trans-unit id="FJUYCpZ">
+                <source>label.social_drafts_review_approve_all_confirm</source>
+                <target>Aprobați toate ciornele din această perioadă (%count%), fiecare la momentul ei?</target>
+            </trans-unit>
+            <trans-unit id="DM20_Gv">
+                <source>label.social_drafts_review_empty</source>
+                <target>Nicio postare viitoare în această perioadă.</target>
+            </trans-unit>
+            <trans-unit id="U0MrjEY">
+                <source>label.social_drafts_review_menu</source>
+                <target>Ciorne de aprobat</target>
+            </trans-unit>
+            <trans-unit id="4x1kfEJ">
+                <source>label.social_drafts_review_period</source>
+                <target>De la %from% până la %until%: de aprobat %to_approve%, aprobate %approved%</target>
+            </trans-unit>
+            <trans-unit id="XGCvNAR">
+                <source>label.social_drafts_review_until</source>
+                <target>Până la</target>
+            </trans-unit>
+            <trans-unit id="FVl8DfW">
+                <source>label.social_drafts_review_until_submit</source>
+                <target>Afișează</target>
+            </trans-unit>
+            <trans-unit id="Uh22XWf">
+                <source>label.social_highlight_day</source>
+                <target>Zi</target>
+            </trans-unit>
+            <trans-unit id="M0PKvaS">
+                <source>label.social_highlight_edit</source>
+                <target>Modifică momentul important</target>
+            </trans-unit>
+            <trans-unit id="BFfb7um">
+                <source>label.social_highlight_instructions</source>
+                <target>Instrucțiuni</target>
+            </trans-unit>
+            <trans-unit id="eLPze79">
+                <source>label.social_highlight_new</source>
+                <target>Adaugă un moment important</target>
+            </trans-unit>
+            <trans-unit id="YrmUdSx">
+                <source>label.social_highlight_title</source>
+                <target>Titlu</target>
+            </trans-unit>
+            <trans-unit id="MgRvbn5">
+                <source>label.social_highlight_yearly</source>
+                <target>În fiecare an</target>
+            </trans-unit>
+            <trans-unit id="wuRGyoM">
+                <source>label.social_highlights</source>
+                <target>Momente importante</target>
+            </trans-unit>
+            <trans-unit id="Mo2pr83">
+                <source>label.social_highlights_none</source>
+                <target>Niciun moment important deocamdată.</target>
+            </trans-unit>
+            <trans-unit id="hqYGPbp">
+                <source>label.social_linkedin_page</source>
+                <target>Alege Pagina LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="XCvVrcB">
+                <source>label.social_linkedin_page_current</source>
+                <target>Pagina actuală</target>
+            </trans-unit>
+            <trans-unit id="MBLODuu">
+                <source>label.social_linkedin_page_pick</source>
+                <target>Alege această Pagină</target>
+            </trans-unit>
+            <trans-unit id="Eyn1gXP">
+                <source>label.social_links</source>
+                <target>Rețele sociale</target>
+            </trans-unit>
+            <trans-unit id="WW4VPUW">
+                <source>label.social_links_none</source>
+                <target>Niciun link deocamdată</target>
+            </trans-unit>
+            <trans-unit id="w1pJ779">
+                <source>label.social_media_alt</source>
+                <target>Descriere (text alternativ)</target>
+            </trans-unit>
+            <trans-unit id="Z_lnag3">
+                <source>label.social_media_file</source>
+                <target>Fișier</target>
+            </trans-unit>
+            <trans-unit id="CbaMOYf">
+                <source>label.social_media_image_too_big</source>
+                <target>o fotografie depășește %max% MB</target>
+            </trans-unit>
+            <trans-unit id="bJsgnXw">
+                <source>label.social_media_network</source>
+                <target>Rețea</target>
+            </trans-unit>
+            <trans-unit id="DDIce8Y">
+                <source>label.social_media_network_all</source>
+                <target>Toate rețelele</target>
+            </trans-unit>
+            <trans-unit id="LLCgoW3">
+                <source>label.social_media_network_unticked</source>
+                <target>nu mai este bifată</target>
+            </trans-unit>
+            <trans-unit id="f6SQAxN">
+                <source>label.social_media_no_mix</source>
+                <target>fotografiile și videoclipul nu merg împreună într-o postare</target>
+            </trans-unit>
+            <trans-unit id="yL9PkO5">
+                <source>label.social_media_no_video</source>
+                <target>fără videoclip</target>
+            </trans-unit>
+            <trans-unit id="jAaAgEa">
+                <source>label.social_media_one_video</source>
+                <target>un singur videoclip pe postare</target>
+            </trans-unit>
+            <trans-unit id="dEEIWOF">
+                <source>label.social_media_pick</source>
+                <target>Adaugă de pe site</target>
+            </trans-unit>
+            <trans-unit id="feTTKlo">
+                <source>label.social_media_pick_none</source>
+                <target>Niciun fișier media.</target>
+            </trans-unit>
+            <trans-unit id="t3sCURf">
+                <source>label.social_media_pick_search</source>
+                <target>Caută după titlu</target>
+            </trans-unit>
+            <trans-unit id="4iYsdqL">
+                <source>label.social_media_pick_submit</source>
+                <target>Adaugă la postare</target>
+            </trans-unit>
+            <trans-unit id="wtfHnvu">
+                <source>label.social_media_position</source>
+                <target>Ordine</target>
+            </trans-unit>
+            <trans-unit id="R0yQQrM">
+                <source>label.social_media_required</source>
+                <target>este obligatorie o fotografie sau un videoclip</target>
+            </trans-unit>
+            <trans-unit id="QH5X4ep">
+                <source>label.social_media_too_many</source>
+                <target>număr maxim de fotografii: %max%</target>
+            </trans-unit>
+            <trans-unit id="RuMGVAu">
+                <source>label.social_media_video_required</source>
+                <target>Această rețea acceptă doar videoclipuri: adăugați unul la postare.</target>
+            </trans-unit>
+            <trans-unit id="kXejKxZ">
+                <source>label.social_media_video_too_big</source>
+                <target>videoclipul depășește %max% MB</target>
+            </trans-unit>
+            <trans-unit id="U70TJeB">
+                <source>label.social_media_video_too_long</source>
+                <target>videoclipul durează mai mult de %max% min</target>
+            </trans-unit>
+            <trans-unit id="aFKhq.k">
+                <source>label.social_media_video_too_short</source>
+                <target>videoclipul durează mai puțin de %min% s</target>
+            </trans-unit>
+            <trans-unit id="Ehl11pZ">
+                <source>label.social_media_video_type</source>
+                <target>videoclip acceptat doar în format %types%</target>
+            </trans-unit>
+            <trans-unit id="kbi4aVg">
+                <source>label.social_meta_page</source>
+                <target>Alege Pagina</target>
+            </trans-unit>
+            <trans-unit id="ywnN0CZ">
+                <source>label.social_meta_page_current</source>
+                <target>Pagina actuală</target>
+            </trans-unit>
+            <trans-unit id="Q9Z8sF0">
+                <source>label.social_meta_page_instagram_linked</source>
+                <target>Cont Instagram profesional legat</target>
+            </trans-unit>
+            <trans-unit id="O.QWmc1">
+                <source>label.social_meta_page_pick</source>
+                <target>Alege această Pagină</target>
+            </trans-unit>
+            <trans-unit id="L3B3.jU">
+                <source>label.social_pinterest_board</source>
+                <target>Alege panoul Pinterest</target>
+            </trans-unit>
+            <trans-unit id="Ic7_UrU">
+                <source>label.social_pinterest_board_current</source>
+                <target>Panoul actual</target>
+            </trans-unit>
+            <trans-unit id="iLpaHNv">
+                <source>label.social_pinterest_board_pick</source>
+                <target>Alege acest panou</target>
+            </trans-unit>
+            <trans-unit id="z6GkQvQ">
+                <source>label.social_plan_tone</source>
+                <target>Ton</target>
+            </trans-unit>
+            <trans-unit id="yn8Otuj">
+                <source>label.social_plan_tone_none</source>
+                <target>Niciun ton definit: se stabilește în configurarea site-ului (social-ai-guidelines).</target>
+            </trans-unit>
+            <trans-unit id="tiqhi.Y">
+                <source>label.social_post</source>
+                <target>Postare</target>
+            </trans-unit>
+            <trans-unit id="cCYS3xz">
+                <source>label.social_post_approve</source>
+                <target>Aprobă</target>
+            </trans-unit>
+            <trans-unit id="1K_xpba">
+                <source>label.social_post_comment</source>
+                <target>Primul comentariu</target>
+            </trans-unit>
+            <trans-unit id="BDnUgUx">
+                <source>label.social_post_created_at</source>
+                <target>Pregătită la</target>
+            </trans-unit>
+            <trans-unit id="SKEd7Fa">
+                <source>label.social_post_failed_help</source>
+                <target>Refuzată de rețea: %error%</target>
+            </trans-unit>
+            <trans-unit id="2vvsd7Y">
+                <source>label.social_post_locale</source>
+                <target>Limbă</target>
+            </trans-unit>
+            <trans-unit id="3pF3BRH">
+                <source>label.social_post_medias</source>
+                <target>Fotografii și videoclipuri</target>
+            </trans-unit>
+            <trans-unit id="kXR9uwq">
+                <source>label.social_post_minute_held</source>
+                <target>Acest moment este deja ocupat de „%title%”: două postări nu pleacă niciodată în același minut.</target>
+            </trans-unit>
+            <trans-unit id="6O9YNYV">
+                <source>label.social_post_networks</source>
+                <target>Rețele</target>
+            </trans-unit>
+            <trans-unit id=".4ENbZd">
+                <source>label.social_post_planned_at</source>
+                <target>Planificată la</target>
+            </trans-unit>
+            <trans-unit id="1wEVf6X">
+                <source>label.social_post_prepare</source>
+                <target>Pregătește</target>
+            </trans-unit>
+            <trans-unit id="Ajfb2GE">
+                <source>label.social_post_prepare_url</source>
+                <target>De la o adresă</target>
+            </trans-unit>
+            <trans-unit id="0b4w2zz">
+                <source>label.social_post_publish</source>
+                <target>Publică</target>
+            </trans-unit>
+            <trans-unit id="dW0chIk">
+                <source>label.social_post_repost_help</source>
+                <target>Redistribuie postarea contului %account% care conține linkul acestei postări: acest text nu este trimis niciodată.</target>
+            </trans-unit>
+            <trans-unit id="pvdNhMC">
+                <source>label.social_post_reshare</source>
+                <target>Redistribuie pe profilul meu</target>
+            </trans-unit>
+            <trans-unit id="k5F77xT">
+                <source>label.social_post_retry</source>
+                <target>Reia publicarea</target>
+            </trans-unit>
+            <trans-unit id="kOWAu6X">
+                <source>label.social_post_retry_edit</source>
+                <target>Deschide pentru corectare</target>
+            </trans-unit>
+            <trans-unit id="Xl5hMfH">
+                <source>label.social_post_retry_none</source>
+                <target>Nicio rețea nu a refuzat-o: nimic de reluat.</target>
+            </trans-unit>
+            <trans-unit id="mOYoCdT">
+                <source>label.social_post_retry_submit</source>
+                <target>Reia acum</target>
+            </trans-unit>
+            <trans-unit id="bFuD5Vi">
+                <source>label.social_post_send_on</source>
+                <target>Publică pe</target>
+            </trans-unit>
+            <trans-unit id="3sXk__W">
+                <source>label.social_post_status_approved</source>
+                <target>Aprobată</target>
+            </trans-unit>
+            <trans-unit id="NEMzvnD">
+                <source>label.social_post_status_draft</source>
+                <target>Ciornă</target>
+            </trans-unit>
+            <trans-unit id="tucv7yH">
+                <source>label.social_post_status_failed</source>
+                <target>Eșec</target>
+            </trans-unit>
+            <trans-unit id="1TUVASP">
+                <source>label.social_post_status_published</source>
+                <target>Publicată</target>
+            </trans-unit>
+            <trans-unit id="LOFdBAg">
+                <source>label.social_post_story</source>
+                <target>Și ca story</target>
+            </trans-unit>
+            <trans-unit id="dlGt4a2">
+                <source>label.social_post_text</source>
+                <target>Text</target>
+            </trans-unit>
+            <trans-unit id="HcZTdf9">
+                <source>label.social_post_text_help</source>
+                <target>Număr maxim de caractere: %max%.</target>
+            </trans-unit>
+            <trans-unit id="bn7.hzs">
+                <source>label.social_post_title</source>
+                <target>Conținut</target>
+            </trans-unit>
+            <trans-unit id="3.CrzT8">
+                <source>label.social_post_unapprove</source>
+                <target>Readu la ciornă</target>
+            </trans-unit>
+            <trans-unit id="L40zOCk">
+                <source>label.social_post_url</source>
+                <target>Adresă</target>
+            </trans-unit>
+            <trans-unit id="ie73Hib">
+                <source>label.social_posts</source>
+                <target>Postări</target>
+            </trans-unit>
+            <trans-unit id="BOri2_L">
+                <source>label.social_sample_review_answered_author</source>
+                <target>Nadia Berthomieu</target>
+            </trans-unit>
+            <trans-unit id="lnVv1gI">
+                <source>label.social_sample_review_answered_comment</source>
+                <target>I-am găsit din întâmplare, trecând prin fața lor, și ne bucurăm că ne-am oprit. Și-au făcut timp să ne explice, fără să ne împingă să cumpărăm.</target>
+            </trans-unit>
+            <trans-unit id="Bbw1Ga1">
+                <source>label.social_sample_review_answered_reply</source>
+                <target>Mulțumim, Nadia, vă așteptăm cu drag. Treceți oricând doriți, chiar și fără să cumpărați nimic.</target>
+            </trans-unit>
+            <trans-unit id="gAkADpU">
+                <source>label.social_sample_review_waiting_author</source>
+                <target>Thierry Combaz</target>
+            </trans-unit>
+            <trans-unit id="LlZoHrF">
+                <source>label.social_sample_review_waiting_comment</source>
+                <target>Lucrarea este serioasă, nimic de zis în privința asta. Parcarea din față, în schimb, este complicată sâmbăta.</target>
+            </trans-unit>
+            <trans-unit id="xyJjbQD">
+                <source>label.social_series_all_sources</source>
+                <target>Conținuturile site-ului</target>
+            </trans-unit>
+            <trans-unit id="_olmR8R">
+                <source>label.social_series_count</source>
+                <target>Număr de postări</target>
+            </trans-unit>
+            <trans-unit id="P.6OKDc">
+                <source>label.social_series_delete</source>
+                <target>Șterge seria</target>
+            </trans-unit>
+            <trans-unit id="NMEQBct">
+                <source>label.social_series_frequency</source>
+                <target>Frecvență</target>
+            </trans-unit>
+            <trans-unit id="oCTC_nE">
+                <source>label.social_series_frequency_days</source>
+                <target>La fiecare N zile</target>
+            </trans-unit>
+            <trans-unit id="rNFxPxN">
+                <source>label.social_series_frequency_month</source>
+                <target>În fiecare lună</target>
+            </trans-unit>
+            <trans-unit id="OA845Cz">
+                <source>label.social_series_frequency_weekdays</source>
+                <target>În anumite zile ale săptămânii</target>
+            </trans-unit>
+            <trans-unit id="LZyHW4t">
+                <source>label.social_series_generate</source>
+                <target>Generează o serie</target>
+            </trans-unit>
+            <trans-unit id="D1GuluD">
+                <source>label.social_series_interval</source>
+                <target>La fiecare</target>
+            </trans-unit>
+            <trans-unit id="7rBrUdC">
+                <source>label.social_series_media</source>
+                <target>Fotografie sau videoclip</target>
+            </trans-unit>
+            <trans-unit id="Iq_6JNH">
+                <source>label.social_series_mode</source>
+                <target>Texte</target>
+            </trans-unit>
+            <trans-unit id="W_3Bcge">
+                <source>label.social_series_mode_ai</source>
+                <target>Scrise de IA pe baza unor instrucțiuni</target>
+            </trans-unit>
+            <trans-unit id="HFEEXZa">
+                <source>label.social_series_mode_source</source>
+                <target>Următoarele conținuturi ale site-ului (galerie, pagini…)</target>
+            </trans-unit>
+            <trans-unit id="Sm7UvXD">
+                <source>label.social_series_mode_text</source>
+                <target>Același text pentru toate</target>
+            </trans-unit>
+            <trans-unit id="UI867RG">
+                <source>label.social_series_prolong</source>
+                <target>Prelungește seria</target>
+            </trans-unit>
+            <trans-unit id="hCTzTyg">
+                <source>label.social_series_review_all</source>
+                <target>Toate (%count%)</target>
+            </trans-unit>
+            <trans-unit id="T.CHxdk">
+                <source>label.social_series_review_approve_picked</source>
+                <target>Aprobă selecția</target>
+            </trans-unit>
+            <trans-unit id="faaOpFd">
+                <source>label.social_series_review_approved</source>
+                <target>Aprobate (%count%)</target>
+            </trans-unit>
+            <trans-unit id="KlrVFwi">
+                <source>label.social_series_review_approved_button</source>
+                <target>Aprobată</target>
+            </trans-unit>
+            <trans-unit id="YJGoSRF">
+                <source>label.social_series_review_empty</source>
+                <target>Nicio postare viitoare în această serie.</target>
+            </trans-unit>
+            <trans-unit id="tJaYuhR">
+                <source>label.social_series_review_ended</source>
+                <target>Serii încheiate (%count%)</target>
+            </trans-unit>
+            <trans-unit id="d35TKuO">
+                <source>label.social_series_review_ended_at</source>
+                <target>încheiată la %date%</target>
+            </trans-unit>
+            <trans-unit id="kVjSgHZ">
+                <source>label.social_series_review_last</source>
+                <target>Ultima postare la %date%</target>
+            </trans-unit>
+            <trans-unit id="B075NnB">
+                <source>label.social_series_review_menu</source>
+                <target>Serii</target>
+            </trans-unit>
+            <trans-unit id="Uhp7wZ6">
+                <source>label.social_series_review_no_image</source>
+                <target>Fără imagine</target>
+            </trans-unit>
+            <trans-unit id="5ej7CCE">
+                <source>label.social_series_review_others</source>
+                <target>Serii în curs</target>
+            </trans-unit>
+            <trans-unit id="mNaPyds">
+                <source>label.social_series_review_pick</source>
+                <target>Selectează „%title%”</target>
+            </trans-unit>
+            <trans-unit id="vQDK.B_">
+                <source>label.social_series_review_pick_all</source>
+                <target>Selectează tot</target>
+            </trans-unit>
+            <trans-unit id="Rfyxs7q">
+                <source>label.social_series_review_repost</source>
+                <target>Redistribuire de la %account%</target>
+            </trans-unit>
+            <trans-unit id="ZZMxgeB">
+                <source>label.social_series_review_skipped</source>
+                <target>Postări care nu mai erau ciorne viitoare, lăsate așa cum sunt: %count%.</target>
+            </trans-unit>
+            <trans-unit id="jgSzGJ0">
+                <source>label.social_series_review_text</source>
+                <target>Textul seriei, reluat la fiecare postare</target>
+            </trans-unit>
+            <trans-unit id="c6beyQV">
+                <source>label.social_series_review_to_approve</source>
+                <target>De aprobat (%count%)</target>
+            </trans-unit>
+            <trans-unit id="qCi9qFI">
+                <source>label.social_series_sources</source>
+                <target>Conținuturi</target>
+            </trans-unit>
+            <trans-unit id="IfcRk0.">
+                <source>label.social_series_start</source>
+                <target>Prima postare</target>
+            </trans-unit>
+            <trans-unit id="qsVRukQ">
+                <source>label.social_series_story</source>
+                <target>Și ca story</target>
+            </trans-unit>
+            <trans-unit id="UKWcsrC">
+                <source>label.social_series_submit</source>
+                <target>Generează ciornele</target>
+            </trans-unit>
+            <trans-unit id="i7_9dBk">
+                <source>label.social_series_text</source>
+                <target>Text sau instrucțiuni</target>
+            </trans-unit>
+            <trans-unit id="tZ0rqIs">
+                <source>label.social_series_text_required</source>
+                <target>Scrieți textul sau instrucțiunile.</target>
+            </trans-unit>
+            <trans-unit id="q8ovzU6">
+                <source>label.social_series_weekday_1</source>
+                <target>luni</target>
+            </trans-unit>
+            <trans-unit id="SWNLeBx">
+                <source>label.social_series_weekday_2</source>
+                <target>marți</target>
+            </trans-unit>
+            <trans-unit id="bt1UcVO">
+                <source>label.social_series_weekday_3</source>
+                <target>miercuri</target>
+            </trans-unit>
+            <trans-unit id=".htUwlJ">
+                <source>label.social_series_weekday_4</source>
+                <target>joi</target>
+            </trans-unit>
+            <trans-unit id="mSnumel">
+                <source>label.social_series_weekday_5</source>
+                <target>vineri</target>
+            </trans-unit>
+            <trans-unit id="eoBgU68">
+                <source>label.social_series_weekday_6</source>
+                <target>sâmbătă</target>
+            </trans-unit>
+            <trans-unit id="OCRQTTx">
+                <source>label.social_series_weekday_7</source>
+                <target>duminică</target>
+            </trans-unit>
+            <trans-unit id="ax51BiJ">
+                <source>label.social_series_weekdays</source>
+                <target>Zile</target>
+            </trans-unit>
+            <trans-unit id="6prrGwu">
+                <source>label.social_series_weekdays_required</source>
+                <target>Bifați cel puțin o zi a săptămânii.</target>
+            </trans-unit>
+            <trans-unit id="vTSiaj4">
+                <source>label.social_slot_clash</source>
+                <target>Același minut ca: %slots%</target>
+            </trans-unit>
+            <trans-unit id="tIiuu1x">
+                <source>label.social_slot_edit</source>
+                <target>Modifică intervalul orar</target>
+            </trans-unit>
+            <trans-unit id="EM5JfCR">
+                <source>label.social_slot_instructions</source>
+                <target>Instrucțiuni</target>
+            </trans-unit>
+            <trans-unit id="EgHh_wY">
+                <source>label.social_slot_key</source>
+                <target>Cheie pentru importuri</target>
+            </trans-unit>
+            <trans-unit id="0sfUu_U">
+                <source>label.social_slot_label</source>
+                <target>Numele intervalului orar</target>
+            </trans-unit>
+            <trans-unit id="c1ew3Vg">
+                <source>label.social_slot_missing</source>
+                <target>Acest câmp este cerut de frecvența aleasă.</target>
+            </trans-unit>
+            <trans-unit id="DbfLLYb">
+                <source>label.social_slot_month_day</source>
+                <target>Ziua din lună</target>
+            </trans-unit>
+            <trans-unit id="zeuWXNa">
+                <source>label.social_slot_month_day_short</source>
+                <target>ziua din lună: %day%</target>
+            </trans-unit>
+            <trans-unit id="K3LNbJD">
+                <source>label.social_slot_new</source>
+                <target>Interval orar nou</target>
+            </trans-unit>
+            <trans-unit id="FDeiXkb">
+                <source>label.social_slot_pace</source>
+                <target>Frecvență</target>
+            </trans-unit>
+            <trans-unit id="gtCl62r">
+                <source>label.social_slot_pace_fortnight</source>
+                <target>O săptămână din două</target>
+            </trans-unit>
+            <trans-unit id="dDaQZPV">
+                <source>label.social_slot_pace_month_day</source>
+                <target>O dată pe lună, la dată fixă</target>
+            </trans-unit>
+            <trans-unit id="gZUmcel">
+                <source>label.social_slot_pace_month_rank</source>
+                <target>O dată pe lună, după rang</target>
+            </trans-unit>
+            <trans-unit id="RaGID0E">
+                <source>label.social_slot_pace_week</source>
+                <target>În fiecare săptămână</target>
+            </trans-unit>
+            <trans-unit id="cJ8I9kO">
+                <source>label.social_slot_rank</source>
+                <target>Rangul în lună</target>
+            </trans-unit>
+            <trans-unit id="WOG4hXo">
+                <source>label.social_slot_rank_1</source>
+                <target>Prima</target>
+            </trans-unit>
+            <trans-unit id="D5algYP">
+                <source>label.social_slot_rank_2</source>
+                <target>A 2-a</target>
+            </trans-unit>
+            <trans-unit id="D5aUYmt">
+                <source>label.social_slot_rank_3</source>
+                <target>A 3-a</target>
+            </trans-unit>
+            <trans-unit id="Q7NTxkM">
+                <source>label.social_slot_rank_4</source>
+                <target>A 4-a</target>
+            </trans-unit>
+            <trans-unit id="5x5ZV7K">
+                <source>label.social_slot_rank_last</source>
+                <target>Ultima</target>
+            </trans-unit>
+            <trans-unit id="Ezf3G30">
+                <source>label.social_slot_series</source>
+                <target>Serie prelungită pe acest interval orar</target>
+            </trans-unit>
+            <trans-unit id="OnesdLu">
+                <source>label.social_slot_starts_on</source>
+                <target>Prima săptămână</target>
+            </trans-unit>
+            <trans-unit id="ufaZLKK">
+                <source>label.social_slot_time</source>
+                <target>Ora</target>
+            </trans-unit>
+            <trans-unit id="AKl_Ij9">
+                <source>label.social_slot_weekday</source>
+                <target>Zi</target>
+            </trans-unit>
+            <trans-unit id="y57XJtU">
+                <source>label.social_slots</source>
+                <target>Plan de comunicare</target>
+            </trans-unit>
+            <trans-unit id="GD6uz0h">
+                <source>label.social_slots_none</source>
+                <target>Niciun interval orar deocamdată: adăugați-l pe primul cu formularul.</target>
+            </trans-unit>
+            <trans-unit id="auiEfOB">
+                <source>label.social_slots_off</source>
+                <target>Ciorne în afara intervalelor orare: %count%</target>
+            </trans-unit>
+            <trans-unit id="zJXlNFv">
+                <source>label.social_slots_on</source>
+                <target>Ciorne pe intervalele lor orare</target>
+            </trans-unit>
+            <trans-unit id="caT4.08">
+                <source>label.social_slots_relay</source>
+                <target>Realiniază ciornele</target>
+            </trans-unit>
+            <trans-unit id="eO1TOZd">
+                <source>label.social_slots_series</source>
+                <target>Serii prelungite pe intervalele orare</target>
+            </trans-unit>
+            <trans-unit id="OHJ769G">
+                <source>label.social_tiktok_brand_content</source>
+                <target>Conținut de marcă</target>
+            </trans-unit>
+            <trans-unit id="PZCutA0">
+                <source>label.social_tiktok_brand_organic</source>
+                <target>Marca dumneavoastră</target>
+            </trans-unit>
+            <trans-unit id="u4DoElc">
+                <source>label.social_tiktok_branded_private</source>
+                <target>Un conținut de marcă nu poate fi privat pe TikTok.</target>
+            </trans-unit>
+            <trans-unit id="Pk9awg.">
+                <source>label.social_tiktok_cannot_post</source>
+                <target>TikTok nu permite deocamdată publicarea pe acest cont: %error%</target>
+            </trans-unit>
+            <trans-unit id="TQSdAwx">
+                <source>label.social_tiktok_comment</source>
+                <target>Permite comentariile</target>
+            </trans-unit>
+            <trans-unit id="RXOUwnj">
+                <source>label.social_tiktok_commercial</source>
+                <target>Declară un conținut comercial</target>
+            </trans-unit>
+            <trans-unit id="8bqQfDZ">
+                <source>label.social_tiktok_commercial_required</source>
+                <target>Precizați „Marca dumneavoastră”, „Conținut de marcă” sau ambele ori debifați declararea unui conținut comercial.</target>
+            </trans-unit>
+            <trans-unit id="2PtEV.F">
+                <source>label.social_tiktok_consent</source>
+                <target>Prin publicare, accept &lt;a href="%music%" target="_blank" rel="noopener noreferrer"&gt;Music Usage Confirmation&lt;/a&gt; de la TikTok și &lt;a href="%branded%" target="_blank" rel="noopener noreferrer"&gt;Branded Content Policy&lt;/a&gt; pentru un conținut de marcă.</target>
+            </trans-unit>
+            <trans-unit id="ymVqNgY">
+                <source>label.social_tiktok_consent_required</source>
+                <target>Bifați consimțământul TikTok.</target>
+            </trans-unit>
+            <trans-unit id="ErsI2fh">
+                <source>label.social_tiktok_duet</source>
+                <target>Permite duetele</target>
+            </trans-unit>
+            <trans-unit id="BHTiLZZ">
+                <source>label.social_tiktok_options</source>
+                <target>Alegeri TikTok</target>
+            </trans-unit>
+            <trans-unit id="Bni75m3">
+                <source>label.social_tiktok_privacy</source>
+                <target>Cine poate vedea acest videoclip</target>
+            </trans-unit>
+            <trans-unit id="WmyP1L3">
+                <source>label.social_tiktok_privacy_follower_of_creator</source>
+                <target>Urmăritori</target>
+            </trans-unit>
+            <trans-unit id="xNEDPdU">
+                <source>label.social_tiktok_privacy_mutual_follow_friends</source>
+                <target>Prieteni</target>
+            </trans-unit>
+            <trans-unit id="6tBajV6">
+                <source>label.social_tiktok_privacy_pick</source>
+                <target>Alegeți…</target>
+            </trans-unit>
+            <trans-unit id="JwGpP59">
+                <source>label.social_tiktok_privacy_public_to_everyone</source>
+                <target>Toată lumea</target>
+            </trans-unit>
+            <trans-unit id="SEvvsxi">
+                <source>label.social_tiktok_privacy_required</source>
+                <target>Alegeți cine poate vedea videoclipul pe TikTok.</target>
+            </trans-unit>
+            <trans-unit id="lqqTDCI">
+                <source>label.social_tiktok_privacy_self_only</source>
+                <target>Doar eu</target>
+            </trans-unit>
+            <trans-unit id="Uyi0lAE">
+                <source>label.social_tiktok_privacy_unavailable</source>
+                <target>Contul TikTok nu mai oferă acest nivel de confidențialitate: alegeți altul.</target>
+            </trans-unit>
+            <trans-unit id="IeKT3He">
+                <source>label.social_tiktok_stitch</source>
+                <target>Permite Stitch</target>
+            </trans-unit>
+            <trans-unit id="8gwiHSV">
+                <source>label.social_tiktok_video_too_long</source>
+                <target>Durata maximă a videoclipurilor pentru acest cont TikTok, în secunde: %max%.</target>
+            </trans-unit>
+            <trans-unit id="jSl6lvB">
+                <source>label.social_youtube_kids</source>
+                <target>Videoclip conceput pentru copii</target>
+            </trans-unit>
+            <trans-unit id="nxxT0SP">
+                <source>label.social_youtube_kids_default_no</source>
+                <target>Setarea site-ului: nu</target>
+            </trans-unit>
+            <trans-unit id="EGasBmz">
+                <source>label.social_youtube_kids_default_yes</source>
+                <target>Setarea site-ului: da</target>
+            </trans-unit>
+            <trans-unit id="yfl7BhB">
+                <source>label.social_youtube_kids_no</source>
+                <target>Nu, se adresează adulților</target>
+            </trans-unit>
+            <trans-unit id="Q71O6VX">
+                <source>label.social_youtube_kids_yes</source>
+                <target>Da, se adresează copiilor</target>
+            </trans-unit>
+            <trans-unit id="YcB96RE">
+                <source>label.social_youtube_options</source>
+                <target>Alegeri YouTube</target>
+            </trans-unit>
+            <trans-unit id="XWMpUxP">
+                <source>label.style</source>
+                <target>Stil</target>
+            </trans-unit>
+            <trans-unit id="kOYnrgC">
+                <source>label.style_preview</source>
+                <target>Previzualizare</target>
+            </trans-unit>
+            <trans-unit id="mcQ1Bzu">
+                <source>label.url</source>
+                <target>URL</target>
+            </trans-unit>
+            <trans-unit id="rau13w0">
+                <source>review.google_authorization_refused</source>
+                <target>Autorizarea Google a fost refuzată.</target>
+            </trans-unit>
+            <trans-unit id="R5rv6GX">
+                <source>review.google_connected</source>
+                <target>Site conectat la Google: recenziile vor fi importate la următoarea sincronizare.</target>
+            </trans-unit>
+            <trans-unit id="TQ449uD">
+                <source>review.google_not_configured</source>
+                <target>Completați mai întâi identificatorul și secretul client OAuth Google.</target>
+            </trans-unit>
+            <trans-unit id="Vbjyj2g">
+                <source>review.google_state_mismatch</source>
+                <target>Conectarea la Google a fost întreruptă: reluați-o din panoul de control.</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

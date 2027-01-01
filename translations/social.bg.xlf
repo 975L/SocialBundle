@@ -1,0 +1,2815 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="bg" datatype="plaintext" original="social.fr.xlf">
+        <body>
+            <trans-unit id="H7R6pn9">
+                <source>block.google_reviews</source>
+                <target>Отзиви в Google</target>
+            </trans-unit>
+            <trans-unit id="Zc6TsoF">
+                <source>block.google_reviews_description</source>
+                <target>Въртележка с отзивите, импортирани от бизнес профила в Google, със средната им оценка</target>
+            </trans-unit>
+            <trans-unit id="7SpI0nW">
+                <source>block.share_buttons_display</source>
+                <target>Бутони за споделяне</target>
+            </trans-unit>
+            <trans-unit id="5psnf9R">
+                <source>block.share_buttons_display_description</source>
+                <target>Вмъква бутоните за споделяне от таблото</target>
+            </trans-unit>
+            <trans-unit id="frNa1k9">
+                <source>block.social_links</source>
+                <target>Социални мрежи</target>
+            </trans-unit>
+            <trans-unit id="LV_GO1c">
+                <source>block.social_links_description</source>
+                <target>Икони на социални мрежи, всяка с линк към избран от вас URL адрес</target>
+            </trans-unit>
+            <trans-unit id="Xdf5gBw">
+                <source>block.social_links_display</source>
+                <target>Социални мрежи</target>
+            </trans-unit>
+            <trans-unit id="v3cHlpZ">
+                <source>block.social_links_display_description</source>
+                <target>Вмъква социалните мрежи от таблото, без да предефинира линковете</target>
+            </trans-unit>
+            <trans-unit id="hc2yGuH">
+                <source>description.guided_project_social_bluesky_connect</source>
+                <target>Свържете сайта с акаунта си в Bluesky, без да създавате приложение и без да въвеждате парола. Прави се веднъж, а после отново, ако достъпът бъде отнет или плочката съобщи за остарели разрешения.</target>
+            </trans-unit>
+            <trans-unit id="DmlLCtb">
+                <source>description.guided_project_social_calendar</source>
+                <target>Вижте всяка публикация на нейната дата и час и я местете с плъзгане.</target>
+            </trans-unit>
+            <trans-unit id="iWPxVLo">
+                <source>description.guided_project_social_comments_alert</source>
+                <target>Получавайте имейл, когато публикациите ви имат нови коментари, там, където мрежите не изпращат такъв.</target>
+            </trans-unit>
+            <trans-unit id="Z4mtym8">
+                <source>description.guided_project_social_google_connect</source>
+                <target>Частта на агенцията: достъпът при Google, двата ключа и съгласието. Прави се веднъж, а после отново, ако токенът бъде отменен.</target>
+            </trans-unit>
+            <trans-unit id="VNxe2Mo">
+                <source>description.guided_project_social_google_reviews</source>
+                <target>Прочетете какво е дошло от Google, отговорете, скрийте отзив и поставете блока с отзивите на страница.</target>
+            </trans-unit>
+            <trans-unit id="yD3qstr">
+                <source>description.guided_project_social_instagram_connect</source>
+                <target>Частта на агенцията, за акаунт, който Meta отказва да свърже със страница: настройката за Instagram в приложението в Meta, двата му ключа и съгласието. Прави се веднъж: след това достъпът се подновява всяка нощ.</target>
+            </trans-unit>
+            <trans-unit id="1Qxr9lg">
+                <source>description.guided_project_social_linkedin_connect</source>
+                <target>Частта на агенцията: приложението в LinkedIn, двата му ключа и съгласието. Прави се веднъж: за страница достъпът после се подновява автоматично в продължение на една година; за профил трябва да се свързвате отново на всеки 60 дни.</target>
+            </trans-unit>
+            <trans-unit id="FrDtWdT">
+                <source>description.guided_project_social_links</source>
+                <target>Един-единствен списък за целия сайт, показван навсякъде, където е поставен блокът „Социални мрежи“</target>
+            </trans-unit>
+            <trans-unit id="WjNRnbT">
+                <source>description.guided_project_social_meta_connect</source>
+                <target>Частта на агенцията: приложението в Meta, двата му ключа и съгласието. Прави се веднъж, а после отново, ако достъпът бъде отнет.</target>
+            </trans-unit>
+            <trans-unit id="Vd8mLw7">
+                <source>description.guided_project_social_pinterest_connect</source>
+                <target>Частта на агенцията: приложението в Pinterest, двата му ключа, съгласието и таблото. Прави се веднъж: след това достъпът се подновява автоматично всяка нощ.</target>
+            </trans-unit>
+            <trans-unit id="osYKEjU">
+                <source>description.guided_project_social_posts</source>
+                <target>Публикациите ви за мрежите: генерирайте серия или подгответе една, прегледайте текстовете и медийните ѝ файлове, след което я одобрете или изпратете.</target>
+            </trans-unit>
+            <trans-unit id="eIR76HP">
+                <source>description.guided_project_social_series</source>
+                <target>Няколко чернови наведнъж, с редовна честота: изберете честотата, откъде идват текстовете и медийният файл, след което генерирайте черновите за преглед.</target>
+            </trans-unit>
+            <trans-unit id="GjyFwm5">
+                <source>description.guided_project_social_share_buttons</source>
+                <target>Изберете мрежите, предлагани на посетителите ви, реда и вида им</target>
+            </trans-unit>
+            <trans-unit id="vXJnSyN">
+                <source>description.guided_project_social_slots</source>
+                <target>Разположете часовите интервали на сайта в седмицата с указанията им, свържете сериите с тях, отбележете акцентите на годината и пренареждайте черновите, когато някой интервал се премести.</target>
+            </trans-unit>
+            <trans-unit id="ot1_rRx">
+                <source>description.guided_project_social_tiktok_connect</source>
+                <target>Частта на агенцията: приложението в TikTok, двата му ключа и съгласието. Прави се веднъж: след това достъпът се подновява автоматично всяка нощ.</target>
+            </trans-unit>
+            <trans-unit id="IsHF91L">
+                <source>description.guided_project_social_youtube_connect</source>
+                <target>Частта на агенцията: OAuth клиентът на Google, отворен за YouTube, а после съгласието на канала. Прави се веднъж.</target>
+            </trans-unit>
+            <trans-unit id="0CvXFm7">
+                <source>description.guided_step_social_bluesky_connect</source>
+                <target>Натиснете „Свързване“ (или „Повторно свързване“) в плочката „Bluesky“, след което разрешете достъпа в Bluesky. Сайтът сам записва сесията.</target>
+            </trans-unit>
+            <trans-unit id="opsSET4">
+                <source>description.guided_step_social_bluesky_handle</source>
+                <target>По избор, в конфигурацията: потърсете „social-bluesky-handle“ и въведете идентификатора на акаунта, например exemple.bsky.social, за да бъде предложен веднага при следващото свързване. Ако е празно, акаунтът се избира на страницата на Bluesky.</target>
+            </trans-unit>
+            <trans-unit id="pX_uYzK">
+                <source>description.guided_step_social_bluesky_outdated</source>
+                <target>Ако плочката „Bluesky“ съобщи за остарели разрешения (напомня го и имейл) или ако сайтът трябва да споделя публикации повторно, повторете стъпката за свързване с „Повторно свързване“: това разрешение се иска само при ново свързване.</target>
+            </trans-unit>
+            <trans-unit id="L8sqUEj">
+                <source>description.guided_step_social_calendar_drafts</source>
+                <target>„Чернови за одобрение“ показва всички предстоящи публикации до 5-о число на следващия месец, от всички серии, ден по ден: прегледайте ги, след което одобрете избраните или всички наведнъж.</target>
+            </trans-unit>
+            <trans-unit id="6i891bK">
+                <source>description.guided_step_social_calendar_feed</source>
+                <target>Разгънете „Абониране от календар“ и създайте тайния адрес: поставен в Outlook, Evolution или Google Календар, той показва там планираните публикации. Подновяването му прекъсва стария. Няколко сайта публикуват в едни и същи акаунти? Поставете адресите им в „Календар: споделени сайтове“ само на един от тях: тогава календарът и емисията му показват всичко.</target>
+            </trans-unit>
+            <trans-unit id="y3lKM_7">
+                <source>description.guided_step_social_calendar_move</source>
+                <target>Плъзнете публикация върху предстоящ час от седмицата или деня, или върху предстоящ ден от месеца, при което тя запазва часа си: тя се планира там, а одобрението ѝ не се променя.</target>
+            </trans-unit>
+            <trans-unit id="H0wxayG">
+                <source>description.guided_step_social_calendar_networks</source>
+                <target>В панела са отметнати свързаните мрежи, в които излиза публикацията: поставете или махнете отметки, след което натиснете „Запазване на мрежите“; всяка отметната мрежа получава своя текст. След като публикацията излезе някъде, мрежите ѝ остават непроменени.</target>
+            </trans-unit>
+            <trans-unit id="QikFj7G">
+                <source>description.guided_step_social_calendar_new</source>
+                <target>„Нова публикация“ отваря публикация за писане, планирана за следващия четвърт час. Двойно щракване върху предстоящ час от седмицата или деня, или върху ден от месеца, я отваря направо за този момент.</target>
+            </trans-unit>
+            <trans-unit id="17dUjo3">
+                <source>description.guided_step_social_calendar_open</source>
+                <target>Седмицата на публикациите: излезлите и всички предстоящи на тяхната дата и час, в червено – за одобрение, в зелено – одобрени. „Ден“ показва само един ден, „Месец“ – целия месец; щракнете върху датата на даден ден, за да го отворите. Показваните часове се настройват в конфигурацията.</target>
+            </trans-unit>
+            <trans-unit id="UA0SeWu">
+                <source>description.guided_step_social_calendar_panel</source>
+                <target>Щракнете върху публикация: от панела ѝ можете да промените датата и часа, да я одобрите или да я върнете в чернова, да одобрите наведнъж цялата ѝ серия или да я отворите, за да прегледате публикациите една до друга, да преминете към предишната или следващата със стрелките, да пренаредите или премахнете медийните ѝ файлове, да запазите някой само за една мрежа, да ги увеличите или да пуснете видеоклиповете с едно щракване, да добавите други от сайта или като пуснете файлове върху панела, да смените съдържанието ѝ, да я изпратите веднага отново в мрежа, която я е отказала, да я дублирате за следващия ден или да я изтриете.</target>
+            </trans-unit>
+            <trans-unit id="DKossy4">
+                <source>description.guided_step_social_calendar_texts</source>
+                <target>Панелът показва текста за всяка мрежа: поправете го на място, след което натиснете „Запазване на текстовете“; вече публикуван текст остава само за четене. „Цял екран“ отваря цялата публикация, за общия ѝ текст или за преформулирането му.</target>
+            </trans-unit>
+            <trans-unit id="uqOW6UK">
+                <source>description.guided_step_social_comments_days</source>
+                <target>В конфигурацията потърсете „social-comments-alert-days“ и въведете броя дни, през които се следи една публикация. При 0 не се следи нищо.</target>
+            </trans-unit>
+            <trans-unit id="LxI8f0T">
+                <source>description.guided_step_social_comments_email</source>
+                <target>На всеки три часа сайтът прочита коментарите в Bluesky, Instagram и YouTube и изпраща до „email-to“ един-единствен имейл, който цитира всеки нов коментар с адреса му, за да отговорите или да го изтриете, и с адреса на публикацията. LinkedIn и Facebook вече уведомяват сами.</target>
+            </trans-unit>
+            <trans-unit id="hLyq6N2">
+                <source>description.guided_step_social_connections_open</source>
+                <target>Екранът „Свързани акаунти“ в менюто „Социални мрежи“ на страничната лента: там всяка мрежа има своя плочка със състоянието си, акаунтите, до които достига (отварят се в мрежата с едно щракване), и бутон „Свързване“.</target>
+            </trans-unit>
+            <trans-unit id="Q2.88W1">
+                <source>description.guided_step_social_google_connect</source>
+                <target>Натиснете „Свързване“ в плочката „Бизнес профил в Google“, след което разрешете достъпа с акаунта в Google, който притежава профила. Сайтът сам записва токена, акаунта и бизнес профила.</target>
+            </trans-unit>
+            <trans-unit id="XzEU5fT">
+                <source>description.guided_step_social_google_credentials</source>
+                <target>Потърсете „social-google-oauth-client-id“ и „social-google-oauth-client-secret“ в списъка и поставете двете стойности, взети от конзолата Google Cloud. Тайният ключ се вижда само с бутона „Показване на чувствителните данни“. Токенът, акаунтът и бизнес профилът се попълват автоматично на следващата стъпка.</target>
+            </trans-unit>
+            <trans-unit id="RJQ_vuA">
+                <source>description.guided_step_social_google_display</source>
+                <target>На желаната страница добавете блока „Отзиви в Google“: въртележка с показаните отзиви, средната им оценка и линка към бизнес профила в Google. Ако няма отзиви за показване, блокът не се появява. Бутонът „скриване“ в лентата му го маха от страницата.</target>
+            </trans-unit>
+            <trans-unit id="a8hhPTh">
+                <source>description.guided_step_social_google_hide</source>
+                <target>Превключвателят „Показано“ на реда скрива отзива от сайта или го показва отново с едно щракване. Скритият отзив остава скрит: нощното импортиране не го публикува пак. Блокът напомня, че отзивите са от Google, и препраща към всички останали.</target>
+            </trans-unit>
+            <trans-unit id="ae2tGGD">
+                <source>description.guided_step_social_google_posts</source>
+                <target>Бизнес профилът в Google е сред мрежите на публикацията, но никога не е отметнат автоматично: отмятайте го за важните публикации (новост, оферта, събитие), около една седмично. Текстът излиза без линк, а бутон „Научете повече“ води към страницата.</target>
+            </trans-unit>
+            <trans-unit id="6xgYazB">
+                <source>description.guided_step_social_google_prerequisites</source>
+                <target>Тази първа част се извършва при Google и отнема от 7 до 10 работни дни: достъп до Business Profile API, а после публикуване на OAuth приложението. Помощната процедура „Показване на отзивите в Google за вашия обект“ дава линковете и точния ред. Върнете се тук, след като достъпът бъде предоставен.</target>
+            </trans-unit>
+            <trans-unit id="cFM7OuY">
+                <source>description.guided_step_social_google_reply</source>
+                <target>Бутонът със стрелка отваря публичния отговор, който се изпраща в Google веднага след запазването. Текстът и оценката на отзива принадлежат на автора му: не могат нито да се променят, нито да се изтриват. За неправомерен отзив се подава сигнал до Google.</target>
+            </trans-unit>
+            <trans-unit id="pu1hp1o">
+                <source>description.guided_step_social_google_reviews</source>
+                <target>Всички отзиви на сайта, независимо от платформата. Отзивите от Google идват сами всяка нощ: списъкът остава празен, докато не се изпълни първото синхронизиране.</target>
+            </trans-unit>
+            <trans-unit id="r_RYin.">
+                <source>description.guided_step_social_google_sync</source>
+                <target>Отзивите идват сами всяка нощ, тъй като задачата „c975l:social:reviews:sync“ се планира от бъндъла. Остава един незадължителен ключ, „social-google-listing-url“: публичният адрес на бизнес профила, включен в структурираните данни на сайта.</target>
+            </trans-unit>
+            <trans-unit id="QOWDZgK">
+                <source>description.guided_step_social_instagram_connect</source>
+                <target>Натиснете „Свързване“ в плочката „Instagram без страница“, след което влезте с акаунта, който публикува, и разрешете достъпа. Сайтът сам записва токена и акаунта и вече публикува в него.</target>
+            </trans-unit>
+            <trans-unit id="2ldAs97">
+                <source>description.guided_step_social_instagram_credentials</source>
+                <target>Потърсете „social-instagram-app-id“ и „social-instagram-app-secret“ в списъка и поставете идентификатора и тайния ключ на приложението за Instagram. Тайният ключ се вижда само с бутона „Показване на чувствителните данни“. Плочката „Instagram без страница“ се появява в „Свързани акаунти“ едва когато са попълнени и двата ключа. Токенът и акаунтът ще се попълнят на следващата стъпка.</target>
+            </trans-unit>
+            <trans-unit id="sP4YKFK">
+                <source>description.guided_step_social_instagram_prerequisites</source>
+                <target>Тази част се извършва в developers.facebook.com, в приложението в Meta, под „API setup with Instagram login“: добавете разрешенията instagram_business_basic, instagram_business_content_publish и instagram_business_manage_comments, обявете за URI адрес за пренасочване адреса на сайта, последван от „/social/instagram/callback“, след което поканете акаунта като тестер за Instagram и приемете поканата в настройките „Приложения и уебсайтове“ на Instagram. Върнете се тук с идентификатора и тайния ключ на приложението за Instagram.</target>
+            </trans-unit>
+            <trans-unit id="2BLT8wV">
+                <source>description.guided_step_social_linkedin_connect</source>
+                <target>Натиснете „Свързване на профил“ в плочката „LinkedIn“ или „Свързване на страница“, ако приложението е за страница, след което разрешете достъпа със съответния акаунт в LinkedIn. Сайтът сам записва токена, члена и при нужда страницата, която се избира на следващия екран, когато акаунтът управлява няколко.</target>
+            </trans-unit>
+            <trans-unit id="w.Eq8PT">
+                <source>description.guided_step_social_linkedin_credentials</source>
+                <target>Потърсете „social-linkedin-client-id“ и „social-linkedin-client-secret“ в списъка и поставете двете стойности от приложението. Тайният ключ се вижда само с бутона „Показване на чувствителните данни“. Токенът и акаунтът се попълват автоматично на следващата стъпка.</target>
+            </trans-unit>
+            <trans-unit id="h8ze_vb">
+                <source>description.guided_step_social_linkedin_prerequisites</source>
+                <target>Тази част се извършва в linkedin.com/developers: създайте приложение, свързано със страница в LinkedIn, която управлявате, добавете към него продуктите „Share on LinkedIn“ и „Sign In with LinkedIn using OpenID Connect“ и обявете за адрес за пренасочване адреса на сайта, последван от „/social/linkedin/callback“. За да публикувате на страница, а не в профил, създайте отделно приложение само с продукта „Community Management API“, който LinkedIn предоставя след разглеждане на заявката. Върнете се тук с идентификатора и тайния ключ на приложението.</target>
+            </trans-unit>
+            <trans-unit id="vgXH0gX">
+                <source>description.guided_step_social_links_display_label</source>
+                <target>Без отметка името продължава да се чете от екранните четци: то изчезва от екрана, но никога от достъпността.</target>
+            </trans-unit>
+            <trans-unit id="TOBz.H3">
+                <source>description.guided_step_social_links_edit</source>
+                <target>Създайте го, ако още не съществува, или го отворете: за целия сайт има само един.</target>
+            </trans-unit>
+            <trans-unit id="ajiJRR8">
+                <source>description.guided_step_social_links_entries</source>
+                <target>По един ред за всяка мрежа: иконата ѝ, адресът на вашата страница там и етикет, ако искате да замените този на мрежата. Плъзнете ред за дръжката му, за да промените реда на показване.</target>
+            </trans-unit>
+            <trans-unit id="CbQbxws">
+                <source>description.guided_step_social_links_icon_style</source>
+                <target>Само икона, кръгче в цветовете на мрежата, пръстен, който се запълва при посочване, или само текст без икона. Прегледът точно отдолу показва резултата.</target>
+            </trans-unit>
+            <trans-unit id="XKnrijD">
+                <source>description.guided_step_social_links_intro</source>
+                <target>По избор: ред над иконите, който кани посетителите да ви последват. Ако е празен, не се показва нищо.</target>
+            </trans-unit>
+            <trans-unit id="IiZiN6F">
+                <source>description.guided_step_social_links_open</source>
+                <target>Вашите мрежи не са съдържание на страница: въвеждат се веднъж тук и сайтът ги използва навсякъде.</target>
+            </trans-unit>
+            <trans-unit id="qTr5m1O">
+                <source>description.guided_step_social_links_place</source>
+                <target>Добавете блока „Социални мрежи“ към страница или към долния колонтитул: той показва този списък, където и да се намира.</target>
+            </trans-unit>
+            <trans-unit id="a4QkcYj">
+                <source>description.guided_step_social_meta_connect</source>
+                <target>Натиснете „Свързване“ в плочката „Facebook и Instagram“, след което разрешете достъпа с акаунта във Facebook, който управлява страницата, като отметнете страницата и нейния акаунт в Instagram под „Редактиране на достъпа“. Ако акаунтът управлява няколко страници, сайтът после пита коя да избере. Той сам записва страницата, нейния токен и акаунта в Instagram, които след това се показват в плочката с имената си.</target>
+            </trans-unit>
+            <trans-unit id="0xEpiaR">
+                <source>description.guided_step_social_meta_credentials</source>
+                <target>Потърсете „social-meta-app-id“ и „social-meta-app-secret“ в списъка и поставете двете стойности от приложението. Тайният ключ се вижда само с бутона „Показване на чувствителните данни“. Токенът и акаунтът в Instagram се попълват автоматично на следващата стъпка.</target>
+            </trans-unit>
+            <trans-unit id="JCFGCmV">
+                <source>description.guided_step_social_meta_prerequisites</source>
+                <target>Тази част се извършва в developers.facebook.com: създайте приложение, добавете към него влизането с Facebook, като за адрес за пренасочване посочите адреса на сайта, последван от „/social/meta/callback“, и го оставете в режим на разработка. Страницата трябва да е свързана с професионалния акаунт в Instagram. Върнете се тук с идентификатора и тайния ключ на приложението.</target>
+            </trans-unit>
+            <trans-unit id="r5uBYQS">
+                <source>description.guided_step_social_pinterest_board</source>
+                <target>На екрана, който се отваря след разрешаването, натиснете „Избор на това табло“ под таблото, в което да отиват пиновете. Ако има само едно публично табло, то се взема автоматично. Ако няма публично табло, първо създайте такова в Pinterest. За да го смените по-късно, бутонът „Избор на табло в Pinterest“ в плочката води обратно тук.</target>
+            </trans-unit>
+            <trans-unit id="OBOzS8E">
+                <source>description.guided_step_social_pinterest_connect</source>
+                <target>Натиснете „Свързване“ в плочката „Pinterest“, след което разрешете достъпа с бизнес акаунта, който добавя пинове. Сайтът сам записва токените и акаунта, а после взема таблото, ако е само едно.</target>
+            </trans-unit>
+            <trans-unit id="R_0tjWV">
+                <source>description.guided_step_social_pinterest_credentials</source>
+                <target>Потърсете „social-pinterest-client-id“ и „social-pinterest-client-secret“ в списъка и поставете App ID и App secret key. Тайният ключ се вижда само с бутона „Показване на чувствителните данни“. Токените, акаунтът и таблото се попълват автоматично на следващите стъпки.</target>
+            </trans-unit>
+            <trans-unit id="08tI43H">
+                <source>description.guided_step_social_pinterest_prerequisites</source>
+                <target>Тази част се извършва в developers.pinterest.com с бизнес акаунт в Pinterest: създайте приложение и обявете за адрес за пренасочване адреса на сайта, последван от „/social/pinterest/callback“. При пробен достъп минават само пиновете на акаунта, който притежава приложението, и ги вижда само той; достъпът Standard се иска след това с демонстрационно видео. Върнете се тук с App ID и App secret key.</target>
+            </trans-unit>
+            <trans-unit id="2_2asy8">
+                <source>description.guided_step_social_posts_approve</source>
+                <target>След като се върнете в календара, отворете отново публикацията: „Одобряване“ в панела ѝ я насрочва за предвидената дата и тя ще излезе сама, вместо да бъде изпратена веднага. „Чернови за одобрение“ одобрява няколко наведнъж. За всяка чернова получавате напомняне по имейл всяка сутрин, от два дни преди датата до одобряването ѝ.</target>
+            </trans-unit>
+            <trans-unit id="cJ_J6x4">
+                <source>description.guided_step_social_posts_change_content</source>
+                <target>При публикация, подготвена от сайта, „Смяна на съдържанието“ взема друга снимка: изтеглена отново от същата галерия или избрана сред още свободните. Текстовете се написват наново за нея.</target>
+            </trans-unit>
+            <trans-unit id="hq1t6co">
+                <source>description.guided_step_social_posts_edit</source>
+                <target>Щракнете върху публикация, а после върху „Цял екран“ в панела ѝ: по един текст за всяка мрежа, ограничен до дължината, която тази мрежа приема, под снимките или видеоклипа, които ще излязат с него.</target>
+            </trans-unit>
+            <trans-unit id="xXIWC.O">
+                <source>description.guided_step_social_posts_open</source>
+                <target>Всяка публикация има мястото си в календара, на своята дата и час. Черновите, в червено, чакат да ги прегледате и после да ги одобрите.</target>
+            </trans-unit>
+            <trans-unit id="hc6ecvb">
+                <source>description.guided_step_social_posts_prepare</source>
+                <target>„От адрес“ подготвя чернова от всяка страница, на този или на друг сайт, въз основа на нейните Open Graph тагове, за избраната дата.</target>
+            </trans-unit>
+            <trans-unit id="SvQRq5R">
+                <source>description.guided_step_social_posts_publish</source>
+                <target>„Публикуване“ в панела на публикацията я изпраща веднага във всяка мрежа, която още не я е получила. Мрежа, която я откаже, запазва съобщението си за грешка, а „Публикуване“ опитва отново.</target>
+            </trans-unit>
+            <trans-unit id="QWFdKJe">
+                <source>description.guided_step_social_posts_series</source>
+                <target>Подготвя няколко чернови наведнъж, за всеки ден, седмица или месец: един и същ текст, текстове, написани от ИИ по дадено указание, или следващото съдържание на сайта. След това те се преглеждат и одобряват, една по една или заедно.</target>
+            </trans-unit>
+            <trans-unit id="6zlzogz">
+                <source>description.guided_step_social_posts_youtube_options</source>
+                <target>YouTube пита за всеки видеоклип дали е създаден за деца. На екрана на публикация, която излиза в YouTube, блокът „Настройки за YouTube“ следва настройката на сайта, освен ако там е даден друг отговор: така детски канал може да се обърне към родителите в отделен видеоклип. Видеоклип, предназначен за деца, остава „създаден за деца“.</target>
+            </trans-unit>
+            <trans-unit id="OFmbv9e">
+                <source>description.guided_step_social_series_approve_picked</source>
+                <target>В началото всички чернови са отметнати: махнете отметката от тези, които искате да останат чернови, след което „Одобряване на избраното“ одобрява останалите заедно, всяка за нейния момент. „Избиране на всички“ поставя или маха всички отметки.</target>
+            </trans-unit>
+            <trans-unit id="hdT6lTG">
+                <source>description.guided_step_social_series_delete</source>
+                <target>„Изтриване на серията“ в горната част на страницата ѝ отменя публикациите, които още не са излезли, и след потвърждение запазва вече излезлите извън серията.</target>
+            </trans-unit>
+            <trans-unit id="T.dB46C">
+                <source>description.guided_step_social_series_ended</source>
+                <target>Завършената серия напуска списъка с текущите серии: „Приключили серии“, свито на страницата на всяка серия, я пази с крайната ѝ дата, за да я прегледате, удължите или изтриете.</target>
+            </trans-unit>
+            <trans-unit id="Sr07Dp3">
+                <source>description.guided_step_social_series_frequency</source>
+                <target>Чернова на всеки N дни (1 – всеки ден, 2 – през ден, 7 – всяка седмица), в определени дни от седмицата или всеки месец, считано от избрания момент.</target>
+            </trans-unit>
+            <trans-unit id="lAe7DDv">
+                <source>description.guided_step_social_series_generate</source>
+                <target>Черновите се създават и календарът се отваря на първата: прегледайте ги, след което ги одобрете една по една или всички наведнъж чрез „Одобряване на серията“ в панела на някоя от тях.</target>
+            </trans-unit>
+            <trans-unit id="3sBXLnS">
+                <source>description.guided_step_social_series_mode</source>
+                <target>Един и същ текст за всички, текстове, написани от ИИ по дадено указание, или следващото съдържание на сайта, всяко със собствен текст.</target>
+            </trans-unit>
+            <trans-unit id="9.bO7zc">
+                <source>description.guided_step_social_series_open</source>
+                <target>Екранът на серията, който „Създаване на серия“ отваря и от календара: колко чернови, откога, в кои мрежи.</target>
+            </trans-unit>
+            <trans-unit id="bP6r1Lp">
+                <source>description.guided_step_social_series_open_panel</source>
+                <target>Щракнете върху изображението или заглавието на публикация: панелът на календара се отваря на страницата на серията, стрелките му преминават към предишната или следващата публикация, а „Одобряване“ веднага отваря следващата чернова за преглед. Каквото промените там, се вижда веднага на картата ѝ.</target>
+            </trans-unit>
+            <trans-unit id="YQtvut9">
+                <source>description.guided_step_social_series_prolong</source>
+                <target>Имейл предупреждава, когато серията наближава края си. „Удължаване на серията“ в горната част на страницата ѝ („Преглед на серията“ в панела на някоя от публикациите ѝ) или на екрана на публикация създава още толкова след нея, със същата честота – считано от днес за серия, приключила отдавна, никога в миналото.</target>
+            </trans-unit>
+            <trans-unit id="1LrVmDy">
+                <source>description.guided_step_social_series_review</source>
+                <target>„Серии“ в горната част на календара или „Преглед на серията“ в панела на някоя от публикациите ѝ показва всички предстоящи публикации една до друга: одобрявайте ги една по една, поставяйте или махайте отметката на мрежа върху значката ѝ, пускайте видеоклип с едно щракване. Публикация без изображение показва, че го няма. Филтрите отделят чакащите одобрение от одобрените.</target>
+            </trans-unit>
+            <trans-unit id="i3T88kV">
+                <source>description.guided_step_social_share_buttons_anchor</source>
+                <target>По избор: кратък идентификатор („spodelyane“), за да може елемент от меню да води направо към лентата. Без котва до нея се стига чрез превъртане на страницата.</target>
+            </trans-unit>
+            <trans-unit id="qRGp6fm">
+                <source>description.guided_step_social_share_buttons_check</source>
+                <target>Отворете която и да е публикувана страница: бутоните са там, с вида, който току-що им дадохте. При посочване на лентата бутон ви връща направо тук.</target>
+            </trans-unit>
+            <trans-unit id="XoOi0Jd">
+                <source>description.guided_step_social_share_buttons_display_intro</source>
+                <target>Редът „споделете тази страница“ над бутоните: текстът му е този на сайта, тук се настройва само дали да се показва.</target>
+            </trans-unit>
+            <trans-unit id="dcxhtln">
+                <source>description.guided_step_social_share_buttons_edit</source>
+                <target>Създайте ги, ако още не съществуват, или ги отворете: за целия сайт има само един набор.</target>
+            </trans-unit>
+            <trans-unit id="k0_UuQi">
+                <source>description.guided_step_social_share_buttons_fill</source>
+                <target>Прегледът точно отдолу се обновява при всяка промяна, още преди запазването.</target>
+            </trans-unit>
+            <trans-unit id="XwJ3XNI">
+                <source>description.guided_step_social_share_buttons_networks</source>
+                <target>Отметнете желаните и ги плъзнете: редът в списъка е редът на показване.</target>
+            </trans-unit>
+            <trans-unit id="LxtX23p">
+                <source>description.guided_step_social_share_buttons_open</source>
+                <target>Бутоните за споделяне се показват на страниците ви: тук се настройва кои са те и как изглеждат. Ако предупреждение съобщава, че са изключени, първо ги включете отново.</target>
+            </trans-unit>
+            <trans-unit id="bRoisnG">
+                <source>description.guided_step_social_share_buttons_shape</source>
+                <target>Широк, квадратен или кръгъл бутон: това е мястото, което бутоните заемат под страниците ви.</target>
+            </trans-unit>
+            <trans-unit id="w9By57C">
+                <source>description.guided_step_social_slots_highlights</source>
+                <target>Разгънете „Акценти“, след което натиснете „Добавяне на акцент“. Акцентът е важна дата, еднократна или ежегодна, с това, което трябва да се публикува: планът за предстоящите дни я отбелязва, докато за нея няма публикация.</target>
+            </trans-unit>
+            <trans-unit id="H2E3UgN">
+                <source>description.guided_step_social_slots_instructions</source>
+                <target>Указанието казва какво излиза в часовия интервал, откъде идва съдържанието и как се прави: именно него препрочитате, преди да планирате месеца.</target>
+            </trans-unit>
+            <trans-unit id="Yaw_48M">
+                <source>description.guided_step_social_slots_new</source>
+                <target>Натиснете „Нов часови интервал“, след което му дайте име, честота (всяка седмица, през седмица, веднъж месечно по ред в месеца или на определена дата) и час с точност до четвърт час.</target>
+            </trans-unit>
+            <trans-unit id="sJEZ3fW">
+                <source>description.guided_step_social_slots_open</source>
+                <target>Всеки часови интервал стои под своя ден, на своя час; интервал, който съвпада до минутата с друг, се отбелязва в червено.</target>
+            </trans-unit>
+            <trans-unit id="lzMAB3p">
+                <source>description.guided_step_social_slots_relay</source>
+                <target>След като преместите часови интервал, „Пренасяне на черновите в интервалите“ връща предстоящите чернови на серията в нейните интервали; одобрена публикация не се мести.</target>
+            </trans-unit>
+            <trans-unit id="uUlopHU">
+                <source>description.guided_step_social_slots_series</source>
+                <target>Серия, свързана със своите часови интервали, се удължава по тях. За импортиран файл по-добре дайте ключ на интервала: файлът го посочва само с датата.</target>
+            </trans-unit>
+            <trans-unit id="UmUOu7_">
+                <source>description.guided_step_social_tiktok_connect</source>
+                <target>Натиснете „Свързване“ в плочката „TikTok“, след което разрешете достъпа с акаунта, който публикува. Сайтът сам записва токените и името на акаунта.</target>
+            </trans-unit>
+            <trans-unit id="X4u3z5G">
+                <source>description.guided_step_social_tiktok_credentials</source>
+                <target>Потърсете „social-tiktok-client-key“ и „social-tiktok-client-secret“ в списъка и поставете Client key и Client secret – тези от тестовата среда (sandbox), докато приложението не е проверено. Тайният ключ се вижда само с бутона „Показване на чувствителните данни“. Токените и акаунтът се попълват автоматично на следващата стъпка.</target>
+            </trans-unit>
+            <trans-unit id="0Gnq4vD">
+                <source>description.guided_step_social_tiktok_options</source>
+                <target>TikTok иска избор за всяка отделна публикация: на екрана на публикация, която излиза в TikTok, блокът „Настройки за TikTok“ посочва акаунта, кой може да вижда видеоклипа, разрешените взаимодействия, оповестяването на търговско съдържание и съгласието. Без тях публикацията не може да бъде одобрена. Видеоклипът трябва да се предоставя от домейн, потвърден в приложението.</target>
+            </trans-unit>
+            <trans-unit id="253geAg">
+                <source>description.guided_step_social_tiktok_prerequisites</source>
+                <target>Тази част се извършва в developers.tiktok.com: създайте приложение с продуктите Login Kit и Content Posting API (с включено директно публикуване), обявете за адрес за пренасочване адреса на сайта, последван от „/social/tiktok/callback“, и потвърдете домейна на сайта, откъдето TikTok взема видеоклиповете. Докато TikTok не е проверил приложението, всичко става в неговата тестова среда (sandbox): акаунтът, който публикува, се добавя като тестов потребител, прави се личен и видеоклиповете му остават частни. Върнете се тук с ключа и тайния ключ.</target>
+            </trans-unit>
+            <trans-unit id="2LBFP3E">
+                <source>description.guided_step_social_youtube_connect</source>
+                <target>Натиснете „Свързване“ в плочката „YouTube“, изберете акаунта, който притежава канала (канал на марка се избира в списъка на Google), след което разрешете достъпа. После плочката показва името на канала: проверете дали е правилният.</target>
+            </trans-unit>
+            <trans-unit id="WMePrm1">
+                <source>description.guided_step_social_youtube_credentials</source>
+                <target>Ако още не е направено за бизнес профила в Google, поставете двете стойности на клиента в „social-google-oauth-client-id“ и „social-google-oauth-client-secret“. Отметнете „social-youtube-made-for-kids“ за детски канал. Токенът и каналът се попълват автоматично на следващата стъпка.</target>
+            </trans-unit>
+            <trans-unit id="7jaXTbn">
+                <source>description.guided_step_social_youtube_prerequisites</source>
+                <target>Тази част се извършва в console.cloud.google.com, в проекта на OAuth клиента на Google (този на бизнес профила в Google или нов): активирайте „YouTube Data API v3“, добавете обхватите youtube.upload, youtube.readonly и youtube.force-ssl към екрана за съгласие и го превключете на „In production“, след което обявете в OAuth клиента адреса на сайта, последван от „/social/youtube/callback“.</target>
+            </trans-unit>
+            <trans-unit id="yuPeBS_">
+                <source>description.social_drafts_due</source>
+                <target>Черновата не се изпраща: одобрете я преди нейния час. Първата: „%title%“ (%time%).</target>
+            </trans-unit>
+            <trans-unit id="SPQyqak">
+                <source>email.social_bluesky_reminder_body</source>
+                <target>Bluesky вече иска разрешения, които връзката на сайта не е получила (например за изпращане на видеоклипове): публикациите, които се нуждаят от тях, се отказват. Натиснете „Повторно свързване“ в плочката Bluesky в „Свързани акаунти“ и приемете новото съгласие:</target>
+            </trans-unit>
+            <trans-unit id="StIQtBJ">
+                <source>email.social_bluesky_reminder_subject</source>
+                <target>Свържете отново Bluesky</target>
+            </trans-unit>
+            <trans-unit id="08Si0qd">
+                <source>email.social_comments_body</source>
+                <target>Нови коментари чакат отговор. Адресът на всеки коментар го отваря, за да отговорите или да го изтриете, а бутонът отваря публикацията му:</target>
+            </trans-unit>
+            <trans-unit id="eJCBQmL">
+                <source>email.social_comments_quote</source>
+                <target>„%text%“</target>
+            </trans-unit>
+            <trans-unit id="9p8rLGp">
+                <source>email.social_comments_subject</source>
+                <target>Нови коментари към публикациите ви: %count%</target>
+            </trans-unit>
+            <trans-unit id="D.UQAAl">
+                <source>email.social_comments_unread</source>
+                <target>Текстът не е прочетен: свържете отново тази мрежа в „Свързани акаунти“, за да бъде цитиран тук:</target>
+            </trans-unit>
+            <trans-unit id="h2bpfmG">
+                <source>email.social_drafts_reminder_body</source>
+                <target>Тези публикации са планирани до вдругиден, но още чакат одобрението ви за посочените мрежи: чернова никога не се изпраща. Линкът на всяка отваря панела ѝ в календара:</target>
+            </trans-unit>
+            <trans-unit id="V15sv54">
+                <source>email.social_drafts_reminder_subject</source>
+                <target>Чернови на публикации за одобрение до вдругиден: %count%</target>
+            </trans-unit>
+            <trans-unit id="jdGTNCS">
+                <source>email.social_instagram_refresh_failed_body</source>
+                <target>Instagram отказа да поднови достъпа на сайта (%error%). След изтичането на токена там няма да излиза нищо, докато акаунтът не бъде свързан отново от „Свързани акаунти“:</target>
+            </trans-unit>
+            <trans-unit id="2Eb1h7d">
+                <source>email.social_instagram_refresh_failed_subject</source>
+                <target>Свържете отново Instagram</target>
+            </trans-unit>
+            <trans-unit id="fcDzyeM">
+                <source>email.social_linkedin_reminder_body</source>
+                <target>Достъпът на сайта до LinkedIn изтича на %date% и след това там няма да излиза нищо. В плочката LinkedIn в „Свързани акаунти“ натиснете „Свързване на профил“ или „Свързване на страница“ според акаунта, в който сайтът публикува:</target>
+            </trans-unit>
+            <trans-unit id="D5AHhy9">
+                <source>email.social_linkedin_reminder_subject</source>
+                <target>Свържете отново LinkedIn преди %date%</target>
+            </trans-unit>
+            <trans-unit id="qmfkMYq">
+                <source>email.social_pinterest_refresh_failed_body</source>
+                <target>Pinterest отказа да поднови достъпа на сайта (%error%). Няма да се добавят пинове, докато акаунтът не бъде свързан отново от „Свързани акаунти“:</target>
+            </trans-unit>
+            <trans-unit id="Z4dMkeM">
+                <source>email.social_pinterest_refresh_failed_subject</source>
+                <target>Свържете отново Pinterest</target>
+            </trans-unit>
+            <trans-unit id="Zcn3ppA">
+                <source>email.social_post_comment_failed</source>
+                <target>публикацията излезе, но първият ѝ коментар беше отказан (%error%): повторно ще се изпрати само коментарът</target>
+            </trans-unit>
+            <trans-unit id="nVJ6Jbx">
+                <source>email.social_post_failed_body</source>
+                <target>Мрежа е отказала тези публикации в техния час. Отворете линка, за да видите причината и да ги изпратите повторно или първо да ги поправите:</target>
+            </trans-unit>
+            <trans-unit id="fKPJ625">
+                <source>email.social_post_failed_subject</source>
+                <target>Публикации, отказани от мрежа: %count%</target>
+            </trans-unit>
+            <trans-unit id="cEP13_X">
+                <source>email.social_post_reshare_failed</source>
+                <target>публикацията излезе, но повторното ѝ споделяне в профила ви беше отказано (%error%): повторно ще се изпрати само споделянето</target>
+            </trans-unit>
+            <trans-unit id="VNA_ep4">
+                <source>email.social_post_story_failed</source>
+                <target>публикацията излезе, но сторито ѝ беше отказано (%error%): повторно ще се изпрати само сторито</target>
+            </trans-unit>
+            <trans-unit id="fFRxt4W">
+                <source>email.social_series_ending_body</source>
+                <target>Тези серии стигат до последната си публикация. Линкът на всяка отваря страницата ѝ, където „Удължаване на серията“ продължава със същите настройки:</target>
+            </trans-unit>
+            <trans-unit id="cV8_CqX">
+                <source>email.social_series_ending_import</source>
+                <target>импортирани чернови: подгответе следващите</target>
+            </trans-unit>
+            <trans-unit id="KWHHNzs">
+                <source>email.social_series_ending_subject</source>
+                <target>Серии от публикации, които скоро приключват: %count%</target>
+            </trans-unit>
+            <trans-unit id="Coi_ugY">
+                <source>email.social_tiktok_refresh_failed_body</source>
+                <target>TikTok отказа да поднови достъпа на сайта (%error%). В TikTok няма да се публикува нищо, докато акаунтът не бъде свързан отново от „Свързани акаунти“:</target>
+            </trans-unit>
+            <trans-unit id="9z3Zlp2">
+                <source>email.social_tiktok_refresh_failed_subject</source>
+                <target>Свържете отново TikTok</target>
+            </trans-unit>
+            <trans-unit id="0h0NDdA">
+                <source>flash.bluesky_connected</source>
+                <target>Акаунтът в Bluesky е свързан.</target>
+            </trans-unit>
+            <trans-unit id="10Bz8lS">
+                <source>flash.bluesky_refused</source>
+                <target>Свързването с Bluesky беше прекъснато: започнете го отново от таблото.</target>
+            </trans-unit>
+            <trans-unit id="JaWFl_W">
+                <source>flash.bluesky_unreachable</source>
+                <target>Няма връзка със сървърите на Bluesky: опитайте отново по-късно.</target>
+            </trans-unit>
+            <trans-unit id="4_w_WZC">
+                <source>flash.bluesky_wrong_host</source>
+                <target>Bluesky може да се свърже само от адреса %url%, под който познава сайта.</target>
+            </trans-unit>
+            <trans-unit id="AUZjEja">
+                <source>flash.instagram_connected</source>
+                <target>Instagram е свързан с акаунта %name%.</target>
+            </trans-unit>
+            <trans-unit id="8TQgf3S">
+                <source>flash.instagram_not_configured</source>
+                <target>Първо въведете идентификатора и тайния ключ на приложението за Instagram в конфигурацията.</target>
+            </trans-unit>
+            <trans-unit id="Pcga9Dd">
+                <source>flash.instagram_refused</source>
+                <target>Свързването с Instagram беше отказано или прекъснато.</target>
+            </trans-unit>
+            <trans-unit id="ZAt717E">
+                <source>flash.linkedin_connected</source>
+                <target>Профилът %name% в LinkedIn е свързан. Валидност: до %date%</target>
+            </trans-unit>
+            <trans-unit id="JwEE9Ar">
+                <source>flash.linkedin_no_page</source>
+                <target>Акаунтът %name% в LinkedIn не управлява нито една страница: нищо не е променено.</target>
+            </trans-unit>
+            <trans-unit id="r5XMty8">
+                <source>flash.linkedin_not_configured</source>
+                <target>Първо въведете идентификатора и тайния ключ на приложението в LinkedIn в конфигурацията.</target>
+            </trans-unit>
+            <trans-unit id="O5Ratfy">
+                <source>flash.linkedin_page_connected</source>
+                <target>Страницата %name% в LinkedIn е свързана. Валидност: до %date%</target>
+            </trans-unit>
+            <trans-unit id="8bBT9e3">
+                <source>flash.linkedin_page_invalid</source>
+                <target>Този избор не можа да бъде запазен: презаредете страницата и изберете отново.</target>
+            </trans-unit>
+            <trans-unit id="kYVRLNI">
+                <source>flash.linkedin_refused</source>
+                <target>Свързването с LinkedIn беше отказано или прекъснато.</target>
+            </trans-unit>
+            <trans-unit id="yx.oG_O">
+                <source>flash.linkedin_wrong_app</source>
+                <target>Конфигурираното приложение в LinkedIn не позволява този вид свързване: използвайте другия бутон или предвиденото за него приложение.</target>
+            </trans-unit>
+            <trans-unit id="iOFL8AK">
+                <source>flash.meta_connected</source>
+                <target>Страницата във Facebook и акаунтът в Instagram са свързани.</target>
+            </trans-unit>
+            <trans-unit id="YHOn7V4">
+                <source>flash.meta_connected_without_instagram</source>
+                <target>Страницата във Facebook е свързана. С тази страница не е свързан професионален акаунт в Instagram.</target>
+            </trans-unit>
+            <trans-unit id="im1osly">
+                <source>flash.meta_not_configured</source>
+                <target>Първо въведете идентификатора и тайния ключ на приложението в Meta в конфигурацията.</target>
+            </trans-unit>
+            <trans-unit id="VUEJdjL">
+                <source>flash.meta_page_invalid</source>
+                <target>Този избор не можа да бъде запазен: презаредете страницата и изберете отново.</target>
+            </trans-unit>
+            <trans-unit id="XAjNZmW">
+                <source>flash.meta_refused</source>
+                <target>Свързването с Meta беше отказано или прекъснато.</target>
+            </trans-unit>
+            <trans-unit id="UFJQCAs">
+                <source>flash.pinterest_board_invalid</source>
+                <target>Това табло не можа да бъде избрано: презаредете страницата и опитайте отново.</target>
+            </trans-unit>
+            <trans-unit id="MMzQZm4">
+                <source>flash.pinterest_board_picked</source>
+                <target>Пиновете ще отиват в таблото „%name%“.</target>
+            </trans-unit>
+            <trans-unit id="jiRwSLU">
+                <source>flash.pinterest_connected</source>
+                <target>Pinterest е свързан с акаунта %name%.</target>
+            </trans-unit>
+            <trans-unit id="R3wxs8E">
+                <source>flash.pinterest_no_board</source>
+                <target>Този акаунт в Pinterest няма публично табло: създайте такова в Pinterest, след което го изберете тук.</target>
+            </trans-unit>
+            <trans-unit id="aKOIwUl">
+                <source>flash.pinterest_not_configured</source>
+                <target>Първо въведете идентификатора и тайния ключ на приложението в Pinterest в конфигурацията.</target>
+            </trans-unit>
+            <trans-unit id="SEFk2aH">
+                <source>flash.pinterest_refused</source>
+                <target>Свързването с Pinterest беше отказано или прекъснато.</target>
+            </trans-unit>
+            <trans-unit id="sgZ4.jB">
+                <source>flash.social_calendar_feed_created</source>
+                <target>Създаден е нов адрес за абонамент: старият вече не работи.</target>
+            </trans-unit>
+            <trans-unit id="iZFVnLR">
+                <source>flash.social_content_changed</source>
+                <target>Публикацията е свързана с друго съдържание, старото е освободено.</target>
+            </trans-unit>
+            <trans-unit id="XKmpGCm">
+                <source>flash.social_content_unchanged</source>
+                <target>Няма друго свободно съдържание: публикацията запазва своето.</target>
+            </trans-unit>
+            <trans-unit id="j31Wjl1">
+                <source>flash.social_highlight_deleted</source>
+                <target>Акцентът е изтрит.</target>
+            </trans-unit>
+            <trans-unit id="dGPaQBa">
+                <source>flash.social_highlight_saved</source>
+                <target>Акцентът е запазен.</target>
+            </trans-unit>
+            <trans-unit id="IAy1Rxc">
+                <source>flash.social_media_picked</source>
+                <target>Добавени медийни файлове: %count%.</target>
+            </trans-unit>
+            <trans-unit id="87Pcbcr">
+                <source>flash.social_post_draft</source>
+                <target>Подготвена е публикация за %network%, която чака да я прегледате.</target>
+            </trans-unit>
+            <trans-unit id="k5cHJcN">
+                <source>flash.social_post_failed</source>
+                <target>%network% отказа публикацията: %error%</target>
+            </trans-unit>
+            <trans-unit id="oa5njhM">
+                <source>flash.social_post_gone_out</source>
+                <target>Тази публикация вече е излязла: тя остава като следа от изпратеното.</target>
+            </trans-unit>
+            <trans-unit id="14WGC.k">
+                <source>flash.social_post_nothing</source>
+                <target>Няма какво да се подготви: няма конфигурирана мрежа или вече няма съдържание за публикуване.</target>
+            </trans-unit>
+            <trans-unit id="WiyMFq7">
+                <source>flash.social_post_published</source>
+                <target>Публикацията излезе: %network%.</target>
+            </trans-unit>
+            <trans-unit id="CfxlZSK">
+                <source>flash.social_post_publishing</source>
+                <target>Тази публикация вече се изпраща: изчакайте да приключи.</target>
+            </trans-unit>
+            <trans-unit id="1ZZu95h">
+                <source>flash.social_series_delete_sending</source>
+                <target>Публикация от серията се изпраща в момента: опитайте отново след малко.</target>
+            </trans-unit>
+            <trans-unit id="rf6o3Oc">
+                <source>flash.social_series_deleted</source>
+                <target>Серията „%title%“ е изтрита. Отменени публикации: %cancelled%, запазени: %kept%.</target>
+            </trans-unit>
+            <trans-unit id="BmODYyf">
+                <source>flash.social_series_generated</source>
+                <target>Създадени чернови за преглед и одобрение: %count%.</target>
+            </trans-unit>
+            <trans-unit id="wGkF9zA">
+                <source>flash.social_series_none</source>
+                <target>Няма текущи серии: създайте такава чрез „Създаване на серия“.</target>
+            </trans-unit>
+            <trans-unit id="sHVtxBx">
+                <source>flash.social_series_skipped</source>
+                <target>Пропуснати часови интервали, вече заети от друга публикация: %moments%.</target>
+            </trans-unit>
+            <trans-unit id="zXemgpG">
+                <source>flash.social_slot_deleted</source>
+                <target>Часовият интервал е изтрит.</target>
+            </trans-unit>
+            <trans-unit id="Dwd77pE">
+                <source>flash.social_slot_relayed</source>
+                <target>Чернови, пренесени в часовите интервали на серията: %count%.</target>
+            </trans-unit>
+            <trans-unit id="RH00bQq">
+                <source>flash.social_slot_saved</source>
+                <target>Часовият интервал е запазен.</target>
+            </trans-unit>
+            <trans-unit id="K4CZlG4">
+                <source>flash.tiktok_connected</source>
+                <target>TikTok е свързан с акаунта %name%.</target>
+            </trans-unit>
+            <trans-unit id="D4sXXDX">
+                <source>flash.tiktok_not_configured</source>
+                <target>Първо въведете ключа и тайния ключ на приложението в TikTok в конфигурацията.</target>
+            </trans-unit>
+            <trans-unit id="a4J.l97">
+                <source>flash.tiktok_refused</source>
+                <target>Свързването с TikTok беше отказано или прекъснато.</target>
+            </trans-unit>
+            <trans-unit id="cjgig6f">
+                <source>flash.youtube_connected</source>
+                <target>Каналът „%name%“ в YouTube е свързан.</target>
+            </trans-unit>
+            <trans-unit id="zdX6Mym">
+                <source>flash.youtube_not_configured</source>
+                <target>Първо въведете идентификатора и тайния ключ на OAuth клиента на Google в конфигурацията.</target>
+            </trans-unit>
+            <trans-unit id="CQahOw1">
+                <source>flash.youtube_refused</source>
+                <target>Свързването с YouTube беше отказано или прекъснато.</target>
+            </trans-unit>
+            <trans-unit id="r8RnTTk">
+                <source>help.social_calendar_drop</source>
+                <target>Добавят се след медийните файлове на публикацията. JPEG, PNG, WebP, GIF, MP4 или MOV.</target>
+            </trans-unit>
+            <trans-unit id="MtGVTQR">
+                <source>help.social_calendar_feed</source>
+                <target>Копирайте този адрес в календара си: в Evolution – „Нов“, после календар „В мрежата“; в Google Календар – „Други календари“, после „От URL адрес“ (след това се вижда и в Android); в Outlook – „Добавяне на календар“, после „Абониране от уеб“. Само за четене, обновява се от календара с неговата честота. Пазете адреса в тайна: подновяването му прекъсва стария. За общ календар на няколко сайта поставете адреса на всеки в „Календар: споделени сайтове“ на сайта, който ги обединява.</target>
+            </trans-unit>
+            <trans-unit id="hs5kZPn">
+                <source>help.social_calendar_feed_none</source>
+                <target>Създайте таен адрес, за да виждате публикациите в календара си, само за четене.</target>
+            </trans-unit>
+            <trans-unit id="8ZHKXrI">
+                <source>help.social_calendar_medias</source>
+                <target>Плъзнете медиен файл върху друг, за да промените реда им.</target>
+            </trans-unit>
+            <trans-unit id="ab2SmZ5">
+                <source>help.social_calendar_plan</source>
+                <target>Изберете датата и часа (с точност до четвърт час), след което натиснете „Препланиране“.</target>
+            </trans-unit>
+            <trans-unit id="g2.GYCB">
+                <source>help.social_highlight_instructions</source>
+                <target>Какво трябва да се публикува в този ден, в кои мрежи и въз основа на какво съдържание.</target>
+            </trans-unit>
+            <trans-unit id="DK6lXje">
+                <source>help.social_media_network</source>
+                <target>Запазен за тази мрежа, той замества в нея медийните файлове за всички мрежи; другите мрежи не го получават.</target>
+            </trans-unit>
+            <trans-unit id="TRKXywk">
+                <source>help.social_media_reference</source>
+                <target>Файл на сайта (медийна библиотека, галерия): променя се там, където се съхранява, и никога не се изтрива заедно с публикацията.</target>
+            </trans-unit>
+            <trans-unit id="pIwpMTT">
+                <source>help.social_post_comment</source>
+                <target>Публикува се веднага след публикацията, от ваше име. Ако е попълнен, публикацията излиза без картата на линка: напишете линка тук, след кратко изречение.</target>
+            </trans-unit>
+            <trans-unit id="eLp064i">
+                <source>help.social_post_locale</source>
+                <target>Езикът, на който е написана публикацията. Bluesky я класифицира под този език; ако е празно – под езика на сайта.</target>
+            </trans-unit>
+            <trans-unit id="MzBnBYd">
+                <source>help.social_post_medias</source>
+                <target>В реда, в който излизат. Снимките се записват във формат JPEG, единствения, който всички мрежи приемат. „Добавяне от сайта“ взема снимка или видеоклип от медийната библиотека или от галерията, когато сайтът има такава. Без снимка и видеоклип публикация, подготвена от съдържание, излиза с изображението на това съдържание. Правилата на всяка отметната мрежа се проверяват при запазване, а одобрението се отказва, докато някоя мрежа не приема медийните файлове. Медиен файл, запазен за една мрежа, замества в нея останалите: само едно изображение за едната, въртележка за другата.</target>
+            </trans-unit>
+            <trans-unit id="6dpEFVs">
+                <source>help.social_post_planned_at</source>
+                <target>Датата и часът, в които публикацията излиза, след като бъде одобрена, с точност до четвърт час.</target>
+            </trans-unit>
+            <trans-unit id="SXWNZZj">
+                <source>help.social_post_reshare</source>
+                <target>Публикацията излиза на страницата, а после се споделя повторно в профила ви с този текст над нея. Ако е празно, не се споделя.</target>
+            </trans-unit>
+            <trans-unit id="PoY.WA0">
+                <source>help.social_post_send_on</source>
+                <target>Махнете отметката на мрежа, за да не излиза тази публикация в нея; отметнете мрежа, за да ѝ напишете текст, който ще се появи при следващото отваряне. Мрежа в сиво не е свързана: вижте „Свързани акаунти“.</target>
+            </trans-unit>
+            <trans-unit id="UvEM6_l">
+                <source>help.social_post_story</source>
+                <target>Веднага след публикуването тя излиза и като стори, видимо 24 часа, без линк към публикацията, тъй като API не го позволява: с видеоклипа си, ако има такъв (вертикален, най-много 60 секунди), иначе с първото си изображение или с това на съдържанието, във формат 9:16 (1080 × 1920) върху фона на сайта, със заглавието ѝ и името на сайта в шрифтовете на темата. Изображението по подразбиране на сайта не излиза като стори, а изображение, което вече запълва екрана, носи тези текстове в лента.</target>
+            </trans-unit>
+            <trans-unit id="BPzQBuz">
+                <source>help.social_post_text</source>
+                <target>Текстът на публикацията, преформулиран или преведен с Donovan. Всяка мрежа получава копие, съкратено до нейната дължина, което после може да се редактира поотделно за всяка; промяната на този текст ги написва всички наново.</target>
+            </trans-unit>
+            <trans-unit id="6EH5xQL">
+                <source>help.social_series_interval</source>
+                <target>В дни, за „На всеки N дни“: 1 – всеки ден, 2 – през ден, 7 – всяка седмица.</target>
+            </trans-unit>
+            <trans-unit id="OixUWN1">
+                <source>help.social_series_media</source>
+                <target>По избор: прилага се към всяка публикация, написана тук, записва се само веднъж и замества снимките на отметнатото съдържание.</target>
+            </trans-unit>
+            <trans-unit id="a1xocww">
+                <source>help.social_series_sources</source>
+                <target>Със съдържанието на сайта: ако нищо не е отметнато, се взема всичко, едно след друго. С текст или с ИИ всяка публикация взема случайна снимка от отметнатите, запазена до публикуването ѝ и сменяема на нейния екран. Съдържание, свързано с дата, излиза само в този ден, а ден без съдържание се пропуска. Съдържание без изображение също се пропуска, освен ако серията има собствен медиен файл.</target>
+            </trans-unit>
+            <trans-unit id="J69dshv">
+                <source>help.social_series_story</source>
+                <target>Всяка публикация от серията и от удълженията ѝ излиза и като стори във Facebook и Instagram: с видеоклипа си, иначе с изображението си.</target>
+            </trans-unit>
+            <trans-unit id="4h1xjIz">
+                <source>help.social_series_text</source>
+                <target>Текстът на всяка публикация или, с ИИ, темата им: ИИ пише различен вариант за всяка, с дължината на отметнатата мрежа, която приема най-кратък текст. Не е нужен за съдържанието на сайта.</target>
+            </trans-unit>
+            <trans-unit id="ID5.WEL">
+                <source>help.social_slot_instructions</source>
+                <target>Какво излиза в този часови интервал, откъде идва съдържанието и как се прави.</target>
+            </trans-unit>
+            <trans-unit id="pg.lFOS">
+                <source>help.social_slot_key</source>
+                <target>Името, което посочва импортиран файл ("slot"), с малки букви, цифри и тирета.</target>
+            </trans-unit>
+            <trans-unit id="4akQ51G">
+                <source>help.social_slot_month_day</source>
+                <target>За „Веднъж месечно, на определена дата“: последният ден на месеца, когато той е по-кратък.</target>
+            </trans-unit>
+            <trans-unit id="Vo194QS">
+                <source>help.social_slot_rank</source>
+                <target>За „Веднъж месечно, по ред в месеца“: първият, вторият, третият, четвъртият или последният избран ден от месеца.</target>
+            </trans-unit>
+            <trans-unit id="gkhKT6j">
+                <source>help.social_slot_series</source>
+                <target>Серията се удължава по своите часови интервали, а не в часа на последната си публикация.</target>
+            </trans-unit>
+            <trans-unit id="DJg9Zl7">
+                <source>help.social_slot_starts_on</source>
+                <target>За „През седмица“: ден от първата седмица, в която се пада часовият интервал.</target>
+            </trans-unit>
+            <trans-unit id="cp157Z.">
+                <source>help.social_slot_weekday</source>
+                <target>Не се използва за определена дата от месеца.</target>
+            </trans-unit>
+            <trans-unit id="I8AKzzK">
+                <source>help.social_tiktok_account</source>
+                <target>Публикува се в акаунта %name% в TikTok.</target>
+            </trans-unit>
+            <trans-unit id="A798mEK">
+                <source>help.social_tiktok_brand_content</source>
+                <target>Рекламирате друга марка или трето лице. Видеоклипът ще получи етикет „Платено партньорство“ и не може да бъде личен: при нужда се превключва на „Всички“.</target>
+            </trans-unit>
+            <trans-unit id="Chxpur_">
+                <source>help.social_tiktok_brand_organic</source>
+                <target>Рекламирате себе си или собствения си бизнес. Видеоклипът ще получи етикет „Промоционално съдържание“.</target>
+            </trans-unit>
+            <trans-unit id="aPHYhn1">
+                <source>help.social_tiktok_commercial</source>
+                <target>Посочете дали този видеоклип рекламира вас, трето лице или и двете.</target>
+            </trans-unit>
+            <trans-unit id="Z23.ypc">
+                <source>help.social_tiktok_interaction_disabled</source>
+                <target>Изключено в настройките на акаунта в TikTok.</target>
+            </trans-unit>
+            <trans-unit id="Em2VFga">
+                <source>help.social_tiktok_processing</source>
+                <target>След изпращането TikTok обработва видеоклипа няколко минути: възможно е той да не се появи веднага в профила.</target>
+            </trans-unit>
+            <trans-unit id="eqiNMyu">
+                <source>help.social_youtube_kids</source>
+                <target>„Не“ за видеоклип, който говори на родителите (приложение, книги, зад кулисите): той запазва коментарите и известията. Видеоклип, предназначен за деца, трябва да остане на „Да“, YouTube го изисква.</target>
+            </trans-unit>
+            <trans-unit id="PmT6SQr">
+                <source>label.anchor</source>
+                <target>Котва</target>
+            </trans-unit>
+            <trans-unit id="ufovuez">
+                <source>label.anchor_help</source>
+                <target>Кратък идентификатор, с който елемент от меню се свързва с тази лента (напр. „spodelyane“). Без котва до нея не може да се стигне от меню.</target>
+            </trans-unit>
+            <trans-unit id="tKFuD86">
+                <source>label.category_navigation</source>
+                <target>Навигация</target>
+            </trans-unit>
+            <trans-unit id="h7bW5vi">
+                <source>label.connection_connect</source>
+                <target>Свързване</target>
+            </trans-unit>
+            <trans-unit id="gzBt7O4">
+                <source>label.connection_connect_page</source>
+                <target>Свързване на страница</target>
+            </trans-unit>
+            <trans-unit id="DBPgQhx">
+                <source>label.connection_connect_profile</source>
+                <target>Свързване на профил</target>
+            </trans-unit>
+            <trans-unit id="aIBoIFC">
+                <source>label.connection_connected</source>
+                <target>Свързано</target>
+            </trans-unit>
+            <trans-unit id="vlvWStb">
+                <source>label.connection_expires</source>
+                <target>Валидност: до %date%</target>
+            </trans-unit>
+            <trans-unit id="eYUcNRk">
+                <source>label.connection_instagram_missing</source>
+                <target>Със страницата във Facebook не е свързан професионален акаунт в Instagram: публикациите ще получава само Facebook.</target>
+            </trans-unit>
+            <trans-unit id="UxBN9pJ">
+                <source>label.connection_not_configured</source>
+                <target>Приложението трябва да се конфигурира</target>
+            </trans-unit>
+            <trans-unit id="ovlfB2H">
+                <source>label.connection_not_connected</source>
+                <target>Не е свързано</target>
+            </trans-unit>
+            <trans-unit id="JOD96Pj">
+                <source>label.connection_pinterest_board_missing</source>
+                <target>Няма избрано табло: не се добавят пинове, докато няма такова.</target>
+            </trans-unit>
+            <trans-unit id="B8XG1pX">
+                <source>label.connection_reconnect</source>
+                <target>Повторно свързване</target>
+            </trans-unit>
+            <trans-unit id="bc8ME_G">
+                <source>label.connection_scope_outdated</source>
+                <target>Връзката е отпреди сегашните разрешения (включително за видеоклипове): свържете отново, за да излиза там всичко.</target>
+            </trans-unit>
+            <trans-unit id="JQ_3soN">
+                <source>label.connection_wrong_host</source>
+                <target>Bluesky познава сайта само по адреса му: направете свързването от адреса %url%.</target>
+            </trans-unit>
+            <trans-unit id="QVohPpC">
+                <source>label.copy_link</source>
+                <target>Копиране на линка</target>
+            </trans-unit>
+            <trans-unit id="cnGpTz.">
+                <source>label.display_label</source>
+                <target>Показване на етикета</target>
+            </trans-unit>
+            <trans-unit id="rw_F3pR">
+                <source>label.display_share_intro</source>
+                <target>Показване на поканата за споделяне</target>
+            </trans-unit>
+            <trans-unit id="K89VtQk">
+                <source>label.display_share_intro_help</source>
+                <target>Ред, показван над бутоните – вижте прегледа по-долу.</target>
+            </trans-unit>
+            <trans-unit id="ShygsJr">
+                <source>label.fill</source>
+                <target>Запълване</target>
+            </trans-unit>
+            <trans-unit id="5qL7rY1">
+                <source>label.fill_help</source>
+                <target>„Прозрачно“ няма собствен цвят: вижда се само върху лента, оцветена чрез --social-share-background</target>
+            </trans-unit>
+            <trans-unit id="aCKBcFm">
+                <source>label.fill_minimal</source>
+                <target>Минималистично</target>
+            </trans-unit>
+            <trans-unit id="qgzorvj">
+                <source>label.fill_outline</source>
+                <target>Контур</target>
+            </trans-unit>
+            <trans-unit id="jF.QrcU">
+                <source>label.fill_solid</source>
+                <target>Цвят на марката</target>
+            </trans-unit>
+            <trans-unit id="p42povi">
+                <source>label.fill_transparent</source>
+                <target>Прозрачно</target>
+            </trans-unit>
+            <trans-unit id="2Lwfwsw">
+                <source>label.gallery_showcase_google_reviews</source>
+                <target>Отзиви в Google</target>
+            </trans-unit>
+            <trans-unit id="EtUmQgH">
+                <source>label.gallery_showcase_google_reviews_description</source>
+                <target>Отзивите от бизнес профила в Google във въртележка, със средната им оценка и произхода им.</target>
+            </trans-unit>
+            <trans-unit id="hZcDv5c">
+                <source>label.gallery_showcase_google_reviews_sample_1</source>
+                <target>Топло посрещане и старателна работа, препоръчвам без колебание.</target>
+            </trans-unit>
+            <trans-unit id="4rcDWYJ">
+                <source>label.gallery_showcase_google_reviews_sample_2</source>
+                <target>Бързо, с ясни цени, а резултатът е отличен.</target>
+            </trans-unit>
+            <trans-unit id="BZjPMO7">
+                <source>label.gallery_showcase_google_reviews_sample_3</source>
+                <target>Много добро обслужване, с малко чакане за час.</target>
+            </trans-unit>
+            <trans-unit id="iWUyO.e">
+                <source>label.gallery_showcase_google_reviews_sample_4</source>
+                <target>Винаги дават добър съвет, връщаме се със затворени очи.</target>
+            </trans-unit>
+            <trans-unit id="QI77jSF">
+                <source>label.gallery_showcase_share_buttons</source>
+                <target>Бутони за споделяне</target>
+            </trans-unit>
+            <trans-unit id="1oW5S0c">
+                <source>label.gallery_showcase_share_buttons_description</source>
+                <target>Налични стилове за бутоните за споделяне.</target>
+            </trans-unit>
+            <trans-unit id="nhQVvug">
+                <source>label.gallery_showcase_social_links</source>
+                <target>Социални мрежи</target>
+            </trans-unit>
+            <trans-unit id="nECqDP1">
+                <source>label.gallery_showcase_social_links_description</source>
+                <target>Налични стилове за линковете към социалните мрежи.</target>
+            </trans-unit>
+            <trans-unit id="uPwqG0b">
+                <source>label.google_reviews_average</source>
+                <target>Средна оценка: %average% от 5, брой отзиви: %count%</target>
+            </trans-unit>
+            <trans-unit id="RfNflLq">
+                <source>label.google_reviews_count</source>
+                <target>Брой отзиви: %count%</target>
+            </trans-unit>
+            <trans-unit id="sFFqrHJ">
+                <source>label.google_reviews_duration</source>
+                <target>Секунди между две превъртания</target>
+            </trans-unit>
+            <trans-unit id=".Q7GrOI">
+                <source>label.google_reviews_duration_help</source>
+                <target>0 за ръчно превъртане със стрелките.</target>
+            </trans-unit>
+            <trans-unit id="IhVUFIX">
+                <source>label.google_reviews_limit</source>
+                <target>Брой отзиви</target>
+            </trans-unit>
+            <trans-unit id=".Qlrbbe">
+                <source>label.google_reviews_limit_help</source>
+                <target>Първо най-новите. Ако е празно, се виждат всички показани отзиви.</target>
+            </trans-unit>
+            <trans-unit id="qSa3Ka2">
+                <source>label.google_reviews_see_all</source>
+                <target>Всички отзиви в Google</target>
+            </trans-unit>
+            <trans-unit id="1zdyp5b">
+                <source>label.google_reviews_slider</source>
+                <target>Отзиви в Google</target>
+            </trans-unit>
+            <trans-unit id="REMQqyu">
+                <source>label.google_reviews_source</source>
+                <target>Отзиви от нашия бизнес профил в Google.</target>
+            </trans-unit>
+            <trans-unit id="wgImOkz">
+                <source>label.google_reviews_title</source>
+                <target>Заглавие</target>
+            </trans-unit>
+            <trans-unit id="tf7xOaW">
+                <source>label.guided_project_social_bluesky_connect</source>
+                <target>Свързване на акаунта в Bluesky</target>
+            </trans-unit>
+            <trans-unit id="4Y81vK8">
+                <source>label.guided_project_social_calendar</source>
+                <target>Планиране на публикациите в календара</target>
+            </trans-unit>
+            <trans-unit id="lSKhzC_">
+                <source>label.guided_project_social_comments_alert</source>
+                <target>Известяване за коментарите</target>
+            </trans-unit>
+            <trans-unit id="viNLaDg">
+                <source>label.guided_project_social_google_connect</source>
+                <target>Свързване на бизнес профила в Google</target>
+            </trans-unit>
+            <trans-unit id="9gMwOTb">
+                <source>label.guided_project_social_google_reviews</source>
+                <target>Преглед и показване на отзивите в Google</target>
+            </trans-unit>
+            <trans-unit id="VIajr34">
+                <source>label.guided_project_social_instagram_connect</source>
+                <target>Свързване на Instagram без страница</target>
+            </trans-unit>
+            <trans-unit id="M.lArB1">
+                <source>label.guided_project_social_linkedin_connect</source>
+                <target>Свързване на LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="__S_HiT">
+                <source>label.guided_project_social_links</source>
+                <target>Поставяне на линкове към мрежите ви</target>
+            </trans-unit>
+            <trans-unit id="vmn9fNr">
+                <source>label.guided_project_social_meta_connect</source>
+                <target>Свързване на страницата във Facebook и Instagram</target>
+            </trans-unit>
+            <trans-unit id="gd7_sA.">
+                <source>label.guided_project_social_pinterest_connect</source>
+                <target>Свързване на Pinterest</target>
+            </trans-unit>
+            <trans-unit id="Wh.sgxE">
+                <source>label.guided_project_social_posts</source>
+                <target>Преглед и публикуване в мрежите ви</target>
+            </trans-unit>
+            <trans-unit id="xnZAeX8">
+                <source>label.guided_project_social_series</source>
+                <target>Създаване на серия от публикации</target>
+            </trans-unit>
+            <trans-unit id="QAWYjtj">
+                <source>label.guided_project_social_share_buttons</source>
+                <target>Настройване на бутоните за споделяне</target>
+            </trans-unit>
+            <trans-unit id="FWLJ19H">
+                <source>label.guided_project_social_slots</source>
+                <target>Водене на комуникационния план</target>
+            </trans-unit>
+            <trans-unit id="K_sxbNO">
+                <source>label.guided_project_social_tiktok_connect</source>
+                <target>Свързване на TikTok</target>
+            </trans-unit>
+            <trans-unit id="iENBvgq">
+                <source>label.guided_project_social_youtube_connect</source>
+                <target>Свързване на канала в YouTube</target>
+            </trans-unit>
+            <trans-unit id="FCqhtF4">
+                <source>label.guided_step_social_bluesky_connect</source>
+                <target>Започване на свързването</target>
+            </trans-unit>
+            <trans-unit id="WAKi3s4">
+                <source>label.guided_step_social_bluesky_handle</source>
+                <target>Посочване на акаунта</target>
+            </trans-unit>
+            <trans-unit id="AU4DMuj">
+                <source>label.guided_step_social_bluesky_outdated</source>
+                <target>Повторно свързване при нужда</target>
+            </trans-unit>
+            <trans-unit id="lfXvHb6">
+                <source>label.guided_step_social_calendar_drafts</source>
+                <target>Одобряване на всичко наведнъж</target>
+            </trans-unit>
+            <trans-unit id="TL21sYA">
+                <source>label.guided_step_social_calendar_feed</source>
+                <target>Абониране от календар</target>
+            </trans-unit>
+            <trans-unit id="CF6D8_T">
+                <source>label.guided_step_social_calendar_move</source>
+                <target>Преместване на публикация</target>
+            </trans-unit>
+            <trans-unit id="vTQDiCm">
+                <source>label.guided_step_social_calendar_networks</source>
+                <target>Избор на мрежите</target>
+            </trans-unit>
+            <trans-unit id="k.rSJli">
+                <source>label.guided_step_social_calendar_new</source>
+                <target>Писане на публикация</target>
+            </trans-unit>
+            <trans-unit id="a8cneSW">
+                <source>label.guided_step_social_calendar_open</source>
+                <target>Отваряне на календара</target>
+            </trans-unit>
+            <trans-unit id="9fHDZ.c">
+                <source>label.guided_step_social_calendar_panel</source>
+                <target>Отваряне на публикация</target>
+            </trans-unit>
+            <trans-unit id="7.d72qh">
+                <source>label.guided_step_social_calendar_texts</source>
+                <target>Поправяне на текстовете</target>
+            </trans-unit>
+            <trans-unit id="cDFiImd">
+                <source>label.guided_step_social_comments_days</source>
+                <target>Задаване на срока на следене</target>
+            </trans-unit>
+            <trans-unit id="VxEP_J1">
+                <source>label.guided_step_social_comments_email</source>
+                <target>Прочитане на имейла</target>
+            </trans-unit>
+            <trans-unit id="tVdTpfQ">
+                <source>label.guided_step_social_connections_open</source>
+                <target>Отваряне на свързаните акаунти</target>
+            </trans-unit>
+            <trans-unit id="WWlxIlv">
+                <source>label.guided_step_social_google_connect</source>
+                <target>Започване на свързването</target>
+            </trans-unit>
+            <trans-unit id="mAuOzTf">
+                <source>label.guided_step_social_google_credentials</source>
+                <target>Въвеждане на двата OAuth ключа</target>
+            </trans-unit>
+            <trans-unit id="jO4qa1.">
+                <source>label.guided_step_social_google_display</source>
+                <target>Показване на отзивите на страница</target>
+            </trans-unit>
+            <trans-unit id="zE1MrrB">
+                <source>label.guided_step_social_google_hide</source>
+                <target>Скриване на отзив</target>
+            </trans-unit>
+            <trans-unit id="drgfQ6H">
+                <source>label.guided_step_social_google_posts</source>
+                <target>Публикуване в бизнес профила, публикация по публикация</target>
+            </trans-unit>
+            <trans-unit id="ilGA6aD">
+                <source>label.guided_step_social_google_prerequisites</source>
+                <target>Подготовка на достъпа при Google</target>
+            </trans-unit>
+            <trans-unit id="cZJLDf8">
+                <source>label.guided_step_social_google_reply</source>
+                <target>Отговор на отзив</target>
+            </trans-unit>
+            <trans-unit id="SupTUqT">
+                <source>label.guided_step_social_google_reviews</source>
+                <target>Преглед на импортираните отзиви</target>
+            </trans-unit>
+            <trans-unit id="oqWYK8u">
+                <source>label.guided_step_social_google_sync</source>
+                <target>Останалото върши синхронизирането</target>
+            </trans-unit>
+            <trans-unit id="m2ayELo">
+                <source>label.guided_step_social_instagram_connect</source>
+                <target>Разрешаване на акаунта</target>
+            </trans-unit>
+            <trans-unit id=".CR3q_I">
+                <source>label.guided_step_social_instagram_credentials</source>
+                <target>Въвеждане на двата ключа</target>
+            </trans-unit>
+            <trans-unit id="Ja1bSVB">
+                <source>label.guided_step_social_instagram_prerequisites</source>
+                <target>Настройване на Instagram в приложението в Meta</target>
+            </trans-unit>
+            <trans-unit id="Qr2OOFV">
+                <source>label.guided_step_social_linkedin_connect</source>
+                <target>Започване на свързването</target>
+            </trans-unit>
+            <trans-unit id="vKAjE7P">
+                <source>label.guided_step_social_linkedin_credentials</source>
+                <target>Въвеждане на двата ключа на приложението</target>
+            </trans-unit>
+            <trans-unit id="n1.S19b">
+                <source>label.guided_step_social_linkedin_prerequisites</source>
+                <target>Създаване на приложението в LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="xNJPblz">
+                <source>label.guided_step_social_links_display_label</source>
+                <target>Показване или скриване на името на мрежата</target>
+            </trans-unit>
+            <trans-unit id="PjuQ1t4">
+                <source>label.guided_step_social_links_edit</source>
+                <target>Отваряне на списъка</target>
+            </trans-unit>
+            <trans-unit id="bVVoZ2.">
+                <source>label.guided_step_social_links_entries</source>
+                <target>Добавяне на мрежа</target>
+            </trans-unit>
+            <trans-unit id="3ATLUxM">
+                <source>label.guided_step_social_links_icon_style</source>
+                <target>Избор на стил на иконите</target>
+            </trans-unit>
+            <trans-unit id="Hvrgr.T">
+                <source>label.guided_step_social_links_intro</source>
+                <target>Добавяне на уводно изречение</target>
+            </trans-unit>
+            <trans-unit id="X38SgbN">
+                <source>label.guided_step_social_links_open</source>
+                <target>Отваряне на социалните мрежи</target>
+            </trans-unit>
+            <trans-unit id="pHgHpAK">
+                <source>label.guided_step_social_links_place</source>
+                <target>Поставяне на линковете в сайта</target>
+            </trans-unit>
+            <trans-unit id="VwEvHxL">
+                <source>label.guided_step_social_links_save</source>
+                <target>Запазване</target>
+            </trans-unit>
+            <trans-unit id="hkmOdgD">
+                <source>label.guided_step_social_meta_connect</source>
+                <target>Започване на свързването</target>
+            </trans-unit>
+            <trans-unit id="Ahhq3XF">
+                <source>label.guided_step_social_meta_credentials</source>
+                <target>Въвеждане на двата ключа на приложението</target>
+            </trans-unit>
+            <trans-unit id="BzznW61">
+                <source>label.guided_step_social_meta_prerequisites</source>
+                <target>Създаване на приложението в Meta</target>
+            </trans-unit>
+            <trans-unit id="3zgWo9F">
+                <source>label.guided_step_social_pinterest_board</source>
+                <target>Избор на таблото</target>
+            </trans-unit>
+            <trans-unit id="Jgkpl7L">
+                <source>label.guided_step_social_pinterest_connect</source>
+                <target>Започване на свързването</target>
+            </trans-unit>
+            <trans-unit id="Em24tUV">
+                <source>label.guided_step_social_pinterest_credentials</source>
+                <target>Въвеждане на двата ключа на приложението</target>
+            </trans-unit>
+            <trans-unit id="VXe0gNo">
+                <source>label.guided_step_social_pinterest_prerequisites</source>
+                <target>Създаване на приложението в Pinterest</target>
+            </trans-unit>
+            <trans-unit id="bIP872E">
+                <source>label.guided_step_social_posts_approve</source>
+                <target>Одобряване</target>
+            </trans-unit>
+            <trans-unit id="XkyAGQR">
+                <source>label.guided_step_social_posts_change_content</source>
+                <target>Смяна на съдържанието</target>
+            </trans-unit>
+            <trans-unit id="cC4fId_">
+                <source>label.guided_step_social_posts_comment</source>
+                <target>Добавяне на първи коментар</target>
+            </trans-unit>
+            <trans-unit id="9zRMIWa">
+                <source>label.guided_step_social_posts_edit</source>
+                <target>Преглед на текстовете</target>
+            </trans-unit>
+            <trans-unit id="fvKKV3M">
+                <source>label.guided_step_social_posts_medias</source>
+                <target>Добавяне на снимки или видеоклип</target>
+            </trans-unit>
+            <trans-unit id="P_m5tZm">
+                <source>label.guided_step_social_posts_networks</source>
+                <target>Избор на мрежите</target>
+            </trans-unit>
+            <trans-unit id="WTphy6s">
+                <source>label.guided_step_social_posts_open</source>
+                <target>Отваряне на календара</target>
+            </trans-unit>
+            <trans-unit id="P0gG9kM">
+                <source>label.guided_step_social_posts_planned_at</source>
+                <target>Избор на датата</target>
+            </trans-unit>
+            <trans-unit id="2IN5mPN">
+                <source>label.guided_step_social_posts_prepare</source>
+                <target>Подготовка от адрес</target>
+            </trans-unit>
+            <trans-unit id="SPmUXau">
+                <source>label.guided_step_social_posts_publish</source>
+                <target>Публикуване</target>
+            </trans-unit>
+            <trans-unit id="P5REh5X">
+                <source>label.guided_step_social_posts_reshare</source>
+                <target>Повторно споделяне в профила ви</target>
+            </trans-unit>
+            <trans-unit id="M9j6s0Y">
+                <source>label.guided_step_social_posts_save</source>
+                <target>Запазване</target>
+            </trans-unit>
+            <trans-unit id="IhPZtGG">
+                <source>label.guided_step_social_posts_series</source>
+                <target>Създаване на серия</target>
+            </trans-unit>
+            <trans-unit id="8rAjvT7">
+                <source>label.guided_step_social_posts_story</source>
+                <target>Публикуване и като стори</target>
+            </trans-unit>
+            <trans-unit id="JFghIOt">
+                <source>label.guided_step_social_posts_youtube_options</source>
+                <target>Посочване дали видеоклипът в YouTube е за деца</target>
+            </trans-unit>
+            <trans-unit id="OSuwsuF">
+                <source>label.guided_step_social_series_approve_picked</source>
+                <target>Одобряване на избраното</target>
+            </trans-unit>
+            <trans-unit id="zOe8TYJ">
+                <source>label.guided_step_social_series_delete</source>
+                <target>Изтриване на серията</target>
+            </trans-unit>
+            <trans-unit id="KrkNKln">
+                <source>label.guided_step_social_series_ended</source>
+                <target>Намиране на приключила серия</target>
+            </trans-unit>
+            <trans-unit id="auA9NI7">
+                <source>label.guided_step_social_series_frequency</source>
+                <target>Избор на честотата</target>
+            </trans-unit>
+            <trans-unit id="2T0pkTO">
+                <source>label.guided_step_social_series_generate</source>
+                <target>Създаване на черновите</target>
+            </trans-unit>
+            <trans-unit id="7D1JXLf">
+                <source>label.guided_step_social_series_media</source>
+                <target>Добавяне на снимка или видеоклип</target>
+            </trans-unit>
+            <trans-unit id="_PTnfm9">
+                <source>label.guided_step_social_series_mode</source>
+                <target>Избор на текстовете</target>
+            </trans-unit>
+            <trans-unit id="MrMnSQv">
+                <source>label.guided_step_social_series_open</source>
+                <target>Отваряне на екрана за създаване</target>
+            </trans-unit>
+            <trans-unit id="K1iVkKH">
+                <source>label.guided_step_social_series_open_panel</source>
+                <target>Отваряне на публикация от серията</target>
+            </trans-unit>
+            <trans-unit id="T2cR_XR">
+                <source>label.guided_step_social_series_prolong</source>
+                <target>Удължаване на серията</target>
+            </trans-unit>
+            <trans-unit id="hccR_22">
+                <source>label.guided_step_social_series_review</source>
+                <target>Преглед на серията</target>
+            </trans-unit>
+            <trans-unit id="G5A1L8U">
+                <source>label.guided_step_social_series_text</source>
+                <target>Писане на текста</target>
+            </trans-unit>
+            <trans-unit id="GHatm_S">
+                <source>label.guided_step_social_share_buttons_anchor</source>
+                <target>Именуване на лентата</target>
+            </trans-unit>
+            <trans-unit id="eSKLNGw">
+                <source>label.guided_step_social_share_buttons_check</source>
+                <target>Проверка на страница</target>
+            </trans-unit>
+            <trans-unit id="Vk569UO">
+                <source>label.guided_step_social_share_buttons_display_intro</source>
+                <target>Показване или скриване на поканата</target>
+            </trans-unit>
+            <trans-unit id="mMv1zf_">
+                <source>label.guided_step_social_share_buttons_edit</source>
+                <target>Отваряне на настройките</target>
+            </trans-unit>
+            <trans-unit id="pTxyhi3">
+                <source>label.guided_step_social_share_buttons_fill</source>
+                <target>Избор на запълването</target>
+            </trans-unit>
+            <trans-unit id="88vw93b">
+                <source>label.guided_step_social_share_buttons_networks</source>
+                <target>Избор на мрежите</target>
+            </trans-unit>
+            <trans-unit id="WKTLxCm">
+                <source>label.guided_step_social_share_buttons_open</source>
+                <target>Отваряне на настройките за споделяне</target>
+            </trans-unit>
+            <trans-unit id="YIUIIz9">
+                <source>label.guided_step_social_share_buttons_save</source>
+                <target>Запазване</target>
+            </trans-unit>
+            <trans-unit id="YskjhFu">
+                <source>label.guided_step_social_share_buttons_shape</source>
+                <target>Избор на формата</target>
+            </trans-unit>
+            <trans-unit id="xWe8GeB">
+                <source>label.guided_step_social_slots_highlights</source>
+                <target>Добавяне на акцент</target>
+            </trans-unit>
+            <trans-unit id="EFL00Z1">
+                <source>label.guided_step_social_slots_instructions</source>
+                <target>Писане на указанието</target>
+            </trans-unit>
+            <trans-unit id="gQpCmqi">
+                <source>label.guided_step_social_slots_new</source>
+                <target>Добавяне на часови интервал</target>
+            </trans-unit>
+            <trans-unit id="hf7HiQU">
+                <source>label.guided_step_social_slots_open</source>
+                <target>Отваряне на комуникационния план</target>
+            </trans-unit>
+            <trans-unit id="FgWbhhH">
+                <source>label.guided_step_social_slots_relay</source>
+                <target>Пренасяне на черновите в интервалите</target>
+            </trans-unit>
+            <trans-unit id="A1NoepV">
+                <source>label.guided_step_social_slots_series</source>
+                <target>Свързване на серия</target>
+            </trans-unit>
+            <trans-unit id="a5R1HzE">
+                <source>label.guided_step_social_tiktok_connect</source>
+                <target>Започване на свързването</target>
+            </trans-unit>
+            <trans-unit id="2jIg5Ds">
+                <source>label.guided_step_social_tiktok_credentials</source>
+                <target>Въвеждане на двата ключа на приложението</target>
+            </trans-unit>
+            <trans-unit id="h_KwCrF">
+                <source>label.guided_step_social_tiktok_options</source>
+                <target>Избор на настройките за TikTok за всяка публикация</target>
+            </trans-unit>
+            <trans-unit id="v9cLa_x">
+                <source>label.guided_step_social_tiktok_prerequisites</source>
+                <target>Създаване на приложението в TikTok</target>
+            </trans-unit>
+            <trans-unit id="DYt2MRn">
+                <source>label.guided_step_social_youtube_connect</source>
+                <target>Започване на свързването</target>
+            </trans-unit>
+            <trans-unit id="ZjuJYl5">
+                <source>label.guided_step_social_youtube_credentials</source>
+                <target>Въвеждане на клиента и на настройката за деца</target>
+            </trans-unit>
+            <trans-unit id=".diy02V">
+                <source>label.guided_step_social_youtube_prerequisites</source>
+                <target>Отваряне на клиента на Google за YouTube</target>
+            </trans-unit>
+            <trans-unit id="lqEFtzf">
+                <source>label.icon</source>
+                <target>Икона</target>
+            </trans-unit>
+            <trans-unit id="6oOiQbB">
+                <source>label.icon_style</source>
+                <target>Стил на иконите</target>
+            </trans-unit>
+            <trans-unit id="JYZqOsl">
+                <source>label.icon_style_colored</source>
+                <target>Цветен вариант</target>
+            </trans-unit>
+            <trans-unit id="M_AiKSK">
+                <source>label.icon_style_minimal</source>
+                <target>Минималистично (неутрална икона)</target>
+            </trans-unit>
+            <trans-unit id="eu0IPxW">
+                <source>label.icon_style_outline</source>
+                <target>Контур</target>
+            </trans-unit>
+            <trans-unit id="eTKzqbN">
+                <source>label.icon_style_text</source>
+                <target>Само текст</target>
+            </trans-unit>
+            <trans-unit id="KowqnWD">
+                <source>label.info_bluesky_connect</source>
+                <target>Свързва сайта с акаунта ви в Bluesky: разрешавате достъпа в Bluesky, без да създавате приложение и без да въвеждате парола. Прави се веднъж, а после отново, ако достъпът бъде отнет.</target>
+            </trans-unit>
+            <trans-unit id="stDBjT.">
+                <source>label.info_google_connect</source>
+                <target>Разрешава на сайта да чете отзивите от бизнес профила ви в Google, да им отговаря и да публикува в него публикациите, за които го отметнете.</target>
+            </trans-unit>
+            <trans-unit id="8MsrPrS">
+                <source>label.info_google_not_configured</source>
+                <target>Първо въведете идентификатора и тайния ключ на OAuth клиента на Google в конфигурацията („social-google-oauth-client-id“ и „social-google-oauth-client-secret“).</target>
+            </trans-unit>
+            <trans-unit id="jhpef3t">
+                <source>label.info_instagram_connect</source>
+                <target>Свързва сайта с професионален акаунт в Instagram без страница във Facebook, за акаунт, който Meta отказва да свърже със страница. След като бъде свързан, той замества акаунта, свързан със страницата. Токенът се подновява всяка нощ.</target>
+            </trans-unit>
+            <trans-unit id="0cTMFAS">
+                <source>label.info_linkedin_connect</source>
+                <target>Свързва сайта с личния ви профил в LinkedIn или със страница, която управлявате, чрез отделно приложение. За страница достъпът се подновява автоматично в продължение на една година; за профил трае 60 дни: свържете се отново, преди да изтече.</target>
+            </trans-unit>
+            <trans-unit id="95gY_Ya">
+                <source>label.info_linkedin_not_configured</source>
+                <target>Първо въведете идентификатора и тайния ключ на приложението в LinkedIn в конфигурацията („social-linkedin-client-id“ и „social-linkedin-client-secret“).</target>
+            </trans-unit>
+            <trans-unit id="QtqwtAv">
+                <source>label.info_meta_connect</source>
+                <target>Свързва сайта със страницата ви във Facebook и със свързания с нея професионален акаунт в Instagram: прави се веднъж, а после отново, ако достъпът бъде отнет. След смяна на името на акаунта в Instagram го свържете отново, за да се обнови линкът.</target>
+            </trans-unit>
+            <trans-unit id="to_3wK2">
+                <source>label.info_meta_not_configured</source>
+                <target>Първо въведете идентификатора и тайния ключ на приложението в Meta в конфигурацията („social-meta-app-id“ и „social-meta-app-secret“).</target>
+            </trans-unit>
+            <trans-unit id="C_Ulqfe">
+                <source>label.info_no_connected_network</source>
+                <target>Още няма свързана мрежа: докато няма, нищо няма да се публикува.</target>
+            </trans-unit>
+            <trans-unit id="QGfKhEv">
+                <source>label.info_pinterest_connect</source>
+                <target>Свързва сайта с бизнес акаунт в Pinterest: всяка публикация става пин, с изображението или видеоклипа си и с линка си, в избраното табло. Токените се подновяват автоматично всяка нощ.</target>
+            </trans-unit>
+            <trans-unit id="tu1qmPl">
+                <source>label.info_pinterest_not_configured</source>
+                <target>Първо въведете идентификатора и тайния ключ на приложението в Pinterest в конфигурацията („social-pinterest-client-id“ и „social-pinterest-client-secret“).</target>
+            </trans-unit>
+            <trans-unit id="lZ1hyGi">
+                <source>label.info_share_buttons_disabled</source>
+                <target>Бутоните за споделяне са изключени за целия сайт: никоя страница не ги показва, затова тези настройки засега нямат ефект.</target>
+            </trans-unit>
+            <trans-unit id="AuLTjz5">
+                <source>label.info_share_buttons_settings</source>
+                <target>Мрежи и стил по подразбиране на бутоните за споделяне – един-единствен запис, който може да се замени за отделна страница чрез блока „share_buttons_display“. Променете активните мрежи, реда им и стила на показване.</target>
+            </trans-unit>
+            <trans-unit id="k1q7HYe">
+                <source>label.info_social_calendar</source>
+                <target>Календарът на публикациите: какво е излязло и всяка предстояща публикация на нейната дата и час. Щракнете върху публикация, за да я отворите, да я одобрите или да я публикувате веднага; бутоните в горната част създават публикация, подготвят я от адрес, създават серия, отварят сериите или черновите за одобрение.</target>
+            </trans-unit>
+            <trans-unit id="G03WcyU">
+                <source>label.info_social_connections</source>
+                <target>Мрежите, с които се свързва сайтът. След като бъдат свързани, те получават публикациите, подготвени в „Календар“, без друга настройка за включване. Google дава достъп до отзивите от бизнес профила ви.</target>
+            </trans-unit>
+            <trans-unit id="CJ1xpE7">
+                <source>label.info_social_content_change</source>
+                <target>„%title%“: изтеглете друго случайно съдържание от същата категория или изберете такова, което не е нито запазено, нито публикувано. Старото се освобождава.</target>
+            </trans-unit>
+            <trans-unit id="Rj7wVTQ">
+                <source>label.info_social_drafts_review</source>
+                <target>Всички предстоящи публикации до избрания ден, от всички серии, ден по ден: всяка се преглежда, мрежите ѝ се отмятат, след което се одобрява самостоятелно, с избраните или с всички заедно.</target>
+            </trans-unit>
+            <trans-unit id="UuyJ_zq">
+                <source>label.info_social_highlights</source>
+                <target>Важните за сайта дати, еднократни или ежегодни: планът за предстоящите дни отбелязва тези, за които няма публикация.</target>
+            </trans-unit>
+            <trans-unit id="lvU0n1T">
+                <source>label.info_social_linkedin_page</source>
+                <target>Този акаунт в LinkedIn управлява няколко страници: изберете тази, на която публикува сайтът.</target>
+            </trans-unit>
+            <trans-unit id="RKLGNte">
+                <source>label.info_social_links</source>
+                <target>Линкове към социалните мрежи, показвани в долния колонтитул – един-единствен набор за сайта. Променете списъка, за да добавите, премахнете или пренаредите социална мрежа.</target>
+            </trans-unit>
+            <trans-unit id="LYuSraW">
+                <source>label.info_social_media_pick</source>
+                <target>Отметнете снимките или видеоклиповете от сайта, които да се добавят към „%title%“ след медийните ѝ файлове. Снимката се копира в JPEG за публикацията, а видеоклипът остава този на сайта. Първо запазете публикацията: незапазените промени в нея не се пренасят.</target>
+            </trans-unit>
+            <trans-unit id="eZ5rH.c">
+                <source>label.info_social_meta_page</source>
+                <target>Този акаунт във Facebook управлява няколко страници: изберете тази, на която публикува сайтът. Акаунтът в Instagram е този, който Meta свързва със страницата; за да го смените, променете тази връзка в Meta Business Suite, след което свържете отново.</target>
+            </trans-unit>
+            <trans-unit id="O2FzWfg">
+                <source>label.info_social_pinterest_board</source>
+                <target>Акаунтът %name% има няколко публични табла: изберете това, в което сайтът да добавя пинове.</target>
+            </trans-unit>
+            <trans-unit id="td4VA3T">
+                <source>label.info_social_post_prepare_url</source>
+                <target>Адресът на страница, на този или на друг сайт: заглавието, резюмето и изображението ѝ за споделяне стават публикация, която да прегледате преди публикуване.</target>
+            </trans-unit>
+            <trans-unit id="68T_uBv">
+                <source>label.info_social_series</source>
+                <target>Подготвя наведнъж серия от чернови през равни интервали. Те се появяват в червено в календара: прегледайте ги, поправете ги, след което ги одобрете една по една или заедно от страницата на серията. След като серията излезе, създайте нова.</target>
+            </trans-unit>
+            <trans-unit id="eC05Jip">
+                <source>label.info_social_series_delete</source>
+                <target>„%title%“ – още неизлезли публикации, които ще бъдат изтрити: %cancelled%; вече излезли, които остават извън серията: %kept%. Изтриването е окончателно.</target>
+            </trans-unit>
+            <trans-unit id="UQgKT5o">
+                <source>label.info_social_series_prolong</source>
+                <target>„%title%“ – допълнителни чернови със същите настройки: %count%, след последната публикация (%date%).</target>
+            </trans-unit>
+            <trans-unit id="6QJC8SM">
+                <source>label.info_social_series_review</source>
+                <target>Предстоящите публикации от серия една до друга: всяка се преглежда, мрежите ѝ се отмятат, след което се одобрява самостоятелно или с останалите.</target>
+            </trans-unit>
+            <trans-unit id="TwS1CzI">
+                <source>label.info_social_slots</source>
+                <target>Часовите интервали за публикуване през седмицата. Щракнете върху интервал, за да го отворите.</target>
+            </trans-unit>
+            <trans-unit id="WjZtbyj">
+                <source>label.info_tiktok_connect</source>
+                <target>Свързва сайта с акаунт в TikTok: видеоклипът на всяка публикация излиза там, с текста ѝ като надпис и с настройките, които TikTok иска на екрана на публикацията. Токените се подновяват автоматично всяка нощ.</target>
+            </trans-unit>
+            <trans-unit id="Q9cY5V4">
+                <source>label.info_tiktok_not_configured</source>
+                <target>Първо въведете ключа и тайния ключ на приложението в TikTok в конфигурацията („social-tiktok-client-key“ и „social-tiktok-client-secret“).</target>
+            </trans-unit>
+            <trans-unit id="E9Dv0_T">
+                <source>label.info_youtube_connect</source>
+                <target>Свързва сайта с канал в YouTube: публикация с видеоклип се изпраща там, като Short, когато видеоклипът е вертикален и трае под три минути.</target>
+            </trans-unit>
+            <trans-unit id="04m7CjR">
+                <source>label.info_youtube_not_configured</source>
+                <target>Първо въведете идентификатора и тайния ключ на OAuth клиента на Google в конфигурацията („social-google-oauth-client-id“ и „social-google-oauth-client-secret“), същия клиент като за бизнес профила в Google.</target>
+            </trans-unit>
+            <trans-unit id="YtqDGiK">
+                <source>label.intro</source>
+                <target>Уводен текст</target>
+            </trans-unit>
+            <trans-unit id="4f9lXsG">
+                <source>label.intro_help</source>
+                <target>Показва се центрирано над иконите. Ако е празно, не се показва нищо.</target>
+            </trans-unit>
+            <trans-unit id="y.9x3G.">
+                <source>label.label</source>
+                <target>Етикет</target>
+            </trans-unit>
+            <trans-unit id="FBmE4L8">
+                <source>label.link_copied</source>
+                <target>Линкът е копиран</target>
+            </trans-unit>
+            <trans-unit id="qW0z.EV">
+                <source>label.network</source>
+                <target>Мрежа</target>
+            </trans-unit>
+            <trans-unit id="duvrD74">
+                <source>label.network_bluesky</source>
+                <target>Bluesky</target>
+            </trans-unit>
+            <trans-unit id="D77Jgwt">
+                <source>label.network_google</source>
+                <target>Бизнес профил в Google</target>
+            </trans-unit>
+            <trans-unit id="CUspUFH">
+                <source>label.network_instagram</source>
+                <target>Instagram без страница</target>
+            </trans-unit>
+            <trans-unit id="aMSshQf">
+                <source>label.network_linkedin</source>
+                <target>LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="BgAx0DX">
+                <source>label.network_meta</source>
+                <target>Facebook и Instagram</target>
+            </trans-unit>
+            <trans-unit id="MnnG0dN">
+                <source>label.network_not_connected</source>
+                <target>%network% (не е свързана)</target>
+            </trans-unit>
+            <trans-unit id="o71OlA1">
+                <source>label.network_off</source>
+                <target>не е свързана</target>
+            </trans-unit>
+            <trans-unit id="tvLY2Yw">
+                <source>label.network_pinterest</source>
+                <target>Pinterest</target>
+            </trans-unit>
+            <trans-unit id="SBF0gXI">
+                <source>label.network_tiktok</source>
+                <target>TikTok</target>
+            </trans-unit>
+            <trans-unit id="ROhCU6T">
+                <source>label.network_youtube</source>
+                <target>YouTube</target>
+            </trans-unit>
+            <trans-unit id="NFkKnJC">
+                <source>label.networks</source>
+                <target>Мрежи</target>
+            </trans-unit>
+            <trans-unit id="Fa3jTj1">
+                <source>label.preview</source>
+                <target>Преглед</target>
+            </trans-unit>
+            <trans-unit id="TRS_z2w">
+                <source>label.shape</source>
+                <target>Форма</target>
+            </trans-unit>
+            <trans-unit id="SUMjBUS">
+                <source>label.shape_circle</source>
+                <target>Кръг</target>
+            </trans-unit>
+            <trans-unit id="29fwXaP">
+                <source>label.shape_ellipse</source>
+                <target>Елипса</target>
+            </trans-unit>
+            <trans-unit id="OKH2tFU">
+                <source>label.shape_rounded</source>
+                <target>Заоблена</target>
+            </trans-unit>
+            <trans-unit id="5MAcXvo">
+                <source>label.shape_square</source>
+                <target>Квадратна</target>
+            </trans-unit>
+            <trans-unit id=".NVRNIf">
+                <source>label.shape_wide</source>
+                <target>Широка</target>
+            </trans-unit>
+            <trans-unit id="evThGHm">
+                <source>label.share_buttons_enable</source>
+                <target>Включване на бутоните</target>
+            </trans-unit>
+            <trans-unit id="QGQ5OoP">
+                <source>label.share_buttons_settings</source>
+                <target>Бутони за споделяне</target>
+            </trans-unit>
+            <trans-unit id="HxmLC3v">
+                <source>label.share_intro</source>
+                <target>Харесахте ли тази страница? Споделете я!</target>
+            </trans-unit>
+            <trans-unit id="YKoIXTJ">
+                <source>label.share_on</source>
+                <target>Споделяне: %network%</target>
+            </trans-unit>
+            <trans-unit id="ihLkvSa">
+                <source>label.social</source>
+                <target>Социални мрежи</target>
+            </trans-unit>
+            <trans-unit id="sEl8agd">
+                <source>label.social_calendar</source>
+                <target>Календар</target>
+            </trans-unit>
+            <trans-unit id="s2WL6hD">
+                <source>label.social_calendar_approve_series</source>
+                <target>Одобряване на серията (%count%)</target>
+            </trans-unit>
+            <trans-unit id="bSspzgN">
+                <source>label.social_calendar_close</source>
+                <target>Затваряне</target>
+            </trans-unit>
+            <trans-unit id="7W.yGmo">
+                <source>label.social_calendar_day</source>
+                <target>Ден</target>
+            </trans-unit>
+            <trans-unit id="sUdZ_OX">
+                <source>label.social_calendar_delete</source>
+                <target>Изтриване</target>
+            </trans-unit>
+            <trans-unit id="hYDcRDD">
+                <source>label.social_calendar_delete_confirm</source>
+                <target>Да се изтрие ли тази публикация? Тя няма да излезе.</target>
+            </trans-unit>
+            <trans-unit id="Cc91PTx">
+                <source>label.social_calendar_dialog_cancel</source>
+                <target>Отказ</target>
+            </trans-unit>
+            <trans-unit id="N.h9cl0">
+                <source>label.social_calendar_dialog_close</source>
+                <target>OK</target>
+            </trans-unit>
+            <trans-unit id="k7nV2Ju">
+                <source>label.social_calendar_dialog_confirm</source>
+                <target>Потвърждаване</target>
+            </trans-unit>
+            <trans-unit id="l0Dqa_D">
+                <source>label.social_calendar_drag_hint</source>
+                <target>Щракнете двукратно върху предстоящ час или върху ден в месечния изглед, за да напишете публикация за него; плъзнете публикация върху друг час или друг ден, за да я преместите, при което одобрението ѝ не се променя.</target>
+            </trans-unit>
+            <trans-unit id="6NlEPFx">
+                <source>label.social_calendar_drop</source>
+                <target>Пуснете тук изображения или видеоклипове или щракнете, за да ги изберете</target>
+            </trans-unit>
+            <trans-unit id="Pf81mFx">
+                <source>label.social_calendar_duplicate</source>
+                <target>Дублиране</target>
+            </trans-unit>
+            <trans-unit id="6zf3y2m">
+                <source>label.social_calendar_edit_texts</source>
+                <target>Цял екран</target>
+            </trans-unit>
+            <trans-unit id="mGq6bLy">
+                <source>label.social_calendar_feed</source>
+                <target>Абониране от календар (Outlook, Evolution, Google Календар)</target>
+            </trans-unit>
+            <trans-unit id="xkmGyUz">
+                <source>label.social_calendar_feed_create</source>
+                <target>Създаване на адреса</target>
+            </trans-unit>
+            <trans-unit id="hK45uK1">
+                <source>label.social_calendar_feed_renew</source>
+                <target>Подновяване на адреса</target>
+            </trans-unit>
+            <trans-unit id="9jS6kqH">
+                <source>label.social_calendar_has_video</source>
+                <target>С видеоклип</target>
+            </trans-unit>
+            <trans-unit id="GP4H_YZ">
+                <source>label.social_calendar_media_play</source>
+                <target>Пускане на видеото</target>
+            </trans-unit>
+            <trans-unit id="ok5Kn2u">
+                <source>label.social_calendar_media_remove</source>
+                <target>Премахване на този медиен файл</target>
+            </trans-unit>
+            <trans-unit id="8DF.bv2">
+                <source>label.social_calendar_media_remove_confirm</source>
+                <target>Да се премахне ли този медиен файл от публикацията?</target>
+            </trans-unit>
+            <trans-unit id="I.gKrUL">
+                <source>label.social_calendar_media_zoom</source>
+                <target>Преглед в голям размер</target>
+            </trans-unit>
+            <trans-unit id="quz2fN2">
+                <source>label.social_calendar_month</source>
+                <target>Месец</target>
+            </trans-unit>
+            <trans-unit id="o6LGnzr">
+                <source>label.social_calendar_move_failed</source>
+                <target>Преместването не е запазено. Страницата ще се презареди.</target>
+            </trans-unit>
+            <trans-unit id="kH3__25">
+                <source>label.social_calendar_new</source>
+                <target>Нова публикация</target>
+            </trans-unit>
+            <trans-unit id="NUU5AmN">
+                <source>label.social_calendar_next</source>
+                <target>Напред</target>
+            </trans-unit>
+            <trans-unit id="7xBlqmM">
+                <source>label.social_calendar_open_failed</source>
+                <target>Тази публикация не можа да бъде отворена: може би междувременно е била изтрита.</target>
+            </trans-unit>
+            <trans-unit id="cr3425p">
+                <source>label.social_calendar_options_pending</source>
+                <target>Избор на настройките за %network% на екрана на публикацията</target>
+            </trans-unit>
+            <trans-unit id="m2MIvc9">
+                <source>label.social_calendar_panel_next</source>
+                <target>Следваща публикация от серията</target>
+            </trans-unit>
+            <trans-unit id="tHvvxwV">
+                <source>label.social_calendar_panel_previous</source>
+                <target>Предишна публикация от серията</target>
+            </trans-unit>
+            <trans-unit id="oZ_OaKV">
+                <source>label.social_calendar_plan</source>
+                <target>Препланиране</target>
+            </trans-unit>
+            <trans-unit id="mVWRLZ8">
+                <source>label.social_calendar_plan_at</source>
+                <target>Публикуване, планирано за</target>
+            </trans-unit>
+            <trans-unit id="x_A7kw0">
+                <source>label.social_calendar_previous</source>
+                <target>Назад</target>
+            </trans-unit>
+            <trans-unit id="S_ODLRf">
+                <source>label.social_calendar_retry</source>
+                <target>Повторно публикуване: %network%</target>
+            </trans-unit>
+            <trans-unit id="ceizl1c">
+                <source>label.social_calendar_retry_comment</source>
+                <target>Повторно изпращане на коментара: %network%</target>
+            </trans-unit>
+            <trans-unit id="rQdsc_U">
+                <source>label.social_calendar_retry_failed</source>
+                <target>Публикацията не можа да бъде изпратена повторно.</target>
+            </trans-unit>
+            <trans-unit id="3xEccVy">
+                <source>label.social_calendar_retry_nothing</source>
+                <target>Няма какво да се изпрати повторно в тази мрежа: презаредете страницата.</target>
+            </trans-unit>
+            <trans-unit id="IlTsjzj">
+                <source>label.social_calendar_retry_reshare</source>
+                <target>Повторно изпращане на споделянето: %network%</target>
+            </trans-unit>
+            <trans-unit id="rVjecu_">
+                <source>label.social_calendar_retry_story</source>
+                <target>Повторно изпращане на сторито: %network%</target>
+            </trans-unit>
+            <trans-unit id="Tbz6Hmi">
+                <source>label.social_calendar_save_networks</source>
+                <target>Запазване на мрежите</target>
+            </trans-unit>
+            <trans-unit id="D8RSkan">
+                <source>label.social_calendar_save_texts</source>
+                <target>Запазване на текстовете</target>
+            </trans-unit>
+            <trans-unit id="Oh3g0mi">
+                <source>label.social_calendar_series_view</source>
+                <target>Преглед на серията</target>
+            </trans-unit>
+            <trans-unit id="fjAINU5">
+                <source>label.social_calendar_shared_failed</source>
+                <target>Споделени календари, които не са прочетени: %count%</target>
+            </trans-unit>
+            <trans-unit id="Gtmv2ay">
+                <source>label.social_calendar_shared_invalid</source>
+                <target>Емисията на сайта %site% не може да се прочете</target>
+            </trans-unit>
+            <trans-unit id="Yhxhwl0">
+                <source>label.social_calendar_shared_malformed</source>
+                <target>Записът „%site%“ е без валиден адрес на емисия</target>
+            </trans-unit>
+            <trans-unit id="hr3egGJ">
+                <source>label.social_calendar_shared_refused</source>
+                <target>Календар на сайта %site%: адресът е отказан, поставете го отново, като го вземете от самия сайт</target>
+            </trans-unit>
+            <trans-unit id="1SxQDNO">
+                <source>label.social_calendar_shared_unreachable</source>
+                <target>Няма връзка с календара на сайта %site%</target>
+            </trans-unit>
+            <trans-unit id="q59uuo1">
+                <source>label.social_calendar_state_approved</source>
+                <target>Одобрена</target>
+            </trans-unit>
+            <trans-unit id="XoPg4k5">
+                <source>label.social_calendar_state_draft</source>
+                <target>За одобрение</target>
+            </trans-unit>
+            <trans-unit id="T6Xt2Wg">
+                <source>label.social_calendar_state_failed</source>
+                <target>Неуспешна</target>
+            </trans-unit>
+            <trans-unit id="gifHQBY">
+                <source>label.social_calendar_state_failed_on</source>
+                <target>Неуспешна: %networks%</target>
+            </trans-unit>
+            <trans-unit id="1FWwu6R">
+                <source>label.social_calendar_state_published</source>
+                <target>Публикувана</target>
+            </trans-unit>
+            <trans-unit id="yJ1wHuh">
+                <source>label.social_calendar_text_empty</source>
+                <target>текстът не може да бъде празен.</target>
+            </trans-unit>
+            <trans-unit id=".wi1q9a">
+                <source>label.social_calendar_text_refused</source>
+                <target>%network%: %reason%</target>
+            </trans-unit>
+            <trans-unit id="Ai8R5VZ">
+                <source>label.social_calendar_texts_failed</source>
+                <target>Текстовете не са запазени.</target>
+            </trans-unit>
+            <trans-unit id="PBdq0dl">
+                <source>label.social_calendar_texts_saved</source>
+                <target>Текстовете са запазени.</target>
+            </trans-unit>
+            <trans-unit id="zGk8.GX">
+                <source>label.social_calendar_today</source>
+                <target>Днес</target>
+            </trans-unit>
+            <trans-unit id="6sKyWv4">
+                <source>label.social_calendar_upload_refused</source>
+                <target>%name%: този файл не е нито изображение, нито видеоклип в приет формат, или не е получен изцяло. Не е добавено нищо.</target>
+            </trans-unit>
+            <trans-unit id="X6hDpRL">
+                <source>label.social_calendar_uploading</source>
+                <target>Качване…</target>
+            </trans-unit>
+            <trans-unit id="9cqH5Ke">
+                <source>label.social_calendar_week</source>
+                <target>Седмица</target>
+            </trans-unit>
+            <trans-unit id="J4QK2iR">
+                <source>label.social_connections</source>
+                <target>Свързани акаунти</target>
+            </trans-unit>
+            <trans-unit id="FPjmrw6">
+                <source>label.social_content_all_scopes</source>
+                <target>Всички категории</target>
+            </trans-unit>
+            <trans-unit id="hFURYrF">
+                <source>label.social_content_change</source>
+                <target>Смяна на съдържанието</target>
+            </trans-unit>
+            <trans-unit id="2RhuuI2">
+                <source>label.social_content_choose</source>
+                <target>Избор на това</target>
+            </trans-unit>
+            <trans-unit id="uLb8Dsy">
+                <source>label.social_content_none</source>
+                <target>Тук няма свободно съдържание.</target>
+            </trans-unit>
+            <trans-unit id=".AP7YxM">
+                <source>label.social_content_redraw</source>
+                <target>Изтегляне на друго</target>
+            </trans-unit>
+            <trans-unit id="CPMj.aO">
+                <source>label.social_drafts_due</source>
+                <target>Публикации през следващите 24 часа с мрежа, която още е в чернова: %count%</target>
+            </trans-unit>
+            <trans-unit id="yjMBwsH">
+                <source>label.social_drafts_review</source>
+                <target>Чернови за одобрение</target>
+            </trans-unit>
+            <trans-unit id="0fwXRbF">
+                <source>label.social_drafts_review_approve_all</source>
+                <target>Одобряване на всички (%count%)</target>
+            </trans-unit>
+            <trans-unit id="FJUYCpZ">
+                <source>label.social_drafts_review_approve_all_confirm</source>
+                <target>Да се одобрят ли черновите за периода (%count%), всяка за нейния момент?</target>
+            </trans-unit>
+            <trans-unit id="DM20_Gv">
+                <source>label.social_drafts_review_empty</source>
+                <target>Няма предстоящи публикации за този период.</target>
+            </trans-unit>
+            <trans-unit id="U0MrjEY">
+                <source>label.social_drafts_review_menu</source>
+                <target>Чернови за одобрение</target>
+            </trans-unit>
+            <trans-unit id="4x1kfEJ">
+                <source>label.social_drafts_review_period</source>
+                <target>От %from% до %until%: за одобрение – %to_approve%, одобрени – %approved%</target>
+            </trans-unit>
+            <trans-unit id="XGCvNAR">
+                <source>label.social_drafts_review_until</source>
+                <target>До</target>
+            </trans-unit>
+            <trans-unit id="FVl8DfW">
+                <source>label.social_drafts_review_until_submit</source>
+                <target>Показване</target>
+            </trans-unit>
+            <trans-unit id="Uh22XWf">
+                <source>label.social_highlight_day</source>
+                <target>Ден</target>
+            </trans-unit>
+            <trans-unit id="M0PKvaS">
+                <source>label.social_highlight_edit</source>
+                <target>Редактиране на акцента</target>
+            </trans-unit>
+            <trans-unit id="BFfb7um">
+                <source>label.social_highlight_instructions</source>
+                <target>Указания</target>
+            </trans-unit>
+            <trans-unit id="eLPze79">
+                <source>label.social_highlight_new</source>
+                <target>Добавяне на акцент</target>
+            </trans-unit>
+            <trans-unit id="YrmUdSx">
+                <source>label.social_highlight_title</source>
+                <target>Заглавие</target>
+            </trans-unit>
+            <trans-unit id="MgRvbn5">
+                <source>label.social_highlight_yearly</source>
+                <target>Всяка година</target>
+            </trans-unit>
+            <trans-unit id="wuRGyoM">
+                <source>label.social_highlights</source>
+                <target>Акценти</target>
+            </trans-unit>
+            <trans-unit id="Mo2pr83">
+                <source>label.social_highlights_none</source>
+                <target>Засега няма акценти.</target>
+            </trans-unit>
+            <trans-unit id="hqYGPbp">
+                <source>label.social_linkedin_page</source>
+                <target>Избор на страница в LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="XCvVrcB">
+                <source>label.social_linkedin_page_current</source>
+                <target>Текуща страница</target>
+            </trans-unit>
+            <trans-unit id="MBLODuu">
+                <source>label.social_linkedin_page_pick</source>
+                <target>Избор на тази страница</target>
+            </trans-unit>
+            <trans-unit id="Eyn1gXP">
+                <source>label.social_links</source>
+                <target>Социални мрежи</target>
+            </trans-unit>
+            <trans-unit id="WW4VPUW">
+                <source>label.social_links_none</source>
+                <target>Засега няма линкове</target>
+            </trans-unit>
+            <trans-unit id="w1pJ779">
+                <source>label.social_media_alt</source>
+                <target>Описание (алтернативен текст)</target>
+            </trans-unit>
+            <trans-unit id="Z_lnag3">
+                <source>label.social_media_file</source>
+                <target>Файл</target>
+            </trans-unit>
+            <trans-unit id="CbaMOYf">
+                <source>label.social_media_image_too_big</source>
+                <target>снимка надвишава %max% MB</target>
+            </trans-unit>
+            <trans-unit id="bJsgnXw">
+                <source>label.social_media_network</source>
+                <target>Мрежа</target>
+            </trans-unit>
+            <trans-unit id="DDIce8Y">
+                <source>label.social_media_network_all</source>
+                <target>Всички мрежи</target>
+            </trans-unit>
+            <trans-unit id="LLCgoW3">
+                <source>label.social_media_network_unticked</source>
+                <target>вече не е отметната</target>
+            </trans-unit>
+            <trans-unit id="f6SQAxN">
+                <source>label.social_media_no_mix</source>
+                <target>снимки и видеоклип не могат да бъдат в една публикация</target>
+            </trans-unit>
+            <trans-unit id="yL9PkO5">
+                <source>label.social_media_no_video</source>
+                <target>не приема видеоклипове</target>
+            </trans-unit>
+            <trans-unit id="jAaAgEa">
+                <source>label.social_media_one_video</source>
+                <target>само един видеоклип на публикация</target>
+            </trans-unit>
+            <trans-unit id="dEEIWOF">
+                <source>label.social_media_pick</source>
+                <target>Добавяне от сайта</target>
+            </trans-unit>
+            <trans-unit id="feTTKlo">
+                <source>label.social_media_pick_none</source>
+                <target>Няма медийни файлове.</target>
+            </trans-unit>
+            <trans-unit id="t3sCURf">
+                <source>label.social_media_pick_search</source>
+                <target>Търсене по заглавие</target>
+            </trans-unit>
+            <trans-unit id="4iYsdqL">
+                <source>label.social_media_pick_submit</source>
+                <target>Добавяне към публикацията</target>
+            </trans-unit>
+            <trans-unit id="wtfHnvu">
+                <source>label.social_media_position</source>
+                <target>Ред</target>
+            </trans-unit>
+            <trans-unit id="R0yQQrM">
+                <source>label.social_media_required</source>
+                <target>снимка или видеоклип е задължителен</target>
+            </trans-unit>
+            <trans-unit id="QH5X4ep">
+                <source>label.social_media_too_many</source>
+                <target>най-много %max% снимки</target>
+            </trans-unit>
+            <trans-unit id="RuMGVAu">
+                <source>label.social_media_video_required</source>
+                <target>Тази мрежа приема само видеоклипове: добавете видеоклип към публикацията.</target>
+            </trans-unit>
+            <trans-unit id="kXejKxZ">
+                <source>label.social_media_video_too_big</source>
+                <target>видеоклипът надвишава %max% MB</target>
+            </trans-unit>
+            <trans-unit id="U70TJeB">
+                <source>label.social_media_video_too_long</source>
+                <target>видеоклипът трае повече от %max% мин.</target>
+            </trans-unit>
+            <trans-unit id="aFKhq.k">
+                <source>label.social_media_video_too_short</source>
+                <target>видеоклипът трае по-малко от %min% сек.</target>
+            </trans-unit>
+            <trans-unit id="Ehl11pZ">
+                <source>label.social_media_video_type</source>
+                <target>приемат се видеоклипове само във формат %types%</target>
+            </trans-unit>
+            <trans-unit id="kbi4aVg">
+                <source>label.social_meta_page</source>
+                <target>Избор на страницата</target>
+            </trans-unit>
+            <trans-unit id="ywnN0CZ">
+                <source>label.social_meta_page_current</source>
+                <target>Текуща страница</target>
+            </trans-unit>
+            <trans-unit id="Q9Z8sF0">
+                <source>label.social_meta_page_instagram_linked</source>
+                <target>Свързан професионален акаунт в Instagram</target>
+            </trans-unit>
+            <trans-unit id="O.QWmc1">
+                <source>label.social_meta_page_pick</source>
+                <target>Избор на тази страница</target>
+            </trans-unit>
+            <trans-unit id="L3B3.jU">
+                <source>label.social_pinterest_board</source>
+                <target>Избор на табло в Pinterest</target>
+            </trans-unit>
+            <trans-unit id="Ic7_UrU">
+                <source>label.social_pinterest_board_current</source>
+                <target>Текущо табло</target>
+            </trans-unit>
+            <trans-unit id="iLpaHNv">
+                <source>label.social_pinterest_board_pick</source>
+                <target>Избор на това табло</target>
+            </trans-unit>
+            <trans-unit id="z6GkQvQ">
+                <source>label.social_plan_tone</source>
+                <target>Тон</target>
+            </trans-unit>
+            <trans-unit id="yn8Otuj">
+                <source>label.social_plan_tone_none</source>
+                <target>Няма зададен тон: той се настройва в конфигурацията на сайта (social-ai-guidelines).</target>
+            </trans-unit>
+            <trans-unit id="tiqhi.Y">
+                <source>label.social_post</source>
+                <target>Публикация</target>
+            </trans-unit>
+            <trans-unit id="cCYS3xz">
+                <source>label.social_post_approve</source>
+                <target>Одобряване</target>
+            </trans-unit>
+            <trans-unit id="1K_xpba">
+                <source>label.social_post_comment</source>
+                <target>Първи коментар</target>
+            </trans-unit>
+            <trans-unit id="BDnUgUx">
+                <source>label.social_post_created_at</source>
+                <target>Подготвена на</target>
+            </trans-unit>
+            <trans-unit id="SKEd7Fa">
+                <source>label.social_post_failed_help</source>
+                <target>Отказана от мрежата: %error%</target>
+            </trans-unit>
+            <trans-unit id="2vvsd7Y">
+                <source>label.social_post_locale</source>
+                <target>Език</target>
+            </trans-unit>
+            <trans-unit id="3pF3BRH">
+                <source>label.social_post_medias</source>
+                <target>Снимки и видеоклипове</target>
+            </trans-unit>
+            <trans-unit id="kXR9uwq">
+                <source>label.social_post_minute_held</source>
+                <target>Този момент вече е зает от „%title%“: две публикации никога не излизат в една и съща минута.</target>
+            </trans-unit>
+            <trans-unit id="6O9YNYV">
+                <source>label.social_post_networks</source>
+                <target>Мрежи</target>
+            </trans-unit>
+            <trans-unit id=".4ENbZd">
+                <source>label.social_post_planned_at</source>
+                <target>Планирана за</target>
+            </trans-unit>
+            <trans-unit id="1wEVf6X">
+                <source>label.social_post_prepare</source>
+                <target>Подготовка</target>
+            </trans-unit>
+            <trans-unit id="Ajfb2GE">
+                <source>label.social_post_prepare_url</source>
+                <target>От адрес</target>
+            </trans-unit>
+            <trans-unit id="0b4w2zz">
+                <source>label.social_post_publish</source>
+                <target>Публикуване</target>
+            </trans-unit>
+            <trans-unit id="dW0chIk">
+                <source>label.social_post_repost_help</source>
+                <target>Споделя повторно публикацията на акаунта %account%, която съдържа линка на тази публикация: този текст никога не се изпраща.</target>
+            </trans-unit>
+            <trans-unit id="pvdNhMC">
+                <source>label.social_post_reshare</source>
+                <target>Повторно споделяне в моя профил</target>
+            </trans-unit>
+            <trans-unit id="k5F77xT">
+                <source>label.social_post_retry</source>
+                <target>Повторно изпращане на публикацията</target>
+            </trans-unit>
+            <trans-unit id="kOWAu6X">
+                <source>label.social_post_retry_edit</source>
+                <target>Отваряне за поправка</target>
+            </trans-unit>
+            <trans-unit id="Xl5hMfH">
+                <source>label.social_post_retry_none</source>
+                <target>Никоя мрежа не я е отказала: няма какво да се изпрати повторно.</target>
+            </trans-unit>
+            <trans-unit id="mOYoCdT">
+                <source>label.social_post_retry_submit</source>
+                <target>Повторно изпращане сега</target>
+            </trans-unit>
+            <trans-unit id="bFuD5Vi">
+                <source>label.social_post_send_on</source>
+                <target>Публикуване в</target>
+            </trans-unit>
+            <trans-unit id="3sXk__W">
+                <source>label.social_post_status_approved</source>
+                <target>Одобрена</target>
+            </trans-unit>
+            <trans-unit id="NEMzvnD">
+                <source>label.social_post_status_draft</source>
+                <target>Чернова</target>
+            </trans-unit>
+            <trans-unit id="tucv7yH">
+                <source>label.social_post_status_failed</source>
+                <target>Неуспешна</target>
+            </trans-unit>
+            <trans-unit id="1TUVASP">
+                <source>label.social_post_status_published</source>
+                <target>Публикувана</target>
+            </trans-unit>
+            <trans-unit id="LOFdBAg">
+                <source>label.social_post_story</source>
+                <target>И като стори</target>
+            </trans-unit>
+            <trans-unit id="dlGt4a2">
+                <source>label.social_post_text</source>
+                <target>Текст</target>
+            </trans-unit>
+            <trans-unit id="HcZTdf9">
+                <source>label.social_post_text_help</source>
+                <target>Най-много %max% знака.</target>
+            </trans-unit>
+            <trans-unit id="bn7.hzs">
+                <source>label.social_post_title</source>
+                <target>Съдържание</target>
+            </trans-unit>
+            <trans-unit id="3.CrzT8">
+                <source>label.social_post_unapprove</source>
+                <target>Връщане в чернова</target>
+            </trans-unit>
+            <trans-unit id="L40zOCk">
+                <source>label.social_post_url</source>
+                <target>Адрес</target>
+            </trans-unit>
+            <trans-unit id="ie73Hib">
+                <source>label.social_posts</source>
+                <target>Публикации</target>
+            </trans-unit>
+            <trans-unit id="BOri2_L">
+                <source>label.social_sample_review_answered_author</source>
+                <target>Надя Бертомьо</target>
+            </trans-unit>
+            <trans-unit id="lnVv1gI">
+                <source>label.social_sample_review_answered_comment</source>
+                <target>Попаднахме на тях случайно, докато минавахме оттам, и много се радваме, че спряхме. Отделиха време да ни обяснят всичко, без да ни притискат да купуваме.</target>
+            </trans-unit>
+            <trans-unit id="Bbw1Ga1">
+                <source>label.social_sample_review_answered_reply</source>
+                <target>Благодарим, Надя, ще се радваме да се видим отново. Минете, когато пожелаете, дори и без да купувате нищо.</target>
+            </trans-unit>
+            <trans-unit id="gAkADpU">
+                <source>label.social_sample_review_waiting_author</source>
+                <target>Тиери Комбаз</target>
+            </trans-unit>
+            <trans-unit id="LlZoHrF">
+                <source>label.social_sample_review_waiting_comment</source>
+                <target>Работата е сериозна, нямам забележки. Паркирането отпред обаче е трудно в събота.</target>
+            </trans-unit>
+            <trans-unit id="xyJjbQD">
+                <source>label.social_series_all_sources</source>
+                <target>Съдържание на сайта</target>
+            </trans-unit>
+            <trans-unit id="_olmR8R">
+                <source>label.social_series_count</source>
+                <target>Брой публикации</target>
+            </trans-unit>
+            <trans-unit id="P.6OKDc">
+                <source>label.social_series_delete</source>
+                <target>Изтриване на серията</target>
+            </trans-unit>
+            <trans-unit id="NMEQBct">
+                <source>label.social_series_frequency</source>
+                <target>Честота</target>
+            </trans-unit>
+            <trans-unit id="oCTC_nE">
+                <source>label.social_series_frequency_days</source>
+                <target>На всеки N дни</target>
+            </trans-unit>
+            <trans-unit id="rNFxPxN">
+                <source>label.social_series_frequency_month</source>
+                <target>Всеки месец</target>
+            </trans-unit>
+            <trans-unit id="OA845Cz">
+                <source>label.social_series_frequency_weekdays</source>
+                <target>Определени дни от седмицата</target>
+            </trans-unit>
+            <trans-unit id="LZyHW4t">
+                <source>label.social_series_generate</source>
+                <target>Създаване на серия</target>
+            </trans-unit>
+            <trans-unit id="D1GuluD">
+                <source>label.social_series_interval</source>
+                <target>На всеки</target>
+            </trans-unit>
+            <trans-unit id="7rBrUdC">
+                <source>label.social_series_media</source>
+                <target>Снимка или видеоклип</target>
+            </trans-unit>
+            <trans-unit id="Iq_6JNH">
+                <source>label.social_series_mode</source>
+                <target>Текстове</target>
+            </trans-unit>
+            <trans-unit id="W_3Bcge">
+                <source>label.social_series_mode_ai</source>
+                <target>Написани от ИИ по дадено указание</target>
+            </trans-unit>
+            <trans-unit id="HFEEXZa">
+                <source>label.social_series_mode_source</source>
+                <target>Следващото съдържание на сайта (галерия, страници…)</target>
+            </trans-unit>
+            <trans-unit id="Sm7UvXD">
+                <source>label.social_series_mode_text</source>
+                <target>Един и същ текст за всички</target>
+            </trans-unit>
+            <trans-unit id="UI867RG">
+                <source>label.social_series_prolong</source>
+                <target>Удължаване на серията</target>
+            </trans-unit>
+            <trans-unit id="hCTzTyg">
+                <source>label.social_series_review_all</source>
+                <target>Всички (%count%)</target>
+            </trans-unit>
+            <trans-unit id="T.CHxdk">
+                <source>label.social_series_review_approve_picked</source>
+                <target>Одобряване на избраното</target>
+            </trans-unit>
+            <trans-unit id="faaOpFd">
+                <source>label.social_series_review_approved</source>
+                <target>Одобрени (%count%)</target>
+            </trans-unit>
+            <trans-unit id="KlrVFwi">
+                <source>label.social_series_review_approved_button</source>
+                <target>Одобрена</target>
+            </trans-unit>
+            <trans-unit id="YJGoSRF">
+                <source>label.social_series_review_empty</source>
+                <target>Няма предстоящи публикации в тази серия.</target>
+            </trans-unit>
+            <trans-unit id="tJaYuhR">
+                <source>label.social_series_review_ended</source>
+                <target>Приключили серии (%count%)</target>
+            </trans-unit>
+            <trans-unit id="d35TKuO">
+                <source>label.social_series_review_ended_at</source>
+                <target>приключила на %date%</target>
+            </trans-unit>
+            <trans-unit id="kVjSgHZ">
+                <source>label.social_series_review_last</source>
+                <target>Последна публикация на %date%</target>
+            </trans-unit>
+            <trans-unit id="B075NnB">
+                <source>label.social_series_review_menu</source>
+                <target>Серии</target>
+            </trans-unit>
+            <trans-unit id="Uhp7wZ6">
+                <source>label.social_series_review_no_image</source>
+                <target>Без изображение</target>
+            </trans-unit>
+            <trans-unit id="5ej7CCE">
+                <source>label.social_series_review_others</source>
+                <target>Текущи серии</target>
+            </trans-unit>
+            <trans-unit id="mNaPyds">
+                <source>label.social_series_review_pick</source>
+                <target>Избиране на „%title%“</target>
+            </trans-unit>
+            <trans-unit id="vQDK.B_">
+                <source>label.social_series_review_pick_all</source>
+                <target>Избиране на всички</target>
+            </trans-unit>
+            <trans-unit id="Rfyxs7q">
+                <source>label.social_series_review_repost</source>
+                <target>Повторно споделяне от акаунта %account%</target>
+            </trans-unit>
+            <trans-unit id="ZZMxgeB">
+                <source>label.social_series_review_skipped</source>
+                <target>Публикации, които вече не са предстоящи чернови и са оставени без промяна: %count%.</target>
+            </trans-unit>
+            <trans-unit id="jgSzGJ0">
+                <source>label.social_series_review_text</source>
+                <target>Текст на серията, използван за всяка публикация</target>
+            </trans-unit>
+            <trans-unit id="c6beyQV">
+                <source>label.social_series_review_to_approve</source>
+                <target>За одобрение (%count%)</target>
+            </trans-unit>
+            <trans-unit id="qCi9qFI">
+                <source>label.social_series_sources</source>
+                <target>Съдържание</target>
+            </trans-unit>
+            <trans-unit id="IfcRk0.">
+                <source>label.social_series_start</source>
+                <target>Първа публикация</target>
+            </trans-unit>
+            <trans-unit id="qsVRukQ">
+                <source>label.social_series_story</source>
+                <target>И като стори</target>
+            </trans-unit>
+            <trans-unit id="UKWcsrC">
+                <source>label.social_series_submit</source>
+                <target>Създаване на черновите</target>
+            </trans-unit>
+            <trans-unit id="i7_9dBk">
+                <source>label.social_series_text</source>
+                <target>Текст или указание</target>
+            </trans-unit>
+            <trans-unit id="tZ0rqIs">
+                <source>label.social_series_text_required</source>
+                <target>Напишете текста или указанието.</target>
+            </trans-unit>
+            <trans-unit id="q8ovzU6">
+                <source>label.social_series_weekday_1</source>
+                <target>понеделник</target>
+            </trans-unit>
+            <trans-unit id="SWNLeBx">
+                <source>label.social_series_weekday_2</source>
+                <target>вторник</target>
+            </trans-unit>
+            <trans-unit id="bt1UcVO">
+                <source>label.social_series_weekday_3</source>
+                <target>сряда</target>
+            </trans-unit>
+            <trans-unit id=".htUwlJ">
+                <source>label.social_series_weekday_4</source>
+                <target>четвъртък</target>
+            </trans-unit>
+            <trans-unit id="mSnumel">
+                <source>label.social_series_weekday_5</source>
+                <target>петък</target>
+            </trans-unit>
+            <trans-unit id="eoBgU68">
+                <source>label.social_series_weekday_6</source>
+                <target>събота</target>
+            </trans-unit>
+            <trans-unit id="OCRQTTx">
+                <source>label.social_series_weekday_7</source>
+                <target>неделя</target>
+            </trans-unit>
+            <trans-unit id="ax51BiJ">
+                <source>label.social_series_weekdays</source>
+                <target>Дни</target>
+            </trans-unit>
+            <trans-unit id="6prrGwu">
+                <source>label.social_series_weekdays_required</source>
+                <target>Отметнете поне един ден от седмицата.</target>
+            </trans-unit>
+            <trans-unit id="vTSiaj4">
+                <source>label.social_slot_clash</source>
+                <target>Същата минута като: %slots%</target>
+            </trans-unit>
+            <trans-unit id="tIiuu1x">
+                <source>label.social_slot_edit</source>
+                <target>Редактиране на часовия интервал</target>
+            </trans-unit>
+            <trans-unit id="EM5JfCR">
+                <source>label.social_slot_instructions</source>
+                <target>Указания</target>
+            </trans-unit>
+            <trans-unit id="EgHh_wY">
+                <source>label.social_slot_key</source>
+                <target>Ключ за импортиране</target>
+            </trans-unit>
+            <trans-unit id="0sfUu_U">
+                <source>label.social_slot_label</source>
+                <target>Име на часовия интервал</target>
+            </trans-unit>
+            <trans-unit id="c1ew3Vg">
+                <source>label.social_slot_missing</source>
+                <target>Избраната честота изисква това поле.</target>
+            </trans-unit>
+            <trans-unit id="DbfLLYb">
+                <source>label.social_slot_month_day</source>
+                <target>Ден от месеца</target>
+            </trans-unit>
+            <trans-unit id="zeuWXNa">
+                <source>label.social_slot_month_day_short</source>
+                <target>ден %day% от месеца</target>
+            </trans-unit>
+            <trans-unit id="K3LNbJD">
+                <source>label.social_slot_new</source>
+                <target>Нов часови интервал</target>
+            </trans-unit>
+            <trans-unit id="FDeiXkb">
+                <source>label.social_slot_pace</source>
+                <target>Честота</target>
+            </trans-unit>
+            <trans-unit id="gtCl62r">
+                <source>label.social_slot_pace_fortnight</source>
+                <target>През седмица</target>
+            </trans-unit>
+            <trans-unit id="dDaQZPV">
+                <source>label.social_slot_pace_month_day</source>
+                <target>Веднъж месечно, на определена дата</target>
+            </trans-unit>
+            <trans-unit id="gZUmcel">
+                <source>label.social_slot_pace_month_rank</source>
+                <target>Веднъж месечно, по ред в месеца</target>
+            </trans-unit>
+            <trans-unit id="RaGID0E">
+                <source>label.social_slot_pace_week</source>
+                <target>Всяка седмица</target>
+            </trans-unit>
+            <trans-unit id="cJ8I9kO">
+                <source>label.social_slot_rank</source>
+                <target>Ред в месеца</target>
+            </trans-unit>
+            <trans-unit id="WOG4hXo">
+                <source>label.social_slot_rank_1</source>
+                <target>Първи</target>
+            </trans-unit>
+            <trans-unit id="D5algYP">
+                <source>label.social_slot_rank_2</source>
+                <target>Втори</target>
+            </trans-unit>
+            <trans-unit id="D5aUYmt">
+                <source>label.social_slot_rank_3</source>
+                <target>Трети</target>
+            </trans-unit>
+            <trans-unit id="Q7NTxkM">
+                <source>label.social_slot_rank_4</source>
+                <target>Четвърти</target>
+            </trans-unit>
+            <trans-unit id="5x5ZV7K">
+                <source>label.social_slot_rank_last</source>
+                <target>Последен</target>
+            </trans-unit>
+            <trans-unit id="Ezf3G30">
+                <source>label.social_slot_series</source>
+                <target>Серия, удължавана в този часови интервал</target>
+            </trans-unit>
+            <trans-unit id="OnesdLu">
+                <source>label.social_slot_starts_on</source>
+                <target>Първа седмица</target>
+            </trans-unit>
+            <trans-unit id="ufaZLKK">
+                <source>label.social_slot_time</source>
+                <target>Час</target>
+            </trans-unit>
+            <trans-unit id="AKl_Ij9">
+                <source>label.social_slot_weekday</source>
+                <target>Ден</target>
+            </trans-unit>
+            <trans-unit id="y57XJtU">
+                <source>label.social_slots</source>
+                <target>Комуникационен план</target>
+            </trans-unit>
+            <trans-unit id="GD6uz0h">
+                <source>label.social_slots_none</source>
+                <target>Засега няма часови интервали: добавете първия чрез формуляра.</target>
+            </trans-unit>
+            <trans-unit id="auiEfOB">
+                <source>label.social_slots_off</source>
+                <target>Чернови извън часовите интервали: %count%</target>
+            </trans-unit>
+            <trans-unit id="zJXlNFv">
+                <source>label.social_slots_on</source>
+                <target>Черновите са в своите часови интервали</target>
+            </trans-unit>
+            <trans-unit id="caT4.08">
+                <source>label.social_slots_relay</source>
+                <target>Пренасяне на черновите в интервалите</target>
+            </trans-unit>
+            <trans-unit id="eO1TOZd">
+                <source>label.social_slots_series</source>
+                <target>Серии, удължавани по часовите интервали</target>
+            </trans-unit>
+            <trans-unit id="OHJ769G">
+                <source>label.social_tiktok_brand_content</source>
+                <target>Брандирано съдържание</target>
+            </trans-unit>
+            <trans-unit id="PZCutA0">
+                <source>label.social_tiktok_brand_organic</source>
+                <target>Вашата марка</target>
+            </trans-unit>
+            <trans-unit id="u4DoElc">
+                <source>label.social_tiktok_branded_private</source>
+                <target>Брандираното съдържание не може да бъде лично в TikTok.</target>
+            </trans-unit>
+            <trans-unit id="Pk9awg.">
+                <source>label.social_tiktok_cannot_post</source>
+                <target>В момента TikTok не позволява публикуване в този акаунт: %error%</target>
+            </trans-unit>
+            <trans-unit id="TQSdAwx">
+                <source>label.social_tiktok_comment</source>
+                <target>Разрешаване на коментарите</target>
+            </trans-unit>
+            <trans-unit id="RXOUwnj">
+                <source>label.social_tiktok_commercial</source>
+                <target>Оповестяване на търговско съдържание</target>
+            </trans-unit>
+            <trans-unit id="8bqQfDZ">
+                <source>label.social_tiktok_commercial_required</source>
+                <target>Посочете „Вашата марка“, „Брандирано съдържание“ или и двете, или махнете отметката от „Оповестяване на търговско съдържание“.</target>
+            </trans-unit>
+            <trans-unit id="2PtEV.F">
+                <source>label.social_tiktok_consent</source>
+                <target>С публикуването приемам &lt;a href="%music%" target="_blank" rel="noopener noreferrer"&gt;Music Usage Confirmation&lt;/a&gt; на TikTok, а за брандирано съдържание – и &lt;a href="%branded%" target="_blank" rel="noopener noreferrer"&gt;Branded Content Policy&lt;/a&gt;.</target>
+            </trans-unit>
+            <trans-unit id="ymVqNgY">
+                <source>label.social_tiktok_consent_required</source>
+                <target>Отметнете съгласието за TikTok.</target>
+            </trans-unit>
+            <trans-unit id="ErsI2fh">
+                <source>label.social_tiktok_duet</source>
+                <target>Разрешаване на дуетите</target>
+            </trans-unit>
+            <trans-unit id="BHTiLZZ">
+                <source>label.social_tiktok_options</source>
+                <target>Настройки за TikTok</target>
+            </trans-unit>
+            <trans-unit id="Bni75m3">
+                <source>label.social_tiktok_privacy</source>
+                <target>Кой може да вижда този видеоклип</target>
+            </trans-unit>
+            <trans-unit id="WmyP1L3">
+                <source>label.social_tiktok_privacy_follower_of_creator</source>
+                <target>Последователи</target>
+            </trans-unit>
+            <trans-unit id="xNEDPdU">
+                <source>label.social_tiktok_privacy_mutual_follow_friends</source>
+                <target>Приятели</target>
+            </trans-unit>
+            <trans-unit id="6tBajV6">
+                <source>label.social_tiktok_privacy_pick</source>
+                <target>Избор…</target>
+            </trans-unit>
+            <trans-unit id="JwGpP59">
+                <source>label.social_tiktok_privacy_public_to_everyone</source>
+                <target>Всички</target>
+            </trans-unit>
+            <trans-unit id="SEvvsxi">
+                <source>label.social_tiktok_privacy_required</source>
+                <target>Изберете кой може да вижда видеоклипа в TikTok.</target>
+            </trans-unit>
+            <trans-unit id="lqqTDCI">
+                <source>label.social_tiktok_privacy_self_only</source>
+                <target>Само аз</target>
+            </trans-unit>
+            <trans-unit id="Uyi0lAE">
+                <source>label.social_tiktok_privacy_unavailable</source>
+                <target>Акаунтът в TikTok вече не предлага тази настройка за поверителност: изберете друга.</target>
+            </trans-unit>
+            <trans-unit id="IeKT3He">
+                <source>label.social_tiktok_stitch</source>
+                <target>Разрешаване на съединяването (Stitch)</target>
+            </trans-unit>
+            <trans-unit id="8gwiHSV">
+                <source>label.social_tiktok_video_too_long</source>
+                <target>Този акаунт в TikTok приема видеоклипове до %max% секунди.</target>
+            </trans-unit>
+            <trans-unit id="jSl6lvB">
+                <source>label.social_youtube_kids</source>
+                <target>Видеоклип, създаден за деца</target>
+            </trans-unit>
+            <trans-unit id="nxxT0SP">
+                <source>label.social_youtube_kids_default_no</source>
+                <target>Настройка на сайта: не</target>
+            </trans-unit>
+            <trans-unit id="EGasBmz">
+                <source>label.social_youtube_kids_default_yes</source>
+                <target>Настройка на сайта: да</target>
+            </trans-unit>
+            <trans-unit id="yfl7BhB">
+                <source>label.social_youtube_kids_no</source>
+                <target>Не, предназначен е за възрастни</target>
+            </trans-unit>
+            <trans-unit id="Q71O6VX">
+                <source>label.social_youtube_kids_yes</source>
+                <target>Да, предназначен е за деца</target>
+            </trans-unit>
+            <trans-unit id="YcB96RE">
+                <source>label.social_youtube_options</source>
+                <target>Настройки за YouTube</target>
+            </trans-unit>
+            <trans-unit id="XWMpUxP">
+                <source>label.style</source>
+                <target>Стил</target>
+            </trans-unit>
+            <trans-unit id="kOYnrgC">
+                <source>label.style_preview</source>
+                <target>Преглед</target>
+            </trans-unit>
+            <trans-unit id="mcQ1Bzu">
+                <source>label.url</source>
+                <target>URL адрес</target>
+            </trans-unit>
+            <trans-unit id="rau13w0">
+                <source>review.google_authorization_refused</source>
+                <target>Разрешението от Google беше отказано.</target>
+            </trans-unit>
+            <trans-unit id="R5rv6GX">
+                <source>review.google_connected</source>
+                <target>Сайтът е свързан с Google: отзивите ще се импортират при следващото синхронизиране.</target>
+            </trans-unit>
+            <trans-unit id="TQ449uD">
+                <source>review.google_not_configured</source>
+                <target>Първо въведете идентификатора и тайния ключ на OAuth клиента на Google.</target>
+            </trans-unit>
+            <trans-unit id="Vbjyj2g">
+                <source>review.google_state_mismatch</source>
+                <target>Свързването с Google беше прекъснато: започнете го отново от таблото.</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

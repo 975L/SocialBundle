@@ -176,7 +176,7 @@
             </trans-unit>
             <trans-unit id="6xgYazB">
                 <source>description.guided_step_social_google_prerequisites</source>
-                <target>Ta pierwsza część odbywa się w Google i trwa od 7 do 10 dni roboczych: dostęp do API Business Profile, a potem publikacja aplikacji OAuth. Instrukcja pomocy „Wyświetlanie opinii Google o firmie” podaje linki i dokładną kolejność. Wróć tutaj po uzyskaniu dostępu.</target>
+                <target>Ta pierwsza część odbywa się w Google i trwa od 7 do 10 dni roboczych: dostęp do API Business Profile, a potem publikacja aplikacji OAuth. Instrukcja pomocy „Pokaż opinie Google o swojej firmie” podaje linki i dokładną kolejność. Wróć tutaj po uzyskaniu dostępu.</target>
             </trans-unit>
             <trans-unit id="cFM7OuY">
                 <source>description.guided_step_social_google_reply</source>

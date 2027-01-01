@@ -1,0 +1,527 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="hr" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="ynVdtEb">
+                <source>description.social_ai_guidelines</source>
+                <target>Što AI web-mjesta treba znati da bi pisao vaše objave: publika, ton, emotikoni, riječi koje treba izbjegavati. Koristi se ključem za preoblikovanje teksta; bez ključa objave piše gornji predložak teksta.</target>
+            </trans-unit>
+            <trans-unit id="kmlwOk1">
+                <source>description.social_bluesky_handle</source>
+                <target>Identifikator računa na kojem se objavljuje, na primjer exemple.bsky.social.</target>
+            </trans-unit>
+            <trans-unit id="cjp8vim">
+                <source>description.social_bluesky_label</source>
+                <target>Oznaka koju nosi svaka objava na Blueskyju kako bi je aplikacije zamutile onima koji takav sadržaj ne žele: none (bez oznake), sexual (sugestivno), nudity (golotinja), porn (pornografski) ili graphic-media (nasilno ili uznemirujuće). Pravila Blueskyja zahtijevaju je za sadržaj za odrasle.</target>
+            </trans-unit>
+            <trans-unit id="LYr0t5Y">
+                <source>description.social_bluesky_oauth_key</source>
+                <target>Web-mjesto ga stvara pri prvom povezivanju. Ako ga promijenite, Bluesky treba ponovno povezati.</target>
+            </trans-unit>
+            <trans-unit id="4Q5pl6G">
+                <source>description.social_bluesky_oauth_session</source>
+                <target>Popunjava je „Poveži” na pločici „Bluesky” na zaslonu „Povezani računi”, nikad se ne upisuje ručno. Ako je ispraznite, račun se odspaja.</target>
+            </trans-unit>
+            <trans-unit id="r0wZwja">
+                <source>description.social_calendar_hour_end</source>
+                <target>Sat na dnu rešetke tjednog prikaza (zadano 23). Objava izvan tih sati prikazuje se na rubu rešetke.</target>
+            </trans-unit>
+            <trans-unit id="lp2codY">
+                <source>description.social_calendar_hour_start</source>
+                <target>Sat na vrhu rešetke tjednog prikaza (zadano 6).</target>
+            </trans-unit>
+            <trans-unit id="qEOm5mf">
+                <source>description.social_calendar_ics_token</source>
+                <target>Tajni dio adrese iCal kanala objava, stvara se ili obnavlja iz kalendara. Prazno: nema kanala.</target>
+            </trans-unit>
+            <trans-unit id="MS1ymuK">
+                <source>description.social_calendar_shared_feeds</source>
+                <target>Druga web-mjesta koja objavljuju na istim računima, u JSON-u: {"Naziv": "adresa njegova iCal kanala"}. Njihove se objave u kalendaru prikazuju sivo i dodaju se kanalu ovog web-mjesta.</target>
+            </trans-unit>
+            <trans-unit id="7bNFF92">
+                <source>description.social_comments_alert_days</source>
+                <target>Broj dana tijekom kojih se komentari na objavu prate, svaka tri sata, na Blueskyju, Instagramu i YouTubeu: poruka e-pošte na „email-to” javlja nove. 0 ne prati ništa.</target>
+            </trans-unit>
+            <trans-unit id="qi3JaGX">
+                <source>description.social_enable_share_buttons</source>
+                <target>Automatski prikazuje gumbe za dijeljenje na svakoj stranici (postavke su u „Gumbi za dijeljenje”).</target>
+            </trans-unit>
+            <trans-unit id="TELuAM2">
+                <source>description.social_google_business_account_id</source>
+                <target>Račun Google Business Profile kojem pripada profil, odabran nakon povezivanja.</target>
+            </trans-unit>
+            <trans-unit id="E7lJkTq">
+                <source>description.social_google_business_location_id</source>
+                <target>Poslovni profil čije se recenzije uvoze, odabran nakon povezivanja.</target>
+            </trans-unit>
+            <trans-unit id="R3dEfsB">
+                <source>description.social_google_listing_url</source>
+                <target>Javna adresa profila, na primjer https://www.google.com/maps?cid=... (objavljena kao sameAs u bloku s podacima za kontakt povezuje web-mjesto i profil kao jednu tvrtku), a prikazuje se kao zadnja među poveznicama na društvene mreže.</target>
+            </trans-unit>
+            <trans-unit id="3Uz1NWR">
+                <source>description.social_google_oauth_client_id</source>
+                <target>OAuth identifikator klijenta stvoren u konzoli Google Cloud.</target>
+            </trans-unit>
+            <trans-unit id="pgmScSU">
+                <source>description.social_google_oauth_client_secret</source>
+                <target>OAuth tajni ključ klijenta uz gornji identifikator.</target>
+            </trans-unit>
+            <trans-unit id="5Phnt3P">
+                <source>description.social_google_oauth_refresh_token</source>
+                <target>Token dobiven pri povezivanju s Googleom; ako ga zamijenite, uvoz recenzija se prekida.</target>
+            </trans-unit>
+            <trans-unit id="00x9orl">
+                <source>description.social_image_format</source>
+                <target>framed: slika kakva jest, uokvirena samo za mrežu kojoj je to potrebno (Instagram). square: isti kvadrat 1080 x 1080 na svim mrežama, sa slikom u sredini na boji pozadine web-mjesta.</target>
+            </trans-unit>
+            <trans-unit id="70DFApE">
+                <source>description.social_instagram_access_token</source>
+                <target>Popunjava se povezivanjem na pločici „Instagram bez Stranice” na zaslonu „Povezani računi”, a svake ga noći obnavlja c975l:social:instagram:refresh. Vrijedi 60 dana. Kad je popunjen, objave idu na taj račun umjesto na račun povezan sa Stranicom.</target>
+            </trans-unit>
+            <trans-unit id="bjTI92W">
+                <source>description.social_instagram_app_id</source>
+                <target>Instagram ID aplikacije prikazan pod „Postavljanje API-ja s prijavom putem Instagrama” u Meta aplikaciji, s URI-jem za preusmjeravanje /social/instagram/callback ovog web-mjesta. Samo za račun bez Facebook Stranice.</target>
+            </trans-unit>
+            <trans-unit id="y1sdAol">
+                <source>description.social_instagram_app_secret</source>
+                <target>Tajni ključ za Instagram s istog zaslona.</target>
+            </trans-unit>
+            <trans-unit id="8nRvkBE">
+                <source>description.social_instagram_token_expires_at</source>
+                <target>Popunjava se povezivanjem: datum nakon kojeg Instagram treba ponovno povezati ako noćna obnova nije izvršena.</target>
+            </trans-unit>
+            <trans-unit id="pdfpkOP">
+                <source>description.social_instagram_user_id</source>
+                <target>Popunjava se povezivanjem: ID povezanog Instagram računa.</target>
+            </trans-unit>
+            <trans-unit id="3LzvpF6">
+                <source>description.social_instagram_username</source>
+                <target>Popunjava se povezivanjem: naziv povezanog Instagram računa.</target>
+            </trans-unit>
+            <trans-unit id="BANWhG0">
+                <source>description.social_linkedin_access_token</source>
+                <target>Popunjava se povezivanjem na pločici LinkedIn na zaslonu „Povezani računi”. Vrijedi 60 dana: na Stranici se obnavlja sam, a na profilu ga treba ponovno povezati prije isteka.</target>
+            </trans-unit>
+            <trans-unit id="XIOiN6Y">
+                <source>description.social_linkedin_client_id</source>
+                <target>Client ID aplikacije izrađene na linkedin.com/developers: s proizvodima „Share on LinkedIn” i „Sign In with LinkedIn using OpenID Connect” za profil, a samo s proizvodom „Community Management API” za Stranicu.</target>
+            </trans-unit>
+            <trans-unit id="2nDJLVA">
+                <source>description.social_linkedin_client_secret</source>
+                <target>Primary Client Secret aplikacije, kartica Auth.</target>
+            </trans-unit>
+            <trans-unit id="hNZKcg8">
+                <source>description.social_linkedin_member_id</source>
+                <target>Popunjava se povezivanjem: povezani član na čiji profil idu objave kad nijedna Stranica nije povezana.</target>
+            </trans-unit>
+            <trans-unit id="gcgVIxi">
+                <source>description.social_linkedin_organization_id</source>
+                <target>Popunjava „Poveži Stranicu”: Stranica na koju idu objave, odabrana pri povezivanju kad račun upravlja s više njih. Ako je prazno, objave idu na profil člana.</target>
+            </trans-unit>
+            <trans-unit id="eGCpWt7">
+                <source>description.social_linkedin_organization_name</source>
+                <target>Popunjava se povezivanjem: naziv Stranice, prikazan na pločici LinkedIn na zaslonu „Povezani računi”.</target>
+            </trans-unit>
+            <trans-unit id="QeAxBQh">
+                <source>description.social_linkedin_refresh_token</source>
+                <target>Popunjava se povezivanjem Stranice: LinkedIn aplikacija za profil ne dobiva ga. Vrijedi godinu dana.</target>
+            </trans-unit>
+            <trans-unit id="SFW30on">
+                <source>description.social_linkedin_refresh_token_expires_at</source>
+                <target>Popunjava se povezivanjem: datum nakon kojeg LinkedIn treba ponovno povezati.</target>
+            </trans-unit>
+            <trans-unit id="36ObS3d">
+                <source>description.social_linkedin_token_expires_at</source>
+                <target>Popunjava se povezivanjem: datum nakon kojeg LinkedIn odbija token.</target>
+            </trans-unit>
+            <trans-unit id="kjb5dLd">
+                <source>description.social_media_retention_days</source>
+                <target>Fotografije i videozapisi preneseni za objavu koja je otišla na sve svoje mreže brišu se nakon ovog broja dana, a objava ostaje kao trag. Mreže zadržavaju vlastitu kopiju. 0 zadržava sve.</target>
+            </trans-unit>
+            <trans-unit id="vdijy68">
+                <source>description.social_meta_app_id</source>
+                <target>Aplikacija izrađena na developers.facebook.com, u razvojnom načinu rada: ne treba joj ni pregled ni provjera dok je koristite samo vi.</target>
+            </trans-unit>
+            <trans-unit id="yUDu_eU">
+                <source>description.social_meta_app_secret</source>
+                <target>Postavke &gt; Osnovno u aplikaciji, na developers.facebook.com.</target>
+            </trans-unit>
+            <trans-unit id="L9TwCh5">
+                <source>description.social_meta_instagram_id</source>
+                <target>Popunjava „Poveži” na pločici „Facebook i Instagram” na zaslonu „Povezani računi”: profesionalni Instagram račun povezan sa Stranicom.</target>
+            </trans-unit>
+            <trans-unit id="JO8h3d6">
+                <source>description.social_meta_instagram_username</source>
+                <target>Popunjava „Poveži” na pločici „Facebook i Instagram”: naziv Instagram računa povezanog sa Stranicom, prikazan na zaslonu „Povezani računi”.</target>
+            </trans-unit>
+            <trans-unit id="u6Xslj2">
+                <source>description.social_meta_page_id</source>
+                <target>Popunjava „Poveži” na pločici „Facebook i Instagram” na zaslonu „Povezani računi”: Stranica na koju idu objave. Odabire se pri povezivanju kad račun upravlja s više Stranica.</target>
+            </trans-unit>
+            <trans-unit id="4scQM3r">
+                <source>description.social_meta_page_name</source>
+                <target>Popunjava „Poveži” na pločici „Facebook i Instagram”: naziv Stranice, prikazan na zaslonu „Povezani računi”.</target>
+            </trans-unit>
+            <trans-unit id="_0D94rb">
+                <source>description.social_meta_page_token</source>
+                <target>Popunjava „Poveži” na pločici „Facebook i Instagram” na zaslonu „Povezani računi”. Ne istječe, osim ako se promijeni lozinka ili ukloni aplikacija.</target>
+            </trans-unit>
+            <trans-unit id="Eg.B5hh">
+                <source>description.social_pinterest_access_token</source>
+                <target>Popunjava se povezivanjem na pločici Pinterest na zaslonu „Povezani računi”, a svake ga noći obnavlja c975l:social:pinterest:refresh. Vrijedi 30 dana.</target>
+            </trans-unit>
+            <trans-unit id="7fvIquZ">
+                <source>description.social_pinterest_board_id</source>
+                <target>Popunjava „Odaberi Pinterest ploču”: identifikator ploče na koju web-mjesto dodaje pinove.</target>
+            </trans-unit>
+            <trans-unit id="PRj9tx_">
+                <source>description.social_pinterest_board_name</source>
+                <target>Popunjava se zajedno s pločom: njezin naziv, prikazan na zaslonu „Povezani računi”.</target>
+            </trans-unit>
+            <trans-unit id="0_ccaPt">
+                <source>description.social_pinterest_client_id</source>
+                <target>App ID aplikacije izrađene na developers.pinterest.com, s poslovnog računa, s adresom povratnog poziva /social/pinterest/callback ovog web-mjesta.</target>
+            </trans-unit>
+            <trans-unit id="qo_o3nU">
+                <source>description.social_pinterest_client_secret</source>
+                <target>App secret key iste Pinterest aplikacije.</target>
+            </trans-unit>
+            <trans-unit id="sdzXBsQ">
+                <source>description.social_pinterest_refresh_token</source>
+                <target>Popunjava se povezivanjem, zamjenjuje se pri svakoj obnovi. Vrijedi 60 dana.</target>
+            </trans-unit>
+            <trans-unit id="1hfQEQj">
+                <source>description.social_pinterest_refresh_token_expires_at</source>
+                <target>Popunjava se povezivanjem: datum nakon kojeg Pinterest treba ponovno povezati ako noćna obnova nije izvršena.</target>
+            </trans-unit>
+            <trans-unit id="JF0EDkE">
+                <source>description.social_pinterest_sandbox</source>
+                <target>Označite dok Pinterest aplikacija ima samo probni pristup (Trial): pinovi idu u Pinterestov sandbox, vidljivi samo vama, na ploču „Sandbox” koja se stvara pri odabiru ploče. Ponovno povežite Pinterest nakon svake promjene: token za sandbox ne vrijedi u produkciji, i obrnuto. Poništite oznaku kad dobijete pristup Standard, a zatim ponovno povežite račun i odaberite ploču.</target>
+            </trans-unit>
+            <trans-unit id="IuQbtES">
+                <source>description.social_pinterest_token_expires_at</source>
+                <target>Popunjava se povezivanjem: datum nakon kojeg Pinterest odbija pristupni token.</target>
+            </trans-unit>
+            <trans-unit id="0Wm6h8_">
+                <source>description.social_pinterest_username</source>
+                <target>Popunjava se povezivanjem: naziv povezanog Pinterest računa.</target>
+            </trans-unit>
+            <trans-unit id="KPbdz0r">
+                <source>description.social_publish_template</source>
+                <target>Predložak teksta koji se objavljuje. Varijable: {title}, {url} i one iz sadržaja ({category}, {description}...). Varijabla bez vrijednosti uklanja se.</target>
+            </trans-unit>
+            <trans-unit id="CNtk6sR">
+                <source>description.social_series_ending_days</source>
+                <target>Broj dana prije zadnje objave u nizu kada se na „email-to” šalje poruka e-pošte kako bi se niz produžio. 0 ne šalje ništa.</target>
+            </trans-unit>
+            <trans-unit id="PV535Z9">
+                <source>description.social_tiktok_access_token</source>
+                <target>Popunjava se povezivanjem na pločici TikTok na zaslonu „Povezani računi”, a svake ga noći obnavlja c975l:social:tiktok:refresh. Vrijedi 2 sata.</target>
+            </trans-unit>
+            <trans-unit id="GI90rUs">
+                <source>description.social_tiktok_client_key</source>
+                <target>Client key aplikacije izrađene na developers.tiktok.com (Login Kit i Content Posting API), s adresom povratnog poziva /social/tiktok/callback ovog web-mjesta. Onaj iz sandboxa dok TikTok ne provjeri aplikaciju.</target>
+            </trans-unit>
+            <trans-unit id="KSZU0on">
+                <source>description.social_tiktok_client_secret</source>
+                <target>Client secret iste TikTok aplikacije.</target>
+            </trans-unit>
+            <trans-unit id="nu.tkms">
+                <source>description.social_tiktok_display_name</source>
+                <target>Popunjava se povezivanjem: naziv povezanog TikTok računa, prikazan na zaslonu „Povezani računi”.</target>
+            </trans-unit>
+            <trans-unit id="IPvqSFH">
+                <source>description.social_tiktok_open_id</source>
+                <target>Popunjava se povezivanjem: identifikator koji TikTok dodjeljuje povezanom računu za ovu aplikaciju.</target>
+            </trans-unit>
+            <trans-unit id="ygs8BW8">
+                <source>description.social_tiktok_refresh_token</source>
+                <target>Popunjava se povezivanjem, zamjenjuje se pri svakoj obnovi. Vrijedi 180 dana.</target>
+            </trans-unit>
+            <trans-unit id="C0FKBx.">
+                <source>description.social_tiktok_refresh_token_expires_at</source>
+                <target>Popunjava se povezivanjem: datum nakon kojeg TikTok treba ponovno povezati ako noćna obnova nije izvršena.</target>
+            </trans-unit>
+            <trans-unit id="Q8eJDTF">
+                <source>description.social_tiktok_token_expires_at</source>
+                <target>Popunjava se povezivanjem: datum nakon kojeg TikTok odbija pristupni token.</target>
+            </trans-unit>
+            <trans-unit id="..3_lm_">
+                <source>description.social_youtube_channel_id</source>
+                <target>Popunjava se povezivanjem: kanal na koji idu videozapisi.</target>
+            </trans-unit>
+            <trans-unit id="8rXof4B">
+                <source>description.social_youtube_channel_title</source>
+                <target>Popunjava se povezivanjem: naziv prikazan na pločici YouTube.</target>
+            </trans-unit>
+            <trans-unit id="ZmDlFm6">
+                <source>description.social_youtube_made_for_kids</source>
+                <target>Ako je označeno, svaki videozapis poslan na YouTube prijavljuje se kao „napravljeno za djecu”, što YouTube zahtijeva od kanala za djecu. YouTube tada isključuje komentare i obavijesti. Svaka objava na svojem zaslonu može odgovoriti drukčije.</target>
+            </trans-unit>
+            <trans-unit id=".bHuPqM">
+                <source>description.social_youtube_oauth_refresh_token</source>
+                <target>Popunjava „Poveži” na pločici YouTube na zaslonu „Povezani računi”.</target>
+            </trans-unit>
+            <trans-unit id="cqh6P23">
+                <source>label.social_ai_guidelines</source>
+                <target>Ton objava (AI)</target>
+            </trans-unit>
+            <trans-unit id="EXIzXnl">
+                <source>label.social_bluesky_handle</source>
+                <target>Identifikator na Blueskyju</target>
+            </trans-unit>
+            <trans-unit id="MQtLh67">
+                <source>label.social_bluesky_label</source>
+                <target>Bluesky oznaka</target>
+            </trans-unit>
+            <trans-unit id="lyX1njK">
+                <source>label.social_bluesky_oauth_key</source>
+                <target>Ključ Bluesky klijenta</target>
+            </trans-unit>
+            <trans-unit id="2MtcXuy">
+                <source>label.social_bluesky_oauth_session</source>
+                <target>Bluesky sesija</target>
+            </trans-unit>
+            <trans-unit id="cQjSQul">
+                <source>label.social_calendar_hour_end</source>
+                <target>Kalendar: zadnji sat</target>
+            </trans-unit>
+            <trans-unit id="ijmz2OX">
+                <source>label.social_calendar_hour_start</source>
+                <target>Kalendar: prvi sat</target>
+            </trans-unit>
+            <trans-unit id="zo6BSQn">
+                <source>label.social_calendar_ics_token</source>
+                <target>Kalendar: ključ iCal pretplate</target>
+            </trans-unit>
+            <trans-unit id="mvJRLvP">
+                <source>label.social_calendar_shared_feeds</source>
+                <target>Kalendar: zajednička web-mjesta</target>
+            </trans-unit>
+            <trans-unit id="sV2pRlV">
+                <source>label.social_comments_alert_days</source>
+                <target>Novi komentari: praćenje (dani)</target>
+            </trans-unit>
+            <trans-unit id="Dfr17Uy">
+                <source>label.social_enable_share_buttons</source>
+                <target>Uključi gumbe za dijeljenje</target>
+            </trans-unit>
+            <trans-unit id="9BLGp.J">
+                <source>label.social_google_business_account_id</source>
+                <target>Račun Google Business Profile</target>
+            </trans-unit>
+            <trans-unit id="yO2l7Ek">
+                <source>label.social_google_business_location_id</source>
+                <target>Google poslovni profil</target>
+            </trans-unit>
+            <trans-unit id="g3YkJT5">
+                <source>label.social_google_listing_url</source>
+                <target>Poveznica na Google poslovni profil</target>
+            </trans-unit>
+            <trans-unit id="hZffD1Y">
+                <source>label.social_google_oauth_client_id</source>
+                <target>Google OAuth identifikator klijenta (recenzije)</target>
+            </trans-unit>
+            <trans-unit id="iJJMfbS">
+                <source>label.social_google_oauth_client_secret</source>
+                <target>Google OAuth tajni ključ klijenta (recenzije)</target>
+            </trans-unit>
+            <trans-unit id="sWcVVas">
+                <source>label.social_google_oauth_refresh_token</source>
+                <target>Google token za obnovu (recenzije)</target>
+            </trans-unit>
+            <trans-unit id="NHvPdOc">
+                <source>label.social_image_format</source>
+                <target>Format vizuala</target>
+            </trans-unit>
+            <trans-unit id="9WLZmkD">
+                <source>label.social_instagram_access_token</source>
+                <target>Instagram pristupni token</target>
+            </trans-unit>
+            <trans-unit id="nPZEN4z">
+                <source>label.social_instagram_app_id</source>
+                <target>ID Instagram aplikacije</target>
+            </trans-unit>
+            <trans-unit id="76eSgtv">
+                <source>label.social_instagram_app_secret</source>
+                <target>Tajni ključ Instagram aplikacije</target>
+            </trans-unit>
+            <trans-unit id="yvfcO5e">
+                <source>label.social_instagram_token_expires_at</source>
+                <target>Istek Instagram tokena</target>
+            </trans-unit>
+            <trans-unit id="sj.ahHT">
+                <source>label.social_instagram_user_id</source>
+                <target>ID Instagram računa</target>
+            </trans-unit>
+            <trans-unit id="5A9eXZQ">
+                <source>label.social_instagram_username</source>
+                <target>Instagram račun</target>
+            </trans-unit>
+            <trans-unit id="MIY6APF">
+                <source>label.social_linkedin_access_token</source>
+                <target>LinkedIn token</target>
+            </trans-unit>
+            <trans-unit id="NNCAytt">
+                <source>label.social_linkedin_client_id</source>
+                <target>Identifikator LinkedIn aplikacije</target>
+            </trans-unit>
+            <trans-unit id="zzm_PBk">
+                <source>label.social_linkedin_client_secret</source>
+                <target>Tajni ključ LinkedIn aplikacije</target>
+            </trans-unit>
+            <trans-unit id="W6z9srG">
+                <source>label.social_linkedin_member_id</source>
+                <target>LinkedIn član</target>
+            </trans-unit>
+            <trans-unit id="6Jue2Sy">
+                <source>label.social_linkedin_organization_id</source>
+                <target>LinkedIn Stranica</target>
+            </trans-unit>
+            <trans-unit id="cTdwkFS">
+                <source>label.social_linkedin_organization_name</source>
+                <target>Naziv LinkedIn Stranice</target>
+            </trans-unit>
+            <trans-unit id="b2hgyvv">
+                <source>label.social_linkedin_refresh_token</source>
+                <target>LinkedIn token za obnovu</target>
+            </trans-unit>
+            <trans-unit id="TUJgLwv">
+                <source>label.social_linkedin_refresh_token_expires_at</source>
+                <target>Istek veze s LinkedInom</target>
+            </trans-unit>
+            <trans-unit id="VNIF16G">
+                <source>label.social_linkedin_token_expires_at</source>
+                <target>Istek LinkedIn tokena</target>
+            </trans-unit>
+            <trans-unit id="Ijbvg0M">
+                <source>label.social_media_retention_days</source>
+                <target>Razdoblje pohrane medija iz objava (dani)</target>
+            </trans-unit>
+            <trans-unit id="5EmIqzw">
+                <source>label.social_meta_app_id</source>
+                <target>Identifikator Meta aplikacije</target>
+            </trans-unit>
+            <trans-unit id="tU2YyQe">
+                <source>label.social_meta_app_secret</source>
+                <target>Tajni ključ Meta aplikacije</target>
+            </trans-unit>
+            <trans-unit id="88Fds2N">
+                <source>label.social_meta_instagram_id</source>
+                <target>Instagram račun</target>
+            </trans-unit>
+            <trans-unit id="W31l07z">
+                <source>label.social_meta_instagram_username</source>
+                <target>Naziv Instagram računa</target>
+            </trans-unit>
+            <trans-unit id="mfEfNnJ">
+                <source>label.social_meta_page_id</source>
+                <target>Facebook Stranica</target>
+            </trans-unit>
+            <trans-unit id="nImbsSp">
+                <source>label.social_meta_page_name</source>
+                <target>Naziv Facebook Stranice</target>
+            </trans-unit>
+            <trans-unit id="q7doyNI">
+                <source>label.social_meta_page_token</source>
+                <target>Token Facebook Stranice</target>
+            </trans-unit>
+            <trans-unit id="RruQ2jU">
+                <source>label.social_pinterest_access_token</source>
+                <target>Pinterest pristupni token</target>
+            </trans-unit>
+            <trans-unit id="9ctlrw9">
+                <source>label.social_pinterest_board_id</source>
+                <target>Pinterest ploča</target>
+            </trans-unit>
+            <trans-unit id="JvWgqMq">
+                <source>label.social_pinterest_board_name</source>
+                <target>Naziv Pinterest ploče</target>
+            </trans-unit>
+            <trans-unit id="gfMTpV2">
+                <source>label.social_pinterest_client_id</source>
+                <target>Client ID Pinterest aplikacije</target>
+            </trans-unit>
+            <trans-unit id="q.6Gr0O">
+                <source>label.social_pinterest_client_secret</source>
+                <target>Tajni ključ Pinterest aplikacije</target>
+            </trans-unit>
+            <trans-unit id="is9XTiL">
+                <source>label.social_pinterest_refresh_token</source>
+                <target>Pinterest token za obnovu</target>
+            </trans-unit>
+            <trans-unit id="Oe0aDiG">
+                <source>label.social_pinterest_refresh_token_expires_at</source>
+                <target>Istek veze s Pinterestom</target>
+            </trans-unit>
+            <trans-unit id="ev_6FUG">
+                <source>label.social_pinterest_sandbox</source>
+                <target>Pinterest u sandboxu</target>
+            </trans-unit>
+            <trans-unit id="mEuSNqN">
+                <source>label.social_pinterest_token_expires_at</source>
+                <target>Istek Pinterest tokena</target>
+            </trans-unit>
+            <trans-unit id="9ym1oNy">
+                <source>label.social_pinterest_username</source>
+                <target>Pinterest račun</target>
+            </trans-unit>
+            <trans-unit id="XYTOV4b">
+                <source>label.social_publish_template</source>
+                <target>Tekst objava</target>
+            </trans-unit>
+            <trans-unit id="icVmnRG">
+                <source>label.social_series_ending_days</source>
+                <target>Kraj niza: obavijesti (dana prije)</target>
+            </trans-unit>
+            <trans-unit id="fTG7nuq">
+                <source>label.social_tiktok_access_token</source>
+                <target>TikTok pristupni token</target>
+            </trans-unit>
+            <trans-unit id="opsLofJ">
+                <source>label.social_tiktok_client_key</source>
+                <target>Client key TikTok aplikacije</target>
+            </trans-unit>
+            <trans-unit id="VL51E21">
+                <source>label.social_tiktok_client_secret</source>
+                <target>Tajni ključ TikTok aplikacije</target>
+            </trans-unit>
+            <trans-unit id="IO60Y9P">
+                <source>label.social_tiktok_display_name</source>
+                <target>TikTok račun</target>
+            </trans-unit>
+            <trans-unit id="o.v6aUf">
+                <source>label.social_tiktok_open_id</source>
+                <target>Identifikator TikTok računa</target>
+            </trans-unit>
+            <trans-unit id="GUBlYxo">
+                <source>label.social_tiktok_refresh_token</source>
+                <target>TikTok token za obnovu</target>
+            </trans-unit>
+            <trans-unit id="u35vYB5">
+                <source>label.social_tiktok_refresh_token_expires_at</source>
+                <target>Istek veze s TikTokom</target>
+            </trans-unit>
+            <trans-unit id="Ee7LYIn">
+                <source>label.social_tiktok_token_expires_at</source>
+                <target>Istek TikTok tokena</target>
+            </trans-unit>
+            <trans-unit id="xz.l018">
+                <source>label.social_youtube_channel_id</source>
+                <target>Identifikator YouTube kanala</target>
+            </trans-unit>
+            <trans-unit id="9oAMtMh">
+                <source>label.social_youtube_channel_title</source>
+                <target>Naziv YouTube kanala</target>
+            </trans-unit>
+            <trans-unit id="hQ4tTEu">
+                <source>label.social_youtube_made_for_kids</source>
+                <target>YouTube videozapisi napravljeni za djecu</target>
+            </trans-unit>
+            <trans-unit id="RLCbNst">
+                <source>label.social_youtube_oauth_refresh_token</source>
+                <target>YouTube token</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

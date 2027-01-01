@@ -176,7 +176,7 @@
             </trans-unit>
             <trans-unit id="6xgYazB">
                 <source>description.guided_step_social_google_prerequisites</source>
-                <target>Dit eerste deel speelt zich bij Google af en duurt 7 tot 10 werkdagen: toegang tot de Business Profile API, daarna publicatie van de OAuth-app. De hulpprocedure “Google-reviews van uw bedrijf tonen” geeft de links en de exacte volgorde. Kom hier terug zodra de toegang is verleend.</target>
+                <target>Dit eerste deel speelt zich bij Google af en duurt 7 tot 10 werkdagen: toegang tot de Business Profile API, daarna publicatie van de OAuth-app. De hulpprocedure “De Google-reviews van uw zaak tonen” geeft de links en de exacte volgorde. Kom hier terug zodra de toegang is verleend.</target>
             </trans-unit>
             <trans-unit id="cFM7OuY">
                 <source>description.guided_step_social_google_reply</source>

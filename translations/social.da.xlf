@@ -176,7 +176,7 @@
             </trans-unit>
             <trans-unit id="6xgYazB">
                 <source>description.guided_step_social_google_prerequisites</source>
-                <target>Denne første del foregår hos Google og tager 7 til 10 arbejdsdage: adgang til Business Profile-API’et og derefter udgivelse af OAuth-appen. Hjælpevejledningen ”Vis Google-anmeldelser af din virksomhed” giver linkene og den nøjagtige rækkefølge. Kom tilbage hertil, når adgangen er givet.</target>
+                <target>Denne første del foregår hos Google og tager 7 til 10 arbejdsdage: adgang til Business Profile-API’et og derefter udgivelse af OAuth-appen. Hjælpevejledningen ”Vis Google-anmeldelserne af din virksomhed” giver linkene og den nøjagtige rækkefølge. Kom tilbage hertil, når adgangen er givet.</target>
             </trans-unit>
             <trans-unit id="cFM7OuY">
                 <source>description.guided_step_social_google_reply</source>

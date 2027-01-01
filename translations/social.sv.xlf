@@ -176,7 +176,7 @@
             </trans-unit>
             <trans-unit id="6xgYazB">
                 <source>description.guided_step_social_google_prerequisites</source>
-                <target>Den här första delen görs hos Google och tar 7 till 10 arbetsdagar: åtkomst till API:et Business Profile och sedan publicering av OAuth-appen. Hjälpguiden ”Visa Google-omdömena om ditt företag” ger länkarna och den exakta ordningen. Kom tillbaka hit när åtkomsten har beviljats.</target>
+                <target>Den här första delen görs hos Google och tar 7 till 10 arbetsdagar: åtkomst till API:et Business Profile och sedan publicering av OAuth-appen. Hjälpguiden ”Visa ditt företags Google-omdömen” ger länkarna och den exakta ordningen. Kom tillbaka hit när åtkomsten har beviljats.</target>
             </trans-unit>
             <trans-unit id="cFM7OuY">
                 <source>description.guided_step_social_google_reply</source>

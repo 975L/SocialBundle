@@ -472,7 +472,7 @@
             </trans-unit>
             <trans-unit id="fcDzyeM">
                 <source>email.social_linkedin_reminder_body</source>
-                <target>The site's access to LinkedIn ends on %date%. After that, nothing goes out there any more. On the LinkedIn tile of "Connexions", click "Connecter un profil" or "Connecter une Page", whichever the site posts on:</target>
+                <target>The site's access to LinkedIn ends on %date%. After that, nothing goes out there any more. On the LinkedIn tile of "Connections", click "Connect a profile" or "Connect a Page", whichever the site posts on:</target>
             </trans-unit>
             <trans-unit id="D5AHhy9">
                 <source>email.social_linkedin_reminder_subject</source>

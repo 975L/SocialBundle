@@ -20,7 +20,7 @@
             </trans-unit>
             <trans-unit id="4Q5pl6G">
                 <source>description.social_bluesky_oauth_session</source>
-                <target>Fylles ut av «Koble til Bluesky», aldri for hånd. Tømmer du den, kobles kontoen fra.</target>
+                <target>Fylles ut av «Koble til» i flisen «Bluesky» under «Tilkoblinger», aldri for hånd. Tømmer du den, kobles kontoen fra.</target>
             </trans-unit>
             <trans-unit id="r0wZwja">
                 <source>description.social_calendar_hour_end</source>
@@ -148,23 +148,23 @@
             </trans-unit>
             <trans-unit id="L9TwCh5">
                 <source>description.social_meta_instagram_id</source>
-                <target>Fylles ut av «Koble til Meta»: den profesjonelle Instagram-kontoen som er knyttet til siden.</target>
+                <target>Fylles ut av «Koble til» i flisen «Facebook og Instagram» under «Tilkoblinger»: den profesjonelle Instagram-kontoen som er knyttet til siden.</target>
             </trans-unit>
             <trans-unit id="JO8h3d6">
                 <source>description.social_meta_instagram_username</source>
-                <target>Fylles ut av «Koble til Meta»: navnet på Instagram-kontoen som er knyttet til siden, vises under «Tilkoblinger».</target>
+                <target>Fylles ut av «Koble til» i flisen «Facebook og Instagram»: navnet på Instagram-kontoen som er knyttet til siden, vises under «Tilkoblinger».</target>
             </trans-unit>
             <trans-unit id="u6Xslj2">
                 <source>description.social_meta_page_id</source>
-                <target>Fylles ut av «Koble til Meta»: siden innleggene sendes til. Velges ved tilkoblingen når kontoen administrerer flere sider.</target>
+                <target>Fylles ut av «Koble til» i flisen «Facebook og Instagram» under «Tilkoblinger»: siden innleggene sendes til. Velges ved tilkoblingen når kontoen administrerer flere sider.</target>
             </trans-unit>
             <trans-unit id="4scQM3r">
                 <source>description.social_meta_page_name</source>
-                <target>Fylles ut av «Koble til Meta»: navnet på siden, vises under «Tilkoblinger».</target>
+                <target>Fylles ut av «Koble til» i flisen «Facebook og Instagram»: navnet på siden, vises under «Tilkoblinger».</target>
             </trans-unit>
             <trans-unit id="_0D94rb">
                 <source>description.social_meta_page_token</source>
-                <target>Fylles ut av «Koble til Meta». Det utløper ikke, med mindre passordet endres eller appen fjernes.</target>
+                <target>Fylles ut av «Koble til» i flisen «Facebook og Instagram» under «Tilkoblinger». Det utløper ikke, med mindre passordet endres eller appen fjernes.</target>
             </trans-unit>
             <trans-unit id="Eg.B5hh">
                 <source>description.social_pinterest_access_token</source>

@@ -472,7 +472,7 @@
             </trans-unit>
             <trans-unit id="fcDzyeM">
                 <source>email.social_linkedin_reminder_body</source>
-                <target>El acceso del sitio a LinkedIn termina el %date%. Después, ya no se publica nada allí. En la ficha LinkedIn de «Connexions», haga clic en «Connecter un profil» o en «Connecter une Page», según la cuenta en la que publica el sitio:</target>
+                <target>El acceso del sitio a LinkedIn termina el %date%. Después, ya no se publica nada allí. En la ficha LinkedIn de «Conexiones», haga clic en «Conectar un perfil» o en «Conectar una Página», según la cuenta en la que publica el sitio:</target>
             </trans-unit>
             <trans-unit id="D5AHhy9">
                 <source>email.social_linkedin_reminder_subject</source>

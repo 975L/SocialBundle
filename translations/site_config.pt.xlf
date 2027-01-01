@@ -20,7 +20,7 @@
             </trans-unit>
             <trans-unit id="4Q5pl6G">
                 <source>description.social_bluesky_oauth_session</source>
-                <target>Preenchida por «Ligar o Bluesky», nunca à mão. Esvaziá-la desliga a conta.</target>
+                <target>Preenchida por «Ligar» no mosaico «Bluesky» de «Ligações», nunca à mão. Esvaziá-la desliga a conta.</target>
             </trans-unit>
             <trans-unit id="r0wZwja">
                 <source>description.social_calendar_hour_end</source>
@@ -148,23 +148,23 @@
             </trans-unit>
             <trans-unit id="L9TwCh5">
                 <source>description.social_meta_instagram_id</source>
-                <target>Preenchido por «Ligar a Meta»: a conta profissional do Instagram associada à Página.</target>
+                <target>Preenchido por «Ligar» no mosaico «Facebook e Instagram» de «Ligações»: a conta profissional do Instagram associada à Página.</target>
             </trans-unit>
             <trans-unit id="JO8h3d6">
                 <source>description.social_meta_instagram_username</source>
-                <target>Preenchido por «Ligar a Meta»: o nome da conta Instagram associada à Página, apresentado em «Ligações».</target>
+                <target>Preenchido por «Ligar» no mosaico «Facebook e Instagram»: o nome da conta Instagram associada à Página, apresentado em «Ligações».</target>
             </trans-unit>
             <trans-unit id="u6Xslj2">
                 <source>description.social_meta_page_id</source>
-                <target>Preenchida por «Ligar a Meta»: a Página na qual saem as publicações. Escolhida durante a ligação quando a conta gere várias Páginas.</target>
+                <target>Preenchida por «Ligar» no mosaico «Facebook e Instagram» de «Ligações»: a Página na qual saem as publicações. Escolhida durante a ligação quando a conta gere várias Páginas.</target>
             </trans-unit>
             <trans-unit id="4scQM3r">
                 <source>description.social_meta_page_name</source>
-                <target>Preenchido por «Ligar a Meta»: o nome da Página, apresentado em «Ligações».</target>
+                <target>Preenchido por «Ligar» no mosaico «Facebook e Instagram»: o nome da Página, apresentado em «Ligações».</target>
             </trans-unit>
             <trans-unit id="_0D94rb">
                 <source>description.social_meta_page_token</source>
-                <target>Preenchido por «Ligar a Meta». Não expira, salvo mudança de palavra-passe ou remoção da aplicação.</target>
+                <target>Preenchido por «Ligar» no mosaico «Facebook e Instagram» de «Ligações». Não expira, salvo mudança de palavra-passe ou remoção da aplicação.</target>
             </trans-unit>
             <trans-unit id="Eg.B5hh">
                 <source>description.social_pinterest_access_token</source>

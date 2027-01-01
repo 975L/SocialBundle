@@ -1,0 +1,2815 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="lt" datatype="plaintext" original="social.fr.xlf">
+        <body>
+            <trans-unit id="H7R6pn9">
+                <source>block.google_reviews</source>
+                <target>Google atsiliepimai</target>
+            </trans-unit>
+            <trans-unit id="Zc6TsoF">
+                <source>block.google_reviews_description</source>
+                <target>Iš „Google“ įmonės profilio importuotų atsiliepimų karuselė su jų įvertinimo vidurkiu</target>
+            </trans-unit>
+            <trans-unit id="7SpI0nW">
+                <source>block.share_buttons_display</source>
+                <target>Bendrinimo mygtukai</target>
+            </trans-unit>
+            <trans-unit id="5psnf9R">
+                <source>block.share_buttons_display_description</source>
+                <target>Įterpia valdymo skydelyje nustatytus bendrinimo mygtukus</target>
+            </trans-unit>
+            <trans-unit id="frNa1k9">
+                <source>block.social_links</source>
+                <target>Socialiniai tinklai</target>
+            </trans-unit>
+            <trans-unit id="LV_GO1c">
+                <source>block.social_links_description</source>
+                <target>Socialinių tinklų piktogramos, kiekviena su jūsų pasirinktu URL</target>
+            </trans-unit>
+            <trans-unit id="Xdf5gBw">
+                <source>block.social_links_display</source>
+                <target>Socialiniai tinklai</target>
+            </trans-unit>
+            <trans-unit id="v3cHlpZ">
+                <source>block.social_links_display_description</source>
+                <target>Įterpia valdymo skydelyje nurodytus socialinius tinklus, nuorodų iš naujo nustatyti nereikia</target>
+            </trans-unit>
+            <trans-unit id="hc2yGuH">
+                <source>description.guided_project_social_bluesky_connect</source>
+                <target>Susiekite svetainę su savo „Bluesky“ paskyra: nereikia nei kurti programos, nei įvesti slaptažodžio. Atliekama vieną kartą, o vėliau – tik jei prieiga atšaukiama arba plytelė praneša apie pasenusius leidimus.</target>
+            </trans-unit>
+            <trans-unit id="DmlLCtb">
+                <source>description.guided_project_social_calendar</source>
+                <target>Matykite kiekvieną įrašą jo dieną ir valandą ir perkelkite jį vilkdami.</target>
+            </trans-unit>
+            <trans-unit id="iWPxVLo">
+                <source>description.guided_project_social_comments_alert</source>
+                <target>Gaukite el. laišką, kai prie jūsų įrašų atsiranda naujų komentarų, ten, kur patys tinklai apie juos nepraneša.</target>
+            </trans-unit>
+            <trans-unit id="Z4mtym8">
+                <source>description.guided_project_social_google_connect</source>
+                <target>Agentūros dalis: prieiga „Google“ pusėje, du raktai ir sutikimas. Atliekama vieną kartą, vėliau – tik tada, kai atpažinimo ženklas atšaukiamas.</target>
+            </trans-unit>
+            <trans-unit id="VNxe2Mo">
+                <source>description.guided_project_social_google_reviews</source>
+                <target>Perskaitykite, ką atsiuntė „Google“, atsakykite, paslėpkite atsiliepimą ir įdėkite atsiliepimų bloką į puslapį.</target>
+            </trans-unit>
+            <trans-unit id="yD3qstr">
+                <source>description.guided_project_social_instagram_connect</source>
+                <target>Agentūros dalis paskyrai, kurios „Meta“ neleidžia susieti su puslapiu: „Meta“ programos „Instagram“ nustatymas, du jos raktai ir sutikimas. Atliekama vieną kartą: vėliau prieiga atnaujinama kas naktį.</target>
+            </trans-unit>
+            <trans-unit id="1Qxr9lg">
+                <source>description.guided_project_social_linkedin_connect</source>
+                <target>Agentūros dalis: „LinkedIn“ programa, du jos raktai ir sutikimas. Atliekama vieną kartą: puslapio prieiga vėliau metus atnaujinama savaime, o profilį reikia prijungti iš naujo kas 60 dienų.</target>
+            </trans-unit>
+            <trans-unit id="FrDtWdT">
+                <source>description.guided_project_social_links</source>
+                <target>Vienas sąrašas visai svetainei, rodomas visur, kur įdėtas blokas „Socialiniai tinklai“</target>
+            </trans-unit>
+            <trans-unit id="WjNRnbT">
+                <source>description.guided_project_social_meta_connect</source>
+                <target>Agentūros dalis: „Meta“ programa, du jos raktai ir sutikimas. Atliekama vieną kartą, o vėliau – tik jei prieiga atšaukiama.</target>
+            </trans-unit>
+            <trans-unit id="Vd8mLw7">
+                <source>description.guided_project_social_pinterest_connect</source>
+                <target>Agentūros dalis: „Pinterest“ programa, du jos raktai, sutikimas ir lenta. Atliekama vieną kartą: vėliau prieiga kas naktį atnaujinama savaime.</target>
+            </trans-unit>
+            <trans-unit id="osYKEjU">
+                <source>description.guided_project_social_posts</source>
+                <target>Jūsų įrašai socialiniams tinklams: sugeneruokite seriją arba parenkite vieną įrašą, peržiūrėkite jo tekstus ir medijos failus, tada patvirtinkite arba išsiųskite.</target>
+            </trans-unit>
+            <trans-unit id="eIR76HP">
+                <source>description.guided_project_social_series</source>
+                <target>Keli juodraščiai iš karto, vienodu ritmu: pasirinkite ritmą, tekstų ir medijos failo šaltinį, tada sugeneruokite juodraščius peržiūrai.</target>
+            </trans-unit>
+            <trans-unit id="GjyFwm5">
+                <source>description.guided_project_social_share_buttons</source>
+                <target>Pasirinkite lankytojams siūlomus tinklus, jų tvarką ir išvaizdą</target>
+            </trans-unit>
+            <trans-unit id="vXJnSyN">
+                <source>description.guided_project_social_slots</source>
+                <target>Išdėstykite svetainės skelbimo laikus savaitėje su jų nurodymais, susiekite su jais serijas, užsirašykite svarbius metų įvykius ir perkelkite juodraščius, kai skelbimo laikas pasikeičia.</target>
+            </trans-unit>
+            <trans-unit id="ot1_rRx">
+                <source>description.guided_project_social_tiktok_connect</source>
+                <target>Agentūros dalis: „TikTok“ programa, du jos raktai ir sutikimas. Atliekama vieną kartą: vėliau prieiga kas naktį atnaujinama savaime.</target>
+            </trans-unit>
+            <trans-unit id="IsHF91L">
+                <source>description.guided_project_social_youtube_connect</source>
+                <target>Agentūros dalis: „YouTube“ atvertas „Google“ OAuth klientas, tada kanalo sutikimas. Atliekama vieną kartą.</target>
+            </trans-unit>
+            <trans-unit id="0CvXFm7">
+                <source>description.guided_step_social_bluesky_connect</source>
+                <target>Plytelėje „Bluesky“ spustelėkite „Prijungti“ (arba „Prijungti iš naujo“), tada suteikite prieigą „Bluesky“ svetainėje. Seansą svetainė išsaugo pati.</target>
+            </trans-unit>
+            <trans-unit id="opsSET4">
+                <source>description.guided_step_social_bluesky_handle</source>
+                <target>Neprivaloma, konfigūracijoje: suraskite „social-bluesky-handle“ ir įrašykite paskyros vardą, pvz., pavyzdys.bsky.social, kad kitą kartą prijungiant jis būtų pasiūlytas iš karto. Jei paliksite tuščią, paskyrą pasirinksite „Bluesky“ puslapyje.</target>
+            </trans-unit>
+            <trans-unit id="pX_uYzK">
+                <source>description.guided_step_social_bluesky_outdated</source>
+                <target>Jei plytelė „Bluesky“ praneša apie pasenusius leidimus (apie tai primenama ir el. laišku) arba jei svetainė turi bendrinti įrašus iš naujo (šio leidimo prašoma tik prijungiant iš naujo), pakartokite prijungimo žingsnį mygtuku „Prijungti iš naujo“.</target>
+            </trans-unit>
+            <trans-unit id="L8sqUEj">
+                <source>description.guided_step_social_calendar_drafts</source>
+                <target>„Tvirtintini juodraščiai“ rodo visus būsimus visų serijų įrašus iki kito mėnesio 5 dienos, dieną po dienos: peržiūrėkite juos, tada patvirtinkite pažymėtus arba visus iš karto.</target>
+            </trans-unit>
+            <trans-unit id="6i891bK">
+                <source>description.guided_step_social_calendar_feed</source>
+                <target>Išskleiskite „Prenumeruoti kalendoriaus programoje“ ir sukurkite slaptąjį adresą: įklijuotas į „Outlook“, „Evolution“ arba „Google“ kalendorių, jis ten rodo suplanuotus įrašus. Atnaujinus adresą, senasis nustoja veikti. Kelios svetainės skelbia tose pačiose paskyrose? Įklijuokite jų adresus į vienos iš jų nustatymą „Kalendorius: bendrinamos svetainės“: jos kalendorius ir srautas rodys viską.</target>
+            </trans-unit>
+            <trans-unit id="y3lKM_7">
+                <source>description.guided_step_social_calendar_move</source>
+                <target>Nuvilkite įrašą ant būsimos savaitės ar dienos valandos arba ant būsimos mėnesio dienos, kurioje jo valanda nesikeičia: įrašas suplanuojamas tam laikui, o jo patvirtinimas lieka toks pat.</target>
+            </trans-unit>
+            <trans-unit id="H0wxayG">
+                <source>description.guided_step_social_calendar_networks</source>
+                <target>Skydelyje pažymėti prijungti tinklai, kuriuose bus skelbiamas įrašas: pažymėkite kitus arba panaikinkite žymėjimą, tada spustelėkite „Išsaugoti tinklus“; pažymėtas tinklas gauna savo tekstą. Kai įrašas bent kur nors paskelbtas, jo tinklai nebesikeičia.</target>
+            </trans-unit>
+            <trans-unit id="QikFj7G">
+                <source>description.guided_step_social_calendar_new</source>
+                <target>„Naujas įrašas“ atveria rašytiną įrašą, suplanuotą artimiausiam ketvirčiui valandos. Dukart spustelėjus būsimą savaitės ar dienos valandą arba mėnesio dieną, jis atveriamas iš karto tam laikui.</target>
+            </trans-unit>
+            <trans-unit id="17dUjo3">
+                <source>description.guided_step_social_calendar_open</source>
+                <target>Įrašų savaitė: jau paskelbti ir visi būsimi, rodomi jų dieną ir valandą; raudoni laukia patvirtinimo, žali – patvirtinti. „Diena“ rodo vieną dieną, „Mėnuo“ – visą mėnesį; spustelėkite dienos datą, kad ją atvertumėte. Rodomos valandos nustatomos konfigūracijoje.</target>
+            </trans-unit>
+            <trans-unit id="UA0SeWu">
+                <source>description.guided_step_social_calendar_panel</source>
+                <target>Spustelėkite įrašą: jo skydelyje galima pakeisti datą ir valandą, jį patvirtinti arba grąžinti į juodraščius, iš karto patvirtinti visą jo seriją arba ją atverti ir peržiūrėti įrašus vieną šalia kito, rodyklėmis pereiti prie ankstesnio ar kito įrašo, pertvarkyti ar pašalinti medijos failus, skirti failą vienam tinklui, vienu spustelėjimu juos padidinti ar paleisti vaizdo įrašus, pridėti failų iš svetainės arba juos įvilkti, pakeisti turinį, iš karto pakartotinai siųsti į įrašą atmetusį tinklą, nukopijuoti įrašą į kitą dieną arba jį ištrinti.</target>
+            </trans-unit>
+            <trans-unit id="DKossy4">
+                <source>description.guided_step_social_calendar_texts</source>
+                <target>Skydelyje rodomas kiekvieno tinklo tekstas: pataisykite jį vietoje, tada spustelėkite „Išsaugoti tekstus“; jau paskelbtas tekstas lieka tik skaitomas. „Visas ekranas“ atveria visą įrašą, kad galėtumėte keisti bendrą tekstą arba jį perfrazuoti.</target>
+            </trans-unit>
+            <trans-unit id="uqOW6UK">
+                <source>description.guided_step_social_comments_days</source>
+                <target>Konfigūracijoje suraskite „social-comments-alert-days“ ir įrašykite, kiek dienų stebimas įrašas. Nurodžius 0, nestebima niekas.</target>
+            </trans-unit>
+            <trans-unit id="LxI8f0T">
+                <source>description.guided_step_social_comments_email</source>
+                <target>Kas tris valandas svetainė perskaito „Bluesky“, „Instagram“ ir „YouTube“ komentarus ir adresu „email-to“ išsiunčia vieną el. laišką, kuriame cituojamas kiekvienas naujas komentaras su jo adresu, kad galėtumėte atsakyti arba jį ištrinti, ir su jo įrašo adresu. „LinkedIn“ ir „Facebook“ apie komentarus jau praneša patys.</target>
+            </trans-unit>
+            <trans-unit id="hLyq6N2">
+                <source>description.guided_step_social_connections_open</source>
+                <target>Ekranas „Prijungimai“ yra šoninės juostos meniu „Socialiniai tinklai“: kiekvienas tinklas ten turi plytelę su savo būsena, pasiekiamomis paskyromis (vienu spustelėjimu atveriamomis pačiame tinkle) ir mygtuku „Prijungti“.</target>
+            </trans-unit>
+            <trans-unit id="Q2.88W1">
+                <source>description.guided_step_social_google_connect</source>
+                <target>Plytelėje „Google įmonės profilis“ spustelėkite „Prijungti“, tada suteikite prieigą „Google“ paskyra, kuriai priklauso profilis. Atpažinimo ženklą, paskyrą ir profilį svetainė išsaugo pati.</target>
+            </trans-unit>
+            <trans-unit id="XzEU5fT">
+                <source>description.guided_step_social_google_credentials</source>
+                <target>Sąraše suraskite „social-google-oauth-client-id“ ir „social-google-oauth-client-secret“ ir įklijuokite dvi reikšmes, nukopijuotas iš „Google Cloud“ konsolės. Slaptasis raktas rodomas tik spustelėjus mygtuką „Rodyti neskelbtinus duomenis“. Atpažinimo ženklas, paskyra ir profilis užpildomi savaime kitame žingsnyje.</target>
+            </trans-unit>
+            <trans-unit id="RJQ_vuA">
+                <source>description.guided_step_social_google_display</source>
+                <target>Norimame puslapyje pridėkite bloką „Google atsiliepimai“: rodomų atsiliepimų karuselę su jų įvertinimo vidurkiu ir nuoroda į „Google“ įmonės profilį. Jei rodytinų atsiliepimų nėra, blokas nerodomas. Jo juostos slėpimo mygtukas pašalina bloką iš puslapio.</target>
+            </trans-unit>
+            <trans-unit id="a8hhPTh">
+                <source>description.guided_step_social_google_hide</source>
+                <target>Eilutės jungiklis „Rodoma“ vienu spustelėjimu paslepia atsiliepimą svetainėje arba vėl jį parodo. Paslėptas atsiliepimas toks ir lieka: naktinis importas jo iš naujo nepaskelbia. Blokas primena, kad atsiliepimai gauti iš „Google“, ir pateikia nuorodą į visus kitus.</target>
+            </trans-unit>
+            <trans-unit id="ae2tGGD">
+                <source>description.guided_step_social_google_posts</source>
+                <target>„Google“ įmonės profilis įtraukiamas į įrašo tinklus, bet niekada nepažymimas savaime: pažymėkite jį svarbiems įrašams (naujienai, pasiūlymui, renginiui), maždaug vienam per savaitę. Tekstas skelbiamas be nuorodos, o į puslapį veda mygtukas „Sužinoti daugiau“.</target>
+            </trans-unit>
+            <trans-unit id="6xgYazB">
+                <source>description.guided_step_social_google_prerequisites</source>
+                <target>Ši pirmoji dalis vyksta „Google“ pusėje ir trunka 7–10 darbo dienų: prieiga prie „Business Profile“ API, tada OAuth programos paskelbimas. Pagalbos procedūroje „Rodyti savo įmonės Google atsiliepimus“ rasite nuorodas ir tikslią veiksmų eigą. Gavę prieigą, grįžkite čia.</target>
+            </trans-unit>
+            <trans-unit id="cFM7OuY">
+                <source>description.guided_step_social_google_reply</source>
+                <target>Rodyklės formos mygtukas atveria viešą atsakymą, kuris išsaugojus iškart siunčiamas į „Google“. Atsiliepimo tekstas ir įvertinimas priklauso jo autoriui: jų negalima nei keisti, nei ištrinti. Apie netinkamą atsiliepimą praneškite „Google“.</target>
+            </trans-unit>
+            <trans-unit id="pu1hp1o">
+                <source>description.guided_step_social_google_reviews</source>
+                <target>Visi svetainės atsiliepimai, nesvarbu, iš kokios platformos. „Google“ atsiliepimai kas naktį gaunami savaime: kol neįvykdytas pirmasis sinchronizavimas, sąrašas lieka tuščias.</target>
+            </trans-unit>
+            <trans-unit id="r_RYin.">
+                <source>description.guided_step_social_google_sync</source>
+                <target>Atsiliepimai kas naktį gaunami savaime: užduotį „c975l:social:reviews:sync“ suplanuoja modulis. Lieka vienas neprivalomas nustatymas, „social-google-listing-url“: viešas įmonės profilio adresas, naudojamas svetainės struktūrizuotuose duomenyse.</target>
+            </trans-unit>
+            <trans-unit id="QOWDZgK">
+                <source>description.guided_step_social_instagram_connect</source>
+                <target>Plytelėje „Instagram be puslapio“ spustelėkite „Prijungti“, tada prisijunkite skelbiančia paskyra ir suteikite prieigą. Atpažinimo ženklą ir paskyrą svetainė išsaugo pati ir nuo tada skelbia joje.</target>
+            </trans-unit>
+            <trans-unit id="2ldAs97">
+                <source>description.guided_step_social_instagram_credentials</source>
+                <target>Sąraše suraskite „social-instagram-app-id“ ir „social-instagram-app-secret“ ir įklijuokite „Instagram“ programos ID ir slaptąjį raktą. Slaptasis raktas rodomas tik spustelėjus mygtuką „Rodyti neskelbtinus duomenis“. Plytelė „Instagram be puslapio“ ekrane „Prijungimai“ atsiranda tik įrašius abu raktus. Atpažinimo ženklas ir paskyra bus užpildyti kitame žingsnyje.</target>
+            </trans-unit>
+            <trans-unit id="sP4YKFK">
+                <source>description.guided_step_social_instagram_prerequisites</source>
+                <target>Ši dalis vyksta svetainėje developers.facebook.com, „Meta“ programoje, skiltyje „API setup with Instagram login“: pridėkite leidimus instagram_business_basic, instagram_business_content_publish ir instagram_business_manage_comments, kaip peradresavimo URI nurodykite svetainės adresą su priedu „/social/instagram/callback“, tada pakvieskite paskyrą kaip „Instagram“ testuotoją ir priimkite kvietimą „Instagram“ nustatymuose „Apps and websites“. Grįžkite čia su „Instagram“ programos ID ir slaptuoju raktu.</target>
+            </trans-unit>
+            <trans-unit id="2BLT8wV">
+                <source>description.guided_step_social_linkedin_connect</source>
+                <target>Plytelėje „LinkedIn“ spustelėkite „Prijungti profilį“ arba, jei naudojate puslapiui skirtą programą, „Prijungti puslapį“, tada suteikite prieigą atitinkama „LinkedIn“ paskyra. Atpažinimo ženklą, narį ir, jei reikia, puslapį svetainė išsaugo pati; kai paskyra administruoja kelis puslapius, pasirinksite kitame ekrane.</target>
+            </trans-unit>
+            <trans-unit id="w.Eq8PT">
+                <source>description.guided_step_social_linkedin_credentials</source>
+                <target>Sąraše suraskite „social-linkedin-client-id“ ir „social-linkedin-client-secret“ ir įklijuokite dvi programos reikšmes. Slaptasis raktas rodomas tik spustelėjus mygtuką „Rodyti neskelbtinus duomenis“. Atpažinimo ženklas ir paskyra užpildomi savaime kitame žingsnyje.</target>
+            </trans-unit>
+            <trans-unit id="h8ze_vb">
+                <source>description.guided_step_social_linkedin_prerequisites</source>
+                <target>Ši dalis vyksta svetainėje linkedin.com/developers: sukurkite programą, susietą su jūsų administruojamu „LinkedIn“ puslapiu, pridėkite jai produktus „Share on LinkedIn“ ir „Sign In with LinkedIn using OpenID Connect“, o kaip peradresavimo adresą nurodykite svetainės adresą su priedu „/social/linkedin/callback“. Norėdami skelbti puslapyje, o ne profilyje, sukurkite atskirą programą tik su produktu „Community Management API“, kurį „LinkedIn“ suteikia išnagrinėjusi prašymą. Grįžkite čia su programos ID ir slaptuoju raktu.</target>
+            </trans-unit>
+            <trans-unit id="vgXH0gX">
+                <source>description.guided_step_social_links_display_label</source>
+                <target>Panaikinus žymėjimą, pavadinimą vis tiek perskaito ekrano skaitytuvai: jis dingsta iš ekrano, bet lieka prieinamas.</target>
+            </trans-unit>
+            <trans-unit id="TOBz.H3">
+                <source>description.guided_step_social_links_edit</source>
+                <target>Sukurkite sąrašą, jei jo dar nėra, o jei yra – atverkite: visai svetainei yra tik vienas.</target>
+            </trans-unit>
+            <trans-unit id="ajiJRR8">
+                <source>description.guided_step_social_links_entries</source>
+                <target>Kiekvienam tinklui – viena eilutė: piktograma, jūsų puslapio tame tinkle adresas ir etiketė, jei norite pakeisti tinklo pavadinimą. Vilkite eilutę už rankenėlės, kad pakeistumėte rodymo tvarką.</target>
+            </trans-unit>
+            <trans-unit id="CbQbxws">
+                <source>description.guided_step_social_links_icon_style</source>
+                <target>Tik piktograma, tinklo spalvų ženklelis, užvedus žymeklį užsipildantis žiedas arba tik tekstas be piktogramos. Rezultatą rodo žemiau esanti peržiūra.</target>
+            </trans-unit>
+            <trans-unit id="XKnrijD">
+                <source>description.guided_step_social_links_intro</source>
+                <target>Neprivaloma: eilutė virš piktogramų, kviečianti jus sekti. Jei ji tuščia, nerodoma nieko.</target>
+            </trans-unit>
+            <trans-unit id="IiZiN6F">
+                <source>description.guided_step_social_links_open</source>
+                <target>Jūsų tinklai nėra puslapio turinys: čia jie įvedami vieną kartą, o svetainė juos naudoja visur.</target>
+            </trans-unit>
+            <trans-unit id="qTr5m1O">
+                <source>description.guided_step_social_links_place</source>
+                <target>Pridėkite bloką „Socialiniai tinklai“ puslapyje arba poraštėje: jis rodo šį sąrašą, kad ir kur būtų.</target>
+            </trans-unit>
+            <trans-unit id="a4QkcYj">
+                <source>description.guided_step_social_meta_connect</source>
+                <target>Plytelėje „Facebook ir Instagram“ spustelėkite „Prijungti“, tada suteikite prieigą „Facebook“ paskyra, kuri tvarko puslapį, pažymėdami puslapį ir jo „Instagram“ paskyrą skiltyje „Redaguoti prieigą“. Jei paskyra tvarko kelis puslapius, svetainė paklaus, kurį pasirinkti. Puslapį, jo atpažinimo ženklą ir „Instagram“ paskyrą ji išsaugo pati, o plytelėje parodo jų pavadinimus.</target>
+            </trans-unit>
+            <trans-unit id="0xEpiaR">
+                <source>description.guided_step_social_meta_credentials</source>
+                <target>Sąraše suraskite „social-meta-app-id“ ir „social-meta-app-secret“ ir įklijuokite dvi programos reikšmes. Slaptasis raktas rodomas tik spustelėjus mygtuką „Rodyti neskelbtinus duomenis“. Atpažinimo ženklas ir „Instagram“ paskyra užpildomi savaime kitame žingsnyje.</target>
+            </trans-unit>
+            <trans-unit id="JCFGCmV">
+                <source>description.guided_step_social_meta_prerequisites</source>
+                <target>Ši dalis vyksta svetainėje developers.facebook.com: sukurkite programą, pridėkite prie jos „Facebook“ prisijungimą, kaip peradresavimo adresą nurodykite svetainės adresą su priedu „/social/meta/callback“ ir palikite programą veikti kūrimo režimu. Puslapis turi būti susietas su profesionalia „Instagram“ paskyra. Grįžkite čia su programos ID ir slaptuoju raktu.</target>
+            </trans-unit>
+            <trans-unit id="r5uBYQS">
+                <source>description.guided_step_social_pinterest_board</source>
+                <target>Ekrane, kuris atsiveria suteikus prieigą, spustelėkite „Pasirinkti šią lentą“ po ta lenta, į kurią segami smeigtukai. Jei vieša lenta tik viena, ji parenkama savaime. Jei viešos lentos nėra, pirmiausia ją sukurkite „Pinterest“. Norėdami vėliau pakeisti lentą, čia grįšite plytelės mygtuku „Pasirinkti Pinterest lentą“.</target>
+            </trans-unit>
+            <trans-unit id="OBOzS8E">
+                <source>description.guided_step_social_pinterest_connect</source>
+                <target>Plytelėje „Pinterest“ spustelėkite „Prijungti“, tada suteikite prieigą verslo paskyra, kuri segs smeigtukus. Atpažinimo ženklus ir paskyrą svetainė išsaugo pati, o jei lenta tik viena, parenka ir ją.</target>
+            </trans-unit>
+            <trans-unit id="R_0tjWV">
+                <source>description.guided_step_social_pinterest_credentials</source>
+                <target>Sąraše suraskite „social-pinterest-client-id“ ir „social-pinterest-client-secret“ ir įklijuokite „App ID“ ir „App secret key“. Slaptasis raktas rodomas tik spustelėjus mygtuką „Rodyti neskelbtinus duomenis“. Atpažinimo ženklai, paskyra ir lenta užpildomi savaime kituose žingsniuose.</target>
+            </trans-unit>
+            <trans-unit id="08tI43H">
+                <source>description.guided_step_social_pinterest_prerequisites</source>
+                <target>Ši dalis vyksta svetainėje developers.pinterest.com, naudojant „Pinterest“ verslo paskyrą: sukurkite programą ir kaip peradresavimo adresą nurodykite svetainės adresą su priedu „/social/pinterest/callback“. Turint bandomąją prieigą, priimami tik programos savininko paskyros smeigtukai, matomi tik jam; prieigos „Standard“ vėliau prašoma pateikus demonstracinį vaizdo įrašą. Grįžkite čia su „App ID“ ir „App secret key“.</target>
+            </trans-unit>
+            <trans-unit id="2_2asy8">
+                <source>description.guided_step_social_posts_approve</source>
+                <target>Grįžę į kalendorių, vėl atverkite įrašą: jo skydelio mygtukas „Patvirtinti“ palieka įrašą laukti numatytos datos, tada jis paskelbiamas savaime, užuot išsiuntus iš karto. Ekrane „Tvirtintini juodraščiai“ galima patvirtinti kelis kartu. Apie juodraštį kas rytą primenama el. laišku, pradedant dviem dienomis prieš ir iki patvirtinimo.</target>
+            </trans-unit>
+            <trans-unit id="cJ_J6x4">
+                <source>description.guided_step_social_posts_change_content</source>
+                <target>Iš svetainės parengtam įrašui mygtukas „Pakeisti turinį“ parenka kitą nuotrauką: iš naujo ištrauktą iš tos pačios galerijos arba pasirinktą iš dar laisvų. Tekstai parašomi iš naujo pagal ją.</target>
+            </trans-unit>
+            <trans-unit id="hq1t6co">
+                <source>description.guided_step_social_posts_edit</source>
+                <target>Spustelėkite įrašą, tada jo skydelyje – „Visas ekranas“: po nuotraukomis ar vaizdo įrašu, kurie bus paskelbti kartu, rodomas kiekvieno tinklo tekstas, neviršijantis to tinklo leidžiamo ilgio.</target>
+            </trans-unit>
+            <trans-unit id="xXIWC.O">
+                <source>description.guided_step_social_posts_open</source>
+                <target>Kiekvienas įrašas turi savo vietą kalendoriuje, savo datą ir valandą. Raudonai rodomi juodraščiai laukia, kol juos peržiūrėsite ir patvirtinsite.</target>
+            </trans-unit>
+            <trans-unit id="hc6ecvb">
+                <source>description.guided_step_social_posts_prepare</source>
+                <target>„Pagal adresą“ parengia juodraštį iš bet kurio šios ar kitos svetainės puslapio pagal jo „Open Graph“ žymas, pasirinktai datai.</target>
+            </trans-unit>
+            <trans-unit id="SvQRq5R">
+                <source>description.guided_step_social_posts_publish</source>
+                <target>Įrašo skydelio mygtukas „Paskelbti“ iš karto išsiunčia įrašą į kiekvieną tinklą, kuris jo dar negavo. Įrašą atmetusio tinklo klaidos pranešimas išsaugomas, o „Paskelbti“ bando dar kartą.</target>
+            </trans-unit>
+            <trans-unit id="QWFdKJe">
+                <source>description.guided_step_social_posts_series</source>
+                <target>Parengia kelis juodraščius iš karto, kasdienius, savaitinius ar mėnesinius: tas pats tekstas, DI pagal nurodymą parašyti tekstai arba artimiausias svetainės turinys. Tada jie peržiūrimi ir patvirtinami po vieną arba visi kartu.</target>
+            </trans-unit>
+            <trans-unit id="6zlzogz">
+                <source>description.guided_step_social_posts_youtube_options</source>
+                <target>„YouTube“ apie kiekvieną vaizdo įrašą klausia, ar jis sukurtas vaikams. Į „YouTube“ siunčiamo įrašo ekrane blokas „YouTube parinktys“ laikosi svetainės nustatymo, nebent čia atsakoma kitaip: taip vaikų kanalas gali viename vaizdo įraše kreiptis į tėvus. Vaikams skirtas vaizdo įrašas lieka „sukurtas vaikams“.</target>
+            </trans-unit>
+            <trans-unit id="OFmbv9e">
+                <source>description.guided_step_social_series_approve_picked</source>
+                <target>Iš pradžių pažymėti visi juodraščiai: panaikinkite žymėjimą tų, kuriuos norite palikti juodraščiais, tada „Patvirtinti pažymėtus“ patvirtins kitus kartu, kiekvieną jo laikui. „Pažymėti viską“ pažymi visus arba panaikina jų žymėjimą.</target>
+            </trans-unit>
+            <trans-unit id="hdT6lTG">
+                <source>description.guided_step_social_series_delete</source>
+                <target>Serijos puslapio viršuje esantis mygtukas „Ištrinti seriją“, patvirtinus veiksmą, atšaukia dar nepaskelbtus jos įrašus, o jau paskelbtus palieka be serijos.</target>
+            </trans-unit>
+            <trans-unit id="T.dB46C">
+                <source>description.guided_step_social_series_ended</source>
+                <target>Pasibaigusi serija dingsta iš vykdomų serijų sąrašo: serijos puslapyje suskleista skiltis „Baigtos serijos“ ją išsaugo su pabaigos data, kad galėtumėte ją peržiūrėti, pratęsti arba ištrinti.</target>
+            </trans-unit>
+            <trans-unit id="Sr07Dp3">
+                <source>description.guided_step_social_series_frequency</source>
+                <target>Juodraštis kas N dienų (1 – kasdien, 2 – kas antrą dieną, 7 – kas savaitę), tam tikromis savaitės dienomis arba kas mėnesį, pradedant pasirinktu laiku.</target>
+            </trans-unit>
+            <trans-unit id="lAe7DDv">
+                <source>description.guided_step_social_series_generate</source>
+                <target>Juodraščiai sukuriami ir atveriamas kalendorius ties pirmuoju: peržiūrėkite juos, tada patvirtinkite po vieną arba visus iš karto bet kurio jų skydelyje mygtuku „Patvirtinti seriją“.</target>
+            </trans-unit>
+            <trans-unit id="3sBXLnS">
+                <source>description.guided_step_social_series_mode</source>
+                <target>Tas pats tekstas visiems, DI pagal nurodymą parašyti tekstai arba artimiausias svetainės turinys, kiekvienas su savo tekstu.</target>
+            </trans-unit>
+            <trans-unit id="9.bO7zc">
+                <source>description.guided_step_social_series_open</source>
+                <target>Serijos ekranas, kurį iš kalendoriaus atveria ir „Generuoti seriją“: kiek juodraščių, nuo kada, kuriuose tinkluose.</target>
+            </trans-unit>
+            <trans-unit id="bP6r1Lp">
+                <source>description.guided_step_social_series_open_panel</source>
+                <target>Spustelėkite įrašo vaizdą arba pavadinimą: serijos puslapyje atsiveria kalendoriaus skydelis, jo rodyklėmis pereinama prie ankstesnio ar kito įrašo, o „Patvirtinti“ iškart atveria kitą peržiūrėtiną juodraštį. Pakeitimai iš karto matomi įrašo kortelėje.</target>
+            </trans-unit>
+            <trans-unit id="YQtvut9">
+                <source>description.guided_step_social_series_prolong</source>
+                <target>Kai serija artėja prie pabaigos, apie tai pranešama el. laišku. „Pratęsti seriją“ jos puslapio viršuje („Peržiūrėti seriją“ bet kurio jos įrašo skydelyje) arba įrašo ekrane sukuria dar tiek pat įrašų tuo pačiu ritmu – seniau pasibaigusiai serijai nuo šiandienos, niekada praeityje.</target>
+            </trans-unit>
+            <trans-unit id="1LrVmDy">
+                <source>description.guided_step_social_series_review</source>
+                <target>„Serijos“ kalendoriaus viršuje arba „Peržiūrėti seriją“ bet kurio jos įrašo skydelyje rodo visus būsimus serijos įrašus vieną šalia kito: patvirtinkite juos po vieną, pažymėkite tinklą jo ženklelyje arba panaikinkite žymėjimą, vienu spustelėjimu paleiskite vaizdo įrašą. Apie įrašą be vaizdo pranešama. Filtrai atskiria tvirtintinus įrašus nuo patvirtintų.</target>
+            </trans-unit>
+            <trans-unit id="i3T88kV">
+                <source>description.guided_step_social_share_buttons_anchor</source>
+                <target>Neprivaloma: trumpas identifikatorius („dalytis“), kad meniu punktas galėtų vesti tiesiai prie juostos. Be inkaro ji vis tiek pasiekiama slenkant puslapį.</target>
+            </trans-unit>
+            <trans-unit id="qRGp6fm">
+                <source>description.guided_step_social_share_buttons_check</source>
+                <target>Atverkite bet kurį paskelbtą puslapį: mygtukai jame yra, tokie, kokius ką tik nustatėte. Užvedus žymeklį ant juostos, atsiranda mygtukas, grąžinantis tiesiai čia.</target>
+            </trans-unit>
+            <trans-unit id="XoOi0Jd">
+                <source>description.guided_step_social_share_buttons_display_intro</source>
+                <target>Eilutė virš mygtukų, kviečianti pasidalyti puslapiu: jos tekstas priklauso svetainei, čia nustatoma tik tai, ar ji rodoma.</target>
+            </trans-unit>
+            <trans-unit id="dcxhtln">
+                <source>description.guided_step_social_share_buttons_edit</source>
+                <target>Sukurkite mygtukus, jei jų dar nėra, o jei yra – atverkite: visai svetainei yra tik vienas jų rinkinys.</target>
+            </trans-unit>
+            <trans-unit id="k0_UuQi">
+                <source>description.guided_step_social_share_buttons_fill</source>
+                <target>Žemiau esanti peržiūra atsinaujina po kiekvieno pakeitimo, dar prieš išsaugant.</target>
+            </trans-unit>
+            <trans-unit id="XwJ3XNI">
+                <source>description.guided_step_social_share_buttons_networks</source>
+                <target>Pažymėkite norimus tinklus ir juos vilkite: sąrašo tvarka yra rodymo tvarka.</target>
+            </trans-unit>
+            <trans-unit id="LxtX23p">
+                <source>description.guided_step_social_share_buttons_open</source>
+                <target>Bendrinimo mygtukai rodomi jūsų puslapiuose: čia nustatoma, kurie ir kaip jie atrodo. Jei įspėjimas praneša, kad jie išjungti, pirmiausia vėl juos įjunkite.</target>
+            </trans-unit>
+            <trans-unit id="bRoisnG">
+                <source>description.guided_step_social_share_buttons_shape</source>
+                <target>Platus, kvadratinis arba apvalus mygtukas: nuo to priklauso, kiek vietos mygtukai užima po jūsų puslapiais.</target>
+            </trans-unit>
+            <trans-unit id="w9By57C">
+                <source>description.guided_step_social_slots_highlights</source>
+                <target>Išskleiskite „Svarbūs įvykiai“, tada spustelėkite „Pridėti svarbų įvykį“. Svarbus įvykis – tai reikšminga data, vienkartinė arba kasmetė, su nurodymu, ką skelbti: kol jai nėra įrašo, apie ją primena artimiausių dienų planas.</target>
+            </trans-unit>
+            <trans-unit id="H2E3UgN">
+                <source>description.guided_step_social_slots_instructions</source>
+                <target>Nurodymas pasako, kas skelbiama šiuo laiku, iš kur imamas turinys ir kaip jis kuriamas: jis perskaitomas prieš planuojant mėnesį.</target>
+            </trans-unit>
+            <trans-unit id="Yaw_48M">
+                <source>description.guided_step_social_slots_new</source>
+                <target>Spustelėkite „Naujas skelbimo laikas“, tada nurodykite pavadinimą, dažnumą (kas savaitę, kas antrą savaitę, kartą per mėnesį pagal savaitės dienos eilę arba nustatytą dieną) ir valandą ketvirčio tikslumu.</target>
+            </trans-unit>
+            <trans-unit id="sJEZ3fW">
+                <source>description.guided_step_social_slots_open</source>
+                <target>Kiekvienas skelbimo laikas rodomas po savo diena, savo valandą; jei jis sutampa su kitu minutės tikslumu, tai pažymima raudonai.</target>
+            </trans-unit>
+            <trans-unit id="lzMAB3p">
+                <source>description.guided_step_social_slots_relay</source>
+                <target>Perkėlus skelbimo laiką, „Perkelti juodraščius į skelbimo laikus“ grąžina būsimus serijos juodraščius į jos laikus; patvirtintas įrašas nejuda.</target>
+            </trans-unit>
+            <trans-unit id="uUlopHU">
+                <source>description.guided_step_social_slots_series</source>
+                <target>Su skelbimo laikais susieta serija pratęsiama pagal juos. Jei importuojate failą, verčiau suteikite skelbimo laikui raktą: failas jį nurodo kartu su data, be valandos.</target>
+            </trans-unit>
+            <trans-unit id="UmUOu7_">
+                <source>description.guided_step_social_tiktok_connect</source>
+                <target>Plytelėje „TikTok“ spustelėkite „Prijungti“, tada suteikite prieigą skelbiančia paskyra. Atpažinimo ženklus ir paskyros vardą svetainė išsaugo pati.</target>
+            </trans-unit>
+            <trans-unit id="X4u3z5G">
+                <source>description.guided_step_social_tiktok_credentials</source>
+                <target>Sąraše suraskite „social-tiktok-client-key“ ir „social-tiktok-client-secret“ ir įklijuokite „Client key“ ir „Client secret“; kol programa nepatikrinta, naudokite bandomosios aplinkos reikšmes. Slaptasis raktas rodomas tik spustelėjus mygtuką „Rodyti neskelbtinus duomenis“. Atpažinimo ženklai ir paskyra užpildomi savaime kitame žingsnyje.</target>
+            </trans-unit>
+            <trans-unit id="0Gnq4vD">
+                <source>description.guided_step_social_tiktok_options</source>
+                <target>„TikTok“ prašo pasirinkti parinktis kiekvienam įrašui atskirai: į „TikTok“ siunčiamo įrašo ekrane blokas „TikTok parinktys“ nurodo paskyrą, kas gali matyti vaizdo įrašą, leidžiamas sąveikas, komercinio turinio atskleidimą ir sutikimą. Be jų įrašas nepatvirtinamas. Vaizdo įrašas turi būti pateikiamas iš programoje patvirtinto domeno.</target>
+            </trans-unit>
+            <trans-unit id="253geAg">
+                <source>description.guided_step_social_tiktok_prerequisites</source>
+                <target>Ši dalis vyksta svetainėje developers.tiktok.com: sukurkite programą su produktais „Login Kit“ ir „Content Posting API“ (įjungę tiesioginį skelbimą), kaip peradresavimo adresą nurodykite svetainės adresą su priedu „/social/tiktok/callback“ ir patvirtinkite svetainės domeną, iš kurio „TikTok“ ims vaizdo įrašus. Kol „TikTok“ nepatikrino programos, viskas vyksta bandomojoje aplinkoje: skelbianti paskyra ten pridedama kaip testavimo naudotojas ir nustatoma kaip privati, o jos vaizdo įrašai lieka privatūs. Grįžkite čia su raktu ir slaptuoju raktu.</target>
+            </trans-unit>
+            <trans-unit id="2LBFP3E">
+                <source>description.guided_step_social_youtube_connect</source>
+                <target>Plytelėje „YouTube“ spustelėkite „Prijungti“, pasirinkite paskyrą, kuriai priklauso kanalas (prekės ženklo kanalas pasirenkamas „Google“ sąraše), tada suteikite prieigą. Plytelėje parodomas kanalo pavadinimas: patikrinkite, ar jis tas, kurio reikia.</target>
+            </trans-unit>
+            <trans-unit id="WMePrm1">
+                <source>description.guided_step_social_youtube_credentials</source>
+                <target>Jei to dar nepadarėte prijungdami „Google“ įmonės profilį, įklijuokite dvi kliento reikšmes į „social-google-oauth-client-id“ ir „social-google-oauth-client-secret“. Vaikams skirtam kanalui pažymėkite „social-youtube-made-for-kids“. Atpažinimo ženklas ir kanalas užpildomi savaime kitame žingsnyje.</target>
+            </trans-unit>
+            <trans-unit id="7jaXTbn">
+                <source>description.guided_step_social_youtube_prerequisites</source>
+                <target>Ši dalis vyksta svetainėje console.cloud.google.com, „Google“ OAuth kliento projekte (to paties, kuris naudojamas „Google“ įmonės profiliui, arba naujame): įjunkite „YouTube Data API v3“, prie sutikimo ekrano pridėkite aprėptis youtube.upload, youtube.readonly ir youtube.force-ssl ir nustatykite jo būseną „In production“, tada OAuth kliente nurodykite svetainės adresą su priedu „/social/youtube/callback“.</target>
+            </trans-unit>
+            <trans-unit id="yuPeBS_">
+                <source>description.social_drafts_due</source>
+                <target>Juodraštis neskelbiamas: patvirtinkite jį iki jo laiko. Pirmasis: „%title%“, laikas: %time%.</target>
+            </trans-unit>
+            <trans-unit id="SPQyqak">
+                <source>email.social_bluesky_reminder_body</source>
+                <target>Dabar „Bluesky“ reikalauja leidimų, kurių svetainės prijungimas negavo (pvz., įkelti vaizdo įrašus): įrašai, kuriems jų reikia, atmetami. Ekrano „Prijungimai“ plytelėje „Bluesky“ spustelėkite „Prijungti iš naujo“ ir patvirtinkite naują sutikimą:</target>
+            </trans-unit>
+            <trans-unit id="StIQtBJ">
+                <source>email.social_bluesky_reminder_subject</source>
+                <target>Prijunkite „Bluesky“ iš naujo</target>
+            </trans-unit>
+            <trans-unit id="08Si0qd">
+                <source>email.social_comments_body</source>
+                <target>Nauji komentarai laukia atsakymo. Komentaro adresas jį atveria, kad galėtumėte atsakyti arba ištrinti, o mygtukas atveria jo įrašą:</target>
+            </trans-unit>
+            <trans-unit id="eJCBQmL">
+                <source>email.social_comments_quote</source>
+                <target>„%text%“</target>
+            </trans-unit>
+            <trans-unit id="9p8rLGp">
+                <source>email.social_comments_subject</source>
+                <target>Nauji jūsų įrašų komentarai: %count%</target>
+            </trans-unit>
+            <trans-unit id="D.UQAAl">
+                <source>email.social_comments_unread</source>
+                <target>Tekstas neperskaitytas: ekrane „Prijungimai“ prijunkite šį tinklą iš naujo, kad jis būtų cituojamas čia:</target>
+            </trans-unit>
+            <trans-unit id="h2bpfmG">
+                <source>email.social_drafts_reminder_body</source>
+                <target>Šie įrašai suplanuoti iki porytojaus, bet nurodytuose tinkluose vis dar laukia jūsų patvirtinimo: juodraštis niekada neskelbiamas. Kiekvieno nuoroda atveria jo skydelį kalendoriuje:</target>
+            </trans-unit>
+            <trans-unit id="V15sv54">
+                <source>email.social_drafts_reminder_subject</source>
+                <target>Juodraščiai, kuriuos reikia patvirtinti iki porytojaus: %count%</target>
+            </trans-unit>
+            <trans-unit id="jdGTNCS">
+                <source>email.social_instagram_refresh_failed_body</source>
+                <target>„Instagram“ atsisakė atnaujinti svetainės prieigą (%error%). Pasibaigus atpažinimo ženklo galiojimui, ten nebus skelbiama nieko, kol paskyros neprijungsite iš naujo ekrane „Prijungimai“:</target>
+            </trans-unit>
+            <trans-unit id="2Eb1h7d">
+                <source>email.social_instagram_refresh_failed_subject</source>
+                <target>Prijunkite „Instagram“ iš naujo</target>
+            </trans-unit>
+            <trans-unit id="fcDzyeM">
+                <source>email.social_linkedin_reminder_body</source>
+                <target>Svetainės prieiga prie „LinkedIn“ baigiasi %date%. Po šios datos ten nebeskelbiama nieko. Ekrano „Prijungimai“ plytelėje „LinkedIn“ spustelėkite „Prijungti profilį“ arba „Prijungti puslapį“, atsižvelgdami į tai, kurioje paskyroje svetainė skelbia:</target>
+            </trans-unit>
+            <trans-unit id="D5AHhy9">
+                <source>email.social_linkedin_reminder_subject</source>
+                <target>Prijunkite „LinkedIn“ iš naujo iki %date%</target>
+            </trans-unit>
+            <trans-unit id="qmfkMYq">
+                <source>email.social_pinterest_refresh_failed_body</source>
+                <target>„Pinterest“ atsisakė atnaujinti svetainės prieigą (%error%). Smeigtukai nesegami, kol paskyros neprijungsite iš naujo ekrane „Prijungimai“:</target>
+            </trans-unit>
+            <trans-unit id="Z4dMkeM">
+                <source>email.social_pinterest_refresh_failed_subject</source>
+                <target>Prijunkite „Pinterest“ iš naujo</target>
+            </trans-unit>
+            <trans-unit id="Zcn3ppA">
+                <source>email.social_post_comment_failed</source>
+                <target>įrašas paskelbtas, bet jo pirmasis komentaras atmestas (%error%): pakartotinai bus siunčiamas tik komentaras</target>
+            </trans-unit>
+            <trans-unit id="nVJ6Jbx">
+                <source>email.social_post_failed_body</source>
+                <target>Tinklas atmetė šiuos įrašus jų skelbimo metu. Atverkite nuorodą, kad pamatytumėte priežastį ir išsiųstumėte įrašą dar kartą arba pirmiausia jį pataisytumėte:</target>
+            </trans-unit>
+            <trans-unit id="fKPJ625">
+                <source>email.social_post_failed_subject</source>
+                <target>Tinklo atmesti įrašai: %count%</target>
+            </trans-unit>
+            <trans-unit id="cEP13_X">
+                <source>email.social_post_reshare_failed</source>
+                <target>įrašas paskelbtas, bet jo pakartotinis bendrinimas jūsų profilyje atmestas (%error%): bus kartojamas tik bendrinimas</target>
+            </trans-unit>
+            <trans-unit id="VNA_ep4">
+                <source>email.social_post_story_failed</source>
+                <target>įrašas paskelbtas, bet jo istorija atmesta (%error%): pakartotinai bus siunčiama tik istorija</target>
+            </trans-unit>
+            <trans-unit id="fFRxt4W">
+                <source>email.social_series_ending_body</source>
+                <target>Šios serijos artėja prie paskutinio įrašo. Kiekvienos nuoroda atveria jos puslapį, kuriame „Pratęsti seriją“ tęsia ją su tais pačiais nustatymais:</target>
+            </trans-unit>
+            <trans-unit id="cV8_CqX">
+                <source>email.social_series_ending_import</source>
+                <target>importuoti juodraščiai: parenkite kitus</target>
+            </trans-unit>
+            <trans-unit id="KWHHNzs">
+                <source>email.social_series_ending_subject</source>
+                <target>Netrukus pasibaigiančios įrašų serijos: %count%</target>
+            </trans-unit>
+            <trans-unit id="Coi_ugY">
+                <source>email.social_tiktok_refresh_failed_body</source>
+                <target>„TikTok“ atsisakė atnaujinti svetainės prieigą (%error%). „TikTok“ neskelbiama nieko, kol paskyros neprijungsite iš naujo ekrane „Prijungimai“:</target>
+            </trans-unit>
+            <trans-unit id="9z3Zlp2">
+                <source>email.social_tiktok_refresh_failed_subject</source>
+                <target>Prijunkite „TikTok“ iš naujo</target>
+            </trans-unit>
+            <trans-unit id="0h0NDdA">
+                <source>flash.bluesky_connected</source>
+                <target>„Bluesky“ paskyra prijungta.</target>
+            </trans-unit>
+            <trans-unit id="10Bz8lS">
+                <source>flash.bluesky_refused</source>
+                <target>„Bluesky“ prijungimas nutrūko: pradėkite jį iš naujo valdymo skydelyje.</target>
+            </trans-unit>
+            <trans-unit id="JaWFl_W">
+                <source>flash.bluesky_unreachable</source>
+                <target>Nepavyko susisiekti su „Bluesky“ serveriais: bandykite vėliau.</target>
+            </trans-unit>
+            <trans-unit id="4_w_WZC">
+                <source>flash.bluesky_wrong_host</source>
+                <target>„Bluesky“ galima prijungti tik iš %url% – šiuo adresu tinklas pažįsta svetainę.</target>
+            </trans-unit>
+            <trans-unit id="AUZjEja">
+                <source>flash.instagram_connected</source>
+                <target>„Instagram“ prijungtas. Paskyra: %name%.</target>
+            </trans-unit>
+            <trans-unit id="8TQgf3S">
+                <source>flash.instagram_not_configured</source>
+                <target>Pirmiausia konfigūracijoje įrašykite savo „Instagram“ programos ID ir slaptąjį raktą.</target>
+            </trans-unit>
+            <trans-unit id="Pcga9Dd">
+                <source>flash.instagram_refused</source>
+                <target>„Instagram“ prijungimas atmestas arba nutrauktas.</target>
+            </trans-unit>
+            <trans-unit id="ZAt717E">
+                <source>flash.linkedin_connected</source>
+                <target>„LinkedIn“ profilis prijungtas (%name%), galioja iki %date%.</target>
+            </trans-unit>
+            <trans-unit id="JwEE9Ar">
+                <source>flash.linkedin_no_page</source>
+                <target>„LinkedIn“ paskyra (%name%) neadministruoja jokio puslapio: niekas nepakeista.</target>
+            </trans-unit>
+            <trans-unit id="r5XMty8">
+                <source>flash.linkedin_not_configured</source>
+                <target>Pirmiausia konfigūracijoje įrašykite savo „LinkedIn“ programos ID ir slaptąjį raktą.</target>
+            </trans-unit>
+            <trans-unit id="O5Ratfy">
+                <source>flash.linkedin_page_connected</source>
+                <target>„LinkedIn“ puslapis „%name%“ prijungtas, galioja iki %date%.</target>
+            </trans-unit>
+            <trans-unit id="8bBT9e3">
+                <source>flash.linkedin_page_invalid</source>
+                <target>Šio pasirinkimo išsaugoti nepavyko: įkelkite puslapį iš naujo ir pasirinkite dar kartą.</target>
+            </trans-unit>
+            <trans-unit id="kYVRLNI">
+                <source>flash.linkedin_refused</source>
+                <target>„LinkedIn“ prijungimas atmestas arba nutrauktas.</target>
+            </trans-unit>
+            <trans-unit id="yx.oG_O">
+                <source>flash.linkedin_wrong_app</source>
+                <target>Sukonfigūruota „LinkedIn“ programa tokio prijungimo neleidžia: naudokite kitą mygtuką arba jam skirtą programą.</target>
+            </trans-unit>
+            <trans-unit id="iOFL8AK">
+                <source>flash.meta_connected</source>
+                <target>„Facebook“ puslapis ir „Instagram“ paskyra prijungti.</target>
+            </trans-unit>
+            <trans-unit id="YHOn7V4">
+                <source>flash.meta_connected_without_instagram</source>
+                <target>„Facebook“ puslapis prijungtas. Su šiuo puslapiu nesusieta jokia profesionali „Instagram“ paskyra.</target>
+            </trans-unit>
+            <trans-unit id="im1osly">
+                <source>flash.meta_not_configured</source>
+                <target>Pirmiausia konfigūracijoje įrašykite savo „Meta“ programos ID ir slaptąjį raktą.</target>
+            </trans-unit>
+            <trans-unit id="VUEJdjL">
+                <source>flash.meta_page_invalid</source>
+                <target>Šio pasirinkimo išsaugoti nepavyko: įkelkite puslapį iš naujo ir pasirinkite dar kartą.</target>
+            </trans-unit>
+            <trans-unit id="XAjNZmW">
+                <source>flash.meta_refused</source>
+                <target>„Meta“ prijungimas atmestas arba nutrauktas.</target>
+            </trans-unit>
+            <trans-unit id="UFJQCAs">
+                <source>flash.pinterest_board_invalid</source>
+                <target>Šios lentos pasirinkti nepavyko: įkelkite puslapį iš naujo ir bandykite dar kartą.</target>
+            </trans-unit>
+            <trans-unit id="MMzQZm4">
+                <source>flash.pinterest_board_picked</source>
+                <target>Smeigtukai bus segami į lentą „%name%“.</target>
+            </trans-unit>
+            <trans-unit id="jiRwSLU">
+                <source>flash.pinterest_connected</source>
+                <target>„Pinterest“ prijungtas. Paskyra: %name%.</target>
+            </trans-unit>
+            <trans-unit id="R3wxs8E">
+                <source>flash.pinterest_no_board</source>
+                <target>Ši „Pinterest“ paskyra neturi jokios viešos lentos: sukurkite ją „Pinterest“, tada pasirinkite čia.</target>
+            </trans-unit>
+            <trans-unit id="aKOIwUl">
+                <source>flash.pinterest_not_configured</source>
+                <target>Pirmiausia konfigūracijoje įrašykite savo „Pinterest“ programos ID ir slaptąjį raktą.</target>
+            </trans-unit>
+            <trans-unit id="SEFk2aH">
+                <source>flash.pinterest_refused</source>
+                <target>„Pinterest“ prijungimas atmestas arba nutrauktas.</target>
+            </trans-unit>
+            <trans-unit id="sgZ4.jB">
+                <source>flash.social_calendar_feed_created</source>
+                <target>Sukurtas naujas prenumeratos adresas: senasis nebeveikia.</target>
+            </trans-unit>
+            <trans-unit id="iZFVnLR">
+                <source>flash.social_content_changed</source>
+                <target>Įrašas susietas su kitu turiniu, ankstesnis vėl laisvas.</target>
+            </trans-unit>
+            <trans-unit id="XKmpGCm">
+                <source>flash.social_content_unchanged</source>
+                <target>Kito laisvo turinio nėra: įrašas pasilieka savo.</target>
+            </trans-unit>
+            <trans-unit id="j31Wjl1">
+                <source>flash.social_highlight_deleted</source>
+                <target>Svarbus įvykis ištrintas.</target>
+            </trans-unit>
+            <trans-unit id="dGPaQBa">
+                <source>flash.social_highlight_saved</source>
+                <target>Svarbus įvykis išsaugotas.</target>
+            </trans-unit>
+            <trans-unit id="IAy1Rxc">
+                <source>flash.social_media_picked</source>
+                <target>Pridėta medijos failų: %count%.</target>
+            </trans-unit>
+            <trans-unit id="87Pcbcr">
+                <source>flash.social_post_draft</source>
+                <target>Parengta tinklui %network%, laukia jūsų peržiūros.</target>
+            </trans-unit>
+            <trans-unit id="k5cHJcN">
+                <source>flash.social_post_failed</source>
+                <target>Tinklas %network% atmetė įrašą: %error%</target>
+            </trans-unit>
+            <trans-unit id="oa5njhM">
+                <source>flash.social_post_gone_out</source>
+                <target>Šis įrašas jau paskelbtas: jis lieka kaip išsiųsto turinio pėdsakas.</target>
+            </trans-unit>
+            <trans-unit id="14WGC.k">
+                <source>flash.social_post_nothing</source>
+                <target>Nėra ko rengti: nesukonfigūruotas joks tinklas arba nebėra skelbtino turinio.</target>
+            </trans-unit>
+            <trans-unit id="WiyMFq7">
+                <source>flash.social_post_published</source>
+                <target>Paskelbta tinkle %network%.</target>
+            </trans-unit>
+            <trans-unit id="CfxlZSK">
+                <source>flash.social_post_publishing</source>
+                <target>Šis įrašas jau siunčiamas: palaukite, kol siuntimas baigsis.</target>
+            </trans-unit>
+            <trans-unit id="1ZZu95h">
+                <source>flash.social_series_delete_sending</source>
+                <target>Siunčiamas vienas iš serijos įrašų: po akimirkos bandykite dar kartą.</target>
+            </trans-unit>
+            <trans-unit id="rf6o3Oc">
+                <source>flash.social_series_deleted</source>
+                <target>Serija „%title%“ ištrinta. Atšaukta įrašų: %cancelled%, palikta: %kept%.</target>
+            </trans-unit>
+            <trans-unit id="BmODYyf">
+                <source>flash.social_series_generated</source>
+                <target>Sukurta juodraščių: %count%. Juos reikia peržiūrėti ir patvirtinti.</target>
+            </trans-unit>
+            <trans-unit id="wGkF9zA">
+                <source>flash.social_series_none</source>
+                <target>Vykdomų serijų nėra: sukurkite naują mygtuku „Generuoti seriją“.</target>
+            </trans-unit>
+            <trans-unit id="sHVtxBx">
+                <source>flash.social_series_skipped</source>
+                <target>Praleisti skelbimo laikai, jau užimti kito įrašo: %moments%.</target>
+            </trans-unit>
+            <trans-unit id="zXemgpG">
+                <source>flash.social_slot_deleted</source>
+                <target>Skelbimo laikas ištrintas.</target>
+            </trans-unit>
+            <trans-unit id="Dwd77pE">
+                <source>flash.social_slot_relayed</source>
+                <target>Į serijos skelbimo laikus perkelta juodraščių: %count%.</target>
+            </trans-unit>
+            <trans-unit id="RH00bQq">
+                <source>flash.social_slot_saved</source>
+                <target>Skelbimo laikas išsaugotas.</target>
+            </trans-unit>
+            <trans-unit id="K4CZlG4">
+                <source>flash.tiktok_connected</source>
+                <target>„TikTok“ prijungtas. Paskyra: %name%.</target>
+            </trans-unit>
+            <trans-unit id="D4sXXDX">
+                <source>flash.tiktok_not_configured</source>
+                <target>Pirmiausia konfigūracijoje įrašykite savo „TikTok“ programos raktą ir slaptąjį raktą.</target>
+            </trans-unit>
+            <trans-unit id="a4J.l97">
+                <source>flash.tiktok_refused</source>
+                <target>„TikTok“ prijungimas atmestas arba nutrauktas.</target>
+            </trans-unit>
+            <trans-unit id="cjgig6f">
+                <source>flash.youtube_connected</source>
+                <target>„YouTube“ kanalas „%name%“ prijungtas.</target>
+            </trans-unit>
+            <trans-unit id="zdX6Mym">
+                <source>flash.youtube_not_configured</source>
+                <target>Pirmiausia konfigūracijoje įrašykite „Google“ OAuth kliento ID ir slaptąjį raktą.</target>
+            </trans-unit>
+            <trans-unit id="CQahOw1">
+                <source>flash.youtube_refused</source>
+                <target>„YouTube“ prijungimas atmestas arba nutrauktas.</target>
+            </trans-unit>
+            <trans-unit id="r8RnTTk">
+                <source>help.social_calendar_drop</source>
+                <target>Jie pridedami po įrašo medijos failų. JPEG, PNG, WebP, GIF, MP4 arba MOV.</target>
+            </trans-unit>
+            <trans-unit id="MtGVTQR">
+                <source>help.social_calendar_feed</source>
+                <target>Nukopijuokite šį adresą į savo kalendoriaus programą: „Evolution“ – naujas kalendorius, tipas „Žiniatinklyje“; „Google“ kalendorius – „Kiti kalendoriai“, tada „Iš URL“ (vėliau matomas ir „Android“); „Outlook“ – „Įtraukti kalendorių“, tada „Prenumeruoti iš žiniatinklio“. Tik skaitoma, programa atnaujina savo ritmu. Laikykite adresą paslaptyje: jį atnaujinus, senasis nustoja veikti. Jei kalendorius bendras kelioms svetainėms, kiekvienos adresą įklijuokite į jas jungiančios svetainės nustatymą „Kalendorius: bendrinamos svetainės“.</target>
+            </trans-unit>
+            <trans-unit id="hs5kZPn">
+                <source>help.social_calendar_feed_none</source>
+                <target>Sukurkite slaptąjį adresą, kad įrašus matytumėte savo kalendoriaus programoje, tik skaitymui.</target>
+            </trans-unit>
+            <trans-unit id="8ZHKXrI">
+                <source>help.social_calendar_medias</source>
+                <target>Vilkite medijos failą ant kito, kad pakeistumėte jų tvarką.</target>
+            </trans-unit>
+            <trans-unit id="ab2SmZ5">
+                <source>help.social_calendar_plan</source>
+                <target>Pasirinkite datą ir valandą (ketvirčio tikslumu), tada spustelėkite „Perplanuoti“.</target>
+            </trans-unit>
+            <trans-unit id="g2.GYCB">
+                <source>help.social_highlight_instructions</source>
+                <target>Ką tą dieną skelbti, kuriuose tinkluose ir iš kokio turinio.</target>
+            </trans-unit>
+            <trans-unit id="DK6lXje">
+                <source>help.social_media_network</source>
+                <target>Šiam tinklui skirtas failas jame pakeičia visiems tinklams bendrus medijos failus; kiti tinklai jo negauna.</target>
+            </trans-unit>
+            <trans-unit id="TRKXywk">
+                <source>help.social_media_reference</source>
+                <target>Svetainės failas (mediateka, galerija): jis keičiamas ten, kur saugomas, ir niekada neištrinamas kartu su įrašu.</target>
+            </trans-unit>
+            <trans-unit id="pIwpMTT">
+                <source>help.social_post_comment</source>
+                <target>Paskelbiamas iškart po įrašo jūsų vardu. Užpildžius, įrašas skelbiamas be nuorodos kortelės: nuorodą parašykite čia, po trumpo sakinio.</target>
+            </trans-unit>
+            <trans-unit id="eLp064i">
+                <source>help.social_post_locale</source>
+                <target>Kalba, kuria parašytas įrašas. „Bluesky“ jį priskiria šiai kalbai; jei tuščia, naudojama svetainės kalba.</target>
+            </trans-unit>
+            <trans-unit id="MzBnBYd">
+                <source>help.social_post_medias</source>
+                <target>Tokia tvarka, kokia skelbiama. Nuotrauka išsaugoma JPEG formatu – jį vienintelį priima visi tinklai. „Pridėti iš svetainės“ paima nuotrauką ar vaizdo įrašą iš mediatekos arba iš galerijos, jei svetainė ją turi. Jei nėra nei nuotraukos, nei vaizdo įrašo, iš turinio parengtas įrašas skelbiamas su to turinio vaizdu. Kiekvieno pažymėto tinklo taisyklės tikrinamos išsaugant, o patvirtinti neleidžiama, kol kuris nors tinklas nepriima medijos failų. Vienam tinklui skirtas failas jame pakeičia kitus: vienam – tik vienas vaizdas, kitam – karuselė.</target>
+            </trans-unit>
+            <trans-unit id="6dpEFVs">
+                <source>help.social_post_planned_at</source>
+                <target>Data ir valanda, kada patvirtintas įrašas paskelbiamas, ketvirčio valandos tikslumu.</target>
+            </trans-unit>
+            <trans-unit id="SXWNZZj">
+                <source>help.social_post_reshare</source>
+                <target>Įrašas paskelbiamas puslapyje, tada iš naujo bendrinamas jūsų profilyje su šiuo tekstu viršuje. Jei laukas tuščias, nebendrinamas.</target>
+            </trans-unit>
+            <trans-unit id="PoY.WA0">
+                <source>help.social_post_send_on</source>
+                <target>Panaikinkite tinklo žymėjimą, kad jame šis įrašas nebūtų skelbiamas; pažymėkite tinklą, kad jam būtų parašytas tekstas, – jį pamatysite kitą kartą atvėrę įrašą. Pilkai rodomas tinklas neprijungtas: žr. „Prijungimai“.</target>
+            </trans-unit>
+            <trans-unit id="UvEM6_l">
+                <source>help.social_post_story</source>
+                <target>Iškart po įrašo paskelbiama ir istorija, matoma 24 val., be nuorodos į įrašą, nes API to neleidžia: įrašo vaizdo įrašas, jei jis yra (vertikalus, ne ilgesnis nei 60 s), kitaip – pirmasis įrašo arba turinio vaizdas, 9:16 (1080 × 1920), svetainės fone, su pavadinimu ir svetainės vardu apipavidalinimo šriftais. Numatytasis svetainės vaizdas istorijoje neskelbiamas, o jei vaizdas jau užpildo ekraną, šie tekstai rodomi juostoje.</target>
+            </trans-unit>
+            <trans-unit id="BPzQBuz">
+                <source>help.social_post_text</source>
+                <target>Įrašo tekstas, kurį „Donovan“ gali perfrazuoti arba išversti. Kiekvienas tinklas gauna jo kopiją, sutrumpintą iki leidžiamo ilgio, vėliau ją galima keisti kiekvienam tinklui atskirai; pakeitus šį tekstą, visos kopijos parašomos iš naujo.</target>
+            </trans-unit>
+            <trans-unit id="6EH5xQL">
+                <source>help.social_series_interval</source>
+                <target>Dienomis, pasirinkus „Kas N dienų“: 1 – kasdien, 2 – kas antrą dieną, 7 – kas savaitę.</target>
+            </trans-unit>
+            <trans-unit id="OixUWN1">
+                <source>help.social_series_media</source>
+                <target>Neprivaloma: pridedama prie kiekvieno čia rašomo įrašo, išsaugoma tik vieną kartą, vietoj pažymėto turinio nuotraukų.</target>
+            </trans-unit>
+            <trans-unit id="a1xocww">
+                <source>help.social_series_sources</source>
+                <target>Naudojant svetainės turinį, kai nepažymėta nieko, imamas visas iš eilės. Naudojant tekstą arba DI, kiekvienam įrašui atsitiktinai parenkama pažymėto turinio nuotrauka: ji rezervuojama iki paskelbimo ir gali būti pakeista įrašo ekrane. Su data susietas turinys skelbiamas tik tą dieną, o diena be turinio praleidžiama. Turinys be vaizdo taip pat praleidžiamas, nebent serija turi savo medijos failą.</target>
+            </trans-unit>
+            <trans-unit id="J69dshv">
+                <source>help.social_series_story</source>
+                <target>Kiekvienas serijos ir jos pratęsimų įrašas skelbiamas ir kaip „Facebook“ bei „Instagram“ istorija: jo vaizdo įrašas arba, jei jo nėra, vaizdas.</target>
+            </trans-unit>
+            <trans-unit id="4h1xjIz">
+                <source>help.social_series_text</source>
+                <target>Kiekvieno įrašo tekstas arba, naudojant DI, tai, apie ką įrašai: DI kiekvienam parašo skirtingą variantą, pritaikytą trumpiausio pažymėto tinklo ilgiui. Svetainės turiniui nereikalinga.</target>
+            </trans-unit>
+            <trans-unit id="ID5.WEL">
+                <source>help.social_slot_instructions</source>
+                <target>Kas skelbiama šiuo laiku, iš kur imamas turinys ir kaip jis kuriamas.</target>
+            </trans-unit>
+            <trans-unit id="pg.lFOS">
+                <source>help.social_slot_key</source>
+                <target>Pavadinimas, nurodytas importuojamame faile („slot“): mažosios raidės, skaitmenys ir brūkšneliai.</target>
+            </trans-unit>
+            <trans-unit id="4akQ51G">
+                <source>help.social_slot_month_day</source>
+                <target>Pasirinkus „Kartą per mėnesį, nustatytą dieną“: paskutinė mėnesio diena, jei mėnuo trumpesnis.</target>
+            </trans-unit>
+            <trans-unit id="Vo194QS">
+                <source>help.social_slot_rank</source>
+                <target>Pasirinkus „Kartą per mėnesį, pagal eilę“: 1-oji, 2-oji, 3-ioji, 4-oji arba paskutinė mėnesio pasirinkta savaitės diena.</target>
+            </trans-unit>
+            <trans-unit id="gkhKT6j">
+                <source>help.social_slot_series</source>
+                <target>Serija pratęsiama pagal savo skelbimo laikus, o ne pagal paskutinio įrašo valandą.</target>
+            </trans-unit>
+            <trans-unit id="DJg9Zl7">
+                <source>help.social_slot_starts_on</source>
+                <target>Pasirinkus „Kas antrą savaitę“: bet kuri pirmosios savaitės, kuriai tenka skelbimo laikas, diena.</target>
+            </trans-unit>
+            <trans-unit id="cp157Z.">
+                <source>help.social_slot_weekday</source>
+                <target>Nenaudojama, kai pasirinkta nustatyta mėnesio diena.</target>
+            </trans-unit>
+            <trans-unit id="I8AKzzK">
+                <source>help.social_tiktok_account</source>
+                <target>Skelbiama „TikTok“ paskyroje %name%.</target>
+            </trans-unit>
+            <trans-unit id="A798mEK">
+                <source>help.social_tiktok_brand_content</source>
+                <target>Reklamuojate kitą prekės ženklą arba trečiąją šalį. Vaizdo įrašas bus pažymėtas „Apmokama partnerystė“ ir negali būti privatus: prireikus jis perjungiamas į „Visi“.</target>
+            </trans-unit>
+            <trans-unit id="Chxpur_">
+                <source>help.social_tiktok_brand_organic</source>
+                <target>Reklamuojate save arba savo įmonę. Vaizdo įrašas bus pažymėtas „Reklaminis turinys“.</target>
+            </trans-unit>
+            <trans-unit id="aPHYhn1">
+                <source>help.social_tiktok_commercial</source>
+                <target>Nurodykite, ar šis vaizdo įrašas reklamuoja jus, trečiąją šalį, ar abu.</target>
+            </trans-unit>
+            <trans-unit id="Z23.ypc">
+                <source>help.social_tiktok_interaction_disabled</source>
+                <target>Išjungta „TikTok“ paskyros nustatymuose.</target>
+            </trans-unit>
+            <trans-unit id="Em2VFga">
+                <source>help.social_tiktok_processing</source>
+                <target>Išsiuntus, „TikTok“ vaizdo įrašą apdoroja kelias minutes: profilyje jis gali atsirasti ne iš karto.</target>
+            </trans-unit>
+            <trans-unit id="eqiNMyu">
+                <source>help.social_youtube_kids</source>
+                <target>„Ne“ – vaizdo įrašui, kuris skirtas tėvams (programėlė, knygos, užkulisiai): jo komentarai ir pranešimai lieka įjungti. Vaikams skirtam vaizdo įrašui turi likti „Taip“ – to reikalauja „YouTube“.</target>
+            </trans-unit>
+            <trans-unit id="PmT6SQr">
+                <source>label.anchor</source>
+                <target>Inkaras</target>
+            </trans-unit>
+            <trans-unit id="ufovuez">
+                <source>label.anchor_help</source>
+                <target>Trumpas identifikatorius, kad meniu punktą būtų galima susieti su šia juosta (pvz., „dalytis“). Be inkaro ji iš meniu nepasiekiama.</target>
+            </trans-unit>
+            <trans-unit id="tKFuD86">
+                <source>label.category_navigation</source>
+                <target>Naršymas</target>
+            </trans-unit>
+            <trans-unit id="h7bW5vi">
+                <source>label.connection_connect</source>
+                <target>Prijungti</target>
+            </trans-unit>
+            <trans-unit id="gzBt7O4">
+                <source>label.connection_connect_page</source>
+                <target>Prijungti puslapį</target>
+            </trans-unit>
+            <trans-unit id="DBPgQhx">
+                <source>label.connection_connect_profile</source>
+                <target>Prijungti profilį</target>
+            </trans-unit>
+            <trans-unit id="aIBoIFC">
+                <source>label.connection_connected</source>
+                <target>Prijungta</target>
+            </trans-unit>
+            <trans-unit id="vlvWStb">
+                <source>label.connection_expires</source>
+                <target>Galioja iki %date%.</target>
+            </trans-unit>
+            <trans-unit id="eYUcNRk">
+                <source>label.connection_instagram_missing</source>
+                <target>Su „Facebook“ puslapiu nesusieta jokia profesionali „Instagram“ paskyra: įrašus gaus tik „Facebook“.</target>
+            </trans-unit>
+            <trans-unit id="UxBN9pJ">
+                <source>label.connection_not_configured</source>
+                <target>Reikia sukonfigūruoti programą</target>
+            </trans-unit>
+            <trans-unit id="ovlfB2H">
+                <source>label.connection_not_connected</source>
+                <target>Neprijungta</target>
+            </trans-unit>
+            <trans-unit id="JOD96Pj">
+                <source>label.connection_pinterest_board_missing</source>
+                <target>Lenta nepasirinkta: kol jos nėra, smeigtukai nesegami.</target>
+            </trans-unit>
+            <trans-unit id="B8XG1pX">
+                <source>label.connection_reconnect</source>
+                <target>Prijungti iš naujo</target>
+            </trans-unit>
+            <trans-unit id="bc8ME_G">
+                <source>label.connection_scope_outdated</source>
+                <target>Prijungta anksčiau, nei atsirado dabartiniai leidimai (taip pat ir vaizdo įrašų): prijunkite iš naujo, kad būtų skelbiama viskas.</target>
+            </trans-unit>
+            <trans-unit id="JQ_3soN">
+                <source>label.connection_wrong_host</source>
+                <target>„Bluesky“ pažįsta svetainę tik pagal jos adresą: prijunkite iš %url%.</target>
+            </trans-unit>
+            <trans-unit id="QVohPpC">
+                <source>label.copy_link</source>
+                <target>Kopijuoti nuorodą</target>
+            </trans-unit>
+            <trans-unit id="cnGpTz.">
+                <source>label.display_label</source>
+                <target>Rodyti etiketę</target>
+            </trans-unit>
+            <trans-unit id="rw_F3pR">
+                <source>label.display_share_intro</source>
+                <target>Rodyti kvietimo tekstą</target>
+            </trans-unit>
+            <trans-unit id="K89VtQk">
+                <source>label.display_share_intro_help</source>
+                <target>Virš mygtukų rodoma eilutė – žr. peržiūrą žemiau.</target>
+            </trans-unit>
+            <trans-unit id="ShygsJr">
+                <source>label.fill</source>
+                <target>Užpildas</target>
+            </trans-unit>
+            <trans-unit id="5qL7rY1">
+                <source>label.fill_help</source>
+                <target>„Skaidrus“ neturi savo spalvos: jis matomas tik ant juostos, nuspalvintos kintamuoju --social-share-background</target>
+            </trans-unit>
+            <trans-unit id="aCKBcFm">
+                <source>label.fill_minimal</source>
+                <target>Minimalistinis</target>
+            </trans-unit>
+            <trans-unit id="qgzorvj">
+                <source>label.fill_outline</source>
+                <target>Kontūras</target>
+            </trans-unit>
+            <trans-unit id="jF.QrcU">
+                <source>label.fill_solid</source>
+                <target>Prekės ženklo spalva</target>
+            </trans-unit>
+            <trans-unit id="p42povi">
+                <source>label.fill_transparent</source>
+                <target>Skaidrus</target>
+            </trans-unit>
+            <trans-unit id="2Lwfwsw">
+                <source>label.gallery_showcase_google_reviews</source>
+                <target>Google atsiliepimai</target>
+            </trans-unit>
+            <trans-unit id="EtUmQgH">
+                <source>label.gallery_showcase_google_reviews_description</source>
+                <target>„Google“ įmonės profilio atsiliepimų karuselė su jų įvertinimo vidurkiu ir kilme.</target>
+            </trans-unit>
+            <trans-unit id="hZcDv5c">
+                <source>label.gallery_showcase_google_reviews_sample_1</source>
+                <target>Šiltas priėmimas ir kruopštus darbas, tikrai rekomenduoju.</target>
+            </trans-unit>
+            <trans-unit id="4rcDWYJ">
+                <source>label.gallery_showcase_google_reviews_sample_2</source>
+                <target>Greita, aiškios kainos, o rezultatas puikus.</target>
+            </trans-unit>
+            <trans-unit id="BZjPMO7">
+                <source>label.gallery_showcase_google_reviews_sample_3</source>
+                <target>Labai geras aptarnavimas, tik susitikimo teko šiek tiek palaukti.</target>
+            </trans-unit>
+            <trans-unit id="iWUyO.e">
+                <source>label.gallery_showcase_google_reviews_sample_4</source>
+                <target>Visada gerai pataria, grįžtame čia be jokių dvejonių.</target>
+            </trans-unit>
+            <trans-unit id="QI77jSF">
+                <source>label.gallery_showcase_share_buttons</source>
+                <target>Bendrinimo mygtukai</target>
+            </trans-unit>
+            <trans-unit id="1oW5S0c">
+                <source>label.gallery_showcase_share_buttons_description</source>
+                <target>Galimi bendrinimo mygtukų stiliai.</target>
+            </trans-unit>
+            <trans-unit id="nhQVvug">
+                <source>label.gallery_showcase_social_links</source>
+                <target>Socialiniai tinklai</target>
+            </trans-unit>
+            <trans-unit id="nECqDP1">
+                <source>label.gallery_showcase_social_links_description</source>
+                <target>Galimi socialinių tinklų nuorodų stiliai.</target>
+            </trans-unit>
+            <trans-unit id="uPwqG0b">
+                <source>label.google_reviews_average</source>
+                <target>Įvertinimo vidurkis: %average% iš 5, pagal %count% atsiliepimą|Įvertinimo vidurkis: %average% iš 5, pagal %count% atsiliepimus|Įvertinimo vidurkis: %average% iš 5, pagal %count% atsiliepimų</target>
+            </trans-unit>
+            <trans-unit id="RfNflLq">
+                <source>label.google_reviews_count</source>
+                <target>%count% atsiliepimas|%count% atsiliepimai|%count% atsiliepimų</target>
+            </trans-unit>
+            <trans-unit id="sFFqrHJ">
+                <source>label.google_reviews_duration</source>
+                <target>Sekundės tarp dviejų slinkimų</target>
+            </trans-unit>
+            <trans-unit id=".Q7GrOI">
+                <source>label.google_reviews_duration_help</source>
+                <target>0 – slinkti ranka, rodyklėmis.</target>
+            </trans-unit>
+            <trans-unit id="IhVUFIX">
+                <source>label.google_reviews_limit</source>
+                <target>Atsiliepimų skaičius</target>
+            </trans-unit>
+            <trans-unit id=".Qlrbbe">
+                <source>label.google_reviews_limit_help</source>
+                <target>Pirmiausia naujausi. Jei tuščia, rodomi visi matomi atsiliepimai.</target>
+            </trans-unit>
+            <trans-unit id="qSa3Ka2">
+                <source>label.google_reviews_see_all</source>
+                <target>Peržiūrėti visus atsiliepimus „Google“</target>
+            </trans-unit>
+            <trans-unit id="1zdyp5b">
+                <source>label.google_reviews_slider</source>
+                <target>Google atsiliepimai</target>
+            </trans-unit>
+            <trans-unit id="REMQqyu">
+                <source>label.google_reviews_source</source>
+                <target>Atsiliepimai iš mūsų „Google“ įmonės profilio.</target>
+            </trans-unit>
+            <trans-unit id="wgImOkz">
+                <source>label.google_reviews_title</source>
+                <target>Pavadinimas</target>
+            </trans-unit>
+            <trans-unit id="tf7xOaW">
+                <source>label.guided_project_social_bluesky_connect</source>
+                <target>Prijungti Bluesky paskyrą</target>
+            </trans-unit>
+            <trans-unit id="4Y81vK8">
+                <source>label.guided_project_social_calendar</source>
+                <target>Suplanuoti įrašus kalendoriuje</target>
+            </trans-unit>
+            <trans-unit id="lSKhzC_">
+                <source>label.guided_project_social_comments_alert</source>
+                <target>Gauti pranešimus apie komentarus</target>
+            </trans-unit>
+            <trans-unit id="viNLaDg">
+                <source>label.guided_project_social_google_connect</source>
+                <target>Prijungti Google įmonės profilį</target>
+            </trans-unit>
+            <trans-unit id="9gMwOTb">
+                <source>label.guided_project_social_google_reviews</source>
+                <target>Peržiūrėti ir rodyti Google atsiliepimus</target>
+            </trans-unit>
+            <trans-unit id="VIajr34">
+                <source>label.guided_project_social_instagram_connect</source>
+                <target>Prijungti Instagram be puslapio</target>
+            </trans-unit>
+            <trans-unit id="M.lArB1">
+                <source>label.guided_project_social_linkedin_connect</source>
+                <target>Prijungti LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="__S_HiT">
+                <source>label.guided_project_social_links</source>
+                <target>Įdėti nuorodas į savo tinklus</target>
+            </trans-unit>
+            <trans-unit id="vmn9fNr">
+                <source>label.guided_project_social_meta_connect</source>
+                <target>Prijungti Facebook puslapį ir Instagram</target>
+            </trans-unit>
+            <trans-unit id="gd7_sA.">
+                <source>label.guided_project_social_pinterest_connect</source>
+                <target>Prijungti Pinterest</target>
+            </trans-unit>
+            <trans-unit id="Wh.sgxE">
+                <source>label.guided_project_social_posts</source>
+                <target>Peržiūrėti ir skelbti savo tinkluose</target>
+            </trans-unit>
+            <trans-unit id="xnZAeX8">
+                <source>label.guided_project_social_series</source>
+                <target>Generuoti įrašų seriją</target>
+            </trans-unit>
+            <trans-unit id="QAWYjtj">
+                <source>label.guided_project_social_share_buttons</source>
+                <target>Nustatyti bendrinimo mygtukus</target>
+            </trans-unit>
+            <trans-unit id="FWLJ19H">
+                <source>label.guided_project_social_slots</source>
+                <target>Tvarkyti komunikacijos planą</target>
+            </trans-unit>
+            <trans-unit id="K_sxbNO">
+                <source>label.guided_project_social_tiktok_connect</source>
+                <target>Prijungti TikTok</target>
+            </trans-unit>
+            <trans-unit id="iENBvgq">
+                <source>label.guided_project_social_youtube_connect</source>
+                <target>Prijungti YouTube kanalą</target>
+            </trans-unit>
+            <trans-unit id="FCqhtF4">
+                <source>label.guided_step_social_bluesky_connect</source>
+                <target>Pradėti prijungimą</target>
+            </trans-unit>
+            <trans-unit id="WAKi3s4">
+                <source>label.guided_step_social_bluesky_handle</source>
+                <target>Nurodyti paskyrą</target>
+            </trans-unit>
+            <trans-unit id="AU4DMuj">
+                <source>label.guided_step_social_bluesky_outdated</source>
+                <target>Prireikus prijungti iš naujo</target>
+            </trans-unit>
+            <trans-unit id="lfXvHb6">
+                <source>label.guided_step_social_calendar_drafts</source>
+                <target>Patvirtinti viską iš karto</target>
+            </trans-unit>
+            <trans-unit id="TL21sYA">
+                <source>label.guided_step_social_calendar_feed</source>
+                <target>Prenumeruoti kalendoriaus programoje</target>
+            </trans-unit>
+            <trans-unit id="CF6D8_T">
+                <source>label.guided_step_social_calendar_move</source>
+                <target>Perkelti įrašą</target>
+            </trans-unit>
+            <trans-unit id="vTQDiCm">
+                <source>label.guided_step_social_calendar_networks</source>
+                <target>Pasirinkti tinklus</target>
+            </trans-unit>
+            <trans-unit id="k.rSJli">
+                <source>label.guided_step_social_calendar_new</source>
+                <target>Parašyti įrašą</target>
+            </trans-unit>
+            <trans-unit id="a8cneSW">
+                <source>label.guided_step_social_calendar_open</source>
+                <target>Atverti kalendorių</target>
+            </trans-unit>
+            <trans-unit id="9fHDZ.c">
+                <source>label.guided_step_social_calendar_panel</source>
+                <target>Atverti įrašą</target>
+            </trans-unit>
+            <trans-unit id="7.d72qh">
+                <source>label.guided_step_social_calendar_texts</source>
+                <target>Pataisyti tekstus</target>
+            </trans-unit>
+            <trans-unit id="cDFiImd">
+                <source>label.guided_step_social_comments_days</source>
+                <target>Nustatyti stebėjimo trukmę</target>
+            </trans-unit>
+            <trans-unit id="VxEP_J1">
+                <source>label.guided_step_social_comments_email</source>
+                <target>Perskaityti el. laišką</target>
+            </trans-unit>
+            <trans-unit id="tVdTpfQ">
+                <source>label.guided_step_social_connections_open</source>
+                <target>Atverti prijungimus</target>
+            </trans-unit>
+            <trans-unit id="WWlxIlv">
+                <source>label.guided_step_social_google_connect</source>
+                <target>Pradėti prijungimą</target>
+            </trans-unit>
+            <trans-unit id="mAuOzTf">
+                <source>label.guided_step_social_google_credentials</source>
+                <target>Įvesti du OAuth raktus</target>
+            </trans-unit>
+            <trans-unit id="jO4qa1.">
+                <source>label.guided_step_social_google_display</source>
+                <target>Rodyti atsiliepimus puslapyje</target>
+            </trans-unit>
+            <trans-unit id="zE1MrrB">
+                <source>label.guided_step_social_google_hide</source>
+                <target>Paslėpti atsiliepimą</target>
+            </trans-unit>
+            <trans-unit id="drgfQ6H">
+                <source>label.guided_step_social_google_posts</source>
+                <target>Skelbti įmonės profilyje, įrašas po įrašo</target>
+            </trans-unit>
+            <trans-unit id="ilGA6aD">
+                <source>label.guided_step_social_google_prerequisites</source>
+                <target>Parengti prieigą Google pusėje</target>
+            </trans-unit>
+            <trans-unit id="cZJLDf8">
+                <source>label.guided_step_social_google_reply</source>
+                <target>Atsakyti į atsiliepimą</target>
+            </trans-unit>
+            <trans-unit id="SupTUqT">
+                <source>label.guided_step_social_google_reviews</source>
+                <target>Peržiūrėti importuotus atsiliepimus</target>
+            </trans-unit>
+            <trans-unit id="oqWYK8u">
+                <source>label.guided_step_social_google_sync</source>
+                <target>Visa kita palikti sinchronizavimui</target>
+            </trans-unit>
+            <trans-unit id="m2ayELo">
+                <source>label.guided_step_social_instagram_connect</source>
+                <target>Suteikti paskyrai prieigą</target>
+            </trans-unit>
+            <trans-unit id=".CR3q_I">
+                <source>label.guided_step_social_instagram_credentials</source>
+                <target>Įvesti du raktus</target>
+            </trans-unit>
+            <trans-unit id="Ja1bSVB">
+                <source>label.guided_step_social_instagram_prerequisites</source>
+                <target>Nustatyti Instagram Meta programoje</target>
+            </trans-unit>
+            <trans-unit id="Qr2OOFV">
+                <source>label.guided_step_social_linkedin_connect</source>
+                <target>Pradėti prijungimą</target>
+            </trans-unit>
+            <trans-unit id="vKAjE7P">
+                <source>label.guided_step_social_linkedin_credentials</source>
+                <target>Įvesti du programos raktus</target>
+            </trans-unit>
+            <trans-unit id="n1.S19b">
+                <source>label.guided_step_social_linkedin_prerequisites</source>
+                <target>Sukurti LinkedIn programą</target>
+            </trans-unit>
+            <trans-unit id="xNJPblz">
+                <source>label.guided_step_social_links_display_label</source>
+                <target>Rodyti arba slėpti tinklo pavadinimą</target>
+            </trans-unit>
+            <trans-unit id="PjuQ1t4">
+                <source>label.guided_step_social_links_edit</source>
+                <target>Atverti sąrašą</target>
+            </trans-unit>
+            <trans-unit id="bVVoZ2.">
+                <source>label.guided_step_social_links_entries</source>
+                <target>Pridėti tinklą</target>
+            </trans-unit>
+            <trans-unit id="3ATLUxM">
+                <source>label.guided_step_social_links_icon_style</source>
+                <target>Pasirinkti piktogramų stilių</target>
+            </trans-unit>
+            <trans-unit id="Hvrgr.T">
+                <source>label.guided_step_social_links_intro</source>
+                <target>Pridėti įžanginį sakinį</target>
+            </trans-unit>
+            <trans-unit id="X38SgbN">
+                <source>label.guided_step_social_links_open</source>
+                <target>Atverti socialinių tinklų nuorodas</target>
+            </trans-unit>
+            <trans-unit id="pHgHpAK">
+                <source>label.guided_step_social_links_place</source>
+                <target>Įdėti jas į svetainę</target>
+            </trans-unit>
+            <trans-unit id="VwEvHxL">
+                <source>label.guided_step_social_links_save</source>
+                <target>Išsaugoti</target>
+            </trans-unit>
+            <trans-unit id="hkmOdgD">
+                <source>label.guided_step_social_meta_connect</source>
+                <target>Pradėti prijungimą</target>
+            </trans-unit>
+            <trans-unit id="Ahhq3XF">
+                <source>label.guided_step_social_meta_credentials</source>
+                <target>Įvesti du programos raktus</target>
+            </trans-unit>
+            <trans-unit id="BzznW61">
+                <source>label.guided_step_social_meta_prerequisites</source>
+                <target>Sukurti Meta programą</target>
+            </trans-unit>
+            <trans-unit id="3zgWo9F">
+                <source>label.guided_step_social_pinterest_board</source>
+                <target>Pasirinkti lentą</target>
+            </trans-unit>
+            <trans-unit id="Jgkpl7L">
+                <source>label.guided_step_social_pinterest_connect</source>
+                <target>Pradėti prijungimą</target>
+            </trans-unit>
+            <trans-unit id="Em24tUV">
+                <source>label.guided_step_social_pinterest_credentials</source>
+                <target>Įvesti du programos raktus</target>
+            </trans-unit>
+            <trans-unit id="VXe0gNo">
+                <source>label.guided_step_social_pinterest_prerequisites</source>
+                <target>Sukurti Pinterest programą</target>
+            </trans-unit>
+            <trans-unit id="bIP872E">
+                <source>label.guided_step_social_posts_approve</source>
+                <target>Patvirtinti</target>
+            </trans-unit>
+            <trans-unit id="XkyAGQR">
+                <source>label.guided_step_social_posts_change_content</source>
+                <target>Pakeisti turinį</target>
+            </trans-unit>
+            <trans-unit id="cC4fId_">
+                <source>label.guided_step_social_posts_comment</source>
+                <target>Pridėti pirmąjį komentarą</target>
+            </trans-unit>
+            <trans-unit id="9zRMIWa">
+                <source>label.guided_step_social_posts_edit</source>
+                <target>Peržiūrėti tekstus</target>
+            </trans-unit>
+            <trans-unit id="fvKKV3M">
+                <source>label.guided_step_social_posts_medias</source>
+                <target>Pridėti nuotraukų arba vaizdo įrašą</target>
+            </trans-unit>
+            <trans-unit id="P_m5tZm">
+                <source>label.guided_step_social_posts_networks</source>
+                <target>Pasirinkti tinklus</target>
+            </trans-unit>
+            <trans-unit id="WTphy6s">
+                <source>label.guided_step_social_posts_open</source>
+                <target>Atverti kalendorių</target>
+            </trans-unit>
+            <trans-unit id="P0gG9kM">
+                <source>label.guided_step_social_posts_planned_at</source>
+                <target>Pasirinkti datą</target>
+            </trans-unit>
+            <trans-unit id="2IN5mPN">
+                <source>label.guided_step_social_posts_prepare</source>
+                <target>Parengti pagal adresą</target>
+            </trans-unit>
+            <trans-unit id="SPmUXau">
+                <source>label.guided_step_social_posts_publish</source>
+                <target>Paskelbti</target>
+            </trans-unit>
+            <trans-unit id="P5REh5X">
+                <source>label.guided_step_social_posts_reshare</source>
+                <target>Iš naujo bendrinti savo profilyje</target>
+            </trans-unit>
+            <trans-unit id="M9j6s0Y">
+                <source>label.guided_step_social_posts_save</source>
+                <target>Išsaugoti</target>
+            </trans-unit>
+            <trans-unit id="IhPZtGG">
+                <source>label.guided_step_social_posts_series</source>
+                <target>Generuoti seriją</target>
+            </trans-unit>
+            <trans-unit id="8rAjvT7">
+                <source>label.guided_step_social_posts_story</source>
+                <target>Paskelbti ir kaip istoriją</target>
+            </trans-unit>
+            <trans-unit id="JFghIOt">
+                <source>label.guided_step_social_posts_youtube_options</source>
+                <target>Nurodyti, ar YouTube vaizdo įrašas skirtas vaikams</target>
+            </trans-unit>
+            <trans-unit id="OSuwsuF">
+                <source>label.guided_step_social_series_approve_picked</source>
+                <target>Patvirtinti pažymėtus</target>
+            </trans-unit>
+            <trans-unit id="zOe8TYJ">
+                <source>label.guided_step_social_series_delete</source>
+                <target>Ištrinti seriją</target>
+            </trans-unit>
+            <trans-unit id="KrkNKln">
+                <source>label.guided_step_social_series_ended</source>
+                <target>Rasti pasibaigusią seriją</target>
+            </trans-unit>
+            <trans-unit id="auA9NI7">
+                <source>label.guided_step_social_series_frequency</source>
+                <target>Pasirinkti ritmą</target>
+            </trans-unit>
+            <trans-unit id="2T0pkTO">
+                <source>label.guided_step_social_series_generate</source>
+                <target>Generuoti juodraščius</target>
+            </trans-unit>
+            <trans-unit id="7D1JXLf">
+                <source>label.guided_step_social_series_media</source>
+                <target>Pridėti nuotrauką arba vaizdo įrašą</target>
+            </trans-unit>
+            <trans-unit id="_PTnfm9">
+                <source>label.guided_step_social_series_mode</source>
+                <target>Pasirinkti tekstus</target>
+            </trans-unit>
+            <trans-unit id="MrMnSQv">
+                <source>label.guided_step_social_series_open</source>
+                <target>Atverti serijos kūrimą</target>
+            </trans-unit>
+            <trans-unit id="K1iVkKH">
+                <source>label.guided_step_social_series_open_panel</source>
+                <target>Atverti serijos įrašą</target>
+            </trans-unit>
+            <trans-unit id="T2cR_XR">
+                <source>label.guided_step_social_series_prolong</source>
+                <target>Pratęsti seriją</target>
+            </trans-unit>
+            <trans-unit id="hccR_22">
+                <source>label.guided_step_social_series_review</source>
+                <target>Peržiūrėti seriją</target>
+            </trans-unit>
+            <trans-unit id="G5A1L8U">
+                <source>label.guided_step_social_series_text</source>
+                <target>Parašyti tekstą</target>
+            </trans-unit>
+            <trans-unit id="GHatm_S">
+                <source>label.guided_step_social_share_buttons_anchor</source>
+                <target>Pavadinti juostą</target>
+            </trans-unit>
+            <trans-unit id="eSKLNGw">
+                <source>label.guided_step_social_share_buttons_check</source>
+                <target>Patikrinti puslapyje</target>
+            </trans-unit>
+            <trans-unit id="Vk569UO">
+                <source>label.guided_step_social_share_buttons_display_intro</source>
+                <target>Rodyti arba slėpti kvietimo sakinį</target>
+            </trans-unit>
+            <trans-unit id="mMv1zf_">
+                <source>label.guided_step_social_share_buttons_edit</source>
+                <target>Atverti nustatymus</target>
+            </trans-unit>
+            <trans-unit id="pTxyhi3">
+                <source>label.guided_step_social_share_buttons_fill</source>
+                <target>Pasirinkti užpildą</target>
+            </trans-unit>
+            <trans-unit id="88vw93b">
+                <source>label.guided_step_social_share_buttons_networks</source>
+                <target>Pasirinkti tinklus</target>
+            </trans-unit>
+            <trans-unit id="WKTLxCm">
+                <source>label.guided_step_social_share_buttons_open</source>
+                <target>Atverti bendrinimo nustatymus</target>
+            </trans-unit>
+            <trans-unit id="YIUIIz9">
+                <source>label.guided_step_social_share_buttons_save</source>
+                <target>Išsaugoti</target>
+            </trans-unit>
+            <trans-unit id="YskjhFu">
+                <source>label.guided_step_social_share_buttons_shape</source>
+                <target>Pasirinkti formą</target>
+            </trans-unit>
+            <trans-unit id="xWe8GeB">
+                <source>label.guided_step_social_slots_highlights</source>
+                <target>Pridėti svarbų įvykį</target>
+            </trans-unit>
+            <trans-unit id="EFL00Z1">
+                <source>label.guided_step_social_slots_instructions</source>
+                <target>Parašyti nurodymą</target>
+            </trans-unit>
+            <trans-unit id="gQpCmqi">
+                <source>label.guided_step_social_slots_new</source>
+                <target>Pridėti skelbimo laiką</target>
+            </trans-unit>
+            <trans-unit id="hf7HiQU">
+                <source>label.guided_step_social_slots_open</source>
+                <target>Atverti komunikacijos planą</target>
+            </trans-unit>
+            <trans-unit id="FgWbhhH">
+                <source>label.guided_step_social_slots_relay</source>
+                <target>Perkelti juodraščius į skelbimo laikus</target>
+            </trans-unit>
+            <trans-unit id="A1NoepV">
+                <source>label.guided_step_social_slots_series</source>
+                <target>Susieti seriją</target>
+            </trans-unit>
+            <trans-unit id="a5R1HzE">
+                <source>label.guided_step_social_tiktok_connect</source>
+                <target>Pradėti prijungimą</target>
+            </trans-unit>
+            <trans-unit id="2jIg5Ds">
+                <source>label.guided_step_social_tiktok_credentials</source>
+                <target>Įvesti du programos raktus</target>
+            </trans-unit>
+            <trans-unit id="h_KwCrF">
+                <source>label.guided_step_social_tiktok_options</source>
+                <target>Pasirinkti kiekvieno įrašo TikTok parinktis</target>
+            </trans-unit>
+            <trans-unit id="v9cLa_x">
+                <source>label.guided_step_social_tiktok_prerequisites</source>
+                <target>Sukurti TikTok programą</target>
+            </trans-unit>
+            <trans-unit id="DYt2MRn">
+                <source>label.guided_step_social_youtube_connect</source>
+                <target>Pradėti prijungimą</target>
+            </trans-unit>
+            <trans-unit id="ZjuJYl5">
+                <source>label.guided_step_social_youtube_credentials</source>
+                <target>Įvesti klientą ir vaikų nustatymą</target>
+            </trans-unit>
+            <trans-unit id=".diy02V">
+                <source>label.guided_step_social_youtube_prerequisites</source>
+                <target>Suteikti Google klientui prieigą prie YouTube</target>
+            </trans-unit>
+            <trans-unit id="lqEFtzf">
+                <source>label.icon</source>
+                <target>Piktograma</target>
+            </trans-unit>
+            <trans-unit id="6oOiQbB">
+                <source>label.icon_style</source>
+                <target>Piktogramų stilius</target>
+            </trans-unit>
+            <trans-unit id="JYZqOsl">
+                <source>label.icon_style_colored</source>
+                <target>Spalvota versija</target>
+            </trans-unit>
+            <trans-unit id="M_AiKSK">
+                <source>label.icon_style_minimal</source>
+                <target>Minimalistinis (neutrali piktograma)</target>
+            </trans-unit>
+            <trans-unit id="eu0IPxW">
+                <source>label.icon_style_outline</source>
+                <target>Kontūras</target>
+            </trans-unit>
+            <trans-unit id="eTKzqbN">
+                <source>label.icon_style_text</source>
+                <target>Tik tekstas</target>
+            </trans-unit>
+            <trans-unit id="KowqnWD">
+                <source>label.info_bluesky_connect</source>
+                <target>Susieja svetainę su jūsų „Bluesky“ paskyra: prieigą suteikiate „Bluesky“ svetainėje, nereikia nei kurti programos, nei įvesti slaptažodžio. Atliekama vieną kartą, o vėliau – tik jei prieiga atšaukiama.</target>
+            </trans-unit>
+            <trans-unit id="stDBjT.">
+                <source>label.info_google_connect</source>
+                <target>Leidžia svetainei skaityti jūsų „Google“ įmonės profilio atsiliepimus, į juos atsakyti ir skelbti jame įrašus, kuriems jį pažymite.</target>
+            </trans-unit>
+            <trans-unit id="8MsrPrS">
+                <source>label.info_google_not_configured</source>
+                <target>Pirmiausia konfigūracijoje įrašykite „Google“ OAuth kliento ID ir slaptąjį raktą („social-google-oauth-client-id“ ir „social-google-oauth-client-secret“).</target>
+            </trans-unit>
+            <trans-unit id="jhpef3t">
+                <source>label.info_instagram_connect</source>
+                <target>Susieja svetainę su profesionalia „Instagram“ paskyra be „Facebook“ puslapio, kai „Meta“ neleidžia paskyros susieti su puslapiu. Prijungta ji pakeičia su puslapiu susietą paskyrą. Atpažinimo ženklas atnaujinamas kas naktį.</target>
+            </trans-unit>
+            <trans-unit id="0cTMFAS">
+                <source>label.info_linkedin_connect</source>
+                <target>Susieja svetainę su jūsų asmeniniu „LinkedIn“ profiliu arba, naudojant atskirą programą, su jūsų administruojamu puslapiu. Puslapio prieiga metus atnaujinama savaime, o profilio galioja 60 dienų: prijunkite iš naujo, kol ji nesibaigė.</target>
+            </trans-unit>
+            <trans-unit id="95gY_Ya">
+                <source>label.info_linkedin_not_configured</source>
+                <target>Pirmiausia konfigūracijoje įrašykite „LinkedIn“ programos ID ir slaptąjį raktą („social-linkedin-client-id“ ir „social-linkedin-client-secret“).</target>
+            </trans-unit>
+            <trans-unit id="QtqwtAv">
+                <source>label.info_meta_connect</source>
+                <target>Susieja svetainę su jūsų „Facebook“ puslapiu ir su juo susieta profesionalia „Instagram“ paskyra: atliekama vieną kartą, o vėliau – tik jei prieiga atšaukiama. Pakeitus „Instagram“ paskyros vardą, prijunkite iš naujo, kad nuoroda būtų atnaujinta.</target>
+            </trans-unit>
+            <trans-unit id="to_3wK2">
+                <source>label.info_meta_not_configured</source>
+                <target>Pirmiausia konfigūracijoje įrašykite „Meta“ programos ID ir slaptąjį raktą („social-meta-app-id“ ir „social-meta-app-secret“).</target>
+            </trans-unit>
+            <trans-unit id="C_Ulqfe">
+                <source>label.info_no_connected_network</source>
+                <target>Dar neprijungtas joks tinklas: kol neprijungsite bent vieno, nebus skelbiama nieko.</target>
+            </trans-unit>
+            <trans-unit id="QGfKhEv">
+                <source>label.info_pinterest_connect</source>
+                <target>Susieja svetainę su „Pinterest“ verslo paskyra: kiekvienas įrašas pasirinktoje lentoje tampa smeigtuku su savo vaizdu arba vaizdo įrašu ir nuoroda. Atpažinimo ženklai kas naktį atnaujinami savaime.</target>
+            </trans-unit>
+            <trans-unit id="tu1qmPl">
+                <source>label.info_pinterest_not_configured</source>
+                <target>Pirmiausia konfigūracijoje įrašykite „Pinterest“ programos ID ir slaptąjį raktą („social-pinterest-client-id“ ir „social-pinterest-client-secret“).</target>
+            </trans-unit>
+            <trans-unit id="lZ1hyGi">
+                <source>label.info_share_buttons_disabled</source>
+                <target>Bendrinimo mygtukai išjungti visoje svetainėje: joks puslapis jų nerodo, todėl šie nustatymai kol kas neturi poveikio.</target>
+            </trans-unit>
+            <trans-unit id="AuLTjz5">
+                <source>label.info_share_buttons_settings</source>
+                <target>Numatytieji bendrinimo mygtukų tinklai ir stilius – vienas rinkinys visai svetainei, kurį atskirame puslapyje galima pakeisti bloku „share_buttons_display“. Keiskite aktyvius tinklus, jų tvarką ir rodymo stilių.</target>
+            </trans-unit>
+            <trans-unit id="k1q7HYe">
+                <source>label.info_social_calendar</source>
+                <target>Įrašų kalendorius: kas jau paskelbta ir kiekvienas būsimas įrašas jo dieną ir valandą. Spustelėkite įrašą, kad jį atvertumėte, patvirtintumėte arba paskelbtumėte iš karto; viršuje esantys mygtukai sukuria įrašą, parengia jį pagal adresą, generuoja seriją, atveria serijas arba tvirtintinus juodraščius.</target>
+            </trans-unit>
+            <trans-unit id="G03WcyU">
+                <source>label.info_social_connections</source>
+                <target>Tinklai, prie kurių jungiasi svetainė. Prijungti jie gauna „Kalendoriuje“ parengtus įrašus, daugiau nieko įjungti nereikia. „Google“ suteikia prieigą prie jūsų įmonės profilio atsiliepimų.</target>
+            </trans-unit>
+            <trans-unit id="CJ1xpE7">
+                <source>label.info_social_content_change</source>
+                <target>„%title%“: atsitiktinai parinkite kitą tos pačios kategorijos turinį arba pasirinkite iš to, kuris nei rezervuotas, nei paskelbtas. Ankstesnis vėl tampa laisvas.</target>
+            </trans-unit>
+            <trans-unit id="Rj7wVTQ">
+                <source>label.info_social_drafts_review</source>
+                <target>Visi būsimi visų serijų įrašai iki pasirinktos dienos, dieną po dienos: kiekvieną peržiūrėkite, pažymėkite jo tinklus, tada patvirtinkite atskirai, su kitais pažymėtais arba visus kartu.</target>
+            </trans-unit>
+            <trans-unit id="UuyJ_zq">
+                <source>label.info_social_highlights</source>
+                <target>Svetainei svarbios datos, vienkartinės arba kasmetės: artimiausių dienų planas primena tas, kurioms nėra įrašo.</target>
+            </trans-unit>
+            <trans-unit id="lvU0n1T">
+                <source>label.info_social_linkedin_page</source>
+                <target>Ši „LinkedIn“ paskyra administruoja kelis puslapius: pasirinkite tą, kuriame skelbia svetainė.</target>
+            </trans-unit>
+            <trans-unit id="RKLGNte">
+                <source>label.info_social_links</source>
+                <target>Poraštėje rodomos socialinių tinklų nuorodos – vienas rinkinys visai svetainei. Redaguokite sąrašą, kad pridėtumėte, pašalintumėte arba perkeltumėte tinklą.</target>
+            </trans-unit>
+            <trans-unit id="LYuSraW">
+                <source>label.info_social_media_pick</source>
+                <target>Pažymėkite svetainės nuotraukas ar vaizdo įrašus, kuriuos norite pridėti prie „%title%“ po jo medijos failų. Nuotrauka įrašui nukopijuojama JPEG formatu, o vaizdo įrašas lieka svetainės. Pirmiausia išsaugokite įrašą: neišsaugoti pakeitimai neperkeliami.</target>
+            </trans-unit>
+            <trans-unit id="eZ5rH.c">
+                <source>label.info_social_meta_page</source>
+                <target>Ši „Facebook“ paskyra tvarko kelis puslapius: pasirinkite tą, kuriame skelbia svetainė. „Instagram“ paskyra yra ta, kurią „Meta“ susieja su puslapiu; norėdami ją pakeisti, pakeiskite šį susiejimą „Meta Business Suite“, tada prijunkite iš naujo.</target>
+            </trans-unit>
+            <trans-unit id="O2FzWfg">
+                <source>label.info_social_pinterest_board</source>
+                <target>Paskyra %name% turi kelias viešas lentas: pasirinkite tą, į kurią svetainė segs smeigtukus.</target>
+            </trans-unit>
+            <trans-unit id="td4VA3T">
+                <source>label.info_social_post_prepare_url</source>
+                <target>Šios ar kitos svetainės puslapio adresas: jo pavadinimas, santrauka ir bendrinimo paveikslėlis tampa įrašu, kurį reikia peržiūrėti prieš paskelbiant.</target>
+            </trans-unit>
+            <trans-unit id="68T_uBv">
+                <source>label.info_social_series</source>
+                <target>Iš karto parengia seriją juodraščių vienodais laiko tarpais. Kalendoriuje jie rodomi raudonai: peržiūrėkite juos, pataisykite, tada serijos puslapyje patvirtinkite po vieną arba visus kartu. Kai serija paskelbta, generuokite naują.</target>
+            </trans-unit>
+            <trans-unit id="eC05Jip">
+                <source>label.info_social_series_delete</source>
+                <target>„%title%“. Dar nepaskelbtų įrašų bus ištrinta: %cancelled%, jau paskelbtų liks be serijos: %kept%. Ištrinama visam laikui.</target>
+            </trans-unit>
+            <trans-unit id="UQgKT5o">
+                <source>label.info_social_series_prolong</source>
+                <target>„%title%“. Papildomų juodraščių: %count%, su tais pačiais nustatymais, po paskutinio įrašo (%date%).</target>
+            </trans-unit>
+            <trans-unit id="6QJC8SM">
+                <source>label.info_social_series_review</source>
+                <target>Būsimi serijos įrašai vienas šalia kito: kiekvieną peržiūrėkite, pažymėkite jo tinklus, tada patvirtinkite atskirai arba kartu su kitais.</target>
+            </trans-unit>
+            <trans-unit id="TwS1CzI">
+                <source>label.info_social_slots</source>
+                <target>Savaitės skelbimo laikai. Spustelėkite skelbimo laiką, kad jį atvertumėte.</target>
+            </trans-unit>
+            <trans-unit id="WjZtbyj">
+                <source>label.info_tiktok_connect</source>
+                <target>Susieja svetainę su „TikTok“ paskyra: joje skelbiamas kiekvieno įrašo vaizdo įrašas, o jo tekstas tampa aprašu, su parinktimis, kurių „TikTok“ prašo įrašo ekrane. Atpažinimo ženklai kas naktį atnaujinami savaime.</target>
+            </trans-unit>
+            <trans-unit id="Q9cY5V4">
+                <source>label.info_tiktok_not_configured</source>
+                <target>Pirmiausia konfigūracijoje įrašykite „TikTok“ programos raktą ir slaptąjį raktą („social-tiktok-client-key“ ir „social-tiktok-client-secret“).</target>
+            </trans-unit>
+            <trans-unit id="E9Dv0_T">
+                <source>label.info_youtube_connect</source>
+                <target>Susieja svetainę su „YouTube“ kanalu: į jį siunčiamas įrašas su vaizdo įrašu, o jei vaizdo įrašas vertikalus ir trumpesnis nei trys minutės, jis tampa „Short“.</target>
+            </trans-unit>
+            <trans-unit id="04m7CjR">
+                <source>label.info_youtube_not_configured</source>
+                <target>Pirmiausia konfigūracijoje įrašykite „Google“ OAuth kliento ID ir slaptąjį raktą („social-google-oauth-client-id“ ir „social-google-oauth-client-secret“) – tą patį klientą, kuris naudojamas „Google“ įmonės profiliui.</target>
+            </trans-unit>
+            <trans-unit id="YtqDGiK">
+                <source>label.intro</source>
+                <target>Įžanginis tekstas</target>
+            </trans-unit>
+            <trans-unit id="4f9lXsG">
+                <source>label.intro_help</source>
+                <target>Rodoma centre virš piktogramų. Jei tuščia, nerodoma nieko.</target>
+            </trans-unit>
+            <trans-unit id="y.9x3G.">
+                <source>label.label</source>
+                <target>Tekstas</target>
+            </trans-unit>
+            <trans-unit id="FBmE4L8">
+                <source>label.link_copied</source>
+                <target>Nuoroda nukopijuota</target>
+            </trans-unit>
+            <trans-unit id="qW0z.EV">
+                <source>label.network</source>
+                <target>Tinklas</target>
+            </trans-unit>
+            <trans-unit id="duvrD74">
+                <source>label.network_bluesky</source>
+                <target>Bluesky</target>
+            </trans-unit>
+            <trans-unit id="D77Jgwt">
+                <source>label.network_google</source>
+                <target>Google įmonės profilis</target>
+            </trans-unit>
+            <trans-unit id="CUspUFH">
+                <source>label.network_instagram</source>
+                <target>Instagram be puslapio</target>
+            </trans-unit>
+            <trans-unit id="aMSshQf">
+                <source>label.network_linkedin</source>
+                <target>LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="BgAx0DX">
+                <source>label.network_meta</source>
+                <target>Facebook ir Instagram</target>
+            </trans-unit>
+            <trans-unit id="MnnG0dN">
+                <source>label.network_not_connected</source>
+                <target>%network% (neprijungta)</target>
+            </trans-unit>
+            <trans-unit id="o71OlA1">
+                <source>label.network_off</source>
+                <target>neprijungta</target>
+            </trans-unit>
+            <trans-unit id="tvLY2Yw">
+                <source>label.network_pinterest</source>
+                <target>Pinterest</target>
+            </trans-unit>
+            <trans-unit id="SBF0gXI">
+                <source>label.network_tiktok</source>
+                <target>TikTok</target>
+            </trans-unit>
+            <trans-unit id="ROhCU6T">
+                <source>label.network_youtube</source>
+                <target>YouTube</target>
+            </trans-unit>
+            <trans-unit id="NFkKnJC">
+                <source>label.networks</source>
+                <target>Tinklai</target>
+            </trans-unit>
+            <trans-unit id="Fa3jTj1">
+                <source>label.preview</source>
+                <target>Peržiūra</target>
+            </trans-unit>
+            <trans-unit id="TRS_z2w">
+                <source>label.shape</source>
+                <target>Forma</target>
+            </trans-unit>
+            <trans-unit id="SUMjBUS">
+                <source>label.shape_circle</source>
+                <target>Apskritimas</target>
+            </trans-unit>
+            <trans-unit id="29fwXaP">
+                <source>label.shape_ellipse</source>
+                <target>Elipsė</target>
+            </trans-unit>
+            <trans-unit id="OKH2tFU">
+                <source>label.shape_rounded</source>
+                <target>Užapvalinta</target>
+            </trans-unit>
+            <trans-unit id="5MAcXvo">
+                <source>label.shape_square</source>
+                <target>Kvadratas</target>
+            </trans-unit>
+            <trans-unit id=".NVRNIf">
+                <source>label.shape_wide</source>
+                <target>Plati</target>
+            </trans-unit>
+            <trans-unit id="evThGHm">
+                <source>label.share_buttons_enable</source>
+                <target>Įjungti juos</target>
+            </trans-unit>
+            <trans-unit id="QGQ5OoP">
+                <source>label.share_buttons_settings</source>
+                <target>Bendrinimo mygtukai</target>
+            </trans-unit>
+            <trans-unit id="HxmLC3v">
+                <source>label.share_intro</source>
+                <target>Patiko šis puslapis? Pasidalykite juo!</target>
+            </trans-unit>
+            <trans-unit id="YKoIXTJ">
+                <source>label.share_on</source>
+                <target>Bendrinti per %network%</target>
+            </trans-unit>
+            <trans-unit id="ihLkvSa">
+                <source>label.social</source>
+                <target>Socialiniai tinklai</target>
+            </trans-unit>
+            <trans-unit id="sEl8agd">
+                <source>label.social_calendar</source>
+                <target>Kalendorius</target>
+            </trans-unit>
+            <trans-unit id="s2WL6hD">
+                <source>label.social_calendar_approve_series</source>
+                <target>Patvirtinti seriją (%count%)</target>
+            </trans-unit>
+            <trans-unit id="bSspzgN">
+                <source>label.social_calendar_close</source>
+                <target>Uždaryti</target>
+            </trans-unit>
+            <trans-unit id="7W.yGmo">
+                <source>label.social_calendar_day</source>
+                <target>Diena</target>
+            </trans-unit>
+            <trans-unit id="sUdZ_OX">
+                <source>label.social_calendar_delete</source>
+                <target>Ištrinti</target>
+            </trans-unit>
+            <trans-unit id="hYDcRDD">
+                <source>label.social_calendar_delete_confirm</source>
+                <target>Ištrinti šį įrašą? Jis nebus paskelbtas.</target>
+            </trans-unit>
+            <trans-unit id="Cc91PTx">
+                <source>label.social_calendar_dialog_cancel</source>
+                <target>Atšaukti</target>
+            </trans-unit>
+            <trans-unit id="N.h9cl0">
+                <source>label.social_calendar_dialog_close</source>
+                <target>Gerai</target>
+            </trans-unit>
+            <trans-unit id="k7nV2Ju">
+                <source>label.social_calendar_dialog_confirm</source>
+                <target>Patvirtinti</target>
+            </trans-unit>
+            <trans-unit id="l0Dqa_D">
+                <source>label.social_calendar_drag_hint</source>
+                <target>Dukart spustelėkite būsimą valandą arba, mėnesio rodinyje, dieną, kad ten parašytumėte įrašą; nuvilkite įrašą ant kitos valandos ar dienos, kad jį perkeltumėte, – patvirtinimas lieka toks pat.</target>
+            </trans-unit>
+            <trans-unit id="6NlEPFx">
+                <source>label.social_calendar_drop</source>
+                <target>Įvilkite čia vaizdus ar vaizdo įrašus arba spustelėkite, kad juos pasirinktumėte</target>
+            </trans-unit>
+            <trans-unit id="Pf81mFx">
+                <source>label.social_calendar_duplicate</source>
+                <target>Dubliuoti</target>
+            </trans-unit>
+            <trans-unit id="6zf3y2m">
+                <source>label.social_calendar_edit_texts</source>
+                <target>Visas ekranas</target>
+            </trans-unit>
+            <trans-unit id="mGq6bLy">
+                <source>label.social_calendar_feed</source>
+                <target>Prenumeruoti kalendoriaus programoje (Outlook, Evolution, Google kalendorius)</target>
+            </trans-unit>
+            <trans-unit id="xkmGyUz">
+                <source>label.social_calendar_feed_create</source>
+                <target>Sukurti adresą</target>
+            </trans-unit>
+            <trans-unit id="hK45uK1">
+                <source>label.social_calendar_feed_renew</source>
+                <target>Atnaujinti adresą</target>
+            </trans-unit>
+            <trans-unit id="9jS6kqH">
+                <source>label.social_calendar_has_video</source>
+                <target>Kartu skelbiamas vaizdo įrašas</target>
+            </trans-unit>
+            <trans-unit id="GP4H_YZ">
+                <source>label.social_calendar_media_play</source>
+                <target>Leisti vaizdo įrašą</target>
+            </trans-unit>
+            <trans-unit id="ok5Kn2u">
+                <source>label.social_calendar_media_remove</source>
+                <target>Pašalinti šį medijos failą</target>
+            </trans-unit>
+            <trans-unit id="8DF.bv2">
+                <source>label.social_calendar_media_remove_confirm</source>
+                <target>Pašalinti šį medijos failą iš įrašo?</target>
+            </trans-unit>
+            <trans-unit id="I.gKrUL">
+                <source>label.social_calendar_media_zoom</source>
+                <target>Padidinti</target>
+            </trans-unit>
+            <trans-unit id="quz2fN2">
+                <source>label.social_calendar_month</source>
+                <target>Mėnuo</target>
+            </trans-unit>
+            <trans-unit id="o6LGnzr">
+                <source>label.social_calendar_move_failed</source>
+                <target>Perkėlimas neišsaugotas. Puslapis bus įkeltas iš naujo.</target>
+            </trans-unit>
+            <trans-unit id="kH3__25">
+                <source>label.social_calendar_new</source>
+                <target>Naujas įrašas</target>
+            </trans-unit>
+            <trans-unit id="NUU5AmN">
+                <source>label.social_calendar_next</source>
+                <target>Toliau</target>
+            </trans-unit>
+            <trans-unit id="7xBlqmM">
+                <source>label.social_calendar_open_failed</source>
+                <target>Šio įrašo atverti nepavyko: galbūt jis jau ištrintas.</target>
+            </trans-unit>
+            <trans-unit id="cr3425p">
+                <source>label.social_calendar_options_pending</source>
+                <target>Nustatyti %network% parinktis įrašo ekrane</target>
+            </trans-unit>
+            <trans-unit id="m2MIvc9">
+                <source>label.social_calendar_panel_next</source>
+                <target>Kitas serijos įrašas</target>
+            </trans-unit>
+            <trans-unit id="tHvvxwV">
+                <source>label.social_calendar_panel_previous</source>
+                <target>Ankstesnis serijos įrašas</target>
+            </trans-unit>
+            <trans-unit id="oZ_OaKV">
+                <source>label.social_calendar_plan</source>
+                <target>Perplanuoti</target>
+            </trans-unit>
+            <trans-unit id="mVWRLZ8">
+                <source>label.social_calendar_plan_at</source>
+                <target>Suplanuotas skelbimas</target>
+            </trans-unit>
+            <trans-unit id="x_A7kw0">
+                <source>label.social_calendar_previous</source>
+                <target>Atgal</target>
+            </trans-unit>
+            <trans-unit id="S_ODLRf">
+                <source>label.social_calendar_retry</source>
+                <target>Pakartoti skelbimą: %network%</target>
+            </trans-unit>
+            <trans-unit id="ceizl1c">
+                <source>label.social_calendar_retry_comment</source>
+                <target>Dar kartą siųsti komentarą: %network%</target>
+            </trans-unit>
+            <trans-unit id="rQdsc_U">
+                <source>label.social_calendar_retry_failed</source>
+                <target>Įrašo pakartotinai išsiųsti nepavyko.</target>
+            </trans-unit>
+            <trans-unit id="3xEccVy">
+                <source>label.social_calendar_retry_nothing</source>
+                <target>Šiam tinklui nėra ko siųsti iš naujo: įkelkite puslapį dar kartą.</target>
+            </trans-unit>
+            <trans-unit id="IlTsjzj">
+                <source>label.social_calendar_retry_reshare</source>
+                <target>Pakartoti bendrinimą: %network%</target>
+            </trans-unit>
+            <trans-unit id="rVjecu_">
+                <source>label.social_calendar_retry_story</source>
+                <target>Dar kartą siųsti istoriją: %network%</target>
+            </trans-unit>
+            <trans-unit id="Tbz6Hmi">
+                <source>label.social_calendar_save_networks</source>
+                <target>Išsaugoti tinklus</target>
+            </trans-unit>
+            <trans-unit id="D8RSkan">
+                <source>label.social_calendar_save_texts</source>
+                <target>Išsaugoti tekstus</target>
+            </trans-unit>
+            <trans-unit id="Oh3g0mi">
+                <source>label.social_calendar_series_view</source>
+                <target>Peržiūrėti seriją</target>
+            </trans-unit>
+            <trans-unit id="fjAINU5">
+                <source>label.social_calendar_shared_failed</source>
+                <target>Neperskaityti bendrinami kalendoriai: %count%</target>
+            </trans-unit>
+            <trans-unit id="Gtmv2ay">
+                <source>label.social_calendar_shared_invalid</source>
+                <target>Neįskaitomas srautas: %site%</target>
+            </trans-unit>
+            <trans-unit id="Yhxhwl0">
+                <source>label.social_calendar_shared_malformed</source>
+                <target>Įrašas „%site%“ neturi galiojančio srauto adreso</target>
+            </trans-unit>
+            <trans-unit id="hr3egGJ">
+                <source>label.social_calendar_shared_refused</source>
+                <target>Kalendorius %site%: adresas atmestas, nukopijuokite jį iš naujo iš jo svetainės</target>
+            </trans-unit>
+            <trans-unit id="1SxQDNO">
+                <source>label.social_calendar_shared_unreachable</source>
+                <target>Nepasiekiamas kalendorius: %site%</target>
+            </trans-unit>
+            <trans-unit id="q59uuo1">
+                <source>label.social_calendar_state_approved</source>
+                <target>Patvirtintas</target>
+            </trans-unit>
+            <trans-unit id="XoPg4k5">
+                <source>label.social_calendar_state_draft</source>
+                <target>Laukia patvirtinimo</target>
+            </trans-unit>
+            <trans-unit id="T6Xt2Wg">
+                <source>label.social_calendar_state_failed</source>
+                <target>Nepavyko</target>
+            </trans-unit>
+            <trans-unit id="gifHQBY">
+                <source>label.social_calendar_state_failed_on</source>
+                <target>Nepavyko: %networks%</target>
+            </trans-unit>
+            <trans-unit id="1FWwu6R">
+                <source>label.social_calendar_state_published</source>
+                <target>Paskelbtas</target>
+            </trans-unit>
+            <trans-unit id="yJ1wHuh">
+                <source>label.social_calendar_text_empty</source>
+                <target>tekstas negali būti tuščias.</target>
+            </trans-unit>
+            <trans-unit id=".wi1q9a">
+                <source>label.social_calendar_text_refused</source>
+                <target>%network%: %reason%</target>
+            </trans-unit>
+            <trans-unit id="Ai8R5VZ">
+                <source>label.social_calendar_texts_failed</source>
+                <target>Tekstai neišsaugoti.</target>
+            </trans-unit>
+            <trans-unit id="PBdq0dl">
+                <source>label.social_calendar_texts_saved</source>
+                <target>Tekstai išsaugoti.</target>
+            </trans-unit>
+            <trans-unit id="zGk8.GX">
+                <source>label.social_calendar_today</source>
+                <target>Šiandien</target>
+            </trans-unit>
+            <trans-unit id="6sKyWv4">
+                <source>label.social_calendar_upload_refused</source>
+                <target>%name%: šis failas nėra tinkamas vaizdas ar vaizdo įrašas arba gautas ne visas. Nieko nepridėta.</target>
+            </trans-unit>
+            <trans-unit id="X6hDpRL">
+                <source>label.social_calendar_uploading</source>
+                <target>Siunčiama…</target>
+            </trans-unit>
+            <trans-unit id="9cqH5Ke">
+                <source>label.social_calendar_week</source>
+                <target>Savaitė</target>
+            </trans-unit>
+            <trans-unit id="J4QK2iR">
+                <source>label.social_connections</source>
+                <target>Prijungimai</target>
+            </trans-unit>
+            <trans-unit id="FPjmrw6">
+                <source>label.social_content_all_scopes</source>
+                <target>Visos kategorijos</target>
+            </trans-unit>
+            <trans-unit id="hFURYrF">
+                <source>label.social_content_change</source>
+                <target>Pakeisti turinį</target>
+            </trans-unit>
+            <trans-unit id="2RhuuI2">
+                <source>label.social_content_choose</source>
+                <target>Imti šią</target>
+            </trans-unit>
+            <trans-unit id="uLb8Dsy">
+                <source>label.social_content_none</source>
+                <target>Laisvo turinio čia nėra.</target>
+            </trans-unit>
+            <trans-unit id=".AP7YxM">
+                <source>label.social_content_redraw</source>
+                <target>Parinkti kitą</target>
+            </trans-unit>
+            <trans-unit id="CPMj.aO">
+                <source>label.social_drafts_due</source>
+                <target>Įrašai, kurių kuris nors tinklas dar juodraštis, per artimiausias 24 val.: %count%</target>
+            </trans-unit>
+            <trans-unit id="yjMBwsH">
+                <source>label.social_drafts_review</source>
+                <target>Tvirtintini juodraščiai</target>
+            </trans-unit>
+            <trans-unit id="0fwXRbF">
+                <source>label.social_drafts_review_approve_all</source>
+                <target>Patvirtinti visus (%count%)</target>
+            </trans-unit>
+            <trans-unit id="FJUYCpZ">
+                <source>label.social_drafts_review_approve_all_confirm</source>
+                <target>Patvirtinti visus laikotarpio juodraščius (%count%), kiekvieną jo laikui?</target>
+            </trans-unit>
+            <trans-unit id="DM20_Gv">
+                <source>label.social_drafts_review_empty</source>
+                <target>Šiuo laikotarpiu būsimų įrašų nėra.</target>
+            </trans-unit>
+            <trans-unit id="U0MrjEY">
+                <source>label.social_drafts_review_menu</source>
+                <target>Tvirtintini juodraščiai</target>
+            </trans-unit>
+            <trans-unit id="4x1kfEJ">
+                <source>label.social_drafts_review_period</source>
+                <target>Nuo %from% iki %until%. Laukia patvirtinimo: %to_approve%, patvirtinta: %approved%</target>
+            </trans-unit>
+            <trans-unit id="XGCvNAR">
+                <source>label.social_drafts_review_until</source>
+                <target>Iki</target>
+            </trans-unit>
+            <trans-unit id="FVl8DfW">
+                <source>label.social_drafts_review_until_submit</source>
+                <target>Rodyti</target>
+            </trans-unit>
+            <trans-unit id="Uh22XWf">
+                <source>label.social_highlight_day</source>
+                <target>Diena</target>
+            </trans-unit>
+            <trans-unit id="M0PKvaS">
+                <source>label.social_highlight_edit</source>
+                <target>Redaguoti svarbų įvykį</target>
+            </trans-unit>
+            <trans-unit id="BFfb7um">
+                <source>label.social_highlight_instructions</source>
+                <target>Užduotis</target>
+            </trans-unit>
+            <trans-unit id="eLPze79">
+                <source>label.social_highlight_new</source>
+                <target>Pridėti svarbų įvykį</target>
+            </trans-unit>
+            <trans-unit id="YrmUdSx">
+                <source>label.social_highlight_title</source>
+                <target>Pavadinimas</target>
+            </trans-unit>
+            <trans-unit id="MgRvbn5">
+                <source>label.social_highlight_yearly</source>
+                <target>Kasmet</target>
+            </trans-unit>
+            <trans-unit id="wuRGyoM">
+                <source>label.social_highlights</source>
+                <target>Svarbūs įvykiai</target>
+            </trans-unit>
+            <trans-unit id="Mo2pr83">
+                <source>label.social_highlights_none</source>
+                <target>Svarbių įvykių kol kas nėra.</target>
+            </trans-unit>
+            <trans-unit id="hqYGPbp">
+                <source>label.social_linkedin_page</source>
+                <target>Pasirinkti LinkedIn puslapį</target>
+            </trans-unit>
+            <trans-unit id="XCvVrcB">
+                <source>label.social_linkedin_page_current</source>
+                <target>Dabartinis puslapis</target>
+            </trans-unit>
+            <trans-unit id="MBLODuu">
+                <source>label.social_linkedin_page_pick</source>
+                <target>Pasirinkti šį puslapį</target>
+            </trans-unit>
+            <trans-unit id="Eyn1gXP">
+                <source>label.social_links</source>
+                <target>Socialiniai tinklai</target>
+            </trans-unit>
+            <trans-unit id="WW4VPUW">
+                <source>label.social_links_none</source>
+                <target>Nuorodų kol kas nėra</target>
+            </trans-unit>
+            <trans-unit id="w1pJ779">
+                <source>label.social_media_alt</source>
+                <target>Aprašas (alternatyvusis tekstas)</target>
+            </trans-unit>
+            <trans-unit id="Z_lnag3">
+                <source>label.social_media_file</source>
+                <target>Failas</target>
+            </trans-unit>
+            <trans-unit id="CbaMOYf">
+                <source>label.social_media_image_too_big</source>
+                <target>nuotrauka viršija %max% MB</target>
+            </trans-unit>
+            <trans-unit id="bJsgnXw">
+                <source>label.social_media_network</source>
+                <target>Tinklas</target>
+            </trans-unit>
+            <trans-unit id="DDIce8Y">
+                <source>label.social_media_network_all</source>
+                <target>Visi tinklai</target>
+            </trans-unit>
+            <trans-unit id="LLCgoW3">
+                <source>label.social_media_network_unticked</source>
+                <target>nebepažymėtas</target>
+            </trans-unit>
+            <trans-unit id="f6SQAxN">
+                <source>label.social_media_no_mix</source>
+                <target>nuotraukų ir vaizdo įrašo viename įraše derinti negalima</target>
+            </trans-unit>
+            <trans-unit id="yL9PkO5">
+                <source>label.social_media_no_video</source>
+                <target>vaizdo įrašai nepriimami</target>
+            </trans-unit>
+            <trans-unit id="jAaAgEa">
+                <source>label.social_media_one_video</source>
+                <target>viename įraše – tik vienas vaizdo įrašas</target>
+            </trans-unit>
+            <trans-unit id="dEEIWOF">
+                <source>label.social_media_pick</source>
+                <target>Pridėti iš svetainės</target>
+            </trans-unit>
+            <trans-unit id="feTTKlo">
+                <source>label.social_media_pick_none</source>
+                <target>Medijos failų nėra.</target>
+            </trans-unit>
+            <trans-unit id="t3sCURf">
+                <source>label.social_media_pick_search</source>
+                <target>Ieškoti pagal pavadinimą</target>
+            </trans-unit>
+            <trans-unit id="4iYsdqL">
+                <source>label.social_media_pick_submit</source>
+                <target>Pridėti prie įrašo</target>
+            </trans-unit>
+            <trans-unit id="wtfHnvu">
+                <source>label.social_media_position</source>
+                <target>Tvarka</target>
+            </trans-unit>
+            <trans-unit id="R0yQQrM">
+                <source>label.social_media_required</source>
+                <target>nuotrauka arba vaizdo įrašas privalomas</target>
+            </trans-unit>
+            <trans-unit id="QH5X4ep">
+                <source>label.social_media_too_many</source>
+                <target>daugiausia nuotraukų: %max%</target>
+            </trans-unit>
+            <trans-unit id="RuMGVAu">
+                <source>label.social_media_video_required</source>
+                <target>Šis tinklas priima tik vaizdo įrašus: pridėkite vaizdo įrašą prie įrašo.</target>
+            </trans-unit>
+            <trans-unit id="kXejKxZ">
+                <source>label.social_media_video_too_big</source>
+                <target>vaizdo įrašas viršija %max% MB</target>
+            </trans-unit>
+            <trans-unit id="U70TJeB">
+                <source>label.social_media_video_too_long</source>
+                <target>vaizdo įrašas ilgesnis nei %max% min.</target>
+            </trans-unit>
+            <trans-unit id="aFKhq.k">
+                <source>label.social_media_video_too_short</source>
+                <target>vaizdo įrašas trumpesnis nei %min% s</target>
+            </trans-unit>
+            <trans-unit id="Ehl11pZ">
+                <source>label.social_media_video_type</source>
+                <target>priimami tik šių formatų vaizdo įrašai: %types%</target>
+            </trans-unit>
+            <trans-unit id="kbi4aVg">
+                <source>label.social_meta_page</source>
+                <target>Pasirinkti puslapį</target>
+            </trans-unit>
+            <trans-unit id="ywnN0CZ">
+                <source>label.social_meta_page_current</source>
+                <target>Dabartinis puslapis</target>
+            </trans-unit>
+            <trans-unit id="Q9Z8sF0">
+                <source>label.social_meta_page_instagram_linked</source>
+                <target>Susieta profesionali Instagram paskyra</target>
+            </trans-unit>
+            <trans-unit id="O.QWmc1">
+                <source>label.social_meta_page_pick</source>
+                <target>Pasirinkti šį puslapį</target>
+            </trans-unit>
+            <trans-unit id="L3B3.jU">
+                <source>label.social_pinterest_board</source>
+                <target>Pasirinkti Pinterest lentą</target>
+            </trans-unit>
+            <trans-unit id="Ic7_UrU">
+                <source>label.social_pinterest_board_current</source>
+                <target>Dabartinė lenta</target>
+            </trans-unit>
+            <trans-unit id="iLpaHNv">
+                <source>label.social_pinterest_board_pick</source>
+                <target>Pasirinkti šią lentą</target>
+            </trans-unit>
+            <trans-unit id="z6GkQvQ">
+                <source>label.social_plan_tone</source>
+                <target>Tonas</target>
+            </trans-unit>
+            <trans-unit id="yn8Otuj">
+                <source>label.social_plan_tone_none</source>
+                <target>Tonas nenustatytas: jis nurodomas svetainės konfigūracijoje (social-ai-guidelines).</target>
+            </trans-unit>
+            <trans-unit id="tiqhi.Y">
+                <source>label.social_post</source>
+                <target>Įrašas</target>
+            </trans-unit>
+            <trans-unit id="cCYS3xz">
+                <source>label.social_post_approve</source>
+                <target>Patvirtinti</target>
+            </trans-unit>
+            <trans-unit id="1K_xpba">
+                <source>label.social_post_comment</source>
+                <target>Pirmasis komentaras</target>
+            </trans-unit>
+            <trans-unit id="BDnUgUx">
+                <source>label.social_post_created_at</source>
+                <target>Parengta</target>
+            </trans-unit>
+            <trans-unit id="SKEd7Fa">
+                <source>label.social_post_failed_help</source>
+                <target>Tinklas atmetė: %error%</target>
+            </trans-unit>
+            <trans-unit id="2vvsd7Y">
+                <source>label.social_post_locale</source>
+                <target>Kalba</target>
+            </trans-unit>
+            <trans-unit id="3pF3BRH">
+                <source>label.social_post_medias</source>
+                <target>Nuotraukos ir vaizdo įrašai</target>
+            </trans-unit>
+            <trans-unit id="kXR9uwq">
+                <source>label.social_post_minute_held</source>
+                <target>Šį laiką jau užima „%title%“: du įrašai niekada neskelbiami tą pačią minutę.</target>
+            </trans-unit>
+            <trans-unit id="6O9YNYV">
+                <source>label.social_post_networks</source>
+                <target>Tinklai</target>
+            </trans-unit>
+            <trans-unit id=".4ENbZd">
+                <source>label.social_post_planned_at</source>
+                <target>Suplanuota</target>
+            </trans-unit>
+            <trans-unit id="1wEVf6X">
+                <source>label.social_post_prepare</source>
+                <target>Parengti</target>
+            </trans-unit>
+            <trans-unit id="Ajfb2GE">
+                <source>label.social_post_prepare_url</source>
+                <target>Pagal adresą</target>
+            </trans-unit>
+            <trans-unit id="0b4w2zz">
+                <source>label.social_post_publish</source>
+                <target>Paskelbti</target>
+            </trans-unit>
+            <trans-unit id="dW0chIk">
+                <source>label.social_post_repost_help</source>
+                <target>Iš naujo bendrina paskyros %account% įrašą su šio įrašo nuoroda: šis tekstas niekada nesiunčiamas.</target>
+            </trans-unit>
+            <trans-unit id="pvdNhMC">
+                <source>label.social_post_reshare</source>
+                <target>Iš naujo bendrinti mano profilyje</target>
+            </trans-unit>
+            <trans-unit id="k5F77xT">
+                <source>label.social_post_retry</source>
+                <target>Siųsti įrašą dar kartą</target>
+            </trans-unit>
+            <trans-unit id="kOWAu6X">
+                <source>label.social_post_retry_edit</source>
+                <target>Atverti ir pataisyti</target>
+            </trans-unit>
+            <trans-unit id="Xl5hMfH">
+                <source>label.social_post_retry_none</source>
+                <target>Joks tinklas jo neatmetė: nėra ko siųsti iš naujo.</target>
+            </trans-unit>
+            <trans-unit id="mOYoCdT">
+                <source>label.social_post_retry_submit</source>
+                <target>Siųsti dar kartą dabar</target>
+            </trans-unit>
+            <trans-unit id="bFuD5Vi">
+                <source>label.social_post_send_on</source>
+                <target>Skelbti tinkluose</target>
+            </trans-unit>
+            <trans-unit id="3sXk__W">
+                <source>label.social_post_status_approved</source>
+                <target>Patvirtintas</target>
+            </trans-unit>
+            <trans-unit id="NEMzvnD">
+                <source>label.social_post_status_draft</source>
+                <target>Juodraštis</target>
+            </trans-unit>
+            <trans-unit id="tucv7yH">
+                <source>label.social_post_status_failed</source>
+                <target>Nepavyko</target>
+            </trans-unit>
+            <trans-unit id="1TUVASP">
+                <source>label.social_post_status_published</source>
+                <target>Paskelbtas</target>
+            </trans-unit>
+            <trans-unit id="LOFdBAg">
+                <source>label.social_post_story</source>
+                <target>Ir kaip istoriją</target>
+            </trans-unit>
+            <trans-unit id="dlGt4a2">
+                <source>label.social_post_text</source>
+                <target>Tekstas</target>
+            </trans-unit>
+            <trans-unit id="HcZTdf9">
+                <source>label.social_post_text_help</source>
+                <target>Daugiausia ženklų: %max%.</target>
+            </trans-unit>
+            <trans-unit id="bn7.hzs">
+                <source>label.social_post_title</source>
+                <target>Turinys</target>
+            </trans-unit>
+            <trans-unit id="3.CrzT8">
+                <source>label.social_post_unapprove</source>
+                <target>Grąžinti į juodraščius</target>
+            </trans-unit>
+            <trans-unit id="L40zOCk">
+                <source>label.social_post_url</source>
+                <target>Adresas</target>
+            </trans-unit>
+            <trans-unit id="ie73Hib">
+                <source>label.social_posts</source>
+                <target>Įrašai</target>
+            </trans-unit>
+            <trans-unit id="BOri2_L">
+                <source>label.social_sample_review_answered_author</source>
+                <target>Nadia Berthomieu</target>
+            </trans-unit>
+            <trans-unit id="lnVv1gI">
+                <source>label.social_sample_review_answered_comment</source>
+                <target>Užsukome atsitiktinai, eidami pro šalį, ir džiaugiamės, kad sustojome. Mums viską ramiai paaiškino ir nespaudė pirkti.</target>
+            </trans-unit>
+            <trans-unit id="Bbw1Ga1">
+                <source>label.social_sample_review_answered_reply</source>
+                <target>Ačiū, Nadia, lauksime jūsų vėl. Užsukite kada tik norite, net jei nieko nepirksite.</target>
+            </trans-unit>
+            <trans-unit id="gAkADpU">
+                <source>label.social_sample_review_waiting_author</source>
+                <target>Thierry Combaz</target>
+            </trans-unit>
+            <trans-unit id="LlZoHrF">
+                <source>label.social_sample_review_waiting_comment</source>
+                <target>Darbas atliktas rimtai, čia nėra ko prikišti. Tačiau šeštadieniais priešais sunku pastatyti automobilį.</target>
+            </trans-unit>
+            <trans-unit id="xyJjbQD">
+                <source>label.social_series_all_sources</source>
+                <target>Svetainės turinys</target>
+            </trans-unit>
+            <trans-unit id="_olmR8R">
+                <source>label.social_series_count</source>
+                <target>Įrašų skaičius</target>
+            </trans-unit>
+            <trans-unit id="P.6OKDc">
+                <source>label.social_series_delete</source>
+                <target>Ištrinti seriją</target>
+            </trans-unit>
+            <trans-unit id="NMEQBct">
+                <source>label.social_series_frequency</source>
+                <target>Ritmas</target>
+            </trans-unit>
+            <trans-unit id="oCTC_nE">
+                <source>label.social_series_frequency_days</source>
+                <target>Kas N dienų</target>
+            </trans-unit>
+            <trans-unit id="rNFxPxN">
+                <source>label.social_series_frequency_month</source>
+                <target>Kas mėnesį</target>
+            </trans-unit>
+            <trans-unit id="OA845Cz">
+                <source>label.social_series_frequency_weekdays</source>
+                <target>Tam tikromis savaitės dienomis</target>
+            </trans-unit>
+            <trans-unit id="LZyHW4t">
+                <source>label.social_series_generate</source>
+                <target>Generuoti seriją</target>
+            </trans-unit>
+            <trans-unit id="D1GuluD">
+                <source>label.social_series_interval</source>
+                <target>Kas</target>
+            </trans-unit>
+            <trans-unit id="7rBrUdC">
+                <source>label.social_series_media</source>
+                <target>Nuotrauka arba vaizdo įrašas</target>
+            </trans-unit>
+            <trans-unit id="Iq_6JNH">
+                <source>label.social_series_mode</source>
+                <target>Tekstai</target>
+            </trans-unit>
+            <trans-unit id="W_3Bcge">
+                <source>label.social_series_mode_ai</source>
+                <target>DI parašyti pagal nurodymą</target>
+            </trans-unit>
+            <trans-unit id="HFEEXZa">
+                <source>label.social_series_mode_source</source>
+                <target>Artimiausias svetainės turinys (galerija, puslapiai…)</target>
+            </trans-unit>
+            <trans-unit id="Sm7UvXD">
+                <source>label.social_series_mode_text</source>
+                <target>Tas pats tekstas visiems</target>
+            </trans-unit>
+            <trans-unit id="UI867RG">
+                <source>label.social_series_prolong</source>
+                <target>Pratęsti seriją</target>
+            </trans-unit>
+            <trans-unit id="hCTzTyg">
+                <source>label.social_series_review_all</source>
+                <target>Visi (%count%)</target>
+            </trans-unit>
+            <trans-unit id="T.CHxdk">
+                <source>label.social_series_review_approve_picked</source>
+                <target>Patvirtinti pažymėtus</target>
+            </trans-unit>
+            <trans-unit id="faaOpFd">
+                <source>label.social_series_review_approved</source>
+                <target>Patvirtinti įrašai (%count%)</target>
+            </trans-unit>
+            <trans-unit id="KlrVFwi">
+                <source>label.social_series_review_approved_button</source>
+                <target>Patvirtintas</target>
+            </trans-unit>
+            <trans-unit id="YJGoSRF">
+                <source>label.social_series_review_empty</source>
+                <target>Šioje serijoje būsimų įrašų nėra.</target>
+            </trans-unit>
+            <trans-unit id="tJaYuhR">
+                <source>label.social_series_review_ended</source>
+                <target>Baigtos serijos (%count%)</target>
+            </trans-unit>
+            <trans-unit id="d35TKuO">
+                <source>label.social_series_review_ended_at</source>
+                <target>baigta %date%</target>
+            </trans-unit>
+            <trans-unit id="kVjSgHZ">
+                <source>label.social_series_review_last</source>
+                <target>Paskutinis įrašas: %date%</target>
+            </trans-unit>
+            <trans-unit id="B075NnB">
+                <source>label.social_series_review_menu</source>
+                <target>Serijos</target>
+            </trans-unit>
+            <trans-unit id="Uhp7wZ6">
+                <source>label.social_series_review_no_image</source>
+                <target>Be vaizdo</target>
+            </trans-unit>
+            <trans-unit id="5ej7CCE">
+                <source>label.social_series_review_others</source>
+                <target>Vykdomos serijos</target>
+            </trans-unit>
+            <trans-unit id="mNaPyds">
+                <source>label.social_series_review_pick</source>
+                <target>Pažymėti „%title%“</target>
+            </trans-unit>
+            <trans-unit id="vQDK.B_">
+                <source>label.social_series_review_pick_all</source>
+                <target>Pažymėti viską</target>
+            </trans-unit>
+            <trans-unit id="Rfyxs7q">
+                <source>label.social_series_review_repost</source>
+                <target>Pakartotinai bendrinta iš %account%</target>
+            </trans-unit>
+            <trans-unit id="ZZMxgeB">
+                <source>label.social_series_review_skipped</source>
+                <target>Nepakeisti įrašai, nes jie nebebuvo būsimi juodraščiai: %count%.</target>
+            </trans-unit>
+            <trans-unit id="jgSzGJ0">
+                <source>label.social_series_review_text</source>
+                <target>Serijos tekstas, naudojamas kiekviename įraše</target>
+            </trans-unit>
+            <trans-unit id="c6beyQV">
+                <source>label.social_series_review_to_approve</source>
+                <target>Tvirtintini (%count%)</target>
+            </trans-unit>
+            <trans-unit id="qCi9qFI">
+                <source>label.social_series_sources</source>
+                <target>Turinys</target>
+            </trans-unit>
+            <trans-unit id="IfcRk0.">
+                <source>label.social_series_start</source>
+                <target>Pirmasis įrašas</target>
+            </trans-unit>
+            <trans-unit id="qsVRukQ">
+                <source>label.social_series_story</source>
+                <target>Ir kaip istoriją</target>
+            </trans-unit>
+            <trans-unit id="UKWcsrC">
+                <source>label.social_series_submit</source>
+                <target>Generuoti juodraščius</target>
+            </trans-unit>
+            <trans-unit id="i7_9dBk">
+                <source>label.social_series_text</source>
+                <target>Tekstas arba nurodymas</target>
+            </trans-unit>
+            <trans-unit id="tZ0rqIs">
+                <source>label.social_series_text_required</source>
+                <target>Parašykite tekstą arba nurodymą.</target>
+            </trans-unit>
+            <trans-unit id="q8ovzU6">
+                <source>label.social_series_weekday_1</source>
+                <target>pirmadienis</target>
+            </trans-unit>
+            <trans-unit id="SWNLeBx">
+                <source>label.social_series_weekday_2</source>
+                <target>antradienis</target>
+            </trans-unit>
+            <trans-unit id="bt1UcVO">
+                <source>label.social_series_weekday_3</source>
+                <target>trečiadienis</target>
+            </trans-unit>
+            <trans-unit id=".htUwlJ">
+                <source>label.social_series_weekday_4</source>
+                <target>ketvirtadienis</target>
+            </trans-unit>
+            <trans-unit id="mSnumel">
+                <source>label.social_series_weekday_5</source>
+                <target>penktadienis</target>
+            </trans-unit>
+            <trans-unit id="eoBgU68">
+                <source>label.social_series_weekday_6</source>
+                <target>šeštadienis</target>
+            </trans-unit>
+            <trans-unit id="OCRQTTx">
+                <source>label.social_series_weekday_7</source>
+                <target>sekmadienis</target>
+            </trans-unit>
+            <trans-unit id="ax51BiJ">
+                <source>label.social_series_weekdays</source>
+                <target>Dienos</target>
+            </trans-unit>
+            <trans-unit id="6prrGwu">
+                <source>label.social_series_weekdays_required</source>
+                <target>Pažymėkite bent vieną savaitės dieną.</target>
+            </trans-unit>
+            <trans-unit id="vTSiaj4">
+                <source>label.social_slot_clash</source>
+                <target>Ta pati minutė kaip: %slots%</target>
+            </trans-unit>
+            <trans-unit id="tIiuu1x">
+                <source>label.social_slot_edit</source>
+                <target>Redaguoti skelbimo laiką</target>
+            </trans-unit>
+            <trans-unit id="EM5JfCR">
+                <source>label.social_slot_instructions</source>
+                <target>Užduotis</target>
+            </trans-unit>
+            <trans-unit id="EgHh_wY">
+                <source>label.social_slot_key</source>
+                <target>Raktas importui</target>
+            </trans-unit>
+            <trans-unit id="0sfUu_U">
+                <source>label.social_slot_label</source>
+                <target>Skelbimo laiko pavadinimas</target>
+            </trans-unit>
+            <trans-unit id="c1ew3Vg">
+                <source>label.social_slot_missing</source>
+                <target>Pagal pasirinktą dažnumą šį lauką būtina užpildyti.</target>
+            </trans-unit>
+            <trans-unit id="DbfLLYb">
+                <source>label.social_slot_month_day</source>
+                <target>Mėnesio diena</target>
+            </trans-unit>
+            <trans-unit id="zeuWXNa">
+                <source>label.social_slot_month_day_short</source>
+                <target>mėnesio diena: %day%</target>
+            </trans-unit>
+            <trans-unit id="K3LNbJD">
+                <source>label.social_slot_new</source>
+                <target>Naujas skelbimo laikas</target>
+            </trans-unit>
+            <trans-unit id="FDeiXkb">
+                <source>label.social_slot_pace</source>
+                <target>Dažnumas</target>
+            </trans-unit>
+            <trans-unit id="gtCl62r">
+                <source>label.social_slot_pace_fortnight</source>
+                <target>Kas antrą savaitę</target>
+            </trans-unit>
+            <trans-unit id="dDaQZPV">
+                <source>label.social_slot_pace_month_day</source>
+                <target>Kartą per mėnesį, nustatytą dieną</target>
+            </trans-unit>
+            <trans-unit id="gZUmcel">
+                <source>label.social_slot_pace_month_rank</source>
+                <target>Kartą per mėnesį, pagal eilę</target>
+            </trans-unit>
+            <trans-unit id="RaGID0E">
+                <source>label.social_slot_pace_week</source>
+                <target>Kas savaitę</target>
+            </trans-unit>
+            <trans-unit id="cJ8I9kO">
+                <source>label.social_slot_rank</source>
+                <target>Eilė mėnesyje</target>
+            </trans-unit>
+            <trans-unit id="WOG4hXo">
+                <source>label.social_slot_rank_1</source>
+                <target>1-oji</target>
+            </trans-unit>
+            <trans-unit id="D5algYP">
+                <source>label.social_slot_rank_2</source>
+                <target>2-oji</target>
+            </trans-unit>
+            <trans-unit id="D5aUYmt">
+                <source>label.social_slot_rank_3</source>
+                <target>3-ioji</target>
+            </trans-unit>
+            <trans-unit id="Q7NTxkM">
+                <source>label.social_slot_rank_4</source>
+                <target>4-oji</target>
+            </trans-unit>
+            <trans-unit id="5x5ZV7K">
+                <source>label.social_slot_rank_last</source>
+                <target>Paskutinė</target>
+            </trans-unit>
+            <trans-unit id="Ezf3G30">
+                <source>label.social_slot_series</source>
+                <target>Šiuo skelbimo laiku pratęsiama serija</target>
+            </trans-unit>
+            <trans-unit id="OnesdLu">
+                <source>label.social_slot_starts_on</source>
+                <target>Pirmoji savaitė</target>
+            </trans-unit>
+            <trans-unit id="ufaZLKK">
+                <source>label.social_slot_time</source>
+                <target>Valanda</target>
+            </trans-unit>
+            <trans-unit id="AKl_Ij9">
+                <source>label.social_slot_weekday</source>
+                <target>Diena</target>
+            </trans-unit>
+            <trans-unit id="y57XJtU">
+                <source>label.social_slots</source>
+                <target>Komunikacijos planas</target>
+            </trans-unit>
+            <trans-unit id="GD6uz0h">
+                <source>label.social_slots_none</source>
+                <target>Skelbimo laikų kol kas nėra: pridėkite pirmąjį užpildę formą.</target>
+            </trans-unit>
+            <trans-unit id="auiEfOB">
+                <source>label.social_slots_off</source>
+                <target>Juodraščiai ne savo skelbimo laiku: %count%</target>
+            </trans-unit>
+            <trans-unit id="zJXlNFv">
+                <source>label.social_slots_on</source>
+                <target>Juodraščiai savo skelbimo laikais</target>
+            </trans-unit>
+            <trans-unit id="caT4.08">
+                <source>label.social_slots_relay</source>
+                <target>Perkelti juodraščius į skelbimo laikus</target>
+            </trans-unit>
+            <trans-unit id="eO1TOZd">
+                <source>label.social_slots_series</source>
+                <target>Pagal skelbimo laikus pratęsiamos serijos</target>
+            </trans-unit>
+            <trans-unit id="OHJ769G">
+                <source>label.social_tiktok_brand_content</source>
+                <target>Prekės ženklo turinys</target>
+            </trans-unit>
+            <trans-unit id="PZCutA0">
+                <source>label.social_tiktok_brand_organic</source>
+                <target>Jūsų prekės ženklas</target>
+            </trans-unit>
+            <trans-unit id="u4DoElc">
+                <source>label.social_tiktok_branded_private</source>
+                <target>Prekės ženklo turinys „TikTok“ negali būti privatus.</target>
+            </trans-unit>
+            <trans-unit id="Pk9awg.">
+                <source>label.social_tiktok_cannot_post</source>
+                <target>Šiuo metu „TikTok“ neleidžia skelbti šioje paskyroje: %error%</target>
+            </trans-unit>
+            <trans-unit id="TQSdAwx">
+                <source>label.social_tiktok_comment</source>
+                <target>Leisti komentarus</target>
+            </trans-unit>
+            <trans-unit id="RXOUwnj">
+                <source>label.social_tiktok_commercial</source>
+                <target>Atskleisti komercinį turinį</target>
+            </trans-unit>
+            <trans-unit id="8bqQfDZ">
+                <source>label.social_tiktok_commercial_required</source>
+                <target>Nurodykite „Jūsų prekės ženklas“, „Prekės ženklo turinys“ arba abu, arba panaikinkite komercinio turinio atskleidimo žymėjimą.</target>
+            </trans-unit>
+            <trans-unit id="2PtEV.F">
+                <source>label.social_tiktok_consent</source>
+                <target>Skelbdami sutinkate su „TikTok“ dokumentu &lt;a href="%music%" target="_blank" rel="noopener noreferrer"&gt;Music Usage Confirmation&lt;/a&gt;, o skelbdami prekės ženklo turinį – ir su &lt;a href="%branded%" target="_blank" rel="noopener noreferrer"&gt;Branded Content Policy&lt;/a&gt;.</target>
+            </trans-unit>
+            <trans-unit id="ymVqNgY">
+                <source>label.social_tiktok_consent_required</source>
+                <target>Pažymėkite „TikTok“ sutikimą.</target>
+            </trans-unit>
+            <trans-unit id="ErsI2fh">
+                <source>label.social_tiktok_duet</source>
+                <target>Leisti duetus</target>
+            </trans-unit>
+            <trans-unit id="BHTiLZZ">
+                <source>label.social_tiktok_options</source>
+                <target>TikTok parinktys</target>
+            </trans-unit>
+            <trans-unit id="Bni75m3">
+                <source>label.social_tiktok_privacy</source>
+                <target>Kas gali matyti šį vaizdo įrašą</target>
+            </trans-unit>
+            <trans-unit id="WmyP1L3">
+                <source>label.social_tiktok_privacy_follower_of_creator</source>
+                <target>Sekėjai</target>
+            </trans-unit>
+            <trans-unit id="xNEDPdU">
+                <source>label.social_tiktok_privacy_mutual_follow_friends</source>
+                <target>Draugai</target>
+            </trans-unit>
+            <trans-unit id="6tBajV6">
+                <source>label.social_tiktok_privacy_pick</source>
+                <target>Pasirinkti…</target>
+            </trans-unit>
+            <trans-unit id="JwGpP59">
+                <source>label.social_tiktok_privacy_public_to_everyone</source>
+                <target>Visi</target>
+            </trans-unit>
+            <trans-unit id="SEvvsxi">
+                <source>label.social_tiktok_privacy_required</source>
+                <target>Pasirinkite, kas gali matyti vaizdo įrašą „TikTok“.</target>
+            </trans-unit>
+            <trans-unit id="lqqTDCI">
+                <source>label.social_tiktok_privacy_self_only</source>
+                <target>Tik aš</target>
+            </trans-unit>
+            <trans-unit id="Uyi0lAE">
+                <source>label.social_tiktok_privacy_unavailable</source>
+                <target>„TikTok“ paskyra šio privatumo nustatymo nebesiūlo: pasirinkite kitą.</target>
+            </trans-unit>
+            <trans-unit id="IeKT3He">
+                <source>label.social_tiktok_stitch</source>
+                <target>Leisti sujungimus („Stitch“)</target>
+            </trans-unit>
+            <trans-unit id="8gwiHSV">
+                <source>label.social_tiktok_video_too_long</source>
+                <target>Ši „TikTok“ paskyra priima ne ilgesnius nei %max% s vaizdo įrašus.</target>
+            </trans-unit>
+            <trans-unit id="jSl6lvB">
+                <source>label.social_youtube_kids</source>
+                <target>Vaikams sukurtas vaizdo įrašas</target>
+            </trans-unit>
+            <trans-unit id="nxxT0SP">
+                <source>label.social_youtube_kids_default_no</source>
+                <target>Svetainės nustatymas: ne</target>
+            </trans-unit>
+            <trans-unit id="EGasBmz">
+                <source>label.social_youtube_kids_default_yes</source>
+                <target>Svetainės nustatymas: taip</target>
+            </trans-unit>
+            <trans-unit id="yfl7BhB">
+                <source>label.social_youtube_kids_no</source>
+                <target>Ne, jis skirtas suaugusiesiems</target>
+            </trans-unit>
+            <trans-unit id="Q71O6VX">
+                <source>label.social_youtube_kids_yes</source>
+                <target>Taip, jis skirtas vaikams</target>
+            </trans-unit>
+            <trans-unit id="YcB96RE">
+                <source>label.social_youtube_options</source>
+                <target>YouTube parinktys</target>
+            </trans-unit>
+            <trans-unit id="XWMpUxP">
+                <source>label.style</source>
+                <target>Stilius</target>
+            </trans-unit>
+            <trans-unit id="kOYnrgC">
+                <source>label.style_preview</source>
+                <target>Peržiūra</target>
+            </trans-unit>
+            <trans-unit id="mcQ1Bzu">
+                <source>label.url</source>
+                <target>URL</target>
+            </trans-unit>
+            <trans-unit id="rau13w0">
+                <source>review.google_authorization_refused</source>
+                <target>„Google“ prieiga nesuteikta.</target>
+            </trans-unit>
+            <trans-unit id="R5rv6GX">
+                <source>review.google_connected</source>
+                <target>Svetainė prijungta prie „Google“: atsiliepimai bus importuoti per kitą sinchronizavimą.</target>
+            </trans-unit>
+            <trans-unit id="TQ449uD">
+                <source>review.google_not_configured</source>
+                <target>Pirmiausia įrašykite „Google“ OAuth kliento ID ir slaptąjį raktą.</target>
+            </trans-unit>
+            <trans-unit id="Vbjyj2g">
+                <source>review.google_state_mismatch</source>
+                <target>„Google“ prijungimas nutrūko: pradėkite jį iš naujo valdymo skydelyje.</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

@@ -1,0 +1,2815 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="lv" datatype="plaintext" original="social.fr.xlf">
+        <body>
+            <trans-unit id="H7R6pn9">
+                <source>block.google_reviews</source>
+                <target>Google atsauksmes</target>
+            </trans-unit>
+            <trans-unit id="Zc6TsoF">
+                <source>block.google_reviews_description</source>
+                <target>No Google uzņēmuma profila importēto atsauksmju karuselis ar vidējo vērtējumu</target>
+            </trans-unit>
+            <trans-unit id="7SpI0nW">
+                <source>block.share_buttons_display</source>
+                <target>Kopīgošanas pogas</target>
+            </trans-unit>
+            <trans-unit id="5psnf9R">
+                <source>block.share_buttons_display_description</source>
+                <target>Ievieto infopanelī iestatītās kopīgošanas pogas</target>
+            </trans-unit>
+            <trans-unit id="frNa1k9">
+                <source>block.social_links</source>
+                <target>Sociālie tīkli</target>
+            </trans-unit>
+            <trans-unit id="LV_GO1c">
+                <source>block.social_links_description</source>
+                <target>Sociālo tīklu ikonas, katra ar saiti uz jūsu izvēlētu URL</target>
+            </trans-unit>
+            <trans-unit id="Xdf5gBw">
+                <source>block.social_links_display</source>
+                <target>Sociālie tīkli</target>
+            </trans-unit>
+            <trans-unit id="v3cHlpZ">
+                <source>block.social_links_display_description</source>
+                <target>Ievieto infopanelī iestatītos sociālos tīklus, saites nenorādot no jauna</target>
+            </trans-unit>
+            <trans-unit id="hc2yGuH">
+                <source>description.guided_project_social_bluesky_connect</source>
+                <target>Savienojiet vietni ar savu Bluesky kontu, neveidojot lietotni un neievadot paroli. Jādara vienreiz, pēc tam vēlreiz, ja piekļuve tiek atsaukta vai flīze ziņo par novecojušām atļaujām.</target>
+            </trans-unit>
+            <trans-unit id="DmlLCtb">
+                <source>description.guided_project_social_calendar</source>
+                <target>Skatiet katru ierakstu tā datumā un laikā un pārvietojiet to velkot.</target>
+            </trans-unit>
+            <trans-unit id="iWPxVLo">
+                <source>description.guided_project_social_comments_alert</source>
+                <target>Saņemiet e-pasta vēstuli, kad jūsu ierakstiem ir jauni komentāri, ja tīkli paši to nesūta.</target>
+            </trans-unit>
+            <trans-unit id="Z4mtym8">
+                <source>description.guided_project_social_google_connect</source>
+                <target>Aģentūras daļa: piekļuve pakalpojumā Google, divas atslēgas un piekrišana. Jādara vienreiz, pēc tam dienā, kad marķieris tiek atsaukts.</target>
+            </trans-unit>
+            <trans-unit id="VNxe2Mo">
+                <source>description.guided_project_social_google_reviews</source>
+                <target>Izlasiet, ko Google ir atsūtījis, atbildiet, paslēpiet atsauksmi un ievietojiet atsauksmju bloku lapā.</target>
+            </trans-unit>
+            <trans-unit id="yD3qstr">
+                <source>description.guided_project_social_instagram_connect</source>
+                <target>Aģentūras daļa kontam, kuru Meta atsakās saistīt ar lapu: Meta lietotnes Instagram iestatījums, tā divas atslēgas un piekrišana. Jādara vienreiz: pēc tam piekļuve pagarinās katru nakti.</target>
+            </trans-unit>
+            <trans-unit id="1Qxr9lg">
+                <source>description.guided_project_social_linkedin_connect</source>
+                <target>Aģentūras daļa: LinkedIn lietotne, tās divas atslēgas un piekrišana. Jādara vienreiz: lapai piekļuve pēc tam gadu pagarinās pati; profilam jāsavieno vēlreiz ik pēc 60 dienām.</target>
+            </trans-unit>
+            <trans-unit id="FrDtWdT">
+                <source>description.guided_project_social_links</source>
+                <target>Viens saraksts visai vietnei, redzams visur, kur ievietots bloks “Sociālie tīkli”</target>
+            </trans-unit>
+            <trans-unit id="WjNRnbT">
+                <source>description.guided_project_social_meta_connect</source>
+                <target>Aģentūras daļa: Meta lietotne, tās divas atslēgas un piekrišana. Jādara vienreiz, pēc tam vēlreiz, ja piekļuve tiek atsaukta.</target>
+            </trans-unit>
+            <trans-unit id="Vd8mLw7">
+                <source>description.guided_project_social_pinterest_connect</source>
+                <target>Aģentūras daļa: Pinterest lietotne, tās divas atslēgas, piekrišana un dēlis. Jādara vienreiz: pēc tam piekļuve katru nakti pagarinās pati.</target>
+            </trans-unit>
+            <trans-unit id="osYKEjU">
+                <source>description.guided_project_social_posts</source>
+                <target>Jūsu ieraksti sociālajiem tīkliem: izveidojiet sēriju vai sagatavojiet vienu, pārlasiet tekstus un pārskatiet multivides failus, pēc tam apstipriniet vai nosūtiet.</target>
+            </trans-unit>
+            <trans-unit id="eIR76HP">
+                <source>description.guided_project_social_series</source>
+                <target>Vairāki melnraksti uzreiz, vienmērīgā ritmā: izvēlieties ritmu, tekstu un multivides avotu, pēc tam izveidojiet melnrakstus pārlasīšanai.</target>
+            </trans-unit>
+            <trans-unit id="GjyFwm5">
+                <source>description.guided_project_social_share_buttons</source>
+                <target>Izvēlieties apmeklētājiem piedāvātos tīklus, to secību un izskatu</target>
+            </trans-unit>
+            <trans-unit id="vXJnSyN">
+                <source>description.guided_project_social_slots</source>
+                <target>Izkārtojiet vietnes publicēšanas laikus nedēļā kopā ar norādēm, piesaistiet tiem sērijas, pierakstiet gada svarīgos notikumus un pieskaņojiet melnrakstus, kad kāds publicēšanas laiks mainās.</target>
+            </trans-unit>
+            <trans-unit id="ot1_rRx">
+                <source>description.guided_project_social_tiktok_connect</source>
+                <target>Aģentūras daļa: TikTok lietotne, tās divas atslēgas un piekrišana. Jādara vienreiz: pēc tam piekļuve katru nakti pagarinās pati.</target>
+            </trans-unit>
+            <trans-unit id="IsHF91L">
+                <source>description.guided_project_social_youtube_connect</source>
+                <target>Aģentūras daļa: Google OAuth klients, kuram atvērta piekļuve YouTube, pēc tam kanāla piekrišana. Jādara vienreiz.</target>
+            </trans-unit>
+            <trans-unit id="0CvXFm7">
+                <source>description.guided_step_social_bluesky_connect</source>
+                <target>Flīzē “Bluesky” noklikšķiniet uz “Savienot” (vai “Savienot vēlreiz”), pēc tam atļaujiet piekļuvi vietnē Bluesky. Vietne sesiju saglabā pati.</target>
+            </trans-unit>
+            <trans-unit id="opsSET4">
+                <source>description.guided_step_social_bluesky_handle</source>
+                <target>Pēc izvēles konfigurācijā: sameklējiet “social-bluesky-handle” un ierakstiet tur konta lietotājvārdu, piemēram, example.bsky.social, lai nākamajā savienojuma reizē tas tiktu piedāvāts uzreiz. Ja lauks ir tukšs, kontu izvēlas Bluesky lapā.</target>
+            </trans-unit>
+            <trans-unit id="pX_uYzK">
+                <source>description.guided_step_social_bluesky_outdated</source>
+                <target>Ja flīze “Bluesky” ziņo par novecojušām atļaujām (to atgādina arī e-pasta vēstule) vai ja vietnei jāpārkopīgo ieraksti (šo atļauju prasa tikai jaunā savienojumā), atkārtojiet savienošanas soli ar “Savienot vēlreiz”.</target>
+            </trans-unit>
+            <trans-unit id="L8sqUEj">
+                <source>description.guided_step_social_calendar_drafts</source>
+                <target>“Apstiprināmie melnraksti” uzskaita visus gaidāmos ierakstus līdz nākamā mēneša 5. datumam, no visām sērijām kopā, dienu pa dienai: pārlasiet tos un pēc tam apstipriniet atlasītos vai visus uzreiz.</target>
+            </trans-unit>
+            <trans-unit id="6i891bK">
+                <source>description.guided_step_social_calendar_feed</source>
+                <target>Izvērsiet “Abonēt kalendāra lietotnē” un izveidojiet slepeno adresi: ielīmēta programmā Outlook, Evolution vai Google kalendārā, tā tur rāda plānotos ierakstus. Adresi atjaunojot, iepriekšējā vairs nedarbojas. Vairākas vietnes publicē tajos pašos kontos? Ielīmējiet to adreses vienas vietnes iestatījumā “Kalendārs: koplietotās vietnes”: tās kalendārs un plūsma tad rāda visu.</target>
+            </trans-unit>
+            <trans-unit id="y3lKM_7">
+                <source>description.guided_step_social_calendar_move</source>
+                <target>Velciet ierakstu uz gaidāmu nedēļas vai dienas stundu vai uz gaidāmu mēneša dienu, kur tas saglabā savu laiku: tas tiek ieplānots tur, un tā apstiprinājums nemainās.</target>
+            </trans-unit>
+            <trans-unit id="H0wxayG">
+                <source>description.guided_step_social_calendar_networks</source>
+                <target>Panelī ir atzīmēti savienotie tīkli, kuros ieraksts nonāks: atzīmējiet tos vai noņemiet atzīmi, pēc tam izvēlieties “Saglabāt tīklus”; atzīmētais tīkls saņem savu tekstu. Kad ieraksts kaut kur jau ir nosūtīts, tā tīkli vairs nemainās.</target>
+            </trans-unit>
+            <trans-unit id="QikFj7G">
+                <source>description.guided_step_social_calendar_new</source>
+                <target>“Jauns ieraksts” atver rakstāmu ierakstu, kas ieplānots nākamajā ceturtdaļstundā. Dubultklikšķis uz gaidāmas nedēļas vai dienas stundas vai uz mēneša dienas to atver tieši tajā laikā.</target>
+            </trans-unit>
+            <trans-unit id="17dUjo3">
+                <source>description.guided_step_social_calendar_open</source>
+                <target>Ierakstu nedēļa: jau nosūtītie un visi gaidāmie savā datumā un laikā, sarkanā krāsā apstiprināmie, zaļā – apstiprinātie. “Diena” rāda vienu dienu, “Mēnesis” – visu mēnesi; noklikšķiniet uz dienas datuma, lai to atvērtu. Rādītās stundas nosaka konfigurācijā.</target>
+            </trans-unit>
+            <trans-unit id="UA0SeWu">
+                <source>description.guided_step_social_calendar_panel</source>
+                <target>Noklikšķiniet uz ieraksta: panelī var mainīt tā datumu un laiku, to apstiprināt vai atgriezt melnrakstā, uzreiz apstiprināt visu sēriju vai atvērt to, lai pārlasītu ierakstus blakus, ar bultiņām pāriet uz iepriekšējo vai nākamo ierakstu, pārkārtot vai noņemt multivides failus, atstāt kādu tikai vienam tīklam, tos palielināt vai ar klikšķi atskaņot video, pievienot jaunus no vietnes vai ievelkot failus, mainīt saturu, uzreiz nosūtīt vēlreiz uz tīklu, kas to noraidīja, dublēt uz nākamo dienu vai dzēst.</target>
+            </trans-unit>
+            <trans-unit id="DKossy4">
+                <source>description.guided_step_social_calendar_texts</source>
+                <target>Panelī redzams katra tīkla teksts: izlabojiet to uz vietas, pēc tam izvēlieties “Saglabāt tekstus”; jau publicēts teksts ir tikai lasāms. “Pilns ekrāns” atver visu ierakstu, lai rediģētu kopīgo tekstu vai to pārfrāzētu.</target>
+            </trans-unit>
+            <trans-unit id="uqOW6UK">
+                <source>description.guided_step_social_comments_days</source>
+                <target>Konfigurācijā sameklējiet “social-comments-alert-days” un norādiet, cik dienu ierakstu uzraudzīt. Ja vērtība ir 0, nekas netiek uzraudzīts.</target>
+            </trans-unit>
+            <trans-unit id="LxI8f0T">
+                <source>description.guided_step_social_comments_email</source>
+                <target>Ik pēc trim stundām vietne nolasa komentārus Bluesky, Instagram un YouTube un nosūta uz “email-to” vienu e-pasta vēstuli, kurā citēts katrs jaunais komentārs ar tā adresi, lai uz to atbildētu vai to dzēstu, un ar ieraksta adresi. LinkedIn un Facebook jau paziņo paši.</target>
+            </trans-unit>
+            <trans-unit id="hLyq6N2">
+                <source>description.guided_step_social_connections_open</source>
+                <target>Ekrāns “Savienojumi” sānjoslas izvēlnē “Sociālie tīkli”: katram tīklam tur ir sava flīze ar stāvokli, sasniegtajiem kontiem (ar klikšķi tie atveras tīklā) un pogu “Savienot”.</target>
+            </trans-unit>
+            <trans-unit id="Q2.88W1">
+                <source>description.guided_step_social_google_connect</source>
+                <target>Flīzē “Google uzņēmuma profils” noklikšķiniet uz “Savienot”, pēc tam atļaujiet piekļuvi ar Google kontu, kuram pieder profils. Vietne pati saglabā marķieri, kontu un profilu.</target>
+            </trans-unit>
+            <trans-unit id="XzEU5fT">
+                <source>description.guided_step_social_google_credentials</source>
+                <target>Sarakstā sameklējiet “social-google-oauth-client-id” un “social-google-oauth-client-secret” un ielīmējiet tur abas Google Cloud konsolē iegūtās vērtības. Noslēpums redzams tikai ar pogu “Rādīt sensitīvos datus”. Marķieris, konts un profils nākamajā solī aizpildīsies paši.</target>
+            </trans-unit>
+            <trans-unit id="RJQ_vuA">
+                <source>description.guided_step_social_google_display</source>
+                <target>Vajadzīgajā lapā pievienojiet bloku “Google atsauksmes”: rādīto atsauksmju karuseli ar vidējo vērtējumu un saiti uz Google uzņēmuma profilu. Ja nav, ko rādīt, tas neparādās. Poga “Paslēpt” bloka joslā to noņem no lapas.</target>
+            </trans-unit>
+            <trans-unit id="a8hhPTh">
+                <source>description.guided_step_social_google_hide</source>
+                <target>Rindas slēdzis “Rādīts” ar vienu klikšķi paslēpj atsauksmi vietnē vai to atkal parāda. Paslēpta atsauksme tāda arī paliek: nakts imports to vairs nepublicē. Bloks atgādina, ka atsauksmes ir no Google, un dod saiti uz visām pārējām.</target>
+            </trans-unit>
+            <trans-unit id="ae2tGGD">
+                <source>description.guided_step_social_google_posts</source>
+                <target>Google uzņēmuma profils pievienojas ieraksta tīkliem, bet nekad nav atzīmēts pats no sevis: atzīmējiet to svarīgiem ierakstiem (jaunums, piedāvājums, pasākums), apmēram reizi nedēļā. Teksts tiek nosūtīts bez saites, uz lapu ved poga “Uzzināt vairāk”.</target>
+            </trans-unit>
+            <trans-unit id="6xgYazB">
+                <source>description.guided_step_social_google_prerequisites</source>
+                <target>Šī pirmā daļa notiek pakalpojumā Google un ilgst 7–10 darba dienas: piekļuve Business Profile API, pēc tam OAuth lietotnes publicēšana. Saites un precīza secība ir palīdzības procedūrā “Jūsu uzņēmuma Google atsauksmju rādīšana”. Atgriezieties šeit, kad piekļuve piešķirta.</target>
+            </trans-unit>
+            <trans-unit id="cFM7OuY">
+                <source>description.guided_step_social_google_reply</source>
+                <target>Bultiņas poga atver publisko atbildi, kas pēc saglabāšanas uzreiz nonāk Google. Atsauksmes teksts un vērtējums pieder tās autoram: tos nevar ne mainīt, ne dzēst. Par ļaunprātīgu atsauksmi ziņo Google.</target>
+            </trans-unit>
+            <trans-unit id="pu1hp1o">
+                <source>description.guided_step_social_google_reviews</source>
+                <target>Visas vietnes atsauksmes no jebkuras platformas. Google atsauksmes katru nakti pienāk pašas: saraksts ir tukšs, kamēr nav notikusi pirmā sinhronizācija.</target>
+            </trans-unit>
+            <trans-unit id="r_RYin.">
+                <source>description.guided_step_social_google_sync</source>
+                <target>Atsauksmes katru nakti pienāk pašas, jo uzdevumu “c975l:social:reviews:sync” ieplāno pakotne. Paliek viena neobligāta atslēga “social-google-listing-url”: profila publiskā adrese, ko izmanto vietnes strukturētajos datos.</target>
+            </trans-unit>
+            <trans-unit id="QOWDZgK">
+                <source>description.guided_step_social_instagram_connect</source>
+                <target>Flīzē “Instagram bez Facebook lapas” noklikšķiniet uz “Savienot”, pēc tam pierakstieties ar kontu, kurā publicējat, un atļaujiet piekļuvi. Vietne pati saglabā marķieri un kontu un turpmāk publicē tajā.</target>
+            </trans-unit>
+            <trans-unit id="2ldAs97">
+                <source>description.guided_step_social_instagram_credentials</source>
+                <target>Sarakstā sameklējiet “social-instagram-app-id” un “social-instagram-app-secret” un ielīmējiet Instagram lietotnes ID un slepeno atslēgu. Slepenā atslēga redzama tikai ar pogu “Rādīt sensitīvos datus”. Flīze “Instagram bez Facebook lapas” ekrānā “Savienojumi” parādās tikai tad, kad ievadītas abas atslēgas. Marķieris un konts aizpildīsies nākamajā solī.</target>
+            </trans-unit>
+            <trans-unit id="sP4YKFK">
+                <source>description.guided_step_social_instagram_prerequisites</source>
+                <target>Šī daļa notiek vietnē developers.facebook.com, Meta lietotnes sadaļā “API setup with Instagram login”: pievienojiet atļaujas instagram_business_basic, instagram_business_content_publish un instagram_business_manage_comments, kā pāradresācijas URI norādiet vietnes adresi, kam seko “/social/instagram/callback”, pēc tam uzaiciniet kontu kā Instagram testētāju un pieņemiet uzaicinājumu Instagram iestatījumos “Lietotnes un vietnes”. Atgriezieties šeit ar Instagram lietotnes ID un slepeno atslēgu.</target>
+            </trans-unit>
+            <trans-unit id="2BLT8wV">
+                <source>description.guided_step_social_linkedin_connect</source>
+                <target>Flīzē “LinkedIn” noklikšķiniet uz “Savienot profilu” vai, ja izmantojat lapas lietotni, uz “Savienot lapu”, pēc tam atļaujiet piekļuvi ar attiecīgo LinkedIn kontu. Vietne pati saglabā marķieri, dalībnieku un, ja vajadzīgs, lapu, ko izvēlas nākamajā ekrānā, ja konts pārvalda vairākas.</target>
+            </trans-unit>
+            <trans-unit id="w.Eq8PT">
+                <source>description.guided_step_social_linkedin_credentials</source>
+                <target>Sarakstā sameklējiet “social-linkedin-client-id” un “social-linkedin-client-secret” un ielīmējiet tur abas lietotnes vērtības. Noslēpums redzams tikai ar pogu “Rādīt sensitīvos datus”. Marķieris un konts nākamajā solī aizpildīsies paši.</target>
+            </trans-unit>
+            <trans-unit id="h8ze_vb">
+                <source>description.guided_step_social_linkedin_prerequisites</source>
+                <target>Šī daļa notiek vietnē linkedin.com/developers: izveidojiet lietotni, kas piesaistīta jūsu pārvaldītai LinkedIn lapai, pievienojiet tai produktus “Share on LinkedIn” un “Sign In with LinkedIn using OpenID Connect” un kā pāradresācijas adresi norādiet vietnes adresi, kam seko “/social/linkedin/callback”. Lai publicētu lapā, nevis profilā, izveidojiet atsevišķu lietotni tikai ar produktu “Community Management API”, ko LinkedIn piešķir pēc pieteikuma izskatīšanas. Atgriezieties šeit ar lietotnes identifikatoru un slepeno atslēgu.</target>
+            </trans-unit>
+            <trans-unit id="vgXH0gX">
+                <source>description.guided_step_social_links_display_label</source>
+                <target>Ja atzīme noņemta, nosaukumu joprojām nolasa ekrāna lasītāji: tas pazūd no ekrāna, bet nekad no piekļūstamības.</target>
+            </trans-unit>
+            <trans-unit id="TOBz.H3">
+                <source>description.guided_step_social_links_edit</source>
+                <target>Izveidojiet to, ja tā vēl nav, pretējā gadījumā atveriet: visai vietnei ir tikai viens saraksts.</target>
+            </trans-unit>
+            <trans-unit id="ajiJRR8">
+                <source>description.guided_step_social_links_entries</source>
+                <target>Viena rinda katram tīklam: tā ikona, jūsu lapas adrese tajā un uzraksts, ja vēlaties aizstāt tīkla nosaukumu. Velciet rindu aiz roktura, lai mainītu rādīšanas secību.</target>
+            </trans-unit>
+            <trans-unit id="CbQbxws">
+                <source>description.guided_step_social_links_icon_style</source>
+                <target>Tikai ikona, nozīmīte tīkla krāsās, gredzens, kas aizpildās, uzbraucot ar kursoru, vai tikai teksts bez ikonas. Priekšskatījums tieši zemāk parāda rezultātu.</target>
+            </trans-unit>
+            <trans-unit id="XKnrijD">
+                <source>description.guided_step_social_links_intro</source>
+                <target>Pēc izvēles: rinda virs ikonām, kas aicina jums sekot. Ja tā ir tukša, nekas netiek rādīts.</target>
+            </trans-unit>
+            <trans-unit id="IiZiN6F">
+                <source>description.guided_step_social_links_open</source>
+                <target>Jūsu tīkli nav lapas saturs: tos šeit ievada vienreiz, un vietne tos izmanto visur.</target>
+            </trans-unit>
+            <trans-unit id="qTr5m1O">
+                <source>description.guided_step_social_links_place</source>
+                <target>Pievienojiet lapai vai kājenei sociālo saišu bloku: tas rāda šo sarakstu, lai kur tas atrastos.</target>
+            </trans-unit>
+            <trans-unit id="a4QkcYj">
+                <source>description.guided_step_social_meta_connect</source>
+                <target>Flīzē “Facebook un Instagram” noklikšķiniet uz “Savienot”, pēc tam atļaujiet piekļuvi ar Facebook kontu, kas pārvalda lapu, un sadaļā “Rediģēt piekļuvi” atzīmējiet lapu un tās Instagram kontu. Ja konts pārvalda vairākas lapas, vietne pēc tam jautā, kuru izvēlēties. Tā pati saglabā lapu, tās marķieri un Instagram kontu, kuru nosaukumi pēc tam redzami flīzē.</target>
+            </trans-unit>
+            <trans-unit id="0xEpiaR">
+                <source>description.guided_step_social_meta_credentials</source>
+                <target>Sarakstā sameklējiet “social-meta-app-id” un “social-meta-app-secret” un ielīmējiet tur abas lietotnes vērtības. Noslēpums redzams tikai ar pogu “Rādīt sensitīvos datus”. Marķieris un Instagram konts nākamajā solī aizpildīsies paši.</target>
+            </trans-unit>
+            <trans-unit id="JCFGCmV">
+                <source>description.guided_step_social_meta_prerequisites</source>
+                <target>Šī daļa notiek vietnē developers.facebook.com: izveidojiet lietotni, pievienojiet tai Facebook pierakstīšanos, kā pāradresācijas adresi norādot vietnes adresi, kam seko “/social/meta/callback”, un atstājiet to izstrādes režīmā. Lapai jābūt saistītai ar Instagram profesionālo kontu. Atgriezieties šeit ar lietotnes identifikatoru un slepeno atslēgu.</target>
+            </trans-unit>
+            <trans-unit id="r5uBYQS">
+                <source>description.guided_step_social_pinterest_board</source>
+                <target>Ekrānā, kas atveras pēc atļaujas došanas, noklikšķiniet uz “Izvēlēties šo dēli” zem tā dēļa, uz kura nonāks piespraudes. Ja ir tikai viens publisks dēlis, tas tiek izvēlēts uzreiz. Ja publiska dēļa nav, vispirms izveidojiet to vietnē Pinterest. Lai to vēlāk mainītu, flīzes poga “Izvēlēties Pinterest dēli” atved atpakaļ šeit.</target>
+            </trans-unit>
+            <trans-unit id="OBOzS8E">
+                <source>description.guided_step_social_pinterest_connect</source>
+                <target>Flīzē “Pinterest” noklikšķiniet uz “Savienot”, pēc tam atļaujiet piekļuvi ar uzņēmuma kontu, kas piesprauž. Vietne pati saglabā marķierus un kontu, pēc tam izvēlas dēli, ja tāds ir tikai viens.</target>
+            </trans-unit>
+            <trans-unit id="R_0tjWV">
+                <source>description.guided_step_social_pinterest_credentials</source>
+                <target>Sarakstā sameklējiet “social-pinterest-client-id” un “social-pinterest-client-secret” un ielīmējiet tur App ID un App secret key. Noslēpums redzams tikai ar pogu “Rādīt sensitīvos datus”. Marķieri, konts un dēlis nākamajos soļos aizpildīsies paši.</target>
+            </trans-unit>
+            <trans-unit id="08tI43H">
+                <source>description.guided_step_social_pinterest_prerequisites</source>
+                <target>Šī daļa notiek vietnē developers.pinterest.com ar Pinterest uzņēmuma kontu: izveidojiet lietotni un kā pāradresācijas adresi norādiet vietnes adresi, kam seko “/social/pinterest/callback”. Ar izmēģinājuma piekļuvi darbojas tikai tā konta piespraudes, kuram pieder lietotne, un tās redz tikai šis konts; Standard piekļuvi pēc tam pieprasa ar demonstrācijas video. Atgriezieties šeit ar App ID un App secret key.</target>
+            </trans-unit>
+            <trans-unit id="2_2asy8">
+                <source>description.guided_step_social_posts_approve</source>
+                <target>Atgriezušies kalendārā, atveriet ierakstu vēlreiz: “Apstiprināt” tā panelī atstāj to plānotajam datumam, un tas tiks nosūtīts pats, nevis tūlīt. “Apstiprināmie melnraksti” ļauj apstiprināt vairākus kopā. Par melnrakstu jums katru rītu atgādina e-pasta vēstule, sākot divas dienas iepriekš un līdz tā apstiprināšanai.</target>
+            </trans-unit>
+            <trans-unit id="cJ_J6x4">
+                <source>description.guided_step_social_posts_change_content</source>
+                <target>No vietnes satura sagatavotam ierakstam “Mainīt saturu” izvēlas citu fotoattēlu: nejauši no tās pašas galerijas vai jūsu izraudzītu no vēl brīvajiem. Teksti tam tiek uzrakstīti no jauna.</target>
+            </trans-unit>
+            <trans-unit id="hq1t6co">
+                <source>description.guided_step_social_posts_edit</source>
+                <target>Noklikšķiniet uz ieraksta, pēc tam tā panelī uz “Pilns ekrāns”: viens teksts katram tīklam, katrs šī tīkla pieļautajā garumā, zem fotoattēliem vai video, kas tiks nosūtīti kopā ar to.</target>
+            </trans-unit>
+            <trans-unit id="xXIWC.O">
+                <source>description.guided_step_social_posts_open</source>
+                <target>Katram ierakstam ir sava vieta kalendārā, savā datumā un laikā. Melnraksti sarkanā krāsā gaida, līdz tos pārlasīsiet un pēc tam apstiprināsiet.</target>
+            </trans-unit>
+            <trans-unit id="hc6ecvb">
+                <source>description.guided_step_social_posts_prepare</source>
+                <target>“No adreses” sagatavo melnrakstu no jebkuras šīs vai citas vietnes lapas, izmantojot tās Open Graph birkas, izvēlētajā datumā.</target>
+            </trans-unit>
+            <trans-unit id="SvQRq5R">
+                <source>description.guided_step_social_posts_publish</source>
+                <target>“Publicēt” ieraksta panelī to uzreiz nosūta uz katru tīklu, kas to vēl nav saņēmis. Tīklam, kas atsaka, saglabājas kļūdas ziņojums, un “Publicēt” mēģina vēlreiz.</target>
+            </trans-unit>
+            <trans-unit id="QWFdKJe">
+                <source>description.guided_step_social_posts_series</source>
+                <target>Sagatavo vairākus melnrakstus uzreiz – katrai dienai, nedēļai vai mēnesim: viens un tas pats teksts, MI pēc norādes rakstīti teksti vai nākamais vietnes saturs. Pēc tam tos pārlasa un apstiprina pa vienam vai visus kopā.</target>
+            </trans-unit>
+            <trans-unit id="6zlzogz">
+                <source>description.guided_step_social_posts_youtube_options</source>
+                <target>YouTube par katru video jautā, vai tas ir paredzēts bērniem. Uz YouTube sūtāma ieraksta ekrānā bloks “YouTube izvēles” seko vietnes iestatījumam, ja vien šeit nav atbildēts citādi: bērnu kanāls tā var kādā video uzrunāt vecākus. Video, kas adresēts bērniem, paliek “paredzēts bērniem”.</target>
+            </trans-unit>
+            <trans-unit id="OFmbv9e">
+                <source>description.guided_step_social_series_approve_picked</source>
+                <target>Sākumā ir atzīmēti visi melnraksti: noņemiet atzīmi tiem, kas jāpatur melnrakstā, pēc tam “Apstiprināt atlasi” apstiprina pārējos kopā, katru savā laikā. “Atlasīt visu” atzīmē visus vai noņem visas atzīmes.</target>
+            </trans-unit>
+            <trans-unit id="hdT6lTG">
+                <source>description.guided_step_social_series_delete</source>
+                <target>“Dzēst sēriju” sērijas lapas augšā pēc apstiprinājuma atceļ vēl nenosūtītos ierakstus, bet jau nosūtītos patur ārpus sērijas.</target>
+            </trans-unit>
+            <trans-unit id="T.dB46C">
+                <source>description.guided_step_social_series_ended</source>
+                <target>Pabeigta sērija pazūd no aktīvo sēriju saraksta: “Pabeigtās sērijas”, sakļautas sērijas lapā, to glabā kopā ar beigu datumu, lai to varētu pārlasīt, pagarināt vai dzēst.</target>
+            </trans-unit>
+            <trans-unit id="Sr07Dp3">
+                <source>description.guided_step_social_series_frequency</source>
+                <target>Viens melnraksts ik pēc N dienām (1 – katru dienu, 2 – katru otro dienu, 7 – katru nedēļu), noteiktās nedēļas dienās vai katru mēnesi, sākot no izvēlētā laika.</target>
+            </trans-unit>
+            <trans-unit id="lAe7DDv">
+                <source>description.guided_step_social_series_generate</source>
+                <target>Melnraksti ir izveidoti, un kalendārs atveras pie pirmā: pārlasiet tos un apstipriniet pa vienam vai visus uzreiz ar “Apstiprināt sēriju” jebkura no tiem panelī.</target>
+            </trans-unit>
+            <trans-unit id="3sBXLnS">
+                <source>description.guided_step_social_series_mode</source>
+                <target>Viens teksts visiem, MI pēc norādes rakstīti teksti vai nākamais vietnes saturs, katrs ar savu tekstu.</target>
+            </trans-unit>
+            <trans-unit id="9.bO7zc">
+                <source>description.guided_step_social_series_open</source>
+                <target>Sērijas ekrāns, ko no kalendāra atver arī “Izveidot sēriju”: cik melnrakstu, no kura laika, kuros tīklos.</target>
+            </trans-unit>
+            <trans-unit id="bP6r1Lp">
+                <source>description.guided_step_social_series_open_panel</source>
+                <target>Noklikšķiniet uz ieraksta attēla vai virsraksta: sērijas lapā atveras kalendāra panelis, tā bultiņas pāriet uz iepriekšējo vai nākamo ierakstu, un “Apstiprināt” uzreiz atver nākamo pārlasāmo melnrakstu. Tur veiktās izmaiņas uzreiz redzamas ieraksta kartītē.</target>
+            </trans-unit>
+            <trans-unit id="YQtvut9">
+                <source>description.guided_step_social_series_prolong</source>
+                <target>E-pasta vēstule brīdina, kad sērija tuvojas beigām. “Pagarināt sēriju” tās lapas augšā (“Skatīt sēriju” kāda tās ieraksta panelī) vai ieraksta ekrānā izveido tikpat daudz nākamo ierakstu tādā pašā ritmā – sākot no šodienas, ja sērija beigusies jau sen, un nekad pagātnē.</target>
+            </trans-unit>
+            <trans-unit id="1LrVmDy">
+                <source>description.guided_step_social_series_review</source>
+                <target>“Sērijas” kalendāra augšā vai “Skatīt sēriju” kāda tās ieraksta panelī rāda visus gaidāmos ierakstus blakus: apstipriniet tos pa vienam, atzīmējiet tīklu vai noņemiet tā atzīmi uz nozīmītes, ar klikšķi atskaņojiet video. Ierakstam bez attēla ir par to norāde. Filtri atdala apstiprināmos ierakstus no apstiprinātajiem.</target>
+            </trans-unit>
+            <trans-unit id="i3T88kV">
+                <source>description.guided_step_social_share_buttons_anchor</source>
+                <target>Pēc izvēles: īss identifikators (“kopigosana”), lai izvēlnes vienums varētu vest tieši uz joslu. Bez enkura to joprojām var sasniegt, ritinot lapu.</target>
+            </trans-unit>
+            <trans-unit id="qRGp6fm">
+                <source>description.guided_step_social_share_buttons_check</source>
+                <target>Atveriet jebkuru publicētu lapu: pogas tur ir ar tikko izvēlēto izskatu. Uzbraucot ar kursoru uz joslas, parādās poga, kas atved tieši atpakaļ šeit.</target>
+            </trans-unit>
+            <trans-unit id="XoOi0Jd">
+                <source>description.guided_step_social_share_buttons_display_intro</source>
+                <target>Rinda “kopīgojiet šo lapu” virs pogām: tās teksts ir vietnes teksts, šeit iestata tikai to, vai tā redzama.</target>
+            </trans-unit>
+            <trans-unit id="dcxhtln">
+                <source>description.guided_step_social_share_buttons_edit</source>
+                <target>Izveidojiet tās, ja to vēl nav, pretējā gadījumā atveriet: visai vietnei ir tikai viens komplekts.</target>
+            </trans-unit>
+            <trans-unit id="k0_UuQi">
+                <source>description.guided_step_social_share_buttons_fill</source>
+                <target>Priekšskatījums tieši zemāk atjauninās pēc katras izmaiņas, vēl pirms saglabāšanas.</target>
+            </trans-unit>
+            <trans-unit id="XwJ3XNI">
+                <source>description.guided_step_social_share_buttons_networks</source>
+                <target>Atzīmējiet vajadzīgos un velciet tos: saraksta secība ir rādīšanas secība.</target>
+            </trans-unit>
+            <trans-unit id="LxtX23p">
+                <source>description.guided_step_social_share_buttons_open</source>
+                <target>Kopīgošanas pogas redzamas jūsu lapās: šeit iestata, kuras no tām un kā tās izskatās. Ja brīdinājums vēsta, ka tās ir izslēgtas, vispirms tās atkal ieslēdziet.</target>
+            </trans-unit>
+            <trans-unit id="bRoisnG">
+                <source>description.guided_step_social_share_buttons_shape</source>
+                <target>Plata, kvadrātveida vai apaļa poga: tā ir vieta, ko pogas aizņem zem jūsu lapām.</target>
+            </trans-unit>
+            <trans-unit id="w9By57C">
+                <source>description.guided_step_social_slots_highlights</source>
+                <target>Izvērsiet “Svarīgi notikumi”, pēc tam noklikšķiniet uz “Pievienot svarīgu notikumu”. Svarīgs notikums ir nozīmīgs datums, vienreizējs vai ikgadējs, ar norādi, ko publicēt: tuvāko dienu plāns par to atgādina, kamēr tam nav ieraksta.</target>
+            </trans-unit>
+            <trans-unit id="H2E3UgN">
+                <source>description.guided_step_social_slots_instructions</source>
+                <target>Norāde pasaka, kas šajā laikā tiek publicēts, no kurienes ir saturs un kā tas tapis: tieši to pārlasa pirms mēneša plānošanas.</target>
+            </trans-unit>
+            <trans-unit id="Yaw_48M">
+                <source>description.guided_step_social_slots_new</source>
+                <target>Noklikšķiniet uz “Jauns publicēšanas laiks”, pēc tam norādiet nosaukumu, biežumu (katru nedēļu, ik pēc divām nedēļām, reizi mēnesī pēc kārtas vai noteiktā datumā) un laiku ar ceturtdaļstundas precizitāti.</target>
+            </trans-unit>
+            <trans-unit id="sJEZ3fW">
+                <source>description.guided_step_social_slots_open</source>
+                <target>Katrs publicēšanas laiks ir novietots zem savas dienas, savā stundā; ja tas iekrīt tajā pašā minūtē, kad cits, tas ir iezīmēts sarkanā krāsā.</target>
+            </trans-unit>
+            <trans-unit id="lzMAB3p">
+                <source>description.guided_step_social_slots_relay</source>
+                <target>Kad publicēšanas laiks ir pārcelts, “Pieskaņot melnrakstus” novieto sērijas gaidāmos melnrakstus atpakaļ tās laikos; apstiprināts ieraksts netiek pārvietots.</target>
+            </trans-unit>
+            <trans-unit id="uUlopHU">
+                <source>description.guided_step_social_slots_series</source>
+                <target>Publicēšanas laikiem piesaistīta sērija tiek pagarināta tajos. Importētam failam publicēšanas laikam labāk piešķiriet atslēgu: fails to nosauc kopā tikai ar datumu.</target>
+            </trans-unit>
+            <trans-unit id="UmUOu7_">
+                <source>description.guided_step_social_tiktok_connect</source>
+                <target>Flīzē “TikTok” noklikšķiniet uz “Savienot”, pēc tam atļaujiet piekļuvi ar kontu, kurā publicējat. Vietne pati saglabā marķierus un konta nosaukumu.</target>
+            </trans-unit>
+            <trans-unit id="X4u3z5G">
+                <source>description.guided_step_social_tiktok_credentials</source>
+                <target>Sarakstā sameklējiet “social-tiktok-client-key” un “social-tiktok-client-secret” un ielīmējiet tur Client key un Client secret – izmēģinājumu vides (sandbox) vērtības, kamēr lietotne nav pārbaudīta. Noslēpums redzams tikai ar pogu “Rādīt sensitīvos datus”. Marķieri un konts nākamajā solī aizpildīsies paši.</target>
+            </trans-unit>
+            <trans-unit id="0Gnq4vD">
+                <source>description.guided_step_social_tiktok_options</source>
+                <target>TikTok izvēles jāizdara katram ierakstam: uz TikTok sūtāma ieraksta ekrānā blokā “TikTok izvēles” redzams konts, kas drīkst skatīties video, atļautās darbības, komerciāla satura norāde un piekrišana. Bez tām ierakstu nevar apstiprināt. Video jābūt pieejamam no domēna, kas lietotnē ir verificēts.</target>
+            </trans-unit>
+            <trans-unit id="253geAg">
+                <source>description.guided_step_social_tiktok_prerequisites</source>
+                <target>Šī daļa notiek vietnē developers.tiktok.com: izveidojiet lietotni ar produktiem Login Kit un Content Posting API (ieslēdzot tiešo publicēšanu), kā pāradresācijas adresi norādiet vietnes adresi, kam seko “/social/tiktok/callback”, un verificējiet vietnes domēnu, no kura TikTok paņem video. Kamēr TikTok lietotni nav pārbaudījis, viss notiek tās izmēģinājumu vidē (sandbox): kontu, kurā publicējat, tur pievieno kā testa lietotāju un padara privātu, un tā video paliek privāti. Atgriezieties šeit ar atslēgu un noslēpumu.</target>
+            </trans-unit>
+            <trans-unit id="2LBFP3E">
+                <source>description.guided_step_social_youtube_connect</source>
+                <target>Flīzē “YouTube” noklikšķiniet uz “Savienot”, izvēlieties kontu, kuram pieder kanāls (zīmola kanālu izvēlas Google sarakstā), pēc tam atļaujiet piekļuvi. Flīzē pēc tam redzams kanāla nosaukums: pārbaudiet, vai tas ir pareizais.</target>
+            </trans-unit>
+            <trans-unit id="WMePrm1">
+                <source>description.guided_step_social_youtube_credentials</source>
+                <target>Ja tas vēl nav izdarīts Google uzņēmuma profilam, ielīmējiet abas klienta vērtības laukos “social-google-oauth-client-id” un “social-google-oauth-client-secret”. Bērnu kanālam atzīmējiet “social-youtube-made-for-kids”. Marķieris un kanāls nākamajā solī aizpildīsies paši.</target>
+            </trans-unit>
+            <trans-unit id="7jaXTbn">
+                <source>description.guided_step_social_youtube_prerequisites</source>
+                <target>Šī daļa notiek vietnē console.cloud.google.com, Google OAuth klienta projektā (Google uzņēmuma profila projektā vai jaunā): ieslēdziet “YouTube Data API v3”, piekrišanas ekrānam pievienojiet tvērumus youtube.upload, youtube.readonly un youtube.force-ssl un pārslēdziet to uz “In production”, pēc tam OAuth klientā norādiet vietnes adresi, kam seko “/social/youtube/callback”.</target>
+            </trans-unit>
+            <trans-unit id="yuPeBS_">
+                <source>description.social_drafts_due</source>
+                <target>Melnraksts netiek nosūtīts: apstipriniet to pirms tā laika. Pirmais: “%title%”, %time%.</target>
+            </trans-unit>
+            <trans-unit id="SPQyqak">
+                <source>email.social_bluesky_reminder_body</source>
+                <target>Bluesky tagad prasa atļaujas, kuras vietnes savienojums nav saņēmis (piemēram, video augšupielādei): ierakstus, kuriem tās vajadzīgas, Bluesky noraida. Ekrāna “Savienojumi” flīzē Bluesky noklikšķiniet uz “Savienot vēlreiz” un pieņemiet jauno piekrišanu:</target>
+            </trans-unit>
+            <trans-unit id="StIQtBJ">
+                <source>email.social_bluesky_reminder_subject</source>
+                <target>Savienojiet Bluesky vēlreiz</target>
+            </trans-unit>
+            <trans-unit id="08Si0qd">
+                <source>email.social_comments_body</source>
+                <target>Jauni komentāri gaida atbildi. Komentāra adrese to atver, lai uz to atbildētu vai to dzēstu, bet poga atver ierakstu:</target>
+            </trans-unit>
+            <trans-unit id="eJCBQmL">
+                <source>email.social_comments_quote</source>
+                <target>“%text%”</target>
+            </trans-unit>
+            <trans-unit id="9p8rLGp">
+                <source>email.social_comments_subject</source>
+                <target>Jauni komentāri par jūsu ierakstiem: %count%</target>
+            </trans-unit>
+            <trans-unit id="D.UQAAl">
+                <source>email.social_comments_unread</source>
+                <target>Teksts nav nolasīts: savienojiet šo tīklu vēlreiz ekrānā “Savienojumi”, lai tas šeit tiktu citēts:</target>
+            </trans-unit>
+            <trans-unit id="h2bpfmG">
+                <source>email.social_drafts_reminder_body</source>
+                <target>Šie ieraksti ir plānoti līdz parītdienai, bet norādītajos tīklos vēl gaida jūsu apstiprinājumu: melnraksts nekad netiek nosūtīts. Katra saite atver ieraksta paneli kalendārā:</target>
+            </trans-unit>
+            <trans-unit id="V15sv54">
+                <source>email.social_drafts_reminder_subject</source>
+                <target>Līdz parītdienai apstiprināmo ierakstu melnraksti: %count%</target>
+            </trans-unit>
+            <trans-unit id="jdGTNCS">
+                <source>email.social_instagram_refresh_failed_body</source>
+                <target>Instagram atteicās pagarināt vietnes piekļuvi (%error%). Kad marķiera derīgums beigsies, tur vairs nekas netiks nosūtīts, līdz konts būs vēlreiz savienots ekrānā “Savienojumi”:</target>
+            </trans-unit>
+            <trans-unit id="2Eb1h7d">
+                <source>email.social_instagram_refresh_failed_subject</source>
+                <target>Savienojiet Instagram vēlreiz</target>
+            </trans-unit>
+            <trans-unit id="fcDzyeM">
+                <source>email.social_linkedin_reminder_body</source>
+                <target>Vietnes piekļuve pakalpojumam LinkedIn beidzas %date%. Pēc šī datuma tur vairs nekas netiek nosūtīts. Ekrāna “Savienojumi” flīzē LinkedIn noklikšķiniet uz “Savienot profilu” vai “Savienot lapu” atkarībā no tā, kur vietne publicē:</target>
+            </trans-unit>
+            <trans-unit id="D5AHhy9">
+                <source>email.social_linkedin_reminder_subject</source>
+                <target>Savienojiet LinkedIn vēlreiz pirms %date%</target>
+            </trans-unit>
+            <trans-unit id="qmfkMYq">
+                <source>email.social_pinterest_refresh_failed_body</source>
+                <target>Pinterest atteicās pagarināt vietnes piekļuvi (%error%). Nekas netiek piesprausts, līdz konts būs vēlreiz savienots ekrānā “Savienojumi”:</target>
+            </trans-unit>
+            <trans-unit id="Z4dMkeM">
+                <source>email.social_pinterest_refresh_failed_subject</source>
+                <target>Savienojiet Pinterest vēlreiz</target>
+            </trans-unit>
+            <trans-unit id="Zcn3ppA">
+                <source>email.social_post_comment_failed</source>
+                <target>ieraksts ir nosūtīts, bet tā pirmais komentārs noraidīts (%error%): vēlreiz tiks nosūtīts tikai komentārs</target>
+            </trans-unit>
+            <trans-unit id="nVJ6Jbx">
+                <source>email.social_post_failed_body</source>
+                <target>Kāds tīkls šos ierakstus to laikā noraidīja. Atveriet saiti, lai redzētu iemeslu un nosūtītu ierakstu vēlreiz vai vispirms to izlabotu:</target>
+            </trans-unit>
+            <trans-unit id="fKPJ625">
+                <source>email.social_post_failed_subject</source>
+                <target>Tīkla noraidītie ieraksti: %count%</target>
+            </trans-unit>
+            <trans-unit id="cEP13_X">
+                <source>email.social_post_reshare_failed</source>
+                <target>ieraksts ir nosūtīts, bet tā pārkopīgošana jūsu profilā noraidīta (%error%): atkārtota tiks tikai pārkopīgošana</target>
+            </trans-unit>
+            <trans-unit id="VNA_ep4">
+                <source>email.social_post_story_failed</source>
+                <target>ieraksts ir nosūtīts, bet tā stāsts noraidīts (%error%): vēlreiz tiks nosūtīts tikai stāsts</target>
+            </trans-unit>
+            <trans-unit id="fFRxt4W">
+                <source>email.social_series_ending_body</source>
+                <target>Šīs sērijas tuvojas pēdējam ierakstam. Katra saite atver sērijas lapu, kur “Pagarināt sēriju” turpina ar tiem pašiem iestatījumiem:</target>
+            </trans-unit>
+            <trans-unit id="cV8_CqX">
+                <source>email.social_series_ending_import</source>
+                <target>importēti melnraksti: sagatavojiet nākamos</target>
+            </trans-unit>
+            <trans-unit id="KWHHNzs">
+                <source>email.social_series_ending_subject</source>
+                <target>Ierakstu sērijas, kas drīz beigsies: %count%</target>
+            </trans-unit>
+            <trans-unit id="Coi_ugY">
+                <source>email.social_tiktok_refresh_failed_body</source>
+                <target>TikTok atteicās pagarināt vietnes piekļuvi (%error%). TikTok nekas netiek publicēts, līdz konts būs vēlreiz savienots ekrānā “Savienojumi”:</target>
+            </trans-unit>
+            <trans-unit id="9z3Zlp2">
+                <source>email.social_tiktok_refresh_failed_subject</source>
+                <target>Savienojiet TikTok vēlreiz</target>
+            </trans-unit>
+            <trans-unit id="0h0NDdA">
+                <source>flash.bluesky_connected</source>
+                <target>Bluesky konts savienots.</target>
+            </trans-unit>
+            <trans-unit id="10Bz8lS">
+                <source>flash.bluesky_refused</source>
+                <target>Bluesky savienošana pārtraukta: sāciet to vēlreiz no infopaneļa.</target>
+            </trans-unit>
+            <trans-unit id="JaWFl_W">
+                <source>flash.bluesky_unreachable</source>
+                <target>Ar Bluesky serveriem neizdevās sazināties: mēģiniet vēlreiz vēlāk.</target>
+            </trans-unit>
+            <trans-unit id="4_w_WZC">
+                <source>flash.bluesky_wrong_host</source>
+                <target>Bluesky var savienot tikai no %url%, adreses, ar kuru tas pazīst vietni.</target>
+            </trans-unit>
+            <trans-unit id="AUZjEja">
+                <source>flash.instagram_connected</source>
+                <target>Instagram ir savienots, konts: %name%.</target>
+            </trans-unit>
+            <trans-unit id="8TQgf3S">
+                <source>flash.instagram_not_configured</source>
+                <target>Vispirms konfigurācijā ievadiet savas Instagram lietotnes ID un slepeno atslēgu.</target>
+            </trans-unit>
+            <trans-unit id="Pcga9Dd">
+                <source>flash.instagram_refused</source>
+                <target>Savienojums ar Instagram tika noraidīts vai pārtraukts.</target>
+            </trans-unit>
+            <trans-unit id="ZAt717E">
+                <source>flash.linkedin_connected</source>
+                <target>LinkedIn profils savienots: %name%, līdz %date%.</target>
+            </trans-unit>
+            <trans-unit id="JwEE9Ar">
+                <source>flash.linkedin_no_page</source>
+                <target>LinkedIn konts %name% nepārvalda nevienu lapu: nekas netika mainīts.</target>
+            </trans-unit>
+            <trans-unit id="r5XMty8">
+                <source>flash.linkedin_not_configured</source>
+                <target>Vispirms konfigurācijā ievadiet savas LinkedIn lietotnes identifikatoru un noslēpumu.</target>
+            </trans-unit>
+            <trans-unit id="O5Ratfy">
+                <source>flash.linkedin_page_connected</source>
+                <target>LinkedIn lapa %name% savienota līdz %date%.</target>
+            </trans-unit>
+            <trans-unit id="8bBT9e3">
+                <source>flash.linkedin_page_invalid</source>
+                <target>Šo izvēli neizdevās saglabāt: pārlādējiet lapu un izvēlieties vēlreiz.</target>
+            </trans-unit>
+            <trans-unit id="kYVRLNI">
+                <source>flash.linkedin_refused</source>
+                <target>Savienojums ar LinkedIn tika noraidīts vai pārtraukts.</target>
+            </trans-unit>
+            <trans-unit id="yx.oG_O">
+                <source>flash.linkedin_wrong_app</source>
+                <target>Konfigurētā LinkedIn lietotne neatļauj šāda veida savienojumu: izmantojiet otru pogu vai tai paredzēto lietotni.</target>
+            </trans-unit>
+            <trans-unit id="iOFL8AK">
+                <source>flash.meta_connected</source>
+                <target>Facebook lapa un Instagram konts savienoti.</target>
+            </trans-unit>
+            <trans-unit id="YHOn7V4">
+                <source>flash.meta_connected_without_instagram</source>
+                <target>Facebook lapa savienota. Ar šo lapu nav saistīts neviens Instagram profesionālais konts.</target>
+            </trans-unit>
+            <trans-unit id="im1osly">
+                <source>flash.meta_not_configured</source>
+                <target>Vispirms konfigurācijā ievadiet savas Meta lietotnes identifikatoru un slepeno atslēgu.</target>
+            </trans-unit>
+            <trans-unit id="VUEJdjL">
+                <source>flash.meta_page_invalid</source>
+                <target>Šo izvēli neizdevās saglabāt: pārlādējiet lapu un izvēlieties vēlreiz.</target>
+            </trans-unit>
+            <trans-unit id="XAjNZmW">
+                <source>flash.meta_refused</source>
+                <target>Savienojums ar Meta tika noraidīts vai pārtraukts.</target>
+            </trans-unit>
+            <trans-unit id="UFJQCAs">
+                <source>flash.pinterest_board_invalid</source>
+                <target>Šo dēli neizdevās izvēlēties: pārlādējiet lapu un mēģiniet vēlreiz.</target>
+            </trans-unit>
+            <trans-unit id="MMzQZm4">
+                <source>flash.pinterest_board_picked</source>
+                <target>Piespraudes nonāks uz dēļa “%name%”.</target>
+            </trans-unit>
+            <trans-unit id="jiRwSLU">
+                <source>flash.pinterest_connected</source>
+                <target>Pinterest ir savienots, konts: %name%.</target>
+            </trans-unit>
+            <trans-unit id="R3wxs8E">
+                <source>flash.pinterest_no_board</source>
+                <target>Šim Pinterest kontam nav neviena publiska dēļa: izveidojiet to vietnē Pinterest, pēc tam izvēlieties šeit.</target>
+            </trans-unit>
+            <trans-unit id="aKOIwUl">
+                <source>flash.pinterest_not_configured</source>
+                <target>Vispirms konfigurācijā ievadiet savas Pinterest lietotnes identifikatoru un noslēpumu.</target>
+            </trans-unit>
+            <trans-unit id="SEFk2aH">
+                <source>flash.pinterest_refused</source>
+                <target>Savienojums ar Pinterest tika noraidīts vai pārtraukts.</target>
+            </trans-unit>
+            <trans-unit id="sgZ4.jB">
+                <source>flash.social_calendar_feed_created</source>
+                <target>Izveidota jauna abonementa adrese: iepriekšējā vairs nedarbojas.</target>
+            </trans-unit>
+            <trans-unit id="iZFVnLR">
+                <source>flash.social_content_changed</source>
+                <target>Ieraksts ir piesaistīts citam saturam, iepriekšējais ir atbrīvots.</target>
+            </trans-unit>
+            <trans-unit id="XKmpGCm">
+                <source>flash.social_content_unchanged</source>
+                <target>Cita brīva satura nav: ieraksts patur savu.</target>
+            </trans-unit>
+            <trans-unit id="j31Wjl1">
+                <source>flash.social_highlight_deleted</source>
+                <target>Svarīgais notikums dzēsts.</target>
+            </trans-unit>
+            <trans-unit id="dGPaQBa">
+                <source>flash.social_highlight_saved</source>
+                <target>Svarīgais notikums saglabāts.</target>
+            </trans-unit>
+            <trans-unit id="IAy1Rxc">
+                <source>flash.social_media_picked</source>
+                <target>Pievienoto multivides failu skaits: %count%.</target>
+            </trans-unit>
+            <trans-unit id="87Pcbcr">
+                <source>flash.social_post_draft</source>
+                <target>Sagatavots tīklam %network%, gaida, līdz to pārlasīsiet.</target>
+            </trans-unit>
+            <trans-unit id="k5cHJcN">
+                <source>flash.social_post_failed</source>
+                <target>%network% noraidīja ierakstu: %error%</target>
+            </trans-unit>
+            <trans-unit id="oa5njhM">
+                <source>flash.social_post_gone_out</source>
+                <target>Šis ieraksts jau ir nosūtīts: tas paliek kā liecība par nosūtīto.</target>
+            </trans-unit>
+            <trans-unit id="14WGC.k">
+                <source>flash.social_post_nothing</source>
+                <target>Nav ko sagatavot: nav konfigurēts neviens tīkls vai vairs nav publicējama satura.</target>
+            </trans-unit>
+            <trans-unit id="WiyMFq7">
+                <source>flash.social_post_published</source>
+                <target>Publicēts tīklā %network%.</target>
+            </trans-unit>
+            <trans-unit id="CfxlZSK">
+                <source>flash.social_post_publishing</source>
+                <target>Šis ieraksts jau tiek sūtīts: pagaidiet, līdz sūtīšana beigsies.</target>
+            </trans-unit>
+            <trans-unit id="1ZZu95h">
+                <source>flash.social_series_delete_sending</source>
+                <target>Viens sērijas ieraksts pašlaik tiek sūtīts: pēc brīža mēģiniet vēlreiz.</target>
+            </trans-unit>
+            <trans-unit id="rf6o3Oc">
+                <source>flash.social_series_deleted</source>
+                <target>Sērija “%title%” dzēsta. Atceltie ieraksti: %cancelled%, paturētie: %kept%.</target>
+            </trans-unit>
+            <trans-unit id="BmODYyf">
+                <source>flash.social_series_generated</source>
+                <target>Izveidotie melnraksti, kas jāpārlasa un jāapstiprina: %count%.</target>
+            </trans-unit>
+            <trans-unit id="wGkF9zA">
+                <source>flash.social_series_none</source>
+                <target>Nav nevienas aktīvas sērijas: izveidojiet to ar “Izveidot sēriju”.</target>
+            </trans-unit>
+            <trans-unit id="sHVtxBx">
+                <source>flash.social_series_skipped</source>
+                <target>Izlaistie publicēšanas laiki, ko jau aizņem cits ieraksts: %moments%.</target>
+            </trans-unit>
+            <trans-unit id="zXemgpG">
+                <source>flash.social_slot_deleted</source>
+                <target>Publicēšanas laiks dzēsts.</target>
+            </trans-unit>
+            <trans-unit id="Dwd77pE">
+                <source>flash.social_slot_relayed</source>
+                <target>Sērijas publicēšanas laikiem pieskaņotie melnraksti: %count%.</target>
+            </trans-unit>
+            <trans-unit id="RH00bQq">
+                <source>flash.social_slot_saved</source>
+                <target>Publicēšanas laiks saglabāts.</target>
+            </trans-unit>
+            <trans-unit id="K4CZlG4">
+                <source>flash.tiktok_connected</source>
+                <target>TikTok ir savienots, konts: %name%.</target>
+            </trans-unit>
+            <trans-unit id="D4sXXDX">
+                <source>flash.tiktok_not_configured</source>
+                <target>Vispirms konfigurācijā ievadiet savas TikTok lietotnes atslēgu un noslēpumu.</target>
+            </trans-unit>
+            <trans-unit id="a4J.l97">
+                <source>flash.tiktok_refused</source>
+                <target>Savienojums ar TikTok tika noraidīts vai pārtraukts.</target>
+            </trans-unit>
+            <trans-unit id="cjgig6f">
+                <source>flash.youtube_connected</source>
+                <target>YouTube kanāls “%name%” savienots.</target>
+            </trans-unit>
+            <trans-unit id="zdX6Mym">
+                <source>flash.youtube_not_configured</source>
+                <target>Vispirms konfigurācijā ievadiet Google OAuth klienta identifikatoru un noslēpumu.</target>
+            </trans-unit>
+            <trans-unit id="CQahOw1">
+                <source>flash.youtube_refused</source>
+                <target>Savienojums ar YouTube tika noraidīts vai pārtraukts.</target>
+            </trans-unit>
+            <trans-unit id="r8RnTTk">
+                <source>help.social_calendar_drop</source>
+                <target>Tie tiek pievienoti aiz ieraksta multivides failiem. JPEG, PNG, WebP, GIF, MP4 vai MOV.</target>
+            </trans-unit>
+            <trans-unit id="MtGVTQR">
+                <source>help.social_calendar_feed</source>
+                <target>Nokopējiet šo adresi savā kalendāra lietotnē: Evolution – Jauns, pēc tam kalendārs “Tīmeklī”; Google kalendārs – Citi kalendāri, pēc tam “No URL” (vēlāk redzams arī Android ierīcē); Outlook – Pievienot kalendāru, pēc tam “Abonēt no tīmekļa”. Tikai lasāms, lietotne to atjaunina savā ritmā. Turiet adresi slepenībā: to atjaunojot, iepriekšējā vairs nedarbojas. Lai izveidotu vairāku vietņu kopīgu kalendāru, ielīmējiet katras adresi tās vietnes iestatījumā “Kalendārs: koplietotās vietnes”, kura tās apvieno.</target>
+            </trans-unit>
+            <trans-unit id="hs5kZPn">
+                <source>help.social_calendar_feed_none</source>
+                <target>Izveidojiet slepenu adresi, lai ierakstus redzētu savā kalendāra lietotnē, tikai lasāmus.</target>
+            </trans-unit>
+            <trans-unit id="8ZHKXrI">
+                <source>help.social_calendar_medias</source>
+                <target>Velciet vienu multivides failu uz cita, lai mainītu to secību.</target>
+            </trans-unit>
+            <trans-unit id="ab2SmZ5">
+                <source>help.social_calendar_plan</source>
+                <target>Izvēlieties datumu un laiku (ar ceturtdaļstundas precizitāti), pēc tam noklikšķiniet uz Pārplānot.</target>
+            </trans-unit>
+            <trans-unit id="g2.GYCB">
+                <source>help.social_highlight_instructions</source>
+                <target>Kas šajā dienā jāpublicē, kuros tīklos un no kāda satura.</target>
+            </trans-unit>
+            <trans-unit id="DK6lXje">
+                <source>help.social_media_network</source>
+                <target>Atstāts tikai šim tīklam, tas tajā aizstāj visiem tīkliem paredzētos multivides failus; pārējie tīkli to nesaņem.</target>
+            </trans-unit>
+            <trans-unit id="TRKXywk">
+                <source>help.social_media_reference</source>
+                <target>Vietnes fails (multivides bibliotēka, galerija): to maina tur, kur tas glabājas, un tas nekad netiek dzēsts kopā ar ierakstu.</target>
+            </trans-unit>
+            <trans-unit id="pIwpMTT">
+                <source>help.social_post_comment</source>
+                <target>Publicēts tūlīt pēc ieraksta jūsu vārdā. Ja tas ir aizpildīts, ieraksts tiek nosūtīts bez saites kartītes: ierakstiet saiti šeit, aiz īsa teikuma.</target>
+            </trans-unit>
+            <trans-unit id="eLp064i">
+                <source>help.social_post_locale</source>
+                <target>Valoda, kurā ieraksts ir uzrakstīts. Bluesky to klasificē šajā valodā; ja tukšs – vietnes valodā.</target>
+            </trans-unit>
+            <trans-unit id="MzBnBYd">
+                <source>help.social_post_medias</source>
+                <target>Tādā secībā, kādā tie tiek nosūtīti. Fotoattēlu saglabā JPEG formātā, vienīgajā, ko pieņem visi tīkli. “Pievienot no vietnes” paņem fotoattēlu vai video no multivides bibliotēkas vai no galerijas, ja vietnei tāda ir. Ja nav ne fotoattēla, ne video, no satura sagatavots ieraksts tiek nosūtīts ar šī satura attēlu. Saglabājot tiek pārbaudīti katra atzīmētā tīkla noteikumi, un apstiprināt nevar, kamēr kāds tīkls multivides failus nepieņem. Vienam tīklam atstāts multivides fails tajā aizstāj pārējos: vienam tikai viens attēls, citam – karuselis.</target>
+            </trans-unit>
+            <trans-unit id="6dpEFVs">
+                <source>help.social_post_planned_at</source>
+                <target>Datums un laiks, kad apstiprināts ieraksts tiek nosūtīts, ar ceturtdaļstundas precizitāti.</target>
+            </trans-unit>
+            <trans-unit id="SXWNZZj">
+                <source>help.social_post_reshare</source>
+                <target>Ieraksts tiek publicēts lapā, pēc tam pārkopīgots jūsu profilā ar šo tekstu virs tā. Ja lauks ir tukšs, tas netiek pārkopīgots.</target>
+            </trans-unit>
+            <trans-unit id="PoY.WA0">
+                <source>help.social_post_send_on</source>
+                <target>Noņemiet tīklam atzīmi, lai tajā šo ierakstu nepublicētu; atzīmējiet tīklu, lai tam tiktu uzrakstīts teksts, kas parādīsies nākamajā atvēršanas reizē. Pelēks tīkls nav savienots: skatiet “Savienojumi”.</target>
+            </trans-unit>
+            <trans-unit id="UvEM6_l">
+                <source>help.social_post_story</source>
+                <target>Tūlīt pēc publicēšanas ieraksts tiek nosūtīts arī kā stāsts, redzams 24 h, bez saites uz ierakstu, ko API neatļauj: tā video, ja tāds ir (vertikāls, ne garāks par 60 s), citādi pirmais attēls vai satura attēls, 9:16 formātā (1080 × 1920) uz vietnes fona, ar virsrakstu un vietnes nosaukumu motīva fontos. Vietnes noklusējuma attēls kā stāsts netiek nosūtīts, bet attēlam, kas jau aizpilda ekrānu, šie teksti ir joslā.</target>
+            </trans-unit>
+            <trans-unit id="BPzQBuz">
+                <source>help.social_post_text</source>
+                <target>Ieraksta teksts, pārfrāzēts vai tulkots ar Donovan. Katrs tīkls saņem tā kopiju, saīsinātu līdz savam garumam, ko pēc tam var mainīt katram tīklam atsevišķi; mainot šo tekstu, visas kopijas tiek pārrakstītas.</target>
+            </trans-unit>
+            <trans-unit id="6EH5xQL">
+                <source>help.social_series_interval</source>
+                <target>Dienās, iestatījumam “Ik pēc N dienām”: 1 – katru dienu, 2 – katru otro dienu, 7 – katru nedēļu.</target>
+            </trans-unit>
+            <trans-unit id="OixUWN1">
+                <source>help.social_series_media</source>
+                <target>Nav obligāts: pievienots katram šeit rakstītam ierakstam, saglabāts tikai vienreiz, atzīmētā satura fotoattēlu vietā.</target>
+            </trans-unit>
+            <trans-unit id="a1xocww">
+                <source>help.social_series_sources</source>
+                <target>Ja izmanto vietnes saturu un nekas nav atzīmēts, pēc kārtas tiek ņemts viss. Ja izmanto tekstu vai MI, katrs ieraksts nejauši paņem fotoattēlu no atzīmētā satura; tas ir rezervēts līdz publicēšanai un maināms ieraksta ekrānā. Datumam piesaistīts saturs tiek publicēts tikai tajā dienā, bet diena bez satura tiek izlaista. Arī saturs bez attēla tiek izlaists, ja vien sērijai nav sava multivides faila.</target>
+            </trans-unit>
+            <trans-unit id="J69dshv">
+                <source>help.social_series_story</source>
+                <target>Katrs sērijas un tās pagarinājumu ieraksts tiek nosūtīts arī kā stāsts pakalpojumos Facebook un Instagram: tā video, citādi attēls.</target>
+            </trans-unit>
+            <trans-unit id="4h1xjIz">
+                <source>help.social_series_text</source>
+                <target>Katra ieraksta teksts vai, izmantojot MI, temats, par ko tie ir: MI katram uzraksta citu versiju īsākā atzīmētā tīkla garumā. Vietnes saturam nav vajadzīgs.</target>
+            </trans-unit>
+            <trans-unit id="ID5.WEL">
+                <source>help.social_slot_instructions</source>
+                <target>Kas šajā laikā tiek publicēts, no kurienes ir saturs un kā tas tapis.</target>
+            </trans-unit>
+            <trans-unit id="pg.lFOS">
+                <source>help.social_slot_key</source>
+                <target>Nosaukums, ko norāda importēts fails ("slot"): mazie burti, cipari un defises.</target>
+            </trans-unit>
+            <trans-unit id="4akQ51G">
+                <source>help.social_slot_month_day</source>
+                <target>Iestatījumam “Reizi mēnesī, noteiktā datumā”: mēneša pēdējā diena, ja mēnesis ir īsāks.</target>
+            </trans-unit>
+            <trans-unit id="Vo194QS">
+                <source>help.social_slot_rank</source>
+                <target>Iestatījumam “Reizi mēnesī, pēc kārtas”: mēneša 1., 2., 3., 4. vai pēdējā izvēlētā nedēļas diena.</target>
+            </trans-unit>
+            <trans-unit id="gkhKT6j">
+                <source>help.social_slot_series</source>
+                <target>Sērija tiek pagarināta tās publicēšanas laikos, nevis pēdējā ieraksta stundā.</target>
+            </trans-unit>
+            <trans-unit id="DJg9Zl7">
+                <source>help.social_slot_starts_on</source>
+                <target>Iestatījumam “Ik pēc divām nedēļām”: kāda diena pirmajā nedēļā, kurā ir šis publicēšanas laiks.</target>
+            </trans-unit>
+            <trans-unit id="cp157Z.">
+                <source>help.social_slot_weekday</source>
+                <target>Netiek izmantots noteiktam mēneša datumam.</target>
+            </trans-unit>
+            <trans-unit id="I8AKzzK">
+                <source>help.social_tiktok_account</source>
+                <target>Publicēts TikTok kontā %name%.</target>
+            </trans-unit>
+            <trans-unit id="A798mEK">
+                <source>help.social_tiktok_brand_content</source>
+                <target>Jūs reklamējat citu zīmolu vai trešo personu. Video tiks marķēts ar “Apmaksāta partnerība” un nevar būt privāts: vajadzības gadījumā tas tiek pārslēgts uz “Visiem”.</target>
+            </trans-unit>
+            <trans-unit id="Chxpur_">
+                <source>help.social_tiktok_brand_organic</source>
+                <target>Jūs reklamējat sevi vai savu uzņēmumu. Video tiks marķēts ar “Reklāmas saturs”.</target>
+            </trans-unit>
+            <trans-unit id="aPHYhn1">
+                <source>help.social_tiktok_commercial</source>
+                <target>Norādiet, vai šis video reklamē jūs, trešo personu vai abus.</target>
+            </trans-unit>
+            <trans-unit id="Z23.ypc">
+                <source>help.social_tiktok_interaction_disabled</source>
+                <target>Izslēgts TikTok konta iestatījumos.</target>
+            </trans-unit>
+            <trans-unit id="Em2VFga">
+                <source>help.social_tiktok_processing</source>
+                <target>Pēc nosūtīšanas TikTok video dažas minūtes apstrādā: tas var neparādīties profilā uzreiz.</target>
+            </trans-unit>
+            <trans-unit id="eqiNMyu">
+                <source>help.social_youtube_kids</source>
+                <target>“Nē” video, kas uzrunā vecākus (lietotne, grāmatas, aizkulises): tam paliek komentāri un paziņojumi. Video, kas adresēts bērniem, jāpaliek ar “Jā”: to prasa YouTube.</target>
+            </trans-unit>
+            <trans-unit id="PmT6SQr">
+                <source>label.anchor</source>
+                <target>Enkurs</target>
+            </trans-unit>
+            <trans-unit id="ufovuez">
+                <source>label.anchor_help</source>
+                <target>Īss identifikators, lai izvēlnes vienumu sasaistītu ar šo joslu (piem., “kopigosana”). Bez enkura tā no izvēlnes nav sasniedzama.</target>
+            </trans-unit>
+            <trans-unit id="tKFuD86">
+                <source>label.category_navigation</source>
+                <target>Navigācija</target>
+            </trans-unit>
+            <trans-unit id="h7bW5vi">
+                <source>label.connection_connect</source>
+                <target>Savienot</target>
+            </trans-unit>
+            <trans-unit id="gzBt7O4">
+                <source>label.connection_connect_page</source>
+                <target>Savienot lapu</target>
+            </trans-unit>
+            <trans-unit id="DBPgQhx">
+                <source>label.connection_connect_profile</source>
+                <target>Savienot profilu</target>
+            </trans-unit>
+            <trans-unit id="aIBoIFC">
+                <source>label.connection_connected</source>
+                <target>Savienots</target>
+            </trans-unit>
+            <trans-unit id="vlvWStb">
+                <source>label.connection_expires</source>
+                <target>Derīgs līdz %date%.</target>
+            </trans-unit>
+            <trans-unit id="eYUcNRk">
+                <source>label.connection_instagram_missing</source>
+                <target>Ar Facebook lapu nav saistīts neviens Instagram profesionālais konts: ierakstus saņems tikai Facebook.</target>
+            </trans-unit>
+            <trans-unit id="UxBN9pJ">
+                <source>label.connection_not_configured</source>
+                <target>Lietotne jākonfigurē</target>
+            </trans-unit>
+            <trans-unit id="ovlfB2H">
+                <source>label.connection_not_connected</source>
+                <target>Nav savienots</target>
+            </trans-unit>
+            <trans-unit id="JOD96Pj">
+                <source>label.connection_pinterest_board_missing</source>
+                <target>Dēlis nav izvēlēts: kamēr tā nav, nekas netiek piesprausts.</target>
+            </trans-unit>
+            <trans-unit id="B8XG1pX">
+                <source>label.connection_reconnect</source>
+                <target>Savienot vēlreiz</target>
+            </trans-unit>
+            <trans-unit id="bc8ME_G">
+                <source>label.connection_scope_outdated</source>
+                <target>Savienojums ir vecāks par pašreizējām atļaujām (arī video): savienojiet vēlreiz, lai tur varētu nosūtīt visu.</target>
+            </trans-unit>
+            <trans-unit id="JQ_3soN">
+                <source>label.connection_wrong_host</source>
+                <target>Bluesky vietni pazīst tikai pēc adreses: savienojiet to no %url%.</target>
+            </trans-unit>
+            <trans-unit id="QVohPpC">
+                <source>label.copy_link</source>
+                <target>Kopēt saiti</target>
+            </trans-unit>
+            <trans-unit id="cnGpTz.">
+                <source>label.display_label</source>
+                <target>Rādīt uzrakstu</target>
+            </trans-unit>
+            <trans-unit id="rw_F3pR">
+                <source>label.display_share_intro</source>
+                <target>Rādīt aicinājuma tekstu</target>
+            </trans-unit>
+            <trans-unit id="K89VtQk">
+                <source>label.display_share_intro_help</source>
+                <target>Rinda virs pogām – skatiet priekšskatījumu zemāk.</target>
+            </trans-unit>
+            <trans-unit id="ShygsJr">
+                <source>label.fill</source>
+                <target>Aizpildījums</target>
+            </trans-unit>
+            <trans-unit id="5qL7rY1">
+                <source>label.fill_help</source>
+                <target>“Caurspīdīgs” nav savas krāsas: tas redzams tikai uz joslas, kas iekrāsota ar --social-share-background</target>
+            </trans-unit>
+            <trans-unit id="aCKBcFm">
+                <source>label.fill_minimal</source>
+                <target>Minimālistisks</target>
+            </trans-unit>
+            <trans-unit id="qgzorvj">
+                <source>label.fill_outline</source>
+                <target>Kontūra</target>
+            </trans-unit>
+            <trans-unit id="jF.QrcU">
+                <source>label.fill_solid</source>
+                <target>Zīmola krāsa</target>
+            </trans-unit>
+            <trans-unit id="p42povi">
+                <source>label.fill_transparent</source>
+                <target>Caurspīdīgs</target>
+            </trans-unit>
+            <trans-unit id="2Lwfwsw">
+                <source>label.gallery_showcase_google_reviews</source>
+                <target>Google atsauksmes</target>
+            </trans-unit>
+            <trans-unit id="EtUmQgH">
+                <source>label.gallery_showcase_google_reviews_description</source>
+                <target>Google uzņēmuma profila atsauksmes karuselī ar vidējo vērtējumu un avotu.</target>
+            </trans-unit>
+            <trans-unit id="hZcDv5c">
+                <source>label.gallery_showcase_google_reviews_sample_1</source>
+                <target>Sirsnīga uzņemšana un rūpīgs darbs, iesaku bez vilcināšanās.</target>
+            </trans-unit>
+            <trans-unit id="4rcDWYJ">
+                <source>label.gallery_showcase_google_reviews_sample_2</source>
+                <target>Ātri, skaidras cenas, un rezultāts ir nevainojams.</target>
+            </trans-unit>
+            <trans-unit id="BZjPMO7">
+                <source>label.gallery_showcase_google_reviews_sample_3</source>
+                <target>Ļoti labs serviss, uz pieņemšanu nedaudz jāpagaida.</target>
+            </trans-unit>
+            <trans-unit id="iWUyO.e">
+                <source>label.gallery_showcase_google_reviews_sample_4</source>
+                <target>Vienmēr labs padoms, atgriežamies bez šaubām.</target>
+            </trans-unit>
+            <trans-unit id="QI77jSF">
+                <source>label.gallery_showcase_share_buttons</source>
+                <target>Kopīgošanas pogas</target>
+            </trans-unit>
+            <trans-unit id="1oW5S0c">
+                <source>label.gallery_showcase_share_buttons_description</source>
+                <target>Kopīgošanas pogu pieejamie stili.</target>
+            </trans-unit>
+            <trans-unit id="nhQVvug">
+                <source>label.gallery_showcase_social_links</source>
+                <target>Sociālie tīkli</target>
+            </trans-unit>
+            <trans-unit id="nECqDP1">
+                <source>label.gallery_showcase_social_links_description</source>
+                <target>Sociālo tīklu saišu pieejamie stili.</target>
+            </trans-unit>
+            <trans-unit id="uPwqG0b">
+                <source>label.google_reviews_average</source>
+                <target>Vidējais vērtējums: %average% no 5, %count% atsauksmju|Vidējais vērtējums: %average% no 5, %count% atsauksme|Vidējais vērtējums: %average% no 5, %count% atsauksmes</target>
+            </trans-unit>
+            <trans-unit id="RfNflLq">
+                <source>label.google_reviews_count</source>
+                <target>%count% atsauksmju|%count% atsauksme|%count% atsauksmes</target>
+            </trans-unit>
+            <trans-unit id="sFFqrHJ">
+                <source>label.google_reviews_duration</source>
+                <target>Sekundes starp divām pārslēgšanām</target>
+            </trans-unit>
+            <trans-unit id=".Q7GrOI">
+                <source>label.google_reviews_duration_help</source>
+                <target>0 – manuāla pārslēgšana ar bultiņām.</target>
+            </trans-unit>
+            <trans-unit id="IhVUFIX">
+                <source>label.google_reviews_limit</source>
+                <target>Atsauksmju skaits</target>
+            </trans-unit>
+            <trans-unit id=".Qlrbbe">
+                <source>label.google_reviews_limit_help</source>
+                <target>Vispirms jaunākās. Ja lauks ir tukšs, tiek parādītas visas redzamās atsauksmes.</target>
+            </trans-unit>
+            <trans-unit id="qSa3Ka2">
+                <source>label.google_reviews_see_all</source>
+                <target>Skatīt visas atsauksmes pakalpojumā Google</target>
+            </trans-unit>
+            <trans-unit id="1zdyp5b">
+                <source>label.google_reviews_slider</source>
+                <target>Google atsauksmes</target>
+            </trans-unit>
+            <trans-unit id="REMQqyu">
+                <source>label.google_reviews_source</source>
+                <target>Atsauksmes no mūsu Google uzņēmuma profila.</target>
+            </trans-unit>
+            <trans-unit id="wgImOkz">
+                <source>label.google_reviews_title</source>
+                <target>Virsraksts</target>
+            </trans-unit>
+            <trans-unit id="tf7xOaW">
+                <source>label.guided_project_social_bluesky_connect</source>
+                <target>Savienot Bluesky kontu</target>
+            </trans-unit>
+            <trans-unit id="4Y81vK8">
+                <source>label.guided_project_social_calendar</source>
+                <target>Ieplānot ierakstus kalendārā</target>
+            </trans-unit>
+            <trans-unit id="lSKhzC_">
+                <source>label.guided_project_social_comments_alert</source>
+                <target>Saņemt ziņas par komentāriem</target>
+            </trans-unit>
+            <trans-unit id="viNLaDg">
+                <source>label.guided_project_social_google_connect</source>
+                <target>Savienot Google uzņēmuma profilu</target>
+            </trans-unit>
+            <trans-unit id="9gMwOTb">
+                <source>label.guided_project_social_google_reviews</source>
+                <target>Lasīt un rādīt Google atsauksmes</target>
+            </trans-unit>
+            <trans-unit id="VIajr34">
+                <source>label.guided_project_social_instagram_connect</source>
+                <target>Savienot Instagram bez Facebook lapas</target>
+            </trans-unit>
+            <trans-unit id="M.lArB1">
+                <source>label.guided_project_social_linkedin_connect</source>
+                <target>Savienot LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="__S_HiT">
+                <source>label.guided_project_social_links</source>
+                <target>Ievietot saites uz saviem tīkliem</target>
+            </trans-unit>
+            <trans-unit id="vmn9fNr">
+                <source>label.guided_project_social_meta_connect</source>
+                <target>Savienot Facebook lapu un Instagram</target>
+            </trans-unit>
+            <trans-unit id="gd7_sA.">
+                <source>label.guided_project_social_pinterest_connect</source>
+                <target>Savienot Pinterest</target>
+            </trans-unit>
+            <trans-unit id="Wh.sgxE">
+                <source>label.guided_project_social_posts</source>
+                <target>Pārlasīt un publicēt savos tīklos</target>
+            </trans-unit>
+            <trans-unit id="xnZAeX8">
+                <source>label.guided_project_social_series</source>
+                <target>Izveidot ierakstu sēriju</target>
+            </trans-unit>
+            <trans-unit id="QAWYjtj">
+                <source>label.guided_project_social_share_buttons</source>
+                <target>Iestatīt kopīgošanas pogas</target>
+            </trans-unit>
+            <trans-unit id="FWLJ19H">
+                <source>label.guided_project_social_slots</source>
+                <target>Uzturēt komunikācijas plānu</target>
+            </trans-unit>
+            <trans-unit id="K_sxbNO">
+                <source>label.guided_project_social_tiktok_connect</source>
+                <target>Savienot TikTok</target>
+            </trans-unit>
+            <trans-unit id="iENBvgq">
+                <source>label.guided_project_social_youtube_connect</source>
+                <target>Savienot YouTube kanālu</target>
+            </trans-unit>
+            <trans-unit id="FCqhtF4">
+                <source>label.guided_step_social_bluesky_connect</source>
+                <target>Sākt savienošanu</target>
+            </trans-unit>
+            <trans-unit id="WAKi3s4">
+                <source>label.guided_step_social_bluesky_handle</source>
+                <target>Norādīt kontu</target>
+            </trans-unit>
+            <trans-unit id="AU4DMuj">
+                <source>label.guided_step_social_bluesky_outdated</source>
+                <target>Savienot vēlreiz, ja vajadzīgs</target>
+            </trans-unit>
+            <trans-unit id="lfXvHb6">
+                <source>label.guided_step_social_calendar_drafts</source>
+                <target>Apstiprināt visu uzreiz</target>
+            </trans-unit>
+            <trans-unit id="TL21sYA">
+                <source>label.guided_step_social_calendar_feed</source>
+                <target>Abonēt kalendāra lietotnē</target>
+            </trans-unit>
+            <trans-unit id="CF6D8_T">
+                <source>label.guided_step_social_calendar_move</source>
+                <target>Pārvietot ierakstu</target>
+            </trans-unit>
+            <trans-unit id="vTQDiCm">
+                <source>label.guided_step_social_calendar_networks</source>
+                <target>Izvēlēties tīklus</target>
+            </trans-unit>
+            <trans-unit id="k.rSJli">
+                <source>label.guided_step_social_calendar_new</source>
+                <target>Uzrakstīt ierakstu</target>
+            </trans-unit>
+            <trans-unit id="a8cneSW">
+                <source>label.guided_step_social_calendar_open</source>
+                <target>Atvērt kalendāru</target>
+            </trans-unit>
+            <trans-unit id="9fHDZ.c">
+                <source>label.guided_step_social_calendar_panel</source>
+                <target>Atvērt ierakstu</target>
+            </trans-unit>
+            <trans-unit id="7.d72qh">
+                <source>label.guided_step_social_calendar_texts</source>
+                <target>Izlabot tekstus</target>
+            </trans-unit>
+            <trans-unit id="cDFiImd">
+                <source>label.guided_step_social_comments_days</source>
+                <target>Iestatīt uzraudzības ilgumu</target>
+            </trans-unit>
+            <trans-unit id="VxEP_J1">
+                <source>label.guided_step_social_comments_email</source>
+                <target>Izlasīt e-pasta vēstuli</target>
+            </trans-unit>
+            <trans-unit id="tVdTpfQ">
+                <source>label.guided_step_social_connections_open</source>
+                <target>Atvērt savienojumus</target>
+            </trans-unit>
+            <trans-unit id="WWlxIlv">
+                <source>label.guided_step_social_google_connect</source>
+                <target>Sākt savienošanu</target>
+            </trans-unit>
+            <trans-unit id="mAuOzTf">
+                <source>label.guided_step_social_google_credentials</source>
+                <target>Ievadīt abas OAuth atslēgas</target>
+            </trans-unit>
+            <trans-unit id="jO4qa1.">
+                <source>label.guided_step_social_google_display</source>
+                <target>Rādīt atsauksmes lapā</target>
+            </trans-unit>
+            <trans-unit id="zE1MrrB">
+                <source>label.guided_step_social_google_hide</source>
+                <target>Paslēpt atsauksmi</target>
+            </trans-unit>
+            <trans-unit id="drgfQ6H">
+                <source>label.guided_step_social_google_posts</source>
+                <target>Publicēt profilā pa vienam ierakstam</target>
+            </trans-unit>
+            <trans-unit id="ilGA6aD">
+                <source>label.guided_step_social_google_prerequisites</source>
+                <target>Sagatavot piekļuvi pakalpojumā Google</target>
+            </trans-unit>
+            <trans-unit id="cZJLDf8">
+                <source>label.guided_step_social_google_reply</source>
+                <target>Atbildēt uz atsauksmi</target>
+            </trans-unit>
+            <trans-unit id="SupTUqT">
+                <source>label.guided_step_social_google_reviews</source>
+                <target>Lasīt importētās atsauksmes</target>
+            </trans-unit>
+            <trans-unit id="oqWYK8u">
+                <source>label.guided_step_social_google_sync</source>
+                <target>Atstāt pārējo sinhronizācijai</target>
+            </trans-unit>
+            <trans-unit id="m2ayELo">
+                <source>label.guided_step_social_instagram_connect</source>
+                <target>Autorizēt kontu</target>
+            </trans-unit>
+            <trans-unit id=".CR3q_I">
+                <source>label.guided_step_social_instagram_credentials</source>
+                <target>Ievadīt abas atslēgas</target>
+            </trans-unit>
+            <trans-unit id="Ja1bSVB">
+                <source>label.guided_step_social_instagram_prerequisites</source>
+                <target>Iestatīt Instagram Meta lietotnē</target>
+            </trans-unit>
+            <trans-unit id="Qr2OOFV">
+                <source>label.guided_step_social_linkedin_connect</source>
+                <target>Sākt savienošanu</target>
+            </trans-unit>
+            <trans-unit id="vKAjE7P">
+                <source>label.guided_step_social_linkedin_credentials</source>
+                <target>Ievadīt abas lietotnes atslēgas</target>
+            </trans-unit>
+            <trans-unit id="n1.S19b">
+                <source>label.guided_step_social_linkedin_prerequisites</source>
+                <target>Izveidot LinkedIn lietotni</target>
+            </trans-unit>
+            <trans-unit id="xNJPblz">
+                <source>label.guided_step_social_links_display_label</source>
+                <target>Rādīt vai nerādīt tīkla nosaukumu</target>
+            </trans-unit>
+            <trans-unit id="PjuQ1t4">
+                <source>label.guided_step_social_links_edit</source>
+                <target>Atvērt sarakstu</target>
+            </trans-unit>
+            <trans-unit id="bVVoZ2.">
+                <source>label.guided_step_social_links_entries</source>
+                <target>Pievienot tīklu</target>
+            </trans-unit>
+            <trans-unit id="3ATLUxM">
+                <source>label.guided_step_social_links_icon_style</source>
+                <target>Izvēlēties ikonu stilu</target>
+            </trans-unit>
+            <trans-unit id="Hvrgr.T">
+                <source>label.guided_step_social_links_intro</source>
+                <target>Pievienot ievada frāzi</target>
+            </trans-unit>
+            <trans-unit id="X38SgbN">
+                <source>label.guided_step_social_links_open</source>
+                <target>Atvērt sociālās saites</target>
+            </trans-unit>
+            <trans-unit id="pHgHpAK">
+                <source>label.guided_step_social_links_place</source>
+                <target>Ievietot tās vietnē</target>
+            </trans-unit>
+            <trans-unit id="VwEvHxL">
+                <source>label.guided_step_social_links_save</source>
+                <target>Saglabāt</target>
+            </trans-unit>
+            <trans-unit id="hkmOdgD">
+                <source>label.guided_step_social_meta_connect</source>
+                <target>Sākt savienošanu</target>
+            </trans-unit>
+            <trans-unit id="Ahhq3XF">
+                <source>label.guided_step_social_meta_credentials</source>
+                <target>Ievadīt abas lietotnes atslēgas</target>
+            </trans-unit>
+            <trans-unit id="BzznW61">
+                <source>label.guided_step_social_meta_prerequisites</source>
+                <target>Izveidot Meta lietotni</target>
+            </trans-unit>
+            <trans-unit id="3zgWo9F">
+                <source>label.guided_step_social_pinterest_board</source>
+                <target>Izvēlēties dēli</target>
+            </trans-unit>
+            <trans-unit id="Jgkpl7L">
+                <source>label.guided_step_social_pinterest_connect</source>
+                <target>Sākt savienošanu</target>
+            </trans-unit>
+            <trans-unit id="Em24tUV">
+                <source>label.guided_step_social_pinterest_credentials</source>
+                <target>Ievadīt abas lietotnes atslēgas</target>
+            </trans-unit>
+            <trans-unit id="VXe0gNo">
+                <source>label.guided_step_social_pinterest_prerequisites</source>
+                <target>Izveidot Pinterest lietotni</target>
+            </trans-unit>
+            <trans-unit id="bIP872E">
+                <source>label.guided_step_social_posts_approve</source>
+                <target>Apstiprināt</target>
+            </trans-unit>
+            <trans-unit id="XkyAGQR">
+                <source>label.guided_step_social_posts_change_content</source>
+                <target>Mainīt saturu</target>
+            </trans-unit>
+            <trans-unit id="cC4fId_">
+                <source>label.guided_step_social_posts_comment</source>
+                <target>Pievienot pirmo komentāru</target>
+            </trans-unit>
+            <trans-unit id="9zRMIWa">
+                <source>label.guided_step_social_posts_edit</source>
+                <target>Pārlasīt tekstus</target>
+            </trans-unit>
+            <trans-unit id="fvKKV3M">
+                <source>label.guided_step_social_posts_medias</source>
+                <target>Pievienot fotoattēlus vai video</target>
+            </trans-unit>
+            <trans-unit id="P_m5tZm">
+                <source>label.guided_step_social_posts_networks</source>
+                <target>Izvēlēties tīklus</target>
+            </trans-unit>
+            <trans-unit id="WTphy6s">
+                <source>label.guided_step_social_posts_open</source>
+                <target>Atvērt kalendāru</target>
+            </trans-unit>
+            <trans-unit id="P0gG9kM">
+                <source>label.guided_step_social_posts_planned_at</source>
+                <target>Izvēlēties datumu</target>
+            </trans-unit>
+            <trans-unit id="2IN5mPN">
+                <source>label.guided_step_social_posts_prepare</source>
+                <target>Sagatavot no adreses</target>
+            </trans-unit>
+            <trans-unit id="SPmUXau">
+                <source>label.guided_step_social_posts_publish</source>
+                <target>Publicēt</target>
+            </trans-unit>
+            <trans-unit id="P5REh5X">
+                <source>label.guided_step_social_posts_reshare</source>
+                <target>Pārkopīgot savā profilā</target>
+            </trans-unit>
+            <trans-unit id="M9j6s0Y">
+                <source>label.guided_step_social_posts_save</source>
+                <target>Saglabāt</target>
+            </trans-unit>
+            <trans-unit id="IhPZtGG">
+                <source>label.guided_step_social_posts_series</source>
+                <target>Izveidot sēriju</target>
+            </trans-unit>
+            <trans-unit id="8rAjvT7">
+                <source>label.guided_step_social_posts_story</source>
+                <target>Publicēt arī kā stāstu</target>
+            </trans-unit>
+            <trans-unit id="JFghIOt">
+                <source>label.guided_step_social_posts_youtube_options</source>
+                <target>Norādīt, vai YouTube video ir bērniem</target>
+            </trans-unit>
+            <trans-unit id="OSuwsuF">
+                <source>label.guided_step_social_series_approve_picked</source>
+                <target>Apstiprināt atlasi</target>
+            </trans-unit>
+            <trans-unit id="zOe8TYJ">
+                <source>label.guided_step_social_series_delete</source>
+                <target>Dzēst sēriju</target>
+            </trans-unit>
+            <trans-unit id="KrkNKln">
+                <source>label.guided_step_social_series_ended</source>
+                <target>Atrast pabeigtu sēriju</target>
+            </trans-unit>
+            <trans-unit id="auA9NI7">
+                <source>label.guided_step_social_series_frequency</source>
+                <target>Izvēlēties ritmu</target>
+            </trans-unit>
+            <trans-unit id="2T0pkTO">
+                <source>label.guided_step_social_series_generate</source>
+                <target>Izveidot melnrakstus</target>
+            </trans-unit>
+            <trans-unit id="7D1JXLf">
+                <source>label.guided_step_social_series_media</source>
+                <target>Pievienot fotoattēlu vai video</target>
+            </trans-unit>
+            <trans-unit id="_PTnfm9">
+                <source>label.guided_step_social_series_mode</source>
+                <target>Izvēlēties tekstus</target>
+            </trans-unit>
+            <trans-unit id="MrMnSQv">
+                <source>label.guided_step_social_series_open</source>
+                <target>Atvērt sērijas izveidi</target>
+            </trans-unit>
+            <trans-unit id="K1iVkKH">
+                <source>label.guided_step_social_series_open_panel</source>
+                <target>Atvērt sērijas ierakstu</target>
+            </trans-unit>
+            <trans-unit id="T2cR_XR">
+                <source>label.guided_step_social_series_prolong</source>
+                <target>Pagarināt sēriju</target>
+            </trans-unit>
+            <trans-unit id="hccR_22">
+                <source>label.guided_step_social_series_review</source>
+                <target>Pārlasīt sēriju</target>
+            </trans-unit>
+            <trans-unit id="G5A1L8U">
+                <source>label.guided_step_social_series_text</source>
+                <target>Uzrakstīt tekstu</target>
+            </trans-unit>
+            <trans-unit id="GHatm_S">
+                <source>label.guided_step_social_share_buttons_anchor</source>
+                <target>Nosaukt joslu</target>
+            </trans-unit>
+            <trans-unit id="eSKLNGw">
+                <source>label.guided_step_social_share_buttons_check</source>
+                <target>Pārbaudīt lapā</target>
+            </trans-unit>
+            <trans-unit id="Vk569UO">
+                <source>label.guided_step_social_share_buttons_display_intro</source>
+                <target>Rādīt vai nerādīt aicinājuma frāzi</target>
+            </trans-unit>
+            <trans-unit id="mMv1zf_">
+                <source>label.guided_step_social_share_buttons_edit</source>
+                <target>Atvērt iestatījumus</target>
+            </trans-unit>
+            <trans-unit id="pTxyhi3">
+                <source>label.guided_step_social_share_buttons_fill</source>
+                <target>Izvēlēties aizpildījumu</target>
+            </trans-unit>
+            <trans-unit id="88vw93b">
+                <source>label.guided_step_social_share_buttons_networks</source>
+                <target>Izvēlēties tīklus</target>
+            </trans-unit>
+            <trans-unit id="WKTLxCm">
+                <source>label.guided_step_social_share_buttons_open</source>
+                <target>Atvērt kopīgošanas iestatījumus</target>
+            </trans-unit>
+            <trans-unit id="YIUIIz9">
+                <source>label.guided_step_social_share_buttons_save</source>
+                <target>Saglabāt</target>
+            </trans-unit>
+            <trans-unit id="YskjhFu">
+                <source>label.guided_step_social_share_buttons_shape</source>
+                <target>Izvēlēties formu</target>
+            </trans-unit>
+            <trans-unit id="xWe8GeB">
+                <source>label.guided_step_social_slots_highlights</source>
+                <target>Pievienot svarīgu notikumu</target>
+            </trans-unit>
+            <trans-unit id="EFL00Z1">
+                <source>label.guided_step_social_slots_instructions</source>
+                <target>Uzrakstīt norādi</target>
+            </trans-unit>
+            <trans-unit id="gQpCmqi">
+                <source>label.guided_step_social_slots_new</source>
+                <target>Pievienot publicēšanas laiku</target>
+            </trans-unit>
+            <trans-unit id="hf7HiQU">
+                <source>label.guided_step_social_slots_open</source>
+                <target>Atvērt komunikācijas plānu</target>
+            </trans-unit>
+            <trans-unit id="FgWbhhH">
+                <source>label.guided_step_social_slots_relay</source>
+                <target>Pieskaņot melnrakstus</target>
+            </trans-unit>
+            <trans-unit id="A1NoepV">
+                <source>label.guided_step_social_slots_series</source>
+                <target>Piesaistīt sēriju</target>
+            </trans-unit>
+            <trans-unit id="a5R1HzE">
+                <source>label.guided_step_social_tiktok_connect</source>
+                <target>Sākt savienošanu</target>
+            </trans-unit>
+            <trans-unit id="2jIg5Ds">
+                <source>label.guided_step_social_tiktok_credentials</source>
+                <target>Ievadīt abas lietotnes atslēgas</target>
+            </trans-unit>
+            <trans-unit id="h_KwCrF">
+                <source>label.guided_step_social_tiktok_options</source>
+                <target>Izdarīt katra ieraksta TikTok izvēles</target>
+            </trans-unit>
+            <trans-unit id="v9cLa_x">
+                <source>label.guided_step_social_tiktok_prerequisites</source>
+                <target>Izveidot TikTok lietotni</target>
+            </trans-unit>
+            <trans-unit id="DYt2MRn">
+                <source>label.guided_step_social_youtube_connect</source>
+                <target>Sākt savienošanu</target>
+            </trans-unit>
+            <trans-unit id="ZjuJYl5">
+                <source>label.guided_step_social_youtube_credentials</source>
+                <target>Ievadīt klientu un bērnu satura iestatījumu</target>
+            </trans-unit>
+            <trans-unit id=".diy02V">
+                <source>label.guided_step_social_youtube_prerequisites</source>
+                <target>Atvērt Google klientam piekļuvi YouTube</target>
+            </trans-unit>
+            <trans-unit id="lqEFtzf">
+                <source>label.icon</source>
+                <target>Ikona</target>
+            </trans-unit>
+            <trans-unit id="6oOiQbB">
+                <source>label.icon_style</source>
+                <target>Ikonu stils</target>
+            </trans-unit>
+            <trans-unit id="JYZqOsl">
+                <source>label.icon_style_colored</source>
+                <target>Krāsainā versija</target>
+            </trans-unit>
+            <trans-unit id="M_AiKSK">
+                <source>label.icon_style_minimal</source>
+                <target>Minimālistisks (neitrāla ikona)</target>
+            </trans-unit>
+            <trans-unit id="eu0IPxW">
+                <source>label.icon_style_outline</source>
+                <target>Kontūra</target>
+            </trans-unit>
+            <trans-unit id="eTKzqbN">
+                <source>label.icon_style_text</source>
+                <target>Tikai teksts</target>
+            </trans-unit>
+            <trans-unit id="KowqnWD">
+                <source>label.info_bluesky_connect</source>
+                <target>Savieno vietni ar jūsu Bluesky kontu: piekļuvi atļaujat vietnē Bluesky, neveidojot lietotni un neievadot paroli. Jādara vienreiz, pēc tam vēlreiz, ja piekļuve tiek atsaukta.</target>
+            </trans-unit>
+            <trans-unit id="stDBjT.">
+                <source>label.info_google_connect</source>
+                <target>Ļauj vietnei lasīt jūsu Google uzņēmuma profila atsauksmes, atbildēt uz tām un publicēt tajā ierakstus, kuriem šo profilu atzīmējat.</target>
+            </trans-unit>
+            <trans-unit id="8MsrPrS">
+                <source>label.info_google_not_configured</source>
+                <target>Vispirms konfigurācijā ievadiet Google OAuth klienta identifikatoru un noslēpumu (“social-google-oauth-client-id” un “social-google-oauth-client-secret”).</target>
+            </trans-unit>
+            <trans-unit id="jhpef3t">
+                <source>label.info_instagram_connect</source>
+                <target>Savieno vietni ar Instagram profesionālo kontu bez Facebook lapas, ja Meta atsakās to saistīt ar lapu. Pēc savienošanas tas aizstāj ar lapu saistīto kontu. Marķieris katru nakti pagarinās pats.</target>
+            </trans-unit>
+            <trans-unit id="0cTMFAS">
+                <source>label.info_linkedin_connect</source>
+                <target>Savieno vietni ar jūsu personisko LinkedIn profilu vai ar lapu, ko pārvaldāt, izmantojot atsevišķu lietotni. Lapai piekļuve gadu pagarinās pati; profilam tā ilgst 60 dienas: savienojiet vēlreiz pirms derīguma beigām.</target>
+            </trans-unit>
+            <trans-unit id="95gY_Ya">
+                <source>label.info_linkedin_not_configured</source>
+                <target>Vispirms konfigurācijā ievadiet LinkedIn lietotnes identifikatoru un noslēpumu (“social-linkedin-client-id” un “social-linkedin-client-secret”).</target>
+            </trans-unit>
+            <trans-unit id="QtqwtAv">
+                <source>label.info_meta_connect</source>
+                <target>Savieno vietni ar jūsu Facebook lapu un tai piesaistīto Instagram profesionālo kontu: jādara vienreiz, pēc tam vēlreiz, ja piekļuve tiek atsaukta. Ja mainās Instagram konta nosaukums, savienojiet vēlreiz, lai atjauninātu saiti.</target>
+            </trans-unit>
+            <trans-unit id="to_3wK2">
+                <source>label.info_meta_not_configured</source>
+                <target>Vispirms konfigurācijā ievadiet Meta lietotnes identifikatoru un noslēpumu (“social-meta-app-id” un “social-meta-app-secret”).</target>
+            </trans-unit>
+            <trans-unit id="C_Ulqfe">
+                <source>label.info_no_connected_network</source>
+                <target>Vēl nav savienots neviens tīkls: kamēr tā nav, nekas netiks publicēts.</target>
+            </trans-unit>
+            <trans-unit id="QGfKhEv">
+                <source>label.info_pinterest_connect</source>
+                <target>Savieno vietni ar Pinterest uzņēmuma kontu: katrs ieraksts kļūst par piespraudi ar savu attēlu vai video un saiti uz izvēlētā dēļa. Marķieri katru nakti pagarinās paši.</target>
+            </trans-unit>
+            <trans-unit id="tu1qmPl">
+                <source>label.info_pinterest_not_configured</source>
+                <target>Vispirms konfigurācijā ievadiet Pinterest lietotnes identifikatoru un noslēpumu (“social-pinterest-client-id” un “social-pinterest-client-secret”).</target>
+            </trans-unit>
+            <trans-unit id="lZ1hyGi">
+                <source>label.info_share_buttons_disabled</source>
+                <target>Kopīgošanas pogas ir izslēgtas visā vietnē: neviena lapa tās nerāda, tāpēc šie iestatījumi pagaidām neko nemaina.</target>
+            </trans-unit>
+            <trans-unit id="AuLTjz5">
+                <source>label.info_share_buttons_settings</source>
+                <target>Kopīgošanas pogu noklusējuma tīkli un stils – viens iestatījums visai vietnei, ko atsevišķā lapā var aizstāt ar bloku "share_buttons_display". Mainiet aktīvos tīklus, to secību un rādīšanas stilu.</target>
+            </trans-unit>
+            <trans-unit id="k1q7HYe">
+                <source>label.info_social_calendar</source>
+                <target>Ierakstu kalendārs: viss nosūtītais un katrs gaidāmais ieraksts savā datumā un laikā. Noklikšķiniet uz ieraksta, lai to atvērtu, apstiprinātu vai uzreiz publicētu; augšējās pogas izveido ierakstu, sagatavo to no adreses, izveido sēriju, atver sērijas vai apstiprināmos melnrakstus.</target>
+            </trans-unit>
+            <trans-unit id="G03WcyU">
+                <source>label.info_social_connections</source>
+                <target>Tīkli, ar kuriem vietne savienojas. Pēc savienošanas tie saņem ierakstus, kas sagatavoti sadaļā “Kalendārs”, un nekas cits nav jāieslēdz. Google dod piekļuvi jūsu uzņēmuma profila atsauksmēm.</target>
+            </trans-unit>
+            <trans-unit id="CJ1xpE7">
+                <source>label.info_social_content_change</source>
+                <target>“%title%”: nejauši izvēlēties citu saturu tajā pašā kategorijā vai izraudzīties kādu no tiem, kas nav ne rezervēti, ne publicēti. Iepriekšējais tiek atbrīvots.</target>
+            </trans-unit>
+            <trans-unit id="Rj7wVTQ">
+                <source>label.info_social_drafts_review</source>
+                <target>Visi gaidāmie ieraksti līdz izvēlētajai dienai, no visām sērijām kopā, dienu pa dienai: katru pārlasa, atzīmē tā tīklus un apstiprina atsevišķi, kopā ar atlasītajiem vai visus reizē.</target>
+            </trans-unit>
+            <trans-unit id="UuyJ_zq">
+                <source>label.info_social_highlights</source>
+                <target>Vietnei nozīmīgi datumi, vienreizēji vai ikgadēji: tuvāko dienu plāns norāda tos, kuriem nav ieraksta.</target>
+            </trans-unit>
+            <trans-unit id="lvU0n1T">
+                <source>label.info_social_linkedin_page</source>
+                <target>Šis LinkedIn konts pārvalda vairākas lapas: izvēlieties to, kurā vietne publicē.</target>
+            </trans-unit>
+            <trans-unit id="RKLGNte">
+                <source>label.info_social_links</source>
+                <target>Kājenē rādītās sociālās saites – viens saišu komplekts visai vietnei. Mainiet sarakstu, lai pievienotu, noņemtu vai pārkārtotu sociālos tīklus.</target>
+            </trans-unit>
+            <trans-unit id="LYuSraW">
+                <source>label.info_social_media_pick</source>
+                <target>Atzīmējiet vietnes fotoattēlus vai video, kas jāpievieno ierakstam “%title%” aiz tā multivides failiem. Fotoattēls ierakstam tiek nokopēts JPEG formātā, video paliek vietnes fails. Vispirms saglabājiet ierakstu: nesaglabātās izmaiņas netiek pārņemtas.</target>
+            </trans-unit>
+            <trans-unit id="eZ5rH.c">
+                <source>label.info_social_meta_page</source>
+                <target>Šis Facebook konts pārvalda vairākas lapas: izvēlieties to, kurā vietne publicē. Instagram konts ir tas, kuru Meta saista ar lapu; lai to mainītu, rediģējiet šo saiti programmā Meta Business Suite un pēc tam savienojiet vēlreiz.</target>
+            </trans-unit>
+            <trans-unit id="O2FzWfg">
+                <source>label.info_social_pinterest_board</source>
+                <target>Kontam %name% ir vairāki publiski dēļi: izvēlieties to, uz kura vietne piesprauž.</target>
+            </trans-unit>
+            <trans-unit id="td4VA3T">
+                <source>label.info_social_post_prepare_url</source>
+                <target>Šīs vai citas vietnes lapas adrese: tās virsraksts, kopsavilkums un kopīgošanas attēls kļūst par ierakstu, kas pirms publicēšanas jāpārlasa.</target>
+            </trans-unit>
+            <trans-unit id="68T_uBv">
+                <source>label.info_social_series</source>
+                <target>Uzreiz sagatavo melnrakstu sēriju vienmērīgā ritmā. Kalendārā tie redzami sarkanā krāsā: pārlasiet tos, izlabojiet un pēc tam sērijas lapā apstipriniet pa vienam vai visus kopā. Kad sērija ir nosūtīta, izveidojiet jaunu.</target>
+            </trans-unit>
+            <trans-unit id="eC05Jip">
+                <source>label.info_social_series_delete</source>
+                <target>“%title%”. Vēl nenosūtītie ieraksti, kas tiks dzēsti: %cancelled%, jau nosūtītie, kas paliks ārpus sērijas: %kept%. Dzēšana ir neatgriezeniska.</target>
+            </trans-unit>
+            <trans-unit id="UQgKT5o">
+                <source>label.info_social_series_prolong</source>
+                <target>“%title%”. Papildu melnraksti ar tiem pašiem iestatījumiem pēc pēdējā ieraksta (%date%): %count%.</target>
+            </trans-unit>
+            <trans-unit id="6QJC8SM">
+                <source>label.info_social_series_review</source>
+                <target>Sērijas gaidāmie ieraksti blakus: katru pārlasa, atzīmē tā tīklus un apstiprina atsevišķi vai kopā ar pārējiem.</target>
+            </trans-unit>
+            <trans-unit id="TwS1CzI">
+                <source>label.info_social_slots</source>
+                <target>Nedēļas publicēšanas laiki. Noklikšķiniet uz publicēšanas laika, lai to atvērtu.</target>
+            </trans-unit>
+            <trans-unit id="WjZtbyj">
+                <source>label.info_tiktok_connect</source>
+                <target>Savieno vietni ar TikTok kontu: tajā tiek publicēts katra ieraksta video ar tekstu parakstā un ar izvēlēm, ko TikTok prasa ieraksta ekrānā. Marķieri katru nakti pagarinās paši.</target>
+            </trans-unit>
+            <trans-unit id="Q9cY5V4">
+                <source>label.info_tiktok_not_configured</source>
+                <target>Vispirms konfigurācijā ievadiet TikTok lietotnes atslēgu un noslēpumu (“social-tiktok-client-key” un “social-tiktok-client-secret”).</target>
+            </trans-unit>
+            <trans-unit id="E9Dv0_T">
+                <source>label.info_youtube_connect</source>
+                <target>Savieno vietni ar YouTube kanālu: ieraksts ar video tiek nosūtīts uz to, kā Short, ja video ir vertikāls un īsāks par trim minūtēm.</target>
+            </trans-unit>
+            <trans-unit id="04m7CjR">
+                <source>label.info_youtube_not_configured</source>
+                <target>Vispirms konfigurācijā ievadiet Google OAuth klienta identifikatoru un noslēpumu (“social-google-oauth-client-id” un “social-google-oauth-client-secret”) – tas pats klients, kas Google uzņēmuma profilam.</target>
+            </trans-unit>
+            <trans-unit id="YtqDGiK">
+                <source>label.intro</source>
+                <target>Ievadteksts</target>
+            </trans-unit>
+            <trans-unit id="4f9lXsG">
+                <source>label.intro_help</source>
+                <target>Redzams centrēts virs ikonām. Ja lauks ir tukšs, nekas netiek rādīts.</target>
+            </trans-unit>
+            <trans-unit id="y.9x3G.">
+                <source>label.label</source>
+                <target>Uzraksts</target>
+            </trans-unit>
+            <trans-unit id="FBmE4L8">
+                <source>label.link_copied</source>
+                <target>Saite nokopēta</target>
+            </trans-unit>
+            <trans-unit id="qW0z.EV">
+                <source>label.network</source>
+                <target>Tīkls</target>
+            </trans-unit>
+            <trans-unit id="duvrD74">
+                <source>label.network_bluesky</source>
+                <target>Bluesky</target>
+            </trans-unit>
+            <trans-unit id="D77Jgwt">
+                <source>label.network_google</source>
+                <target>Google uzņēmuma profils</target>
+            </trans-unit>
+            <trans-unit id="CUspUFH">
+                <source>label.network_instagram</source>
+                <target>Instagram bez Facebook lapas</target>
+            </trans-unit>
+            <trans-unit id="aMSshQf">
+                <source>label.network_linkedin</source>
+                <target>LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="BgAx0DX">
+                <source>label.network_meta</source>
+                <target>Facebook un Instagram</target>
+            </trans-unit>
+            <trans-unit id="MnnG0dN">
+                <source>label.network_not_connected</source>
+                <target>%network% (nav savienots)</target>
+            </trans-unit>
+            <trans-unit id="o71OlA1">
+                <source>label.network_off</source>
+                <target>nav savienots</target>
+            </trans-unit>
+            <trans-unit id="tvLY2Yw">
+                <source>label.network_pinterest</source>
+                <target>Pinterest</target>
+            </trans-unit>
+            <trans-unit id="SBF0gXI">
+                <source>label.network_tiktok</source>
+                <target>TikTok</target>
+            </trans-unit>
+            <trans-unit id="ROhCU6T">
+                <source>label.network_youtube</source>
+                <target>YouTube</target>
+            </trans-unit>
+            <trans-unit id="NFkKnJC">
+                <source>label.networks</source>
+                <target>Tīkli</target>
+            </trans-unit>
+            <trans-unit id="Fa3jTj1">
+                <source>label.preview</source>
+                <target>Priekšskatījums</target>
+            </trans-unit>
+            <trans-unit id="TRS_z2w">
+                <source>label.shape</source>
+                <target>Forma</target>
+            </trans-unit>
+            <trans-unit id="SUMjBUS">
+                <source>label.shape_circle</source>
+                <target>Aplis</target>
+            </trans-unit>
+            <trans-unit id="29fwXaP">
+                <source>label.shape_ellipse</source>
+                <target>Elipse</target>
+            </trans-unit>
+            <trans-unit id="OKH2tFU">
+                <source>label.shape_rounded</source>
+                <target>Noapaļota</target>
+            </trans-unit>
+            <trans-unit id="5MAcXvo">
+                <source>label.shape_square</source>
+                <target>Kvadrātveida</target>
+            </trans-unit>
+            <trans-unit id=".NVRNIf">
+                <source>label.shape_wide</source>
+                <target>Plata</target>
+            </trans-unit>
+            <trans-unit id="evThGHm">
+                <source>label.share_buttons_enable</source>
+                <target>Ieslēgt tās</target>
+            </trans-unit>
+            <trans-unit id="QGQ5OoP">
+                <source>label.share_buttons_settings</source>
+                <target>Kopīgošanas pogas</target>
+            </trans-unit>
+            <trans-unit id="HxmLC3v">
+                <source>label.share_intro</source>
+                <target>Vai šī lapa jums patika? Kopīgojiet to!</target>
+            </trans-unit>
+            <trans-unit id="YKoIXTJ">
+                <source>label.share_on</source>
+                <target>Kopīgot: %network%</target>
+            </trans-unit>
+            <trans-unit id="ihLkvSa">
+                <source>label.social</source>
+                <target>Sociālie tīkli</target>
+            </trans-unit>
+            <trans-unit id="sEl8agd">
+                <source>label.social_calendar</source>
+                <target>Kalendārs</target>
+            </trans-unit>
+            <trans-unit id="s2WL6hD">
+                <source>label.social_calendar_approve_series</source>
+                <target>Apstiprināt sēriju (%count%)</target>
+            </trans-unit>
+            <trans-unit id="bSspzgN">
+                <source>label.social_calendar_close</source>
+                <target>Aizvērt</target>
+            </trans-unit>
+            <trans-unit id="7W.yGmo">
+                <source>label.social_calendar_day</source>
+                <target>Diena</target>
+            </trans-unit>
+            <trans-unit id="sUdZ_OX">
+                <source>label.social_calendar_delete</source>
+                <target>Dzēst</target>
+            </trans-unit>
+            <trans-unit id="hYDcRDD">
+                <source>label.social_calendar_delete_confirm</source>
+                <target>Vai dzēst šo ierakstu? Tas netiks nosūtīts.</target>
+            </trans-unit>
+            <trans-unit id="Cc91PTx">
+                <source>label.social_calendar_dialog_cancel</source>
+                <target>Atcelt</target>
+            </trans-unit>
+            <trans-unit id="N.h9cl0">
+                <source>label.social_calendar_dialog_close</source>
+                <target>OK</target>
+            </trans-unit>
+            <trans-unit id="k7nV2Ju">
+                <source>label.social_calendar_dialog_confirm</source>
+                <target>Apstiprināt</target>
+            </trans-unit>
+            <trans-unit id="l0Dqa_D">
+                <source>label.social_calendar_drag_hint</source>
+                <target>Veiciet dubultklikšķi uz gaidāmas stundas vai mēneša skatā uz dienas, lai tur uzrakstītu ierakstu; velciet ierakstu uz citu stundu vai dienu, lai to pārvietotu, un tā apstiprinājums nemainīsies.</target>
+            </trans-unit>
+            <trans-unit id="6NlEPFx">
+                <source>label.social_calendar_drop</source>
+                <target>Ievelciet šeit attēlus vai video vai noklikšķiniet, lai tos izvēlētos</target>
+            </trans-unit>
+            <trans-unit id="Pf81mFx">
+                <source>label.social_calendar_duplicate</source>
+                <target>Dublēt</target>
+            </trans-unit>
+            <trans-unit id="6zf3y2m">
+                <source>label.social_calendar_edit_texts</source>
+                <target>Pilns ekrāns</target>
+            </trans-unit>
+            <trans-unit id="mGq6bLy">
+                <source>label.social_calendar_feed</source>
+                <target>Abonēt kalendāra lietotnē (Outlook, Evolution, Google kalendārs)</target>
+            </trans-unit>
+            <trans-unit id="xkmGyUz">
+                <source>label.social_calendar_feed_create</source>
+                <target>Izveidot adresi</target>
+            </trans-unit>
+            <trans-unit id="hK45uK1">
+                <source>label.social_calendar_feed_renew</source>
+                <target>Atjaunot adresi</target>
+            </trans-unit>
+            <trans-unit id="9jS6kqH">
+                <source>label.social_calendar_has_video</source>
+                <target>Tam ir pievienots video</target>
+            </trans-unit>
+            <trans-unit id="GP4H_YZ">
+                <source>label.social_calendar_media_play</source>
+                <target>Atskaņot video</target>
+            </trans-unit>
+            <trans-unit id="ok5Kn2u">
+                <source>label.social_calendar_media_remove</source>
+                <target>Noņemt šo multivides failu</target>
+            </trans-unit>
+            <trans-unit id="8DF.bv2">
+                <source>label.social_calendar_media_remove_confirm</source>
+                <target>Vai noņemt šo multivides failu no ieraksta?</target>
+            </trans-unit>
+            <trans-unit id="I.gKrUL">
+                <source>label.social_calendar_media_zoom</source>
+                <target>Skatīt palielinātu</target>
+            </trans-unit>
+            <trans-unit id="quz2fN2">
+                <source>label.social_calendar_month</source>
+                <target>Mēnesis</target>
+            </trans-unit>
+            <trans-unit id="o6LGnzr">
+                <source>label.social_calendar_move_failed</source>
+                <target>Pārvietošana netika saglabāta. Lapa tiks pārlādēta.</target>
+            </trans-unit>
+            <trans-unit id="kH3__25">
+                <source>label.social_calendar_new</source>
+                <target>Jauns ieraksts</target>
+            </trans-unit>
+            <trans-unit id="NUU5AmN">
+                <source>label.social_calendar_next</source>
+                <target>Tālāk</target>
+            </trans-unit>
+            <trans-unit id="7xBlqmM">
+                <source>label.social_calendar_open_failed</source>
+                <target>Šo ierakstu neizdevās atvērt: iespējams, tas pa šo laiku ir dzēsts.</target>
+            </trans-unit>
+            <trans-unit id="cr3425p">
+                <source>label.social_calendar_options_pending</source>
+                <target>Iestatīt %network% izvēles ieraksta ekrānā</target>
+            </trans-unit>
+            <trans-unit id="m2MIvc9">
+                <source>label.social_calendar_panel_next</source>
+                <target>Nākamais sērijas ieraksts</target>
+            </trans-unit>
+            <trans-unit id="tHvvxwV">
+                <source>label.social_calendar_panel_previous</source>
+                <target>Iepriekšējais sērijas ieraksts</target>
+            </trans-unit>
+            <trans-unit id="oZ_OaKV">
+                <source>label.social_calendar_plan</source>
+                <target>Pārplānot</target>
+            </trans-unit>
+            <trans-unit id="mVWRLZ8">
+                <source>label.social_calendar_plan_at</source>
+                <target>Publicēšanas datums</target>
+            </trans-unit>
+            <trans-unit id="x_A7kw0">
+                <source>label.social_calendar_previous</source>
+                <target>Atpakaļ</target>
+            </trans-unit>
+            <trans-unit id="S_ODLRf">
+                <source>label.social_calendar_retry</source>
+                <target>Publicēt vēlreiz: %network%</target>
+            </trans-unit>
+            <trans-unit id="ceizl1c">
+                <source>label.social_calendar_retry_comment</source>
+                <target>Nosūtīt komentāru vēlreiz: %network%</target>
+            </trans-unit>
+            <trans-unit id="rQdsc_U">
+                <source>label.social_calendar_retry_failed</source>
+                <target>Ierakstu neizdevās nosūtīt vēlreiz.</target>
+            </trans-unit>
+            <trans-unit id="3xEccVy">
+                <source>label.social_calendar_retry_nothing</source>
+                <target>Šajā tīklā nav ko sūtīt vēlreiz: pārlādējiet lapu.</target>
+            </trans-unit>
+            <trans-unit id="IlTsjzj">
+                <source>label.social_calendar_retry_reshare</source>
+                <target>Pārkopīgot vēlreiz: %network%</target>
+            </trans-unit>
+            <trans-unit id="rVjecu_">
+                <source>label.social_calendar_retry_story</source>
+                <target>Nosūtīt stāstu vēlreiz: %network%</target>
+            </trans-unit>
+            <trans-unit id="Tbz6Hmi">
+                <source>label.social_calendar_save_networks</source>
+                <target>Saglabāt tīklus</target>
+            </trans-unit>
+            <trans-unit id="D8RSkan">
+                <source>label.social_calendar_save_texts</source>
+                <target>Saglabāt tekstus</target>
+            </trans-unit>
+            <trans-unit id="Oh3g0mi">
+                <source>label.social_calendar_series_view</source>
+                <target>Skatīt sēriju</target>
+            </trans-unit>
+            <trans-unit id="fjAINU5">
+                <source>label.social_calendar_shared_failed</source>
+                <target>Nenolasītie koplietotie kalendāri: %count%</target>
+            </trans-unit>
+            <trans-unit id="Gtmv2ay">
+                <source>label.social_calendar_shared_invalid</source>
+                <target>Vietnes %site% plūsma nav nolasāma</target>
+            </trans-unit>
+            <trans-unit id="Yhxhwl0">
+                <source>label.social_calendar_shared_malformed</source>
+                <target>Vienumam “%site%” nav derīgas plūsmas adreses</target>
+            </trans-unit>
+            <trans-unit id="hr3egGJ">
+                <source>label.social_calendar_shared_refused</source>
+                <target>Vietnes %site% kalendārs: adrese noraidīta, ielīmējiet to vēlreiz no tās vietnes</target>
+            </trans-unit>
+            <trans-unit id="1SxQDNO">
+                <source>label.social_calendar_shared_unreachable</source>
+                <target>Vietnes %site% kalendārs nav sasniedzams</target>
+            </trans-unit>
+            <trans-unit id="q59uuo1">
+                <source>label.social_calendar_state_approved</source>
+                <target>Apstiprināts</target>
+            </trans-unit>
+            <trans-unit id="XoPg4k5">
+                <source>label.social_calendar_state_draft</source>
+                <target>Jāapstiprina</target>
+            </trans-unit>
+            <trans-unit id="T6Xt2Wg">
+                <source>label.social_calendar_state_failed</source>
+                <target>Neizdevās</target>
+            </trans-unit>
+            <trans-unit id="gifHQBY">
+                <source>label.social_calendar_state_failed_on</source>
+                <target>Neizdevās: %networks%</target>
+            </trans-unit>
+            <trans-unit id="1FWwu6R">
+                <source>label.social_calendar_state_published</source>
+                <target>Publicēts</target>
+            </trans-unit>
+            <trans-unit id="yJ1wHuh">
+                <source>label.social_calendar_text_empty</source>
+                <target>teksts nedrīkst būt tukšs.</target>
+            </trans-unit>
+            <trans-unit id=".wi1q9a">
+                <source>label.social_calendar_text_refused</source>
+                <target>%network%: %reason%</target>
+            </trans-unit>
+            <trans-unit id="Ai8R5VZ">
+                <source>label.social_calendar_texts_failed</source>
+                <target>Teksti netika saglabāti.</target>
+            </trans-unit>
+            <trans-unit id="PBdq0dl">
+                <source>label.social_calendar_texts_saved</source>
+                <target>Teksti saglabāti.</target>
+            </trans-unit>
+            <trans-unit id="zGk8.GX">
+                <source>label.social_calendar_today</source>
+                <target>Šodien</target>
+            </trans-unit>
+            <trans-unit id="6sKyWv4">
+                <source>label.social_calendar_upload_refused</source>
+                <target>%name%: šis fails nav pieņemams attēls vai video vai nav saņemts pilnībā. Nekas netika pievienots.</target>
+            </trans-unit>
+            <trans-unit id="X6hDpRL">
+                <source>label.social_calendar_uploading</source>
+                <target>Notiek augšupielāde…</target>
+            </trans-unit>
+            <trans-unit id="9cqH5Ke">
+                <source>label.social_calendar_week</source>
+                <target>Nedēļa</target>
+            </trans-unit>
+            <trans-unit id="J4QK2iR">
+                <source>label.social_connections</source>
+                <target>Savienojumi</target>
+            </trans-unit>
+            <trans-unit id="FPjmrw6">
+                <source>label.social_content_all_scopes</source>
+                <target>Visas kategorijas</target>
+            </trans-unit>
+            <trans-unit id="hFURYrF">
+                <source>label.social_content_change</source>
+                <target>Mainīt saturu</target>
+            </trans-unit>
+            <trans-unit id="2RhuuI2">
+                <source>label.social_content_choose</source>
+                <target>Izvēlēties šo</target>
+            </trans-unit>
+            <trans-unit id="uLb8Dsy">
+                <source>label.social_content_none</source>
+                <target>Šeit nav brīva satura.</target>
+            </trans-unit>
+            <trans-unit id=".AP7YxM">
+                <source>label.social_content_redraw</source>
+                <target>Nejauši izvēlēties citu</target>
+            </trans-unit>
+            <trans-unit id="CPMj.aO">
+                <source>label.social_drafts_due</source>
+                <target>Ieraksti, kam kāds tīkls nākamajās 24 h vēl ir melnrakstā: %count%</target>
+            </trans-unit>
+            <trans-unit id="yjMBwsH">
+                <source>label.social_drafts_review</source>
+                <target>Apstiprināmie melnraksti</target>
+            </trans-unit>
+            <trans-unit id="0fwXRbF">
+                <source>label.social_drafts_review_approve_all</source>
+                <target>Apstiprināt visus (%count%)</target>
+            </trans-unit>
+            <trans-unit id="FJUYCpZ">
+                <source>label.social_drafts_review_approve_all_confirm</source>
+                <target>Vai apstiprināt visus šī perioda melnrakstus (%count%), katru savā laikā?</target>
+            </trans-unit>
+            <trans-unit id="DM20_Gv">
+                <source>label.social_drafts_review_empty</source>
+                <target>Šajā periodā nav gaidāmu ierakstu.</target>
+            </trans-unit>
+            <trans-unit id="U0MrjEY">
+                <source>label.social_drafts_review_menu</source>
+                <target>Apstiprināmie melnraksti</target>
+            </trans-unit>
+            <trans-unit id="4x1kfEJ">
+                <source>label.social_drafts_review_period</source>
+                <target>No %from% līdz %until%: jāapstiprina %to_approve%, apstiprināti %approved%</target>
+            </trans-unit>
+            <trans-unit id="XGCvNAR">
+                <source>label.social_drafts_review_until</source>
+                <target>Līdz</target>
+            </trans-unit>
+            <trans-unit id="FVl8DfW">
+                <source>label.social_drafts_review_until_submit</source>
+                <target>Rādīt</target>
+            </trans-unit>
+            <trans-unit id="Uh22XWf">
+                <source>label.social_highlight_day</source>
+                <target>Diena</target>
+            </trans-unit>
+            <trans-unit id="M0PKvaS">
+                <source>label.social_highlight_edit</source>
+                <target>Rediģēt svarīgo notikumu</target>
+            </trans-unit>
+            <trans-unit id="BFfb7um">
+                <source>label.social_highlight_instructions</source>
+                <target>Uzdevums</target>
+            </trans-unit>
+            <trans-unit id="eLPze79">
+                <source>label.social_highlight_new</source>
+                <target>Pievienot svarīgu notikumu</target>
+            </trans-unit>
+            <trans-unit id="YrmUdSx">
+                <source>label.social_highlight_title</source>
+                <target>Virsraksts</target>
+            </trans-unit>
+            <trans-unit id="MgRvbn5">
+                <source>label.social_highlight_yearly</source>
+                <target>Katru gadu</target>
+            </trans-unit>
+            <trans-unit id="wuRGyoM">
+                <source>label.social_highlights</source>
+                <target>Svarīgi notikumi</target>
+            </trans-unit>
+            <trans-unit id="Mo2pr83">
+                <source>label.social_highlights_none</source>
+                <target>Pagaidām nav neviena svarīga notikuma.</target>
+            </trans-unit>
+            <trans-unit id="hqYGPbp">
+                <source>label.social_linkedin_page</source>
+                <target>Izvēlēties LinkedIn lapu</target>
+            </trans-unit>
+            <trans-unit id="XCvVrcB">
+                <source>label.social_linkedin_page_current</source>
+                <target>Pašreizējā lapa</target>
+            </trans-unit>
+            <trans-unit id="MBLODuu">
+                <source>label.social_linkedin_page_pick</source>
+                <target>Izvēlēties šo lapu</target>
+            </trans-unit>
+            <trans-unit id="Eyn1gXP">
+                <source>label.social_links</source>
+                <target>Sociālie tīkli</target>
+            </trans-unit>
+            <trans-unit id="WW4VPUW">
+                <source>label.social_links_none</source>
+                <target>Pagaidām nav nevienas saites</target>
+            </trans-unit>
+            <trans-unit id="w1pJ779">
+                <source>label.social_media_alt</source>
+                <target>Apraksts (alternatīvais teksts)</target>
+            </trans-unit>
+            <trans-unit id="Z_lnag3">
+                <source>label.social_media_file</source>
+                <target>Fails</target>
+            </trans-unit>
+            <trans-unit id="CbaMOYf">
+                <source>label.social_media_image_too_big</source>
+                <target>viens fotoattēls pārsniedz %max% MB</target>
+            </trans-unit>
+            <trans-unit id="bJsgnXw">
+                <source>label.social_media_network</source>
+                <target>Tīkls</target>
+            </trans-unit>
+            <trans-unit id="DDIce8Y">
+                <source>label.social_media_network_all</source>
+                <target>Visi tīkli</target>
+            </trans-unit>
+            <trans-unit id="LLCgoW3">
+                <source>label.social_media_network_unticked</source>
+                <target>vairs nav atzīmēts</target>
+            </trans-unit>
+            <trans-unit id="f6SQAxN">
+                <source>label.social_media_no_mix</source>
+                <target>fotoattēlus un video vienā ierakstā nevar apvienot</target>
+            </trans-unit>
+            <trans-unit id="yL9PkO5">
+                <source>label.social_media_no_video</source>
+                <target>video netiek pieņemts</target>
+            </trans-unit>
+            <trans-unit id="jAaAgEa">
+                <source>label.social_media_one_video</source>
+                <target>ierakstā tikai viens video</target>
+            </trans-unit>
+            <trans-unit id="dEEIWOF">
+                <source>label.social_media_pick</source>
+                <target>Pievienot no vietnes</target>
+            </trans-unit>
+            <trans-unit id="feTTKlo">
+                <source>label.social_media_pick_none</source>
+                <target>Nav multivides failu.</target>
+            </trans-unit>
+            <trans-unit id="t3sCURf">
+                <source>label.social_media_pick_search</source>
+                <target>Meklēt pēc virsraksta</target>
+            </trans-unit>
+            <trans-unit id="4iYsdqL">
+                <source>label.social_media_pick_submit</source>
+                <target>Pievienot ierakstam</target>
+            </trans-unit>
+            <trans-unit id="wtfHnvu">
+                <source>label.social_media_position</source>
+                <target>Secība</target>
+            </trans-unit>
+            <trans-unit id="R0yQQrM">
+                <source>label.social_media_required</source>
+                <target>fotoattēls vai video ir obligāts</target>
+            </trans-unit>
+            <trans-unit id="QH5X4ep">
+                <source>label.social_media_too_many</source>
+                <target>fotoattēlu skaits nedrīkst pārsniegt %max%</target>
+            </trans-unit>
+            <trans-unit id="RuMGVAu">
+                <source>label.social_media_video_required</source>
+                <target>Šis tīkls pieņem tikai video: pievienojiet to ierakstam.</target>
+            </trans-unit>
+            <trans-unit id="kXejKxZ">
+                <source>label.social_media_video_too_big</source>
+                <target>video pārsniedz %max% MB</target>
+            </trans-unit>
+            <trans-unit id="U70TJeB">
+                <source>label.social_media_video_too_long</source>
+                <target>video ir garāks par %max% min</target>
+            </trans-unit>
+            <trans-unit id="aFKhq.k">
+                <source>label.social_media_video_too_short</source>
+                <target>video ir īsāks par %min% s</target>
+            </trans-unit>
+            <trans-unit id="Ehl11pZ">
+                <source>label.social_media_video_type</source>
+                <target>video tiek pieņemts tikai šādos formātos: %types%</target>
+            </trans-unit>
+            <trans-unit id="kbi4aVg">
+                <source>label.social_meta_page</source>
+                <target>Izvēlēties lapu</target>
+            </trans-unit>
+            <trans-unit id="ywnN0CZ">
+                <source>label.social_meta_page_current</source>
+                <target>Pašreizējā lapa</target>
+            </trans-unit>
+            <trans-unit id="Q9Z8sF0">
+                <source>label.social_meta_page_instagram_linked</source>
+                <target>Instagram profesionālais konts ir saistīts</target>
+            </trans-unit>
+            <trans-unit id="O.QWmc1">
+                <source>label.social_meta_page_pick</source>
+                <target>Izvēlēties šo lapu</target>
+            </trans-unit>
+            <trans-unit id="L3B3.jU">
+                <source>label.social_pinterest_board</source>
+                <target>Izvēlēties Pinterest dēli</target>
+            </trans-unit>
+            <trans-unit id="Ic7_UrU">
+                <source>label.social_pinterest_board_current</source>
+                <target>Pašreizējais dēlis</target>
+            </trans-unit>
+            <trans-unit id="iLpaHNv">
+                <source>label.social_pinterest_board_pick</source>
+                <target>Izvēlēties šo dēli</target>
+            </trans-unit>
+            <trans-unit id="z6GkQvQ">
+                <source>label.social_plan_tone</source>
+                <target>Tonis</target>
+            </trans-unit>
+            <trans-unit id="yn8Otuj">
+                <source>label.social_plan_tone_none</source>
+                <target>Tonis nav noteikts: to iestata vietnes konfigurācijā (social-ai-guidelines).</target>
+            </trans-unit>
+            <trans-unit id="tiqhi.Y">
+                <source>label.social_post</source>
+                <target>Ieraksts</target>
+            </trans-unit>
+            <trans-unit id="cCYS3xz">
+                <source>label.social_post_approve</source>
+                <target>Apstiprināt</target>
+            </trans-unit>
+            <trans-unit id="1K_xpba">
+                <source>label.social_post_comment</source>
+                <target>Pirmais komentārs</target>
+            </trans-unit>
+            <trans-unit id="BDnUgUx">
+                <source>label.social_post_created_at</source>
+                <target>Sagatavots</target>
+            </trans-unit>
+            <trans-unit id="SKEd7Fa">
+                <source>label.social_post_failed_help</source>
+                <target>Tīkls noraidīja: %error%</target>
+            </trans-unit>
+            <trans-unit id="2vvsd7Y">
+                <source>label.social_post_locale</source>
+                <target>Valoda</target>
+            </trans-unit>
+            <trans-unit id="3pF3BRH">
+                <source>label.social_post_medias</source>
+                <target>Fotoattēli un video</target>
+            </trans-unit>
+            <trans-unit id="kXR9uwq">
+                <source>label.social_post_minute_held</source>
+                <target>Šo laiku jau aizņem “%title%”: divi ieraksti nekad netiek nosūtīti vienā minūtē.</target>
+            </trans-unit>
+            <trans-unit id="6O9YNYV">
+                <source>label.social_post_networks</source>
+                <target>Tīkli</target>
+            </trans-unit>
+            <trans-unit id=".4ENbZd">
+                <source>label.social_post_planned_at</source>
+                <target>Ieplānots</target>
+            </trans-unit>
+            <trans-unit id="1wEVf6X">
+                <source>label.social_post_prepare</source>
+                <target>Sagatavot</target>
+            </trans-unit>
+            <trans-unit id="Ajfb2GE">
+                <source>label.social_post_prepare_url</source>
+                <target>No adreses</target>
+            </trans-unit>
+            <trans-unit id="0b4w2zz">
+                <source>label.social_post_publish</source>
+                <target>Publicēt</target>
+            </trans-unit>
+            <trans-unit id="dW0chIk">
+                <source>label.social_post_repost_help</source>
+                <target>Pārkopīgo konta %account% ierakstu, kurā ir šī ieraksta saite: šis teksts nekad netiek nosūtīts.</target>
+            </trans-unit>
+            <trans-unit id="pvdNhMC">
+                <source>label.social_post_reshare</source>
+                <target>Pārkopīgot manā profilā</target>
+            </trans-unit>
+            <trans-unit id="k5F77xT">
+                <source>label.social_post_retry</source>
+                <target>Nosūtīt ierakstu vēlreiz</target>
+            </trans-unit>
+            <trans-unit id="kOWAu6X">
+                <source>label.social_post_retry_edit</source>
+                <target>Atvērt un izlabot</target>
+            </trans-unit>
+            <trans-unit id="Xl5hMfH">
+                <source>label.social_post_retry_none</source>
+                <target>Neviens tīkls to nav noraidījis: nav ko sūtīt vēlreiz.</target>
+            </trans-unit>
+            <trans-unit id="mOYoCdT">
+                <source>label.social_post_retry_submit</source>
+                <target>Nosūtīt vēlreiz tagad</target>
+            </trans-unit>
+            <trans-unit id="bFuD5Vi">
+                <source>label.social_post_send_on</source>
+                <target>Publicēt tīklos</target>
+            </trans-unit>
+            <trans-unit id="3sXk__W">
+                <source>label.social_post_status_approved</source>
+                <target>Apstiprināts</target>
+            </trans-unit>
+            <trans-unit id="NEMzvnD">
+                <source>label.social_post_status_draft</source>
+                <target>Melnraksts</target>
+            </trans-unit>
+            <trans-unit id="tucv7yH">
+                <source>label.social_post_status_failed</source>
+                <target>Neizdevās</target>
+            </trans-unit>
+            <trans-unit id="1TUVASP">
+                <source>label.social_post_status_published</source>
+                <target>Publicēts</target>
+            </trans-unit>
+            <trans-unit id="LOFdBAg">
+                <source>label.social_post_story</source>
+                <target>Arī kā stāsts</target>
+            </trans-unit>
+            <trans-unit id="dlGt4a2">
+                <source>label.social_post_text</source>
+                <target>Teksts</target>
+            </trans-unit>
+            <trans-unit id="HcZTdf9">
+                <source>label.social_post_text_help</source>
+                <target>Ne vairāk kā %max% rakstzīmes.</target>
+            </trans-unit>
+            <trans-unit id="bn7.hzs">
+                <source>label.social_post_title</source>
+                <target>Saturs</target>
+            </trans-unit>
+            <trans-unit id="3.CrzT8">
+                <source>label.social_post_unapprove</source>
+                <target>Atgriezt melnrakstā</target>
+            </trans-unit>
+            <trans-unit id="L40zOCk">
+                <source>label.social_post_url</source>
+                <target>Adrese</target>
+            </trans-unit>
+            <trans-unit id="ie73Hib">
+                <source>label.social_posts</source>
+                <target>Ieraksti</target>
+            </trans-unit>
+            <trans-unit id="BOri2_L">
+                <source>label.social_sample_review_answered_author</source>
+                <target>Nadia Berthomieu</target>
+            </trans-unit>
+            <trans-unit id="lnVv1gI">
+                <source>label.social_sample_review_answered_comment</source>
+                <target>Atradām nejauši, ejot garām, un ļoti priecājamies, ka iegriezāmies. Mums visu nesteidzīgi izskaidroja, nespiežot pirkt.</target>
+            </trans-unit>
+            <trans-unit id="Bbw1Ga1">
+                <source>label.social_sample_review_answered_reply</source>
+                <target>Paldies, Nadia, priecāsimies jūs atkal redzēt. Iegriezieties, kad vēlaties, pat ja neko nepērkat.</target>
+            </trans-unit>
+            <trans-unit id="gAkADpU">
+                <source>label.social_sample_review_waiting_author</source>
+                <target>Thierry Combaz</target>
+            </trans-unit>
+            <trans-unit id="LlZoHrF">
+                <source>label.social_sample_review_waiting_comment</source>
+                <target>Darbs ir nopietns, par to nav ko piebilst. Toties novietot auto pie ieejas sestdienās ir grūti.</target>
+            </trans-unit>
+            <trans-unit id="xyJjbQD">
+                <source>label.social_series_all_sources</source>
+                <target>Vietnes saturs</target>
+            </trans-unit>
+            <trans-unit id="_olmR8R">
+                <source>label.social_series_count</source>
+                <target>Ierakstu skaits</target>
+            </trans-unit>
+            <trans-unit id="P.6OKDc">
+                <source>label.social_series_delete</source>
+                <target>Dzēst sēriju</target>
+            </trans-unit>
+            <trans-unit id="NMEQBct">
+                <source>label.social_series_frequency</source>
+                <target>Ritms</target>
+            </trans-unit>
+            <trans-unit id="oCTC_nE">
+                <source>label.social_series_frequency_days</source>
+                <target>Ik pēc N dienām</target>
+            </trans-unit>
+            <trans-unit id="rNFxPxN">
+                <source>label.social_series_frequency_month</source>
+                <target>Katru mēnesi</target>
+            </trans-unit>
+            <trans-unit id="OA845Cz">
+                <source>label.social_series_frequency_weekdays</source>
+                <target>Noteiktās nedēļas dienās</target>
+            </trans-unit>
+            <trans-unit id="LZyHW4t">
+                <source>label.social_series_generate</source>
+                <target>Izveidot sēriju</target>
+            </trans-unit>
+            <trans-unit id="D1GuluD">
+                <source>label.social_series_interval</source>
+                <target>Intervāls</target>
+            </trans-unit>
+            <trans-unit id="7rBrUdC">
+                <source>label.social_series_media</source>
+                <target>Fotoattēls vai video</target>
+            </trans-unit>
+            <trans-unit id="Iq_6JNH">
+                <source>label.social_series_mode</source>
+                <target>Teksti</target>
+            </trans-unit>
+            <trans-unit id="W_3Bcge">
+                <source>label.social_series_mode_ai</source>
+                <target>MI rakstīti pēc norādes</target>
+            </trans-unit>
+            <trans-unit id="HFEEXZa">
+                <source>label.social_series_mode_source</source>
+                <target>Nākamais vietnes saturs (galerija, lapas…)</target>
+            </trans-unit>
+            <trans-unit id="Sm7UvXD">
+                <source>label.social_series_mode_text</source>
+                <target>Viens teksts visiem</target>
+            </trans-unit>
+            <trans-unit id="UI867RG">
+                <source>label.social_series_prolong</source>
+                <target>Pagarināt sēriju</target>
+            </trans-unit>
+            <trans-unit id="hCTzTyg">
+                <source>label.social_series_review_all</source>
+                <target>Visi (%count%)</target>
+            </trans-unit>
+            <trans-unit id="T.CHxdk">
+                <source>label.social_series_review_approve_picked</source>
+                <target>Apstiprināt atlasi</target>
+            </trans-unit>
+            <trans-unit id="faaOpFd">
+                <source>label.social_series_review_approved</source>
+                <target>Apstiprinātie (%count%)</target>
+            </trans-unit>
+            <trans-unit id="KlrVFwi">
+                <source>label.social_series_review_approved_button</source>
+                <target>Apstiprināts</target>
+            </trans-unit>
+            <trans-unit id="YJGoSRF">
+                <source>label.social_series_review_empty</source>
+                <target>Šajā sērijā nav gaidāmu ierakstu.</target>
+            </trans-unit>
+            <trans-unit id="tJaYuhR">
+                <source>label.social_series_review_ended</source>
+                <target>Pabeigtās sērijas (%count%)</target>
+            </trans-unit>
+            <trans-unit id="d35TKuO">
+                <source>label.social_series_review_ended_at</source>
+                <target>beigusies %date%</target>
+            </trans-unit>
+            <trans-unit id="kVjSgHZ">
+                <source>label.social_series_review_last</source>
+                <target>Pēdējais ieraksts: %date%</target>
+            </trans-unit>
+            <trans-unit id="B075NnB">
+                <source>label.social_series_review_menu</source>
+                <target>Sērijas</target>
+            </trans-unit>
+            <trans-unit id="Uhp7wZ6">
+                <source>label.social_series_review_no_image</source>
+                <target>Bez attēla</target>
+            </trans-unit>
+            <trans-unit id="5ej7CCE">
+                <source>label.social_series_review_others</source>
+                <target>Aktīvās sērijas</target>
+            </trans-unit>
+            <trans-unit id="mNaPyds">
+                <source>label.social_series_review_pick</source>
+                <target>Atlasīt “%title%”</target>
+            </trans-unit>
+            <trans-unit id="vQDK.B_">
+                <source>label.social_series_review_pick_all</source>
+                <target>Atlasīt visu</target>
+            </trans-unit>
+            <trans-unit id="Rfyxs7q">
+                <source>label.social_series_review_repost</source>
+                <target>Konta %account% ieraksta pārkopīgojums</target>
+            </trans-unit>
+            <trans-unit id="ZZMxgeB">
+                <source>label.social_series_review_skipped</source>
+                <target>Ieraksti, kas vairs nebija gaidāmi melnraksti un atstāti nemainīti: %count%.</target>
+            </trans-unit>
+            <trans-unit id="jgSzGJ0">
+                <source>label.social_series_review_text</source>
+                <target>Sērijas teksts, izmantots katrā ierakstā</target>
+            </trans-unit>
+            <trans-unit id="c6beyQV">
+                <source>label.social_series_review_to_approve</source>
+                <target>Jāapstiprina (%count%)</target>
+            </trans-unit>
+            <trans-unit id="qCi9qFI">
+                <source>label.social_series_sources</source>
+                <target>Saturs</target>
+            </trans-unit>
+            <trans-unit id="IfcRk0.">
+                <source>label.social_series_start</source>
+                <target>Pirmais ieraksts</target>
+            </trans-unit>
+            <trans-unit id="qsVRukQ">
+                <source>label.social_series_story</source>
+                <target>Arī kā stāsts</target>
+            </trans-unit>
+            <trans-unit id="UKWcsrC">
+                <source>label.social_series_submit</source>
+                <target>Izveidot melnrakstus</target>
+            </trans-unit>
+            <trans-unit id="i7_9dBk">
+                <source>label.social_series_text</source>
+                <target>Teksts vai norāde</target>
+            </trans-unit>
+            <trans-unit id="tZ0rqIs">
+                <source>label.social_series_text_required</source>
+                <target>Uzrakstiet tekstu vai norādi.</target>
+            </trans-unit>
+            <trans-unit id="q8ovzU6">
+                <source>label.social_series_weekday_1</source>
+                <target>pirmdiena</target>
+            </trans-unit>
+            <trans-unit id="SWNLeBx">
+                <source>label.social_series_weekday_2</source>
+                <target>otrdiena</target>
+            </trans-unit>
+            <trans-unit id="bt1UcVO">
+                <source>label.social_series_weekday_3</source>
+                <target>trešdiena</target>
+            </trans-unit>
+            <trans-unit id=".htUwlJ">
+                <source>label.social_series_weekday_4</source>
+                <target>ceturtdiena</target>
+            </trans-unit>
+            <trans-unit id="mSnumel">
+                <source>label.social_series_weekday_5</source>
+                <target>piektdiena</target>
+            </trans-unit>
+            <trans-unit id="eoBgU68">
+                <source>label.social_series_weekday_6</source>
+                <target>sestdiena</target>
+            </trans-unit>
+            <trans-unit id="OCRQTTx">
+                <source>label.social_series_weekday_7</source>
+                <target>svētdiena</target>
+            </trans-unit>
+            <trans-unit id="ax51BiJ">
+                <source>label.social_series_weekdays</source>
+                <target>Dienas</target>
+            </trans-unit>
+            <trans-unit id="6prrGwu">
+                <source>label.social_series_weekdays_required</source>
+                <target>Atzīmējiet vismaz vienu nedēļas dienu.</target>
+            </trans-unit>
+            <trans-unit id="vTSiaj4">
+                <source>label.social_slot_clash</source>
+                <target>Tajā pašā minūtē: %slots%</target>
+            </trans-unit>
+            <trans-unit id="tIiuu1x">
+                <source>label.social_slot_edit</source>
+                <target>Rediģēt publicēšanas laiku</target>
+            </trans-unit>
+            <trans-unit id="EM5JfCR">
+                <source>label.social_slot_instructions</source>
+                <target>Uzdevums</target>
+            </trans-unit>
+            <trans-unit id="EgHh_wY">
+                <source>label.social_slot_key</source>
+                <target>Atslēga importam</target>
+            </trans-unit>
+            <trans-unit id="0sfUu_U">
+                <source>label.social_slot_label</source>
+                <target>Publicēšanas laika nosaukums</target>
+            </trans-unit>
+            <trans-unit id="c1ew3Vg">
+                <source>label.social_slot_missing</source>
+                <target>Šo lauku prasa izvēlētais biežums.</target>
+            </trans-unit>
+            <trans-unit id="DbfLLYb">
+                <source>label.social_slot_month_day</source>
+                <target>Mēneša diena</target>
+            </trans-unit>
+            <trans-unit id="zeuWXNa">
+                <source>label.social_slot_month_day_short</source>
+                <target>mēneša %day%. datumā</target>
+            </trans-unit>
+            <trans-unit id="K3LNbJD">
+                <source>label.social_slot_new</source>
+                <target>Jauns publicēšanas laiks</target>
+            </trans-unit>
+            <trans-unit id="FDeiXkb">
+                <source>label.social_slot_pace</source>
+                <target>Biežums</target>
+            </trans-unit>
+            <trans-unit id="gtCl62r">
+                <source>label.social_slot_pace_fortnight</source>
+                <target>Ik pēc divām nedēļām</target>
+            </trans-unit>
+            <trans-unit id="dDaQZPV">
+                <source>label.social_slot_pace_month_day</source>
+                <target>Reizi mēnesī, noteiktā datumā</target>
+            </trans-unit>
+            <trans-unit id="gZUmcel">
+                <source>label.social_slot_pace_month_rank</source>
+                <target>Reizi mēnesī, pēc kārtas</target>
+            </trans-unit>
+            <trans-unit id="RaGID0E">
+                <source>label.social_slot_pace_week</source>
+                <target>Katru nedēļu</target>
+            </trans-unit>
+            <trans-unit id="cJ8I9kO">
+                <source>label.social_slot_rank</source>
+                <target>Kārta mēnesī</target>
+            </trans-unit>
+            <trans-unit id="WOG4hXo">
+                <source>label.social_slot_rank_1</source>
+                <target>1.</target>
+            </trans-unit>
+            <trans-unit id="D5algYP">
+                <source>label.social_slot_rank_2</source>
+                <target>2.</target>
+            </trans-unit>
+            <trans-unit id="D5aUYmt">
+                <source>label.social_slot_rank_3</source>
+                <target>3.</target>
+            </trans-unit>
+            <trans-unit id="Q7NTxkM">
+                <source>label.social_slot_rank_4</source>
+                <target>4.</target>
+            </trans-unit>
+            <trans-unit id="5x5ZV7K">
+                <source>label.social_slot_rank_last</source>
+                <target>Pēdējā</target>
+            </trans-unit>
+            <trans-unit id="Ezf3G30">
+                <source>label.social_slot_series</source>
+                <target>Šajā publicēšanas laikā pagarinātā sērija</target>
+            </trans-unit>
+            <trans-unit id="OnesdLu">
+                <source>label.social_slot_starts_on</source>
+                <target>Pirmā nedēļa</target>
+            </trans-unit>
+            <trans-unit id="ufaZLKK">
+                <source>label.social_slot_time</source>
+                <target>Laiks</target>
+            </trans-unit>
+            <trans-unit id="AKl_Ij9">
+                <source>label.social_slot_weekday</source>
+                <target>Diena</target>
+            </trans-unit>
+            <trans-unit id="y57XJtU">
+                <source>label.social_slots</source>
+                <target>Komunikācijas plāns</target>
+            </trans-unit>
+            <trans-unit id="GD6uz0h">
+                <source>label.social_slots_none</source>
+                <target>Pagaidām nav neviena publicēšanas laika: pievienojiet pirmo ar veidlapu.</target>
+            </trans-unit>
+            <trans-unit id="auiEfOB">
+                <source>label.social_slots_off</source>
+                <target>Melnraksti ārpus publicēšanas laikiem: %count%</target>
+            </trans-unit>
+            <trans-unit id="zJXlNFv">
+                <source>label.social_slots_on</source>
+                <target>Melnraksti savos publicēšanas laikos</target>
+            </trans-unit>
+            <trans-unit id="caT4.08">
+                <source>label.social_slots_relay</source>
+                <target>Pieskaņot melnrakstus</target>
+            </trans-unit>
+            <trans-unit id="eO1TOZd">
+                <source>label.social_slots_series</source>
+                <target>Publicēšanas laikos pagarinātās sērijas</target>
+            </trans-unit>
+            <trans-unit id="OHJ769G">
+                <source>label.social_tiktok_brand_content</source>
+                <target>Zīmola saturs</target>
+            </trans-unit>
+            <trans-unit id="PZCutA0">
+                <source>label.social_tiktok_brand_organic</source>
+                <target>Jūsu zīmols</target>
+            </trans-unit>
+            <trans-unit id="u4DoElc">
+                <source>label.social_tiktok_branded_private</source>
+                <target>Zīmola saturs TikTok nevar būt privāts.</target>
+            </trans-unit>
+            <trans-unit id="Pk9awg.">
+                <source>label.social_tiktok_cannot_post</source>
+                <target>TikTok pašlaik neļauj publicēt šajā kontā: %error%</target>
+            </trans-unit>
+            <trans-unit id="TQSdAwx">
+                <source>label.social_tiktok_comment</source>
+                <target>Atļaut komentārus</target>
+            </trans-unit>
+            <trans-unit id="RXOUwnj">
+                <source>label.social_tiktok_commercial</source>
+                <target>Norādīt komerciālu saturu</target>
+            </trans-unit>
+            <trans-unit id="8bqQfDZ">
+                <source>label.social_tiktok_commercial_required</source>
+                <target>Atzīmējiet “Jūsu zīmols”, “Zīmola saturs” vai abus, vai arī noņemiet atzīmi komerciālā satura norādei.</target>
+            </trans-unit>
+            <trans-unit id="2PtEV.F">
+                <source>label.social_tiktok_consent</source>
+                <target>Publicējot piekrītu TikTok &lt;a href="%music%" target="_blank" rel="noopener noreferrer"&gt;Music Usage Confirmation&lt;/a&gt; un, ja tas ir zīmola saturs, arī &lt;a href="%branded%" target="_blank" rel="noopener noreferrer"&gt;Branded Content Policy&lt;/a&gt;.</target>
+            </trans-unit>
+            <trans-unit id="ymVqNgY">
+                <source>label.social_tiktok_consent_required</source>
+                <target>Atzīmējiet TikTok piekrišanu.</target>
+            </trans-unit>
+            <trans-unit id="ErsI2fh">
+                <source>label.social_tiktok_duet</source>
+                <target>Atļaut duetus</target>
+            </trans-unit>
+            <trans-unit id="BHTiLZZ">
+                <source>label.social_tiktok_options</source>
+                <target>TikTok izvēles</target>
+            </trans-unit>
+            <trans-unit id="Bni75m3">
+                <source>label.social_tiktok_privacy</source>
+                <target>Kas var skatīties šo video</target>
+            </trans-unit>
+            <trans-unit id="WmyP1L3">
+                <source>label.social_tiktok_privacy_follower_of_creator</source>
+                <target>Sekotāji</target>
+            </trans-unit>
+            <trans-unit id="xNEDPdU">
+                <source>label.social_tiktok_privacy_mutual_follow_friends</source>
+                <target>Draugi</target>
+            </trans-unit>
+            <trans-unit id="6tBajV6">
+                <source>label.social_tiktok_privacy_pick</source>
+                <target>Izvēlēties…</target>
+            </trans-unit>
+            <trans-unit id="JwGpP59">
+                <source>label.social_tiktok_privacy_public_to_everyone</source>
+                <target>Visiem</target>
+            </trans-unit>
+            <trans-unit id="SEvvsxi">
+                <source>label.social_tiktok_privacy_required</source>
+                <target>Izvēlieties, kas var skatīties video pakalpojumā TikTok.</target>
+            </trans-unit>
+            <trans-unit id="lqqTDCI">
+                <source>label.social_tiktok_privacy_self_only</source>
+                <target>Tikai es</target>
+            </trans-unit>
+            <trans-unit id="Uyi0lAE">
+                <source>label.social_tiktok_privacy_unavailable</source>
+                <target>TikTok konts šo privātuma iestatījumu vairs nepiedāvā: izvēlieties citu.</target>
+            </trans-unit>
+            <trans-unit id="IeKT3He">
+                <source>label.social_tiktok_stitch</source>
+                <target>Atļaut Stitch</target>
+            </trans-unit>
+            <trans-unit id="8gwiHSV">
+                <source>label.social_tiktok_video_too_long</source>
+                <target>Šis TikTok konts pieņem video, kas nav garāki par %max% sekundēm.</target>
+            </trans-unit>
+            <trans-unit id="jSl6lvB">
+                <source>label.social_youtube_kids</source>
+                <target>Bērniem paredzēts video</target>
+            </trans-unit>
+            <trans-unit id="nxxT0SP">
+                <source>label.social_youtube_kids_default_no</source>
+                <target>Vietnes iestatījums: nē</target>
+            </trans-unit>
+            <trans-unit id="EGasBmz">
+                <source>label.social_youtube_kids_default_yes</source>
+                <target>Vietnes iestatījums: jā</target>
+            </trans-unit>
+            <trans-unit id="yfl7BhB">
+                <source>label.social_youtube_kids_no</source>
+                <target>Nē, tas ir adresēts pieaugušajiem</target>
+            </trans-unit>
+            <trans-unit id="Q71O6VX">
+                <source>label.social_youtube_kids_yes</source>
+                <target>Jā, tas ir adresēts bērniem</target>
+            </trans-unit>
+            <trans-unit id="YcB96RE">
+                <source>label.social_youtube_options</source>
+                <target>YouTube izvēles</target>
+            </trans-unit>
+            <trans-unit id="XWMpUxP">
+                <source>label.style</source>
+                <target>Stils</target>
+            </trans-unit>
+            <trans-unit id="kOYnrgC">
+                <source>label.style_preview</source>
+                <target>Priekšskatījums</target>
+            </trans-unit>
+            <trans-unit id="mcQ1Bzu">
+                <source>label.url</source>
+                <target>URL</target>
+            </trans-unit>
+            <trans-unit id="rau13w0">
+                <source>review.google_authorization_refused</source>
+                <target>Google atļauja tika noraidīta.</target>
+            </trans-unit>
+            <trans-unit id="R5rv6GX">
+                <source>review.google_connected</source>
+                <target>Vietne savienota ar Google: atsauksmes tiks importētas nākamajā sinhronizācijā.</target>
+            </trans-unit>
+            <trans-unit id="TQ449uD">
+                <source>review.google_not_configured</source>
+                <target>Vispirms ievadiet Google OAuth klienta identifikatoru un noslēpumu.</target>
+            </trans-unit>
+            <trans-unit id="Vbjyj2g">
+                <source>review.google_state_mismatch</source>
+                <target>Google savienošana pārtraukta: sāciet to vēlreiz no infopaneļa.</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

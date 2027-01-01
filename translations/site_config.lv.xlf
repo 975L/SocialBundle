@@ -1,0 +1,527 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="lv" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="ynVdtEb">
+                <source>description.social_ai_guidelines</source>
+                <target>Kas vietnes MI jāzina, lai rakstītu jūsu ierakstus: auditorija, tonis, emocijzīmes, vārdi, no kuriem izvairīties. Tas izmanto pārfrāzēšanas atslēgu; ja atslēgas nav, ierakstus veido iepriekš norādītā teksta veidne.</target>
+            </trans-unit>
+            <trans-unit id="kmlwOk1">
+                <source>description.social_bluesky_handle</source>
+                <target>Konta lietotājvārds, kurā publicēt, piemēram, example.bsky.social.</target>
+            </trans-unit>
+            <trans-unit id="cjp8vim">
+                <source>description.social_bluesky_label</source>
+                <target>Marķējums, ko saņem katrs Bluesky ieraksts, lai lietotnes to aizmiglotu tiem, kas šādu saturu nevēlas: none (nav), sexual (vedinošs), nudity (kailums), porn (pornogrāfisks) vai graphic-media (vardarbīgs vai šokējošs). Bluesky noteikumi to prasa pieaugušajiem paredzētam saturam.</target>
+            </trans-unit>
+            <trans-unit id="LYr0t5Y">
+                <source>description.social_bluesky_oauth_key</source>
+                <target>Vietne to izveido pirmajā savienojuma reizē. Ja to maina, Bluesky jāsavieno vēlreiz.</target>
+            </trans-unit>
+            <trans-unit id="4Q5pl6G">
+                <source>description.social_bluesky_oauth_session</source>
+                <target>To aizpilda “Savienot” flīzē “Bluesky” ekrānā “Savienojumi”, nekad ar roku. Ja to iztukšo, konts tiek atvienots.</target>
+            </trans-unit>
+            <trans-unit id="r0wZwja">
+                <source>description.social_calendar_hour_end</source>
+                <target>Stunda nedēļas skata režģa apakšā (noklusējums: 23). Ieraksts ārpus šīm stundām tiek rādīts režģa malā.</target>
+            </trans-unit>
+            <trans-unit id="lp2codY">
+                <source>description.social_calendar_hour_start</source>
+                <target>Stunda nedēļas skata režģa augšā (noklusējums: 6).</target>
+            </trans-unit>
+            <trans-unit id="qEOm5mf">
+                <source>description.social_calendar_ics_token</source>
+                <target>Ierakstu iCal plūsmas adreses slepenā daļa, ko izveido vai atjauno kalendārā. Tukša: plūsmas nav.</target>
+            </trans-unit>
+            <trans-unit id="MS1ymuK">
+                <source>description.social_calendar_shared_feeds</source>
+                <target>Citas vietnes, kas publicē tajos pašos kontos, JSON formātā: {"Nosaukums": "tās iCal plūsmas adrese"}. To ieraksti kalendārā tiek rādīti pelēkā krāsā un pievienoti šīs vietnes plūsmai.</target>
+            </trans-unit>
+            <trans-unit id="7bNFF92">
+                <source>description.social_comments_alert_days</source>
+                <target>Cik dienu ik pēc trim stundām tiek uzraudzīti ieraksta komentāri Bluesky, Instagram un YouTube: par jaunajiem ziņo e-pasta vēstule uz “email-to”. 0 neuzrauga neko.</target>
+            </trans-unit>
+            <trans-unit id="qi3JaGX">
+                <source>description.social_enable_share_buttons</source>
+                <target>Automātiski rāda kopīgošanas pogas katrā lapā (iestatījumi sadaļā “Kopīgošanas pogas”).</target>
+            </trans-unit>
+            <trans-unit id="TELuAM2">
+                <source>description.social_google_business_account_id</source>
+                <target>Google Business Profile konts, kuram pieder uzņēmuma profils; to izvēlas pēc savienošanas.</target>
+            </trans-unit>
+            <trans-unit id="E7lJkTq">
+                <source>description.social_google_business_location_id</source>
+                <target>Uzņēmuma profils, kura atsauksmes tiek importētas; to izvēlas pēc savienošanas.</target>
+            </trans-unit>
+            <trans-unit id="R3dEfsB">
+                <source>description.social_google_listing_url</source>
+                <target>Uzņēmuma profila publiskā adrese, piemēram, https://www.google.com/maps?cid=...: tā tiek publicēta kā sameAs kontaktinformācijas blokā, saistot vietni un profilu kā vienu uzņēmumu, un tiek rādīta pēdējā starp sociālo tīklu saitēm.</target>
+            </trans-unit>
+            <trans-unit id="3Uz1NWR">
+                <source>description.social_google_oauth_client_id</source>
+                <target>OAuth klienta identifikators, kas izveidots Google Cloud konsolē.</target>
+            </trans-unit>
+            <trans-unit id="pgmScSU">
+                <source>description.social_google_oauth_client_secret</source>
+                <target>Iepriekš norādītajam identifikatoram atbilstošais OAuth klienta noslēpums.</target>
+            </trans-unit>
+            <trans-unit id="5Phnt3P">
+                <source>description.social_google_oauth_refresh_token</source>
+                <target>Marķieris, kas saņemts, savienojot ar Google; ja to aizstāj, atsauksmju imports apstājas.</target>
+            </trans-unit>
+            <trans-unit id="00x9orl">
+                <source>description.social_image_format</source>
+                <target>framed: attēls tāds, kāds tas ir, ierāmēts tikai tīklam, kuram tas vajadzīgs (Instagram). square: viens un tas pats 1080 x 1080 kvadrāts visos tīklos, attēls centrēts uz vietnes fona krāsas.</target>
+            </trans-unit>
+            <trans-unit id="70DFApE">
+                <source>description.social_instagram_access_token</source>
+                <target>To aizpilda savienojums no flīzes “Instagram bez Facebook lapas” ekrānā “Savienojumi”, un katru nakti to pagarina c975l:social:instagram:refresh. Derīgs 60 dienas. Kad tas ir aizpildīts, ieraksti nonāk šajā kontā, nevis ar lapu saistītajā.</target>
+            </trans-unit>
+            <trans-unit id="bjTI92W">
+                <source>description.social_instagram_app_id</source>
+                <target>Instagram lietotnes ID, kas Meta lietotnē redzams sadaļā “API setup with Instagram login”, ar vietnes pāradresācijas URI /social/instagram/callback. Tikai kontam bez Facebook lapas.</target>
+            </trans-unit>
+            <trans-unit id="y1sdAol">
+                <source>description.social_instagram_app_secret</source>
+                <target>Instagram slepenā atslēga no tā paša ekrāna.</target>
+            </trans-unit>
+            <trans-unit id="8nRvkBE">
+                <source>description.social_instagram_token_expires_at</source>
+                <target>Aizpilda savienojums: datums, pēc kura Instagram jāsavieno vēlreiz, ja nakts pagarināšana nav notikusi.</target>
+            </trans-unit>
+            <trans-unit id="pdfpkOP">
+                <source>description.social_instagram_user_id</source>
+                <target>Aizpilda savienojums: savienotā Instagram konta ID.</target>
+            </trans-unit>
+            <trans-unit id="3LzvpF6">
+                <source>description.social_instagram_username</source>
+                <target>Aizpilda savienojums: savienotā Instagram konta nosaukums.</target>
+            </trans-unit>
+            <trans-unit id="BANWhG0">
+                <source>description.social_linkedin_access_token</source>
+                <target>To aizpilda savienojums no LinkedIn flīzes ekrānā “Savienojumi”. Derīgs 60 dienas: lapai tas pagarinās pats, profilam tas jāsavieno vēlreiz pirms derīguma beigām.</target>
+            </trans-unit>
+            <trans-unit id="XIOiN6Y">
+                <source>description.social_linkedin_client_id</source>
+                <target>Vietnē linkedin.com/developers izveidotās lietotnes Client ID: profilam ar produktiem “Share on LinkedIn” un “Sign In with LinkedIn using OpenID Connect”, lapai tikai ar “Community Management API”.</target>
+            </trans-unit>
+            <trans-unit id="2nDJLVA">
+                <source>description.social_linkedin_client_secret</source>
+                <target>Lietotnes Primary Client Secret, cilne Auth.</target>
+            </trans-unit>
+            <trans-unit id="hNZKcg8">
+                <source>description.social_linkedin_member_id</source>
+                <target>Aizpilda savienojums: savienotais dalībnieks, kura profilā nonāk ieraksti, ja nav savienota neviena lapa.</target>
+            </trans-unit>
+            <trans-unit id="gcgVIxi">
+                <source>description.social_linkedin_organization_id</source>
+                <target>To aizpilda “Savienot lapu”: lapa, kurā nonāk ieraksti; to izvēlas savienojot, ja konts pārvalda vairākas. Ja tukšs, ieraksti nonāk dalībnieka profilā.</target>
+            </trans-unit>
+            <trans-unit id="eGCpWt7">
+                <source>description.social_linkedin_organization_name</source>
+                <target>Aizpilda savienojums: lapas nosaukums, ko rāda LinkedIn flīze ekrānā “Savienojumi”.</target>
+            </trans-unit>
+            <trans-unit id="QeAxBQh">
+                <source>description.social_linkedin_refresh_token</source>
+                <target>Aizpilda lapas savienojums: profila LinkedIn lietotne to nesaņem. Derīgs vienu gadu.</target>
+            </trans-unit>
+            <trans-unit id="SFW30on">
+                <source>description.social_linkedin_refresh_token_expires_at</source>
+                <target>Aizpilda savienojums: datums, pēc kura LinkedIn jāsavieno vēlreiz.</target>
+            </trans-unit>
+            <trans-unit id="36ObS3d">
+                <source>description.social_linkedin_token_expires_at</source>
+                <target>Aizpilda savienojums: datums, pēc kura LinkedIn marķieri noraida.</target>
+            </trans-unit>
+            <trans-unit id="kjb5dLd">
+                <source>description.social_media_retention_days</source>
+                <target>Fotoattēli un video, kas augšupielādēti ierakstam, kurš publicēts visos savos tīklos, tiek dzēsti pēc šāda dienu skaita, bet pats ieraksts paliek kā liecība. Tīkli patur savu kopiju. 0 saglabā visu.</target>
+            </trans-unit>
+            <trans-unit id="vdijy68">
+                <source>description.social_meta_app_id</source>
+                <target>Lietotne, kas izveidota vietnē developers.facebook.com, izstrādes režīmā: tai nav vajadzīga ne pārskatīšana, ne verifikācija, kamēr to izmantojat tikai jūs.</target>
+            </trans-unit>
+            <trans-unit id="yUDu_eU">
+                <source>description.social_meta_app_secret</source>
+                <target>Lietotnes sadaļa Settings &gt; Basic vietnē developers.facebook.com.</target>
+            </trans-unit>
+            <trans-unit id="L9TwCh5">
+                <source>description.social_meta_instagram_id</source>
+                <target>To aizpilda “Savienot” flīzē “Facebook un Instagram” ekrānā “Savienojumi”: ar lapu saistītais Instagram profesionālais konts.</target>
+            </trans-unit>
+            <trans-unit id="JO8h3d6">
+                <source>description.social_meta_instagram_username</source>
+                <target>To aizpilda “Savienot” flīzē “Facebook un Instagram”: ar lapu saistītā Instagram konta nosaukums, ko rāda ekrāns “Savienojumi”.</target>
+            </trans-unit>
+            <trans-unit id="u6Xslj2">
+                <source>description.social_meta_page_id</source>
+                <target>To aizpilda “Savienot” flīzē “Facebook un Instagram” ekrānā “Savienojumi”: lapa, kurā nonāk ieraksti. To izvēlas savienojot, ja konts pārvalda vairākas lapas.</target>
+            </trans-unit>
+            <trans-unit id="4scQM3r">
+                <source>description.social_meta_page_name</source>
+                <target>To aizpilda “Savienot” flīzē “Facebook un Instagram”: lapas nosaukums, ko rāda ekrāns “Savienojumi”.</target>
+            </trans-unit>
+            <trans-unit id="_0D94rb">
+                <source>description.social_meta_page_token</source>
+                <target>To aizpilda “Savienot” flīzē “Facebook un Instagram” ekrānā “Savienojumi”. Tam nav derīguma beigu, ja vien netiek nomainīta parole vai noņemta lietotne.</target>
+            </trans-unit>
+            <trans-unit id="Eg.B5hh">
+                <source>description.social_pinterest_access_token</source>
+                <target>To aizpilda savienojums no Pinterest flīzes ekrānā “Savienojumi”, un katru nakti to pagarina c975l:social:pinterest:refresh. Derīgs 30 dienas.</target>
+            </trans-unit>
+            <trans-unit id="7fvIquZ">
+                <source>description.social_pinterest_board_id</source>
+                <target>To aizpilda “Izvēlēties Pinterest dēli”: tā dēļa identifikators, kuram vietne piesprauž ierakstus.</target>
+            </trans-unit>
+            <trans-unit id="PRj9tx_">
+                <source>description.social_pinterest_board_name</source>
+                <target>Aizpildās kopā ar dēli: tā nosaukums, ko rāda ekrāns “Savienojumi”.</target>
+            </trans-unit>
+            <trans-unit id="0_ccaPt">
+                <source>description.social_pinterest_client_id</source>
+                <target>Vietnē developers.pinterest.com no uzņēmuma konta izveidotās lietotnes App ID, ar vietnes atgriešanās adresi /social/pinterest/callback.</target>
+            </trans-unit>
+            <trans-unit id="qo_o3nU">
+                <source>description.social_pinterest_client_secret</source>
+                <target>Tās pašas Pinterest lietotnes App secret key.</target>
+            </trans-unit>
+            <trans-unit id="sdzXBsQ">
+                <source>description.social_pinterest_refresh_token</source>
+                <target>Aizpilda savienojums, tiek aizstāts katrā pagarināšanas reizē. Derīgs 60 dienas.</target>
+            </trans-unit>
+            <trans-unit id="1hfQEQj">
+                <source>description.social_pinterest_refresh_token_expires_at</source>
+                <target>Aizpilda savienojums: datums, pēc kura Pinterest jāsavieno vēlreiz, ja nakts pagarināšana nav notikusi.</target>
+            </trans-unit>
+            <trans-unit id="JF0EDkE">
+                <source>description.social_pinterest_sandbox</source>
+                <target>Atzīmējiet, kamēr Pinterest lietotnei ir tikai izmēģinājuma piekļuve (Trial): piespraudes nonāk Pinterest izmēģinājumu vidē (sandbox), kur tās redzat tikai jūs, uz dēļa “Sandbox”, kas tiek izveidots, izvēloties dēli. Pēc katras pārslēgšanas savienojiet Pinterest vēlreiz: izmēģinājumu vides marķieris īstajā vidē neder, un otrādi. Kad piešķirta Standard piekļuve, noņemiet atzīmi, savienojiet vēlreiz un no jauna izvēlieties dēli.</target>
+            </trans-unit>
+            <trans-unit id="IuQbtES">
+                <source>description.social_pinterest_token_expires_at</source>
+                <target>Aizpilda savienojums: datums, pēc kura Pinterest piekļuves marķieri noraida.</target>
+            </trans-unit>
+            <trans-unit id="0Wm6h8_">
+                <source>description.social_pinterest_username</source>
+                <target>Aizpilda savienojums: savienotā Pinterest konta nosaukums.</target>
+            </trans-unit>
+            <trans-unit id="KPbdz0r">
+                <source>description.social_publish_template</source>
+                <target>Publicējamā teksta veidne. Mainīgie: {title}, {url} un satura mainīgie ({category}, {description}...). Mainīgais bez vērtības tiek izņemts.</target>
+            </trans-unit>
+            <trans-unit id="CNtk6sR">
+                <source>description.social_series_ending_days</source>
+                <target>Cik dienas pirms ierakstu sērijas pēdējā ieraksta uz “email-to” tiek nosūtīta e-pasta vēstule, lai sēriju pagarinātu. 0 nesūta neko.</target>
+            </trans-unit>
+            <trans-unit id="PV535Z9">
+                <source>description.social_tiktok_access_token</source>
+                <target>To aizpilda savienojums no TikTok flīzes ekrānā “Savienojumi”, un katru nakti to pagarina c975l:social:tiktok:refresh. Derīgs 2 stundas.</target>
+            </trans-unit>
+            <trans-unit id="GI90rUs">
+                <source>description.social_tiktok_client_key</source>
+                <target>Vietnē developers.tiktok.com izveidotās lietotnes (Login Kit un Content Posting API) Client key, ar vietnes atgriešanās adresi /social/tiktok/callback. Kamēr TikTok lietotni nav pārbaudījis, izmantojiet izmēģinājumu vides (sandbox) atslēgu.</target>
+            </trans-unit>
+            <trans-unit id="KSZU0on">
+                <source>description.social_tiktok_client_secret</source>
+                <target>Tās pašas TikTok lietotnes Client secret.</target>
+            </trans-unit>
+            <trans-unit id="nu.tkms">
+                <source>description.social_tiktok_display_name</source>
+                <target>Aizpilda savienojums: savienotā TikTok konta nosaukums, ko rāda ekrāns “Savienojumi”.</target>
+            </trans-unit>
+            <trans-unit id="IPvqSFH">
+                <source>description.social_tiktok_open_id</source>
+                <target>Aizpilda savienojums: identifikators, ko TikTok piešķir savienotajam kontam šajā lietotnē.</target>
+            </trans-unit>
+            <trans-unit id="ygs8BW8">
+                <source>description.social_tiktok_refresh_token</source>
+                <target>Aizpilda savienojums, tiek aizstāts katrā pagarināšanas reizē. Derīgs 180 dienas.</target>
+            </trans-unit>
+            <trans-unit id="C0FKBx.">
+                <source>description.social_tiktok_refresh_token_expires_at</source>
+                <target>Aizpilda savienojums: datums, pēc kura TikTok jāsavieno vēlreiz, ja nakts pagarināšana nav notikusi.</target>
+            </trans-unit>
+            <trans-unit id="Q8eJDTF">
+                <source>description.social_tiktok_token_expires_at</source>
+                <target>Aizpilda savienojums: datums, pēc kura TikTok piekļuves marķieri noraida.</target>
+            </trans-unit>
+            <trans-unit id="..3_lm_">
+                <source>description.social_youtube_channel_id</source>
+                <target>Aizpilda savienojums: kanāls, kurā nonāk video.</target>
+            </trans-unit>
+            <trans-unit id="8rXof4B">
+                <source>description.social_youtube_channel_title</source>
+                <target>Aizpilda savienojums: nosaukums, ko rāda YouTube flīze.</target>
+            </trans-unit>
+            <trans-unit id="ZmDlFm6">
+                <source>description.social_youtube_made_for_kids</source>
+                <target>Ja atzīmēts, katrs uz YouTube nosūtītais video tiek deklarēts kā “paredzēts bērniem”, kā YouTube to prasa no bērnu kanāla. YouTube tad tam izslēdz komentārus un paziņojumus. Katram ierakstam savā ekrānā var norādīt citu atbildi.</target>
+            </trans-unit>
+            <trans-unit id=".bHuPqM">
+                <source>description.social_youtube_oauth_refresh_token</source>
+                <target>To aizpilda “Savienot” uz YouTube flīzes ekrānā “Savienojumi”.</target>
+            </trans-unit>
+            <trans-unit id="cqh6P23">
+                <source>label.social_ai_guidelines</source>
+                <target>Ierakstu tonis (MI)</target>
+            </trans-unit>
+            <trans-unit id="EXIzXnl">
+                <source>label.social_bluesky_handle</source>
+                <target>Bluesky lietotājvārds</target>
+            </trans-unit>
+            <trans-unit id="MQtLh67">
+                <source>label.social_bluesky_label</source>
+                <target>Bluesky marķējums</target>
+            </trans-unit>
+            <trans-unit id="lyX1njK">
+                <source>label.social_bluesky_oauth_key</source>
+                <target>Bluesky klienta atslēga</target>
+            </trans-unit>
+            <trans-unit id="2MtcXuy">
+                <source>label.social_bluesky_oauth_session</source>
+                <target>Bluesky sesija</target>
+            </trans-unit>
+            <trans-unit id="cQjSQul">
+                <source>label.social_calendar_hour_end</source>
+                <target>Kalendārs: pēdējā stunda</target>
+            </trans-unit>
+            <trans-unit id="ijmz2OX">
+                <source>label.social_calendar_hour_start</source>
+                <target>Kalendārs: pirmā stunda</target>
+            </trans-unit>
+            <trans-unit id="zo6BSQn">
+                <source>label.social_calendar_ics_token</source>
+                <target>Kalendārs: iCal abonementa atslēga</target>
+            </trans-unit>
+            <trans-unit id="mvJRLvP">
+                <source>label.social_calendar_shared_feeds</source>
+                <target>Kalendārs: koplietotās vietnes</target>
+            </trans-unit>
+            <trans-unit id="sV2pRlV">
+                <source>label.social_comments_alert_days</source>
+                <target>Jauni komentāri: uzraudzīt (dienas)</target>
+            </trans-unit>
+            <trans-unit id="Dfr17Uy">
+                <source>label.social_enable_share_buttons</source>
+                <target>Ieslēgt kopīgošanas pogas</target>
+            </trans-unit>
+            <trans-unit id="9BLGp.J">
+                <source>label.social_google_business_account_id</source>
+                <target>Google Business Profile konts</target>
+            </trans-unit>
+            <trans-unit id="yO2l7Ek">
+                <source>label.social_google_business_location_id</source>
+                <target>Google uzņēmuma profils</target>
+            </trans-unit>
+            <trans-unit id="g3YkJT5">
+                <source>label.social_google_listing_url</source>
+                <target>Google uzņēmuma profila saite</target>
+            </trans-unit>
+            <trans-unit id="hZffD1Y">
+                <source>label.social_google_oauth_client_id</source>
+                <target>Google OAuth klienta identifikators (atsauksmes)</target>
+            </trans-unit>
+            <trans-unit id="iJJMfbS">
+                <source>label.social_google_oauth_client_secret</source>
+                <target>Google OAuth klienta noslēpums (atsauksmes)</target>
+            </trans-unit>
+            <trans-unit id="sWcVVas">
+                <source>label.social_google_oauth_refresh_token</source>
+                <target>Google atsvaidzināšanas marķieris (atsauksmes)</target>
+            </trans-unit>
+            <trans-unit id="NHvPdOc">
+                <source>label.social_image_format</source>
+                <target>Attēla formāts</target>
+            </trans-unit>
+            <trans-unit id="9WLZmkD">
+                <source>label.social_instagram_access_token</source>
+                <target>Instagram piekļuves marķieris</target>
+            </trans-unit>
+            <trans-unit id="nPZEN4z">
+                <source>label.social_instagram_app_id</source>
+                <target>Instagram lietotnes ID</target>
+            </trans-unit>
+            <trans-unit id="76eSgtv">
+                <source>label.social_instagram_app_secret</source>
+                <target>Instagram lietotnes slepenā atslēga</target>
+            </trans-unit>
+            <trans-unit id="yvfcO5e">
+                <source>label.social_instagram_token_expires_at</source>
+                <target>Instagram marķiera derīguma beigas</target>
+            </trans-unit>
+            <trans-unit id="sj.ahHT">
+                <source>label.social_instagram_user_id</source>
+                <target>Instagram konta ID</target>
+            </trans-unit>
+            <trans-unit id="5A9eXZQ">
+                <source>label.social_instagram_username</source>
+                <target>Instagram konts</target>
+            </trans-unit>
+            <trans-unit id="MIY6APF">
+                <source>label.social_linkedin_access_token</source>
+                <target>LinkedIn marķieris</target>
+            </trans-unit>
+            <trans-unit id="NNCAytt">
+                <source>label.social_linkedin_client_id</source>
+                <target>LinkedIn lietotnes identifikators</target>
+            </trans-unit>
+            <trans-unit id="zzm_PBk">
+                <source>label.social_linkedin_client_secret</source>
+                <target>LinkedIn lietotnes noslēpums</target>
+            </trans-unit>
+            <trans-unit id="W6z9srG">
+                <source>label.social_linkedin_member_id</source>
+                <target>LinkedIn dalībnieks</target>
+            </trans-unit>
+            <trans-unit id="6Jue2Sy">
+                <source>label.social_linkedin_organization_id</source>
+                <target>LinkedIn lapa</target>
+            </trans-unit>
+            <trans-unit id="cTdwkFS">
+                <source>label.social_linkedin_organization_name</source>
+                <target>LinkedIn lapas nosaukums</target>
+            </trans-unit>
+            <trans-unit id="b2hgyvv">
+                <source>label.social_linkedin_refresh_token</source>
+                <target>LinkedIn atsvaidzināšanas marķieris</target>
+            </trans-unit>
+            <trans-unit id="TUJgLwv">
+                <source>label.social_linkedin_refresh_token_expires_at</source>
+                <target>LinkedIn savienojuma derīguma beigas</target>
+            </trans-unit>
+            <trans-unit id="VNIF16G">
+                <source>label.social_linkedin_token_expires_at</source>
+                <target>LinkedIn marķiera derīguma beigas</target>
+            </trans-unit>
+            <trans-unit id="Ijbvg0M">
+                <source>label.social_media_retention_days</source>
+                <target>Ierakstu multivides failu glabāšanas ilgums (dienas)</target>
+            </trans-unit>
+            <trans-unit id="5EmIqzw">
+                <source>label.social_meta_app_id</source>
+                <target>Meta lietotnes identifikators</target>
+            </trans-unit>
+            <trans-unit id="tU2YyQe">
+                <source>label.social_meta_app_secret</source>
+                <target>Meta lietotnes slepenā atslēga</target>
+            </trans-unit>
+            <trans-unit id="88Fds2N">
+                <source>label.social_meta_instagram_id</source>
+                <target>Instagram konts</target>
+            </trans-unit>
+            <trans-unit id="W31l07z">
+                <source>label.social_meta_instagram_username</source>
+                <target>Instagram konta nosaukums</target>
+            </trans-unit>
+            <trans-unit id="mfEfNnJ">
+                <source>label.social_meta_page_id</source>
+                <target>Facebook lapa</target>
+            </trans-unit>
+            <trans-unit id="nImbsSp">
+                <source>label.social_meta_page_name</source>
+                <target>Facebook lapas nosaukums</target>
+            </trans-unit>
+            <trans-unit id="q7doyNI">
+                <source>label.social_meta_page_token</source>
+                <target>Facebook lapas marķieris</target>
+            </trans-unit>
+            <trans-unit id="RruQ2jU">
+                <source>label.social_pinterest_access_token</source>
+                <target>Pinterest piekļuves marķieris</target>
+            </trans-unit>
+            <trans-unit id="9ctlrw9">
+                <source>label.social_pinterest_board_id</source>
+                <target>Pinterest dēlis</target>
+            </trans-unit>
+            <trans-unit id="JvWgqMq">
+                <source>label.social_pinterest_board_name</source>
+                <target>Pinterest dēļa nosaukums</target>
+            </trans-unit>
+            <trans-unit id="gfMTpV2">
+                <source>label.social_pinterest_client_id</source>
+                <target>Pinterest lietotnes Client ID</target>
+            </trans-unit>
+            <trans-unit id="q.6Gr0O">
+                <source>label.social_pinterest_client_secret</source>
+                <target>Pinterest lietotnes noslēpums</target>
+            </trans-unit>
+            <trans-unit id="is9XTiL">
+                <source>label.social_pinterest_refresh_token</source>
+                <target>Pinterest atsvaidzināšanas marķieris</target>
+            </trans-unit>
+            <trans-unit id="Oe0aDiG">
+                <source>label.social_pinterest_refresh_token_expires_at</source>
+                <target>Pinterest savienojuma derīguma beigas</target>
+            </trans-unit>
+            <trans-unit id="ev_6FUG">
+                <source>label.social_pinterest_sandbox</source>
+                <target>Pinterest izmēģinājumu vidē (sandbox)</target>
+            </trans-unit>
+            <trans-unit id="mEuSNqN">
+                <source>label.social_pinterest_token_expires_at</source>
+                <target>Pinterest marķiera derīguma beigas</target>
+            </trans-unit>
+            <trans-unit id="9ym1oNy">
+                <source>label.social_pinterest_username</source>
+                <target>Pinterest konts</target>
+            </trans-unit>
+            <trans-unit id="XYTOV4b">
+                <source>label.social_publish_template</source>
+                <target>Ierakstu teksts</target>
+            </trans-unit>
+            <trans-unit id="icVmnRG">
+                <source>label.social_series_ending_days</source>
+                <target>Ierakstu sērijas beigas: brīdināt (dienas iepriekš)</target>
+            </trans-unit>
+            <trans-unit id="fTG7nuq">
+                <source>label.social_tiktok_access_token</source>
+                <target>TikTok piekļuves marķieris</target>
+            </trans-unit>
+            <trans-unit id="opsLofJ">
+                <source>label.social_tiktok_client_key</source>
+                <target>TikTok lietotnes Client key</target>
+            </trans-unit>
+            <trans-unit id="VL51E21">
+                <source>label.social_tiktok_client_secret</source>
+                <target>TikTok lietotnes noslēpums</target>
+            </trans-unit>
+            <trans-unit id="IO60Y9P">
+                <source>label.social_tiktok_display_name</source>
+                <target>TikTok konts</target>
+            </trans-unit>
+            <trans-unit id="o.v6aUf">
+                <source>label.social_tiktok_open_id</source>
+                <target>TikTok konta identifikators</target>
+            </trans-unit>
+            <trans-unit id="GUBlYxo">
+                <source>label.social_tiktok_refresh_token</source>
+                <target>TikTok atsvaidzināšanas marķieris</target>
+            </trans-unit>
+            <trans-unit id="u35vYB5">
+                <source>label.social_tiktok_refresh_token_expires_at</source>
+                <target>TikTok savienojuma derīguma beigas</target>
+            </trans-unit>
+            <trans-unit id="Ee7LYIn">
+                <source>label.social_tiktok_token_expires_at</source>
+                <target>TikTok marķiera derīguma beigas</target>
+            </trans-unit>
+            <trans-unit id="xz.l018">
+                <source>label.social_youtube_channel_id</source>
+                <target>YouTube kanāla identifikators</target>
+            </trans-unit>
+            <trans-unit id="9oAMtMh">
+                <source>label.social_youtube_channel_title</source>
+                <target>YouTube kanāla nosaukums</target>
+            </trans-unit>
+            <trans-unit id="hQ4tTEu">
+                <source>label.social_youtube_made_for_kids</source>
+                <target>Bērniem paredzēti YouTube video</target>
+            </trans-unit>
+            <trans-unit id="RLCbNst">
+                <source>label.social_youtube_oauth_refresh_token</source>
+                <target>YouTube marķieris</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

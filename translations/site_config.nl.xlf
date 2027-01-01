@@ -20,7 +20,7 @@
             </trans-unit>
             <trans-unit id="4Q5pl6G">
                 <source>description.social_bluesky_oauth_session</source>
-                <target>Ingevuld door “Bluesky verbinden”, nooit met de hand. Maakt u dit leeg, dan wordt het account losgekoppeld.</target>
+                <target>Ingevuld door “Verbinden” op de tegel “Bluesky” van “Verbindingen”, nooit met de hand. Maakt u dit leeg, dan wordt het account losgekoppeld.</target>
             </trans-unit>
             <trans-unit id="r0wZwja">
                 <source>description.social_calendar_hour_end</source>
@@ -148,23 +148,23 @@
             </trans-unit>
             <trans-unit id="L9TwCh5">
                 <source>description.social_meta_instagram_id</source>
-                <target>Ingevuld door “Meta verbinden”: het professionele Instagram-account dat aan de pagina is gekoppeld.</target>
+                <target>Ingevuld door “Verbinden” op de tegel “Facebook en Instagram” van “Verbindingen”: het professionele Instagram-account dat aan de pagina is gekoppeld.</target>
             </trans-unit>
             <trans-unit id="JO8h3d6">
                 <source>description.social_meta_instagram_username</source>
-                <target>Ingevuld door “Meta verbinden”: de naam van het Instagram-account dat aan de pagina is gekoppeld, getoond bij “Verbindingen”.</target>
+                <target>Ingevuld door “Verbinden” op de tegel “Facebook en Instagram”: de naam van het Instagram-account dat aan de pagina is gekoppeld, getoond bij “Verbindingen”.</target>
             </trans-unit>
             <trans-unit id="u6Xslj2">
                 <source>description.social_meta_page_id</source>
-                <target>Ingevuld door “Meta verbinden”: de pagina waarop de berichten verschijnen. Bij het verbinden gekozen als het account meerdere pagina’s beheert.</target>
+                <target>Ingevuld door “Verbinden” op de tegel “Facebook en Instagram” van “Verbindingen”: de pagina waarop de berichten verschijnen. Bij het verbinden gekozen als het account meerdere pagina’s beheert.</target>
             </trans-unit>
             <trans-unit id="4scQM3r">
                 <source>description.social_meta_page_name</source>
-                <target>Ingevuld door “Meta verbinden”: de naam van de pagina, getoond bij “Verbindingen”.</target>
+                <target>Ingevuld door “Verbinden” op de tegel “Facebook en Instagram”: de naam van de pagina, getoond bij “Verbindingen”.</target>
             </trans-unit>
             <trans-unit id="_0D94rb">
                 <source>description.social_meta_page_token</source>
-                <target>Ingevuld door “Meta verbinden”. Het verloopt niet, behalve als het wachtwoord wijzigt of de app wordt verwijderd.</target>
+                <target>Ingevuld door “Verbinden” op de tegel “Facebook en Instagram” van “Verbindingen”. Het verloopt niet, behalve als het wachtwoord wijzigt of de app wordt verwijderd.</target>
             </trans-unit>
             <trans-unit id="Eg.B5hh">
                 <source>description.social_pinterest_access_token</source>

@@ -1,0 +1,2815 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="hr" datatype="plaintext" original="social.fr.xlf">
+        <body>
+            <trans-unit id="H7R6pn9">
+                <source>block.google_reviews</source>
+                <target>Google recenzije</target>
+            </trans-unit>
+            <trans-unit id="Zc6TsoF">
+                <source>block.google_reviews_description</source>
+                <target>Vrtuljak recenzija uvezenih iz Google poslovnog profila, s prosječnom ocjenom</target>
+            </trans-unit>
+            <trans-unit id="7SpI0nW">
+                <source>block.share_buttons_display</source>
+                <target>Gumbi za dijeljenje</target>
+            </trans-unit>
+            <trans-unit id="5psnf9R">
+                <source>block.share_buttons_display_description</source>
+                <target>Umeće gumbe za dijeljenje s nadzorne ploče</target>
+            </trans-unit>
+            <trans-unit id="frNa1k9">
+                <source>block.social_links</source>
+                <target>Društvene mreže</target>
+            </trans-unit>
+            <trans-unit id="LV_GO1c">
+                <source>block.social_links_description</source>
+                <target>Ikone društvenih mreža, svaka vodi na URL po vašem izboru</target>
+            </trans-unit>
+            <trans-unit id="Xdf5gBw">
+                <source>block.social_links_display</source>
+                <target>Društvene mreže</target>
+            </trans-unit>
+            <trans-unit id="v3cHlpZ">
+                <source>block.social_links_display_description</source>
+                <target>Umeće društvene mreže s nadzorne ploče, bez ponovnog postavljanja poveznica</target>
+            </trans-unit>
+            <trans-unit id="hc2yGuH">
+                <source>description.guided_project_social_bluesky_connect</source>
+                <target>Povežite web-mjesto sa svojim Bluesky računom, bez izrade aplikacije i bez unosa lozinke. Radi se jednom, a zatim ponovno ako je pristup povučen ili ako pločica javlja zastarjela dopuštenja.</target>
+            </trans-unit>
+            <trans-unit id="DmlLCtb">
+                <source>description.guided_project_social_calendar</source>
+                <target>Pogledajte svaku objavu na njezin datum i u njezino vrijeme te je premjestite povlačenjem.</target>
+            </trans-unit>
+            <trans-unit id="iWPxVLo">
+                <source>description.guided_project_social_comments_alert</source>
+                <target>Primajte poruku e-pošte kad vaše objave dobiju nove komentare, ondje gdje mreže same ne šalju obavijesti.</target>
+            </trans-unit>
+            <trans-unit id="Z4mtym8">
+                <source>description.guided_project_social_google_connect</source>
+                <target>Dio za agenciju: pristup kod Googlea, dva ključa i privola. Radi se jednom, a zatim ponovno kad se token opozove.</target>
+            </trans-unit>
+            <trans-unit id="VNxe2Mo">
+                <source>description.guided_project_social_google_reviews</source>
+                <target>Pročitajte što je stiglo s Googlea, odgovorite, sakrijte recenziju i postavite blok s recenzijama na stranicu.</target>
+            </trans-unit>
+            <trans-unit id="yD3qstr">
+                <source>description.guided_project_social_instagram_connect</source>
+                <target>Dio za agenciju, za račun koji Meta ne dopušta povezati sa Stranicom: Instagram postavke Meta aplikacije, njezina dva ključa i privola. Radi se jednom: pristup se zatim obnavlja svake noći.</target>
+            </trans-unit>
+            <trans-unit id="1Qxr9lg">
+                <source>description.guided_project_social_linkedin_connect</source>
+                <target>Dio za agenciju: LinkedIn aplikacija, njezina dva ključa i privola. Radi se jednom: na Stranici se pristup zatim sam obnavlja tijekom godine dana, a na profilu se treba ponovno povezati svakih 60 dana.</target>
+            </trans-unit>
+            <trans-unit id="FrDtWdT">
+                <source>description.guided_project_social_links</source>
+                <target>Jedan popis za cijelo web-mjesto, prikazan svugdje gdje je postavljen blok „Društvene mreže”</target>
+            </trans-unit>
+            <trans-unit id="WjNRnbT">
+                <source>description.guided_project_social_meta_connect</source>
+                <target>Dio za agenciju: Meta aplikacija, njezina dva ključa i privola. Radi se jednom, a zatim ponovno ako je pristup povučen.</target>
+            </trans-unit>
+            <trans-unit id="Vd8mLw7">
+                <source>description.guided_project_social_pinterest_connect</source>
+                <target>Dio za agenciju: Pinterest aplikacija, njezina dva ključa, privola i ploča. Radi se jednom: pristup se zatim sam obnavlja svake noći.</target>
+            </trans-unit>
+            <trans-unit id="osYKEjU">
+                <source>description.guided_project_social_posts</source>
+                <target>Vaše objave za društvene mreže: izradite niz ili pripremite jednu, pregledajte tekstove i medije, a zatim je odobrite ili pošaljite.</target>
+            </trans-unit>
+            <trans-unit id="eIR76HP">
+                <source>description.guided_project_social_series</source>
+                <target>Više skica odjednom, u pravilnoj učestalosti: odaberite učestalost, odakle dolaze tekstovi i mediji, a zatim izradite skice za pregled.</target>
+            </trans-unit>
+            <trans-unit id="GjyFwm5">
+                <source>description.guided_project_social_share_buttons</source>
+                <target>Odaberite mreže koje se nude posjetiteljima, njihov redoslijed i izgled</target>
+            </trans-unit>
+            <trans-unit id="vXJnSyN">
+                <source>description.guided_project_social_slots</source>
+                <target>Rasporedite termine web-mjesta u tjedan s njihovim uputama, povežite s njima nizove, zabilježite istaknute događaje u godini i ponovno rasporedite skice kad se neki termin pomakne.</target>
+            </trans-unit>
+            <trans-unit id="ot1_rRx">
+                <source>description.guided_project_social_tiktok_connect</source>
+                <target>Dio za agenciju: TikTok aplikacija, njezina dva ključa i privola. Radi se jednom: pristup se zatim sam obnavlja svake noći.</target>
+            </trans-unit>
+            <trans-unit id="IsHF91L">
+                <source>description.guided_project_social_youtube_connect</source>
+                <target>Dio za agenciju: Google OAuth klijent otvoren za YouTube, a zatim privola kanala. Radi se jednom.</target>
+            </trans-unit>
+            <trans-unit id="0CvXFm7">
+                <source>description.guided_step_social_bluesky_connect</source>
+                <target>Kliknite „Poveži” (ili „Ponovno poveži”) na pločici „Bluesky”, a zatim odobrite pristup na Blueskyju. Web-mjesto samo sprema sesiju.</target>
+            </trans-unit>
+            <trans-unit id="opsSET4">
+                <source>description.guided_step_social_bluesky_handle</source>
+                <target>Neobavezno, u konfiguraciji: potražite „social-bluesky-handle” i upišite identifikator računa, na primjer exemple.bsky.social, kako bi ga sljedeće povezivanje odmah ponudilo. Ako ostane prazno, račun se bira na stranici Blueskyja.</target>
+            </trans-unit>
+            <trans-unit id="pX_uYzK">
+                <source>description.guided_step_social_bluesky_outdated</source>
+                <target>Ako pločica „Bluesky” javlja zastarjela dopuštenja (podsjeća na to i poruka e-pošte) ili ako web-mjesto treba ponovno dijeliti objave, a to se dopuštenje traži samo pri novom povezivanju, ponovite korak povezivanja s „Ponovno poveži”.</target>
+            </trans-unit>
+            <trans-unit id="L8sqUEj">
+                <source>description.guided_step_social_calendar_drafts</source>
+                <target>„Skice za odobrenje” prikazuju sve nadolazeće objave do 5. dana sljedećeg mjeseca, iz svih nizova, dan po dan: pregledajte ih, a zatim odobrite odabrane ili sve odjednom.</target>
+            </trans-unit>
+            <trans-unit id="6i891bK">
+                <source>description.guided_step_social_calendar_feed</source>
+                <target>Rasklopite „Pretplata iz kalendara” i izradite tajnu adresu: zalijepljena u Outlook, Evolution ili Google kalendar ondje prikazuje planirane objave. Obnova adrese isključuje staru. Više web-mjesta objavljuje na istim računima? Zalijepite njihove adrese u „Kalendar: zajednička web-mjesta” na jednom od njih: njegov kalendar i kanal tada prikazuju sve.</target>
+            </trans-unit>
+            <trans-unit id="y3lKM_7">
+                <source>description.guided_step_social_calendar_move</source>
+                <target>Povucite objavu na neki nadolazeći sat u tjednu ili danu ili na neki nadolazeći dan u mjesecu, gdje zadržava svoje vrijeme: planira se za taj trenutak, a njezino se odobrenje ne mijenja.</target>
+            </trans-unit>
+            <trans-unit id="H0wxayG">
+                <source>description.guided_step_social_calendar_networks</source>
+                <target>Na ploči su označene povezane mreže na koje ide objava: označite ih ili im poništite oznaku, a zatim kliknite „Spremi mreže”; označena mreža dobiva svoj tekst. Kad objava negdje ode, njezine mreže ostaju kakve jesu.</target>
+            </trans-unit>
+            <trans-unit id="QikFj7G">
+                <source>description.guided_step_social_calendar_new</source>
+                <target>„Nova objava” otvara objavu za pisanje, planiranu za sljedećih četvrt sata. Dvostruki klik na neki nadolazeći sat u tjednu ili danu, ili na neki dan u mjesecu, otvara je izravno za taj trenutak.</target>
+            </trans-unit>
+            <trans-unit id="17dUjo3">
+                <source>description.guided_step_social_calendar_open</source>
+                <target>Tjedan objava: one koje su otišle i sve nadolazeće na svoj datum i u svoje vrijeme, crvene za odobrenje, zelene odobrene. „Dan” prikazuje samo jedan dan, a „Mjesec” cijeli mjesec; kliknite datum da biste otvorili taj dan. Prikazani sati podešavaju se u konfiguraciji.</target>
+            </trans-unit>
+            <trans-unit id="UA0SeWu">
+                <source>description.guided_step_social_calendar_panel</source>
+                <target>Kliknite objavu: njezina ploča mijenja datum i vrijeme, odobrava je ili vraća u skicu, odobrava odjednom cijeli njezin niz ili ga otvara za pregled objava jednu uz drugu, strelicama prelazi na prethodnu ili sljedeću objavu, mijenja redoslijed medija ili ih uklanja, ostavlja pojedini medij samo za jednu mrežu, jednim klikom povećava slike ili reproducira videozapise, dodaje medije s web-mjesta ili ispuštanjem datoteka, mijenja sadržaj, odmah ponovno šalje na mrežu koja ju je odbila, duplicira je za sljedeći dan ili je briše.</target>
+            </trans-unit>
+            <trans-unit id="DKossy4">
+                <source>description.guided_step_social_calendar_texts</source>
+                <target>Ploča prikazuje tekst za svaku mrežu: ispravite ga na licu mjesta, a zatim kliknite „Spremi tekstove”; već objavljeni tekst ostaje samo za čitanje. „Cijeli zaslon” otvara cijelu objavu, radi zajedničkog teksta ili preoblikovanja.</target>
+            </trans-unit>
+            <trans-unit id="uqOW6UK">
+                <source>description.guided_step_social_comments_days</source>
+                <target>U konfiguraciji potražite „social-comments-alert-days” i upišite broj dana tijekom kojih se objava prati. Uz 0 se ništa ne prati.</target>
+            </trans-unit>
+            <trans-unit id="LxI8f0T">
+                <source>description.guided_step_social_comments_email</source>
+                <target>Svaka tri sata web-mjesto čita komentare na Blueskyju, Instagramu i YouTubeu i na „email-to” šalje jednu poruku e-pošte, koja navodi svaki novi komentar s njegovom adresom, radi odgovora ili brisanja, i adresu njegove objave. LinkedIn i Facebook već sami šalju obavijesti.</target>
+            </trans-unit>
+            <trans-unit id="hLyq6N2">
+                <source>description.guided_step_social_connections_open</source>
+                <target>Zaslon „Povezani računi” u izborniku „Društvene mreže” na bočnoj traci: svaka mreža ondje ima svoju pločicu s njezinim stanjem, računima do kojih dopire (otvaraju se na mreži jednim klikom) i gumbom „Poveži”.</target>
+            </trans-unit>
+            <trans-unit id="Q2.88W1">
+                <source>description.guided_step_social_google_connect</source>
+                <target>Kliknite „Poveži” na pločici „Google poslovni profil”, a zatim odobrite pristup Google računom koji je vlasnik profila. Web-mjesto samo sprema token, račun i profil.</target>
+            </trans-unit>
+            <trans-unit id="XzEU5fT">
+                <source>description.guided_step_social_google_credentials</source>
+                <target>Potražite „social-google-oauth-client-id” i „social-google-oauth-client-secret” na popisu i zalijepite dvije vrijednosti preuzete iz konzole Google Cloud. Tajni ključ prikazuje se samo uz gumb „Prikaži osjetljive podatke”. Token, račun i profil popunjavaju se sami u sljedećem koraku.</target>
+            </trans-unit>
+            <trans-unit id="RJQ_vuA">
+                <source>description.guided_step_social_google_display</source>
+                <target>Na željenu stranicu dodajte blok „Google recenzije”: vrtuljak prikazanih recenzija s prosječnom ocjenom i poveznicom na Google poslovni profil. Ako nema recenzija za prikaz, ne pojavljuje se. Gumb „sakrij” na njegovoj traci uklanja ga sa stranice.</target>
+            </trans-unit>
+            <trans-unit id="a8hhPTh">
+                <source>description.guided_step_social_google_hide</source>
+                <target>Prekidač Prikazano u retku jednim klikom skriva recenziju na web-mjestu ili je ponovno prikazuje. Skrivena recenzija ostaje skrivena: noćni je uvoz ne objavljuje ponovno. Blok navodi da recenzije dolaze s Googlea i upućuje na sve ostale.</target>
+            </trans-unit>
+            <trans-unit id="ae2tGGD">
+                <source>description.guided_step_social_google_posts</source>
+                <target>Google poslovni profil pridružuje se mrežama objave, ali se nikad ne označava sam: označite ga za objave koje su važne (novost, ponuda, događaj), otprilike jednu tjedno. Tekst odlazi bez poveznice, a gumb „Saznajte više” vodi na stranicu.</target>
+            </trans-unit>
+            <trans-unit id="6xgYazB">
+                <source>description.guided_step_social_google_prerequisites</source>
+                <target>Ovaj prvi dio odvija se kod Googlea i traje 7 do 10 radnih dana: pristup API-ju Business Profile, a zatim objava OAuth aplikacije. Postupak u pomoći „Prikaz Google recenzija vaše tvrtke” daje poveznice i točan redoslijed. Vratite se ovamo kad pristup bude odobren.</target>
+            </trans-unit>
+            <trans-unit id="cFM7OuY">
+                <source>description.guided_step_social_google_reply</source>
+                <target>Gumb u obliku strelice otvara javni odgovor, koji odlazi na Google čim ga spremite. Tekst i ocjena recenzije pripadaju njezinu autoru: ne mogu se ni mijenjati ni brisati. Uvredljiva recenzija prijavljuje se Googleu.</target>
+            </trans-unit>
+            <trans-unit id="pu1hp1o">
+                <source>description.guided_step_social_google_reviews</source>
+                <target>Sve recenzije web-mjesta, bez obzira na platformu. One s Googlea stižu same svake noći: popis ostaje prazan dok se ne izvrši prva sinkronizacija.</target>
+            </trans-unit>
+            <trans-unit id="r_RYin.">
+                <source>description.guided_step_social_google_sync</source>
+                <target>Recenzije stižu same svake noći jer zadatak „c975l:social:reviews:sync” zakazuje sam bundle. Ostaje jedan neobavezni ključ, „social-google-listing-url”: javna adresa profila, koja se preuzima u strukturirane podatke web-mjesta.</target>
+            </trans-unit>
+            <trans-unit id="QOWDZgK">
+                <source>description.guided_step_social_instagram_connect</source>
+                <target>Kliknite „Poveži” na pločici „Instagram bez Stranice”, a zatim se prijavite računom koji objavljuje i odobrite pristup. Web-mjesto samo sprema token i račun te odsad ondje objavljuje.</target>
+            </trans-unit>
+            <trans-unit id="2ldAs97">
+                <source>description.guided_step_social_instagram_credentials</source>
+                <target>Potražite „social-instagram-app-id” i „social-instagram-app-secret” na popisu te zalijepite ID i tajni ključ Instagram aplikacije. Tajni ključ prikazuje se samo uz gumb „Prikaži osjetljive podatke”. Pločica „Instagram bez Stranice” pojavljuje se na zaslonu „Povezani računi” tek kad su oba ključa upisana. Token i račun popunit će se u sljedećem koraku.</target>
+            </trans-unit>
+            <trans-unit id="sP4YKFK">
+                <source>description.guided_step_social_instagram_prerequisites</source>
+                <target>Ovaj se dio odvija na developers.facebook.com, u Meta aplikaciji, pod „Postavljanje API-ja s prijavom putem Instagrama”: dodajte dopuštenja instagram_business_basic, instagram_business_content_publish i instagram_business_manage_comments, kao URI za preusmjeravanje navedite adresu web-mjesta iza koje slijedi „/social/instagram/callback”, a zatim pozovite račun kao Instagram testera i prihvatite pozivnicu u postavkama Instagrama „Aplikacije i web-mjesta”. Vratite se ovamo s ID-jem i tajnim ključem Instagram aplikacije.</target>
+            </trans-unit>
+            <trans-unit id="2BLT8wV">
+                <source>description.guided_step_social_linkedin_connect</source>
+                <target>Kliknite „Poveži profil” na pločici „LinkedIn” ili, uz aplikaciju za Stranicu, „Poveži Stranicu”, a zatim odobrite pristup odgovarajućim LinkedIn računom. Web-mjesto samo sprema token, člana i, ako je potrebno, Stranicu, koja se bira na sljedećem zaslonu kad račun upravlja s više njih.</target>
+            </trans-unit>
+            <trans-unit id="w.Eq8PT">
+                <source>description.guided_step_social_linkedin_credentials</source>
+                <target>Potražite „social-linkedin-client-id” i „social-linkedin-client-secret” na popisu i zalijepite dvije vrijednosti iz aplikacije. Tajni ključ prikazuje se samo uz gumb „Prikaži osjetljive podatke”. Token i račun popunjavaju se sami u sljedećem koraku.</target>
+            </trans-unit>
+            <trans-unit id="h8ze_vb">
+                <source>description.guided_step_social_linkedin_prerequisites</source>
+                <target>Ovaj se dio odvija na linkedin.com/developers: izradite aplikaciju povezanu s LinkedIn Stranicom kojom upravljate, dodajte joj proizvode „Share on LinkedIn” i „Sign In with LinkedIn using OpenID Connect” te kao adresu za preusmjeravanje navedite adresu web-mjesta iza koje slijedi „/social/linkedin/callback”. Za objavljivanje na Stranici umjesto na profilu izradite zasebnu aplikaciju samo s proizvodom „Community Management API”, koji LinkedIn odobrava nakon pregleda zahtjeva. Vratite se ovamo s identifikatorom i tajnim ključem aplikacije.</target>
+            </trans-unit>
+            <trans-unit id="vgXH0gX">
+                <source>description.guided_step_social_links_display_label</source>
+                <target>Ako nije označeno, čitači zaslona i dalje čitaju naziv: nestaje sa zaslona, ali nikad iz pristupačnosti.</target>
+            </trans-unit>
+            <trans-unit id="TOBz.H3">
+                <source>description.guided_step_social_links_edit</source>
+                <target>Izradite ga ako još ne postoji, a inače ga otvorite: samo je jedan za cijelo web-mjesto.</target>
+            </trans-unit>
+            <trans-unit id="ajiJRR8">
+                <source>description.guided_step_social_links_entries</source>
+                <target>Jedan redak po mreži: njezina ikona, adresa vaše stranice na toj mreži i oznaka ako želite zamijeniti naziv mreže. Povucite redak za ručicu da biste promijenili redoslijed prikaza.</target>
+            </trans-unit>
+            <trans-unit id="CbQbxws">
+                <source>description.guided_step_social_links_icon_style</source>
+                <target>Samo ikona, obojena značka u bojama mreže, prsten koji se ispunjava pri prelasku mišem ili samo tekst bez ikone. Pregled odmah ispod prikazuje rezultat.</target>
+            </trans-unit>
+            <trans-unit id="XKnrijD">
+                <source>description.guided_step_social_links_intro</source>
+                <target>Neobavezno: redak iznad ikona koji poziva na praćenje. Ako ostane prazan, ne prikazuje se ništa.</target>
+            </trans-unit>
+            <trans-unit id="IiZiN6F">
+                <source>description.guided_step_social_links_open</source>
+                <target>Vaše mreže nisu sadržaj stranice: upisuju se jednom ovdje, a web-mjesto ih preuzima svugdje.</target>
+            </trans-unit>
+            <trans-unit id="qTr5m1O">
+                <source>description.guided_step_social_links_place</source>
+                <target>Dodajte blok „Društvene mreže” na stranicu ili u podnožje: prikazuje ovaj popis, gdje god se nalazio.</target>
+            </trans-unit>
+            <trans-unit id="a4QkcYj">
+                <source>description.guided_step_social_meta_connect</source>
+                <target>Kliknite „Poveži” na pločici „Facebook i Instagram”, a zatim odobrite pristup Facebook računom koji upravlja Stranicom, uz označavanje Stranice i njezina Instagram računa pod „Uredi pristup”. Ako račun upravlja s više Stranica, web-mjesto zatim pita koju odabrati. Samo sprema Stranicu, njezin token i Instagram račun, koji se potom prikazuju na pločici pod svojim nazivima.</target>
+            </trans-unit>
+            <trans-unit id="0xEpiaR">
+                <source>description.guided_step_social_meta_credentials</source>
+                <target>Potražite „social-meta-app-id” i „social-meta-app-secret” na popisu i zalijepite dvije vrijednosti iz aplikacije. Tajni ključ prikazuje se samo uz gumb „Prikaži osjetljive podatke”. Token i Instagram račun popunjavaju se sami u sljedećem koraku.</target>
+            </trans-unit>
+            <trans-unit id="JCFGCmV">
+                <source>description.guided_step_social_meta_prerequisites</source>
+                <target>Ovaj se dio odvija na developers.facebook.com: izradite aplikaciju, dodajte joj prijavu putem Facebooka s adresom za preusmjeravanje koja je adresa web-mjesta iza koje slijedi „/social/meta/callback” i ostavite je u razvojnom načinu rada. Stranica mora biti povezana s profesionalnim Instagram računom. Vratite se ovamo s identifikatorom i tajnim ključem aplikacije.</target>
+            </trans-unit>
+            <trans-unit id="r5uBYQS">
+                <source>description.guided_step_social_pinterest_board</source>
+                <target>Na zaslonu koji se otvara nakon odobrenja kliknite „Odaberi ovu ploču” ispod one na koju idu pinovi. Ako postoji samo jedna javna ploča, odabire se sama. Ako nema javne ploče, najprije je izradite na Pinterestu. Ako je kasnije želite promijeniti, gumb „Odaberi Pinterest ploču” na pločici vraća vas ovamo.</target>
+            </trans-unit>
+            <trans-unit id="OBOzS8E">
+                <source>description.guided_step_social_pinterest_connect</source>
+                <target>Kliknite „Poveži” na pločici „Pinterest”, a zatim odobrite pristup poslovnim računom koji dodaje pinove. Web-mjesto samo sprema tokene i račun, a zatim preuzima ploču ako postoji samo jedna.</target>
+            </trans-unit>
+            <trans-unit id="R_0tjWV">
+                <source>description.guided_step_social_pinterest_credentials</source>
+                <target>Potražite „social-pinterest-client-id” i „social-pinterest-client-secret” na popisu i zalijepite App ID i App secret key. Tajni ključ prikazuje se samo uz gumb „Prikaži osjetljive podatke”. Tokeni, račun i ploča popunjavaju se sami u sljedećim koracima.</target>
+            </trans-unit>
+            <trans-unit id="08tI43H">
+                <source>description.guided_step_social_pinterest_prerequisites</source>
+                <target>Ovaj se dio odvija na developers.pinterest.com, s poslovnim Pinterest računom: izradite aplikaciju i kao adresu za preusmjeravanje navedite adresu web-mjesta iza koje slijedi „/social/pinterest/callback”. Uz probni pristup prolaze samo pinovi računa koji je vlasnik aplikacije, vidljivi samo njemu; pristup Standard zatim se traži uz demo videozapis. Vratite se ovamo s App ID i App secret key.</target>
+            </trans-unit>
+            <trans-unit id="2_2asy8">
+                <source>description.guided_step_social_posts_approve</source>
+                <target>Vratite se na kalendar i ponovno otvorite objavu: „Odobri” na njezinoj ploči predaje je planiranom trenutku, pa će otići sama umjesto da se pošalje odmah. „Skice za odobrenje” odobravaju više njih zajedno. Na skicu vas svako jutro podsjeća poruka e-pošte, od dva dana prije pa sve do odobrenja.</target>
+            </trans-unit>
+            <trans-unit id="cJ_J6x4">
+                <source>description.guided_step_social_posts_change_content</source>
+                <target>Za objavu pripremljenu s web-mjesta „Promijeni sadržaj” uzima drugu fotografiju: ponovno izvučenu iz iste galerije ili odabranu među onima koje su još slobodne. Njezini se tekstovi za nju ponovno pišu.</target>
+            </trans-unit>
+            <trans-unit id="hq1t6co">
+                <source>description.guided_step_social_posts_edit</source>
+                <target>Kliknite objavu, a zatim „Cijeli zaslon” na njezinoj ploči: jedan tekst po mreži, svaki ograničen na duljinu koju ta mreža prihvaća, ispod fotografija ili videozapisa koji idu s njim.</target>
+            </trans-unit>
+            <trans-unit id="xXIWC.O">
+                <source>description.guided_step_social_posts_open</source>
+                <target>Svaka objava ima svoje mjesto u kalendaru, na svoj datum i u svoje vrijeme. Skice, označene crvenom bojom, čekaju vaš pregled, a zatim vaše odobrenje.</target>
+            </trans-unit>
+            <trans-unit id="hc6ecvb">
+                <source>description.guided_step_social_posts_prepare</source>
+                <target>„S adrese” priprema skicu od bilo koje stranice, ovog ili drugog web-mjesta, prema njezinim Open Graph oznakama, za odabrani datum.</target>
+            </trans-unit>
+            <trans-unit id="SvQRq5R">
+                <source>description.guided_step_social_posts_publish</source>
+                <target>„Objavi” na ploči objave odmah je šalje na svaku mrežu koja je još nije primila. Mreža koja odbije zadržava poruku o pogrešci, a „Objavi” pokušava ponovno.</target>
+            </trans-unit>
+            <trans-unit id="QWFdKJe">
+                <source>description.guided_step_social_posts_series</source>
+                <target>Priprema više skica odjednom, svaki dan, tjedan ili mjesec: isti tekst, tekstovi koje AI piše prema uputi ili sljedeći sadržaji web-mjesta. Zatim se pregledavaju i odobravaju, jedna po jedna ili zajedno.</target>
+            </trans-unit>
+            <trans-unit id="6zlzogz">
+                <source>description.guided_step_social_posts_youtube_options</source>
+                <target>YouTube za svaki videozapis pita je li napravljen za djecu. Na zaslonu objave koja ide na YouTube blok „Izbor za YouTube” slijedi postavku web-mjesta, osim ako ovdje odgovorite drukčije: kanal za djecu tako se u pojedinom videozapisu može obratiti roditeljima. Videozapis namijenjen djeci ostaje „napravljen za djecu”.</target>
+            </trans-unit>
+            <trans-unit id="OFmbv9e">
+                <source>description.guided_step_social_series_approve_picked</source>
+                <target>Sve su skice u početku označene: poništite oznaku onima koje trebaju ostati skice, a zatim „Odobri odabrano” odobrava ostale zajedno, svaku u njezino vrijeme. „Odaberi sve” označava ih sve ili im poništava oznaku.</target>
+            </trans-unit>
+            <trans-unit id="hdT6lTG">
+                <source>description.guided_step_social_series_delete</source>
+                <target>„Izbriši niz” na vrhu njegove stranice otkazuje objave koje još nisu otišle i zadržava one koje jesu, izvan niza, nakon potvrde.</target>
+            </trans-unit>
+            <trans-unit id="T.dB46C">
+                <source>description.guided_step_social_series_ended</source>
+                <target>Završeni niz napušta popis aktivnih nizova: „Završeni nizovi”, sklopljeni na stranici niza, čuvaju ga s datumom završetka, za ponovno čitanje, produljenje ili brisanje.</target>
+            </trans-unit>
+            <trans-unit id="Sr07Dp3">
+                <source>description.guided_step_social_series_frequency</source>
+                <target>Jedna skica svakih N dana (1 svaki dan, 2 svaki drugi dan, 7 svaki tjedan), određenim danima u tjednu ili svaki mjesec, od odabranog trenutka.</target>
+            </trans-unit>
+            <trans-unit id="lAe7DDv">
+                <source>description.guided_step_social_series_generate</source>
+                <target>Skice su izrađene i kalendar se otvara na prvoj: pregledajte ih, a zatim ih odobrite jednu po jednu ili sve odjednom s „Odobri niz” na ploči bilo koje od njih.</target>
+            </trans-unit>
+            <trans-unit id="3sBXLnS">
+                <source>description.guided_step_social_series_mode</source>
+                <target>Isti tekst za sve, tekstovi koje AI piše prema uputi ili sljedeći sadržaji web-mjesta, svaki s vlastitim tekstom.</target>
+            </trans-unit>
+            <trans-unit id="9.bO7zc">
+                <source>description.guided_step_social_series_open</source>
+                <target>Zaslon niza, koji „Izradi niz” otvara i iz kalendara: koliko skica, od kada i na kojim mrežama.</target>
+            </trans-unit>
+            <trans-unit id="bP6r1Lp">
+                <source>description.guided_step_social_series_open_panel</source>
+                <target>Kliknite sliku ili naslov objave: ploča kalendara otvara se na stranici niza, njezine strelice prelaze na prethodnu ili sljedeću objavu, a „Odobri” odmah otvara sljedeću skicu za pregled. Što se ondje promijeni, odmah se vidi na njezinoj kartici.</target>
+            </trans-unit>
+            <trans-unit id="YQtvut9">
+                <source>description.guided_step_social_series_prolong</source>
+                <target>Poruka e-pošte upozorava kad se niz bliži kraju. „Produži niz”, na vrhu njegove stranice („Prikaži niz” na ploči neke od njegovih objava) ili na zaslonu objave, izrađuje ih još toliko u nastavku, istom učestalošću - od danas ako je niz već neko vrijeme završen, nikad u prošlosti.</target>
+            </trans-unit>
+            <trans-unit id="1LrVmDy">
+                <source>description.guided_step_social_series_review</source>
+                <target>„Nizovi” na vrhu kalendara ili „Prikaži niz” na ploči neke od njegovih objava prikazuju sve nadolazeće objave niza jednu uz drugu: odobrite ih jednu po jednu, označite mrežu ili joj poništite oznaku na njezinoj znački, reproducirajte videozapis jednim klikom. Objava bez slike na to upozorava. Filtri odvajaju one za odobrenje od odobrenih.</target>
+            </trans-unit>
+            <trans-unit id="i3T88kV">
+                <source>description.guided_step_social_share_buttons_anchor</source>
+                <target>Neobavezno: kratak identifikator („dijeljenje”) kako bi stavka izbornika mogla voditi izravno na traku. Bez sidra do nje se i dalje dolazi pomicanjem stranice.</target>
+            </trans-unit>
+            <trans-unit id="qRGp6fm">
+                <source>description.guided_step_social_share_buttons_check</source>
+                <target>Otvorite bilo koju objavljenu stranicu: gumbi su ondje, s izgledom koji ste im upravo dali. Kad mišem prijeđete preko trake, gumb vas vraća izravno ovamo.</target>
+            </trans-unit>
+            <trans-unit id="XoOi0Jd">
+                <source>description.guided_step_social_share_buttons_display_intro</source>
+                <target>Redak „podijelite ovu stranicu” iznad gumba: njegov je tekst onaj web-mjesta, ovdje se podešava samo njegov prikaz.</target>
+            </trans-unit>
+            <trans-unit id="dcxhtln">
+                <source>description.guided_step_social_share_buttons_edit</source>
+                <target>Izradite ih ako još ne postoje, a inače ih otvorite: samo je jedan skup za cijelo web-mjesto.</target>
+            </trans-unit>
+            <trans-unit id="k0_UuQi">
+                <source>description.guided_step_social_share_buttons_fill</source>
+                <target>Pregled odmah ispod ažurira se pri svakoj promjeni, čak i prije spremanja.</target>
+            </trans-unit>
+            <trans-unit id="XwJ3XNI">
+                <source>description.guided_step_social_share_buttons_networks</source>
+                <target>Označite one koje želite i povucite ih: redoslijed popisa jest redoslijed prikaza.</target>
+            </trans-unit>
+            <trans-unit id="LxtX23p">
+                <source>description.guided_step_social_share_buttons_open</source>
+                <target>Gumbi za dijeljenje prikazuju se na vašim stranicama: ovdje se podešava koji su to gumbi i kako izgledaju. Ako upozorenje javlja da su isključeni, najprije ih ponovno uključite.</target>
+            </trans-unit>
+            <trans-unit id="bRoisnG">
+                <source>description.guided_step_social_share_buttons_shape</source>
+                <target>Širok, četvrtast ili okrugao gumb: to je prostor koji gumbi zauzimaju ispod vaših stranica.</target>
+            </trans-unit>
+            <trans-unit id="w9By57C">
+                <source>description.guided_step_social_slots_highlights</source>
+                <target>Rasklopite „Istaknuti događaji”, a zatim kliknite „Dodaj istaknuti događaj”. Istaknuti događaj važan je datum, jednokratan ili svake godine, s onim što treba objaviti: plan nadolazećih dana upozorava na njega sve dok nema objavu.</target>
+            </trans-unit>
+            <trans-unit id="H2E3UgN">
+                <source>description.guided_step_social_slots_instructions</source>
+                <target>Uputa govori što odlazi u tom terminu, odakle dolazi sadržaj i kako je napravljen: nju ponovno čitate prije planiranja mjeseca.</target>
+            </trans-unit>
+            <trans-unit id="Yaw_48M">
+                <source>description.guided_step_social_slots_new</source>
+                <target>Kliknite „Novi termin”, a zatim mu dajte naziv, učestalost (svaki tjedan, svaki drugi tjedan, jednom mjesečno prema rednom broju dana ili na stalan datum) i vrijeme u koracima od četvrt sata.</target>
+            </trans-unit>
+            <trans-unit id="sJEZ3fW">
+                <source>description.guided_step_social_slots_open</source>
+                <target>Svaki je termin smješten pod svoj dan, u svoje vrijeme; termin koji pada u istu minutu kao neki drugi označen je crvenom bojom.</target>
+            </trans-unit>
+            <trans-unit id="lzMAB3p">
+                <source>description.guided_step_social_slots_relay</source>
+                <target>Nakon pomicanja termina „Ponovno rasporedi skice” vraća nadolazeće skice niza na njegove termine; odobrena objava ostaje gdje jest.</target>
+            </trans-unit>
+            <trans-unit id="uUlopHU">
+                <source>description.guided_step_social_slots_series</source>
+                <target>Niz povezan sa svojim terminima produžuje se na njima. Za uvezenu datoteku terminu umjesto toga dajte ključ: datoteka ga navodi samo uz datum.</target>
+            </trans-unit>
+            <trans-unit id="UmUOu7_">
+                <source>description.guided_step_social_tiktok_connect</source>
+                <target>Kliknite „Poveži” na pločici „TikTok”, a zatim odobrite pristup računom koji objavljuje. Web-mjesto samo sprema tokene i naziv računa.</target>
+            </trans-unit>
+            <trans-unit id="X4u3z5G">
+                <source>description.guided_step_social_tiktok_credentials</source>
+                <target>Potražite „social-tiktok-client-key” i „social-tiktok-client-secret” na popisu i zalijepite Client key i Client secret, one iz sandboxa dok aplikacija ne prođe provjeru. Tajni ključ prikazuje se samo uz gumb „Prikaži osjetljive podatke”. Tokeni i račun popunjavaju se sami u sljedećem koraku.</target>
+            </trans-unit>
+            <trans-unit id="0Gnq4vD">
+                <source>description.guided_step_social_tiktok_options</source>
+                <target>TikTok traži svoje izbore za svaku objavu: na zaslonu objave koja ide na TikTok blok „Izbor za TikTok” navodi račun, tko može vidjeti videozapis, dopuštene interakcije, otkrivanje komercijalnog sadržaja i privolu. Objava se bez njih ne može odobriti. Videozapis se mora posluživati s domene potvrđene u aplikaciji.</target>
+            </trans-unit>
+            <trans-unit id="253geAg">
+                <source>description.guided_step_social_tiktok_prerequisites</source>
+                <target>Ovaj se dio odvija na developers.tiktok.com: izradite aplikaciju s proizvodima Login Kit i Content Posting API (uz uključenu izravnu objavu), kao adresu za preusmjeravanje navedite adresu web-mjesta iza koje slijedi „/social/tiktok/callback” i potvrdite domenu web-mjesta, s koje TikTok preuzima videozapise. Dok TikTok ne provjeri aplikaciju, sve se odvija u njezinu sandboxu: račun koji objavljuje ondje se dodaje kao testni korisnik i postavlja kao privatan, a njegovi videozapisi ostaju privatni. Vratite se ovamo s ključem i tajnim ključem.</target>
+            </trans-unit>
+            <trans-unit id="2LBFP3E">
+                <source>description.guided_step_social_youtube_connect</source>
+                <target>Kliknite „Poveži” na pločici „YouTube”, odaberite račun kojem pripada kanal (kanal brenda bira se na Googleovu popisu), a zatim odobrite pristup. Pločica nakon toga prikazuje naziv kanala: provjerite je li pravi.</target>
+            </trans-unit>
+            <trans-unit id="WMePrm1">
+                <source>description.guided_step_social_youtube_credentials</source>
+                <target>Ako to već nije učinjeno za Google poslovni profil, zalijepite dvije vrijednosti klijenta u „social-google-oauth-client-id” i „social-google-oauth-client-secret”. Za dječji kanal označite „social-youtube-made-for-kids”. Token i kanal popunjavaju se sami u sljedećem koraku.</target>
+            </trans-unit>
+            <trans-unit id="7jaXTbn">
+                <source>description.guided_step_social_youtube_prerequisites</source>
+                <target>Ovaj se dio odvija na console.cloud.google.com, u projektu Google OAuth klijenta (onom za Google poslovni profil ili novom): uključite „YouTube Data API v3”, na zaslon za privolu dodajte opsege youtube.upload, youtube.readonly i youtube.force-ssl i prebacite ga u stanje „U produkciji”, a zatim u OAuth klijentu navedite adresu web-mjesta iza koje slijedi „/social/youtube/callback”.</target>
+            </trans-unit>
+            <trans-unit id="yuPeBS_">
+                <source>description.social_drafts_due</source>
+                <target>Skica ne odlazi sama: odobrite je prije njezina vremena. Prva: „%title%”, %time%.</target>
+            </trans-unit>
+            <trans-unit id="SPQyqak">
+                <source>email.social_bluesky_reminder_body</source>
+                <target>Bluesky sada traži dopuštenja koja povezivanje web-mjesta nije dobilo (na primjer za slanje videozapisa): objave kojima su potrebna ondje se odbijaju. Kliknite „Ponovno poveži” na pločici Bluesky na zaslonu „Povezani računi” i prihvatite novu privolu:</target>
+            </trans-unit>
+            <trans-unit id="StIQtBJ">
+                <source>email.social_bluesky_reminder_subject</source>
+                <target>Ponovno povežite Bluesky</target>
+            </trans-unit>
+            <trans-unit id="08Si0qd">
+                <source>email.social_comments_body</source>
+                <target>Novi komentari čekaju odgovor. Adresa komentara otvara ga radi odgovora ili brisanja, a gumb otvara njegovu objavu:</target>
+            </trans-unit>
+            <trans-unit id="eJCBQmL">
+                <source>email.social_comments_quote</source>
+                <target>„%text%”</target>
+            </trans-unit>
+            <trans-unit id="9p8rLGp">
+                <source>email.social_comments_subject</source>
+                <target>Broj novih komentara na vašim objavama: %count%</target>
+            </trans-unit>
+            <trans-unit id="D.UQAAl">
+                <source>email.social_comments_unread</source>
+                <target>Tekst nije pročitan: ponovno povežite ovu mrežu na zaslonu „Povezani računi” kako bi se ovdje navodio:</target>
+            </trans-unit>
+            <trans-unit id="h2bpfmG">
+                <source>email.social_drafts_reminder_body</source>
+                <target>Ove su objave planirane do prekosutra, ali još čekaju vaše odobrenje na navedenim mrežama: skica nikad ne odlazi sama. Poveznica svake objave otvara njezinu ploču u kalendaru:</target>
+            </trans-unit>
+            <trans-unit id="V15sv54">
+                <source>email.social_drafts_reminder_subject</source>
+                <target>Broj skica objava koje treba odobriti do prekosutra: %count%</target>
+            </trans-unit>
+            <trans-unit id="jdGTNCS">
+                <source>email.social_instagram_refresh_failed_body</source>
+                <target>Instagram je odbio obnoviti pristup web-mjesta (%error%). Kad token istekne, ondje više ništa neće odlaziti dok se račun ponovno ne poveže na zaslonu „Povezani računi”:</target>
+            </trans-unit>
+            <trans-unit id="2Eb1h7d">
+                <source>email.social_instagram_refresh_failed_subject</source>
+                <target>Ponovno povežite Instagram</target>
+            </trans-unit>
+            <trans-unit id="fcDzyeM">
+                <source>email.social_linkedin_reminder_body</source>
+                <target>Pristup web-mjesta LinkedInu istječe %date%. Nakon tog datuma ondje više ništa ne odlazi. Na pločici LinkedIn na zaslonu „Povezani računi” kliknite „Poveži profil” ili „Poveži Stranicu”, ovisno o računu na kojem web-mjesto objavljuje:</target>
+            </trans-unit>
+            <trans-unit id="D5AHhy9">
+                <source>email.social_linkedin_reminder_subject</source>
+                <target>Ponovno povežite LinkedIn prije %date%</target>
+            </trans-unit>
+            <trans-unit id="qmfkMYq">
+                <source>email.social_pinterest_refresh_failed_body</source>
+                <target>Pinterest je odbio obnoviti pristup web-mjesta (%error%). Nijedan se pin ne dodaje dok se račun ponovno ne poveže na zaslonu „Povezani računi”:</target>
+            </trans-unit>
+            <trans-unit id="Z4dMkeM">
+                <source>email.social_pinterest_refresh_failed_subject</source>
+                <target>Ponovno povežite Pinterest</target>
+            </trans-unit>
+            <trans-unit id="Zcn3ppA">
+                <source>email.social_post_comment_failed</source>
+                <target>objava je otišla, ali je njezin prvi komentar odbijen (%error%): ponovno će se poslati samo komentar</target>
+            </trans-unit>
+            <trans-unit id="nVJ6Jbx">
+                <source>email.social_post_failed_body</source>
+                <target>Jedna je mreža odbila ove objave u njihovo vrijeme. Otvorite poveznicu da biste vidjeli razlog i ponovno ih poslali ili ih najprije ispravili:</target>
+            </trans-unit>
+            <trans-unit id="fKPJ625">
+                <source>email.social_post_failed_subject</source>
+                <target>Broj objava koje je mreža odbila: %count%</target>
+            </trans-unit>
+            <trans-unit id="cEP13_X">
+                <source>email.social_post_reshare_failed</source>
+                <target>objava je otišla, ali je njezino ponovno dijeljenje na vašem profilu odbijeno (%error%): ponovit će se samo dijeljenje</target>
+            </trans-unit>
+            <trans-unit id="VNA_ep4">
+                <source>email.social_post_story_failed</source>
+                <target>objava je otišla, ali je njezina priča odbijena (%error%): ponovno će se poslati samo priča</target>
+            </trans-unit>
+            <trans-unit id="fFRxt4W">
+                <source>email.social_series_ending_body</source>
+                <target>Ovi nizovi dolaze do posljednje objave. Poveznica svakog od njih otvara njegovu stranicu, na kojoj „Produži niz” nastavlja s istim postavkama:</target>
+            </trans-unit>
+            <trans-unit id="cV8_CqX">
+                <source>email.social_series_ending_import</source>
+                <target>uvezene skice: pripremite sljedeće</target>
+            </trans-unit>
+            <trans-unit id="KWHHNzs">
+                <source>email.social_series_ending_subject</source>
+                <target>Broj nizova objava koji uskoro završavaju: %count%</target>
+            </trans-unit>
+            <trans-unit id="Coi_ugY">
+                <source>email.social_tiktok_refresh_failed_body</source>
+                <target>TikTok je odbio obnoviti pristup web-mjesta (%error%). Na TikToku se više ništa ne objavljuje dok se račun ponovno ne poveže na zaslonu „Povezani računi”:</target>
+            </trans-unit>
+            <trans-unit id="9z3Zlp2">
+                <source>email.social_tiktok_refresh_failed_subject</source>
+                <target>Ponovno povežite TikTok</target>
+            </trans-unit>
+            <trans-unit id="0h0NDdA">
+                <source>flash.bluesky_connected</source>
+                <target>Bluesky račun je povezan.</target>
+            </trans-unit>
+            <trans-unit id="10Bz8lS">
+                <source>flash.bluesky_refused</source>
+                <target>Povezivanje s Blueskyjem je prekinuto: ponovno ga pokrenite s nadzorne ploče.</target>
+            </trans-unit>
+            <trans-unit id="JaWFl_W">
+                <source>flash.bluesky_unreachable</source>
+                <target>Poslužitelji Blueskyja nisu dostupni: pokušajte ponovno poslije.</target>
+            </trans-unit>
+            <trans-unit id="4_w_WZC">
+                <source>flash.bluesky_wrong_host</source>
+                <target>Bluesky se može povezati samo s %url%, adrese pod kojom poznaje ovo web-mjesto.</target>
+            </trans-unit>
+            <trans-unit id="AUZjEja">
+                <source>flash.instagram_connected</source>
+                <target>Instagram je povezan s računom %name%.</target>
+            </trans-unit>
+            <trans-unit id="8TQgf3S">
+                <source>flash.instagram_not_configured</source>
+                <target>Najprije u konfiguraciju upišite ID i tajni ključ svoje Instagram aplikacije.</target>
+            </trans-unit>
+            <trans-unit id="Pcga9Dd">
+                <source>flash.instagram_refused</source>
+                <target>Povezivanje s Instagramom odbijeno je ili prekinuto.</target>
+            </trans-unit>
+            <trans-unit id="ZAt717E">
+                <source>flash.linkedin_connected</source>
+                <target>LinkedIn profil povezan je (%name%), vrijedi do %date%.</target>
+            </trans-unit>
+            <trans-unit id="JwEE9Ar">
+                <source>flash.linkedin_no_page</source>
+                <target>LinkedIn račun (%name%) ne upravlja nijednom Stranicom: ništa nije promijenjeno.</target>
+            </trans-unit>
+            <trans-unit id="r5XMty8">
+                <source>flash.linkedin_not_configured</source>
+                <target>Najprije u konfiguraciju upišite identifikator i tajni ključ svoje LinkedIn aplikacije.</target>
+            </trans-unit>
+            <trans-unit id="O5Ratfy">
+                <source>flash.linkedin_page_connected</source>
+                <target>LinkedIn Stranica %name% povezana je, vrijedi do %date%.</target>
+            </trans-unit>
+            <trans-unit id="8bBT9e3">
+                <source>flash.linkedin_page_invalid</source>
+                <target>Ovaj izbor nije moguće spremiti: ponovno učitajte stranicu i odaberite još jednom.</target>
+            </trans-unit>
+            <trans-unit id="kYVRLNI">
+                <source>flash.linkedin_refused</source>
+                <target>Povezivanje s LinkedInom odbijeno je ili prekinuto.</target>
+            </trans-unit>
+            <trans-unit id="yx.oG_O">
+                <source>flash.linkedin_wrong_app</source>
+                <target>Konfigurirana LinkedIn aplikacija ne dopušta ovu vrstu povezivanja: upotrijebite drugi gumb ili aplikaciju predviđenu za njega.</target>
+            </trans-unit>
+            <trans-unit id="iOFL8AK">
+                <source>flash.meta_connected</source>
+                <target>Facebook Stranica i Instagram račun su povezani.</target>
+            </trans-unit>
+            <trans-unit id="YHOn7V4">
+                <source>flash.meta_connected_without_instagram</source>
+                <target>Facebook Stranica je povezana. S njom nije povezan nijedan profesionalni Instagram račun.</target>
+            </trans-unit>
+            <trans-unit id="im1osly">
+                <source>flash.meta_not_configured</source>
+                <target>Najprije u konfiguraciju upišite identifikator i tajni ključ svoje Meta aplikacije.</target>
+            </trans-unit>
+            <trans-unit id="VUEJdjL">
+                <source>flash.meta_page_invalid</source>
+                <target>Ovaj izbor nije moguće spremiti: ponovno učitajte stranicu i odaberite još jednom.</target>
+            </trans-unit>
+            <trans-unit id="XAjNZmW">
+                <source>flash.meta_refused</source>
+                <target>Povezivanje s Metom odbijeno je ili prekinuto.</target>
+            </trans-unit>
+            <trans-unit id="UFJQCAs">
+                <source>flash.pinterest_board_invalid</source>
+                <target>Ovu ploču nije moguće odabrati: ponovno učitajte stranicu i pokušajte još jednom.</target>
+            </trans-unit>
+            <trans-unit id="MMzQZm4">
+                <source>flash.pinterest_board_picked</source>
+                <target>Pinovi će ići na ploču „%name%”.</target>
+            </trans-unit>
+            <trans-unit id="jiRwSLU">
+                <source>flash.pinterest_connected</source>
+                <target>Pinterest je povezan s računom %name%.</target>
+            </trans-unit>
+            <trans-unit id="R3wxs8E">
+                <source>flash.pinterest_no_board</source>
+                <target>Ovaj Pinterest račun nema nijednu javnu ploču: izradite je na Pinterestu, a zatim je odaberite ovdje.</target>
+            </trans-unit>
+            <trans-unit id="aKOIwUl">
+                <source>flash.pinterest_not_configured</source>
+                <target>Najprije u konfiguraciju upišite identifikator i tajni ključ svoje Pinterest aplikacije.</target>
+            </trans-unit>
+            <trans-unit id="SEFk2aH">
+                <source>flash.pinterest_refused</source>
+                <target>Povezivanje s Pinterestom odbijeno je ili prekinuto.</target>
+            </trans-unit>
+            <trans-unit id="sgZ4.jB">
+                <source>flash.social_calendar_feed_created</source>
+                <target>Izrađena je nova adresa za pretplatu: stara više ne radi.</target>
+            </trans-unit>
+            <trans-unit id="iZFVnLR">
+                <source>flash.social_content_changed</source>
+                <target>Objava je povezana s drugim sadržajem, a stari je oslobođen.</target>
+            </trans-unit>
+            <trans-unit id="XKmpGCm">
+                <source>flash.social_content_unchanged</source>
+                <target>Nema drugog slobodnog sadržaja: objava zadržava svoj.</target>
+            </trans-unit>
+            <trans-unit id="j31Wjl1">
+                <source>flash.social_highlight_deleted</source>
+                <target>Istaknuti događaj je izbrisan.</target>
+            </trans-unit>
+            <trans-unit id="dGPaQBa">
+                <source>flash.social_highlight_saved</source>
+                <target>Istaknuti događaj je spremljen.</target>
+            </trans-unit>
+            <trans-unit id="IAy1Rxc">
+                <source>flash.social_media_picked</source>
+                <target>Broj dodanih medijskih datoteka: %count%.</target>
+            </trans-unit>
+            <trans-unit id="87Pcbcr">
+                <source>flash.social_post_draft</source>
+                <target>Pripremljeno za %network%, čeka vaš pregled.</target>
+            </trans-unit>
+            <trans-unit id="k5cHJcN">
+                <source>flash.social_post_failed</source>
+                <target>Mreža %network% odbila je objavu: %error%</target>
+            </trans-unit>
+            <trans-unit id="oa5njhM">
+                <source>flash.social_post_gone_out</source>
+                <target>Ova je objava već otišla: ostaje kao trag onoga što je poslano.</target>
+            </trans-unit>
+            <trans-unit id="14WGC.k">
+                <source>flash.social_post_nothing</source>
+                <target>Nema se što pripremiti: nije konfigurirana nijedna mreža ili više nema sadržaja za objavu.</target>
+            </trans-unit>
+            <trans-unit id="WiyMFq7">
+                <source>flash.social_post_published</source>
+                <target>Objavljeno na mreži %network%.</target>
+            </trans-unit>
+            <trans-unit id="CfxlZSK">
+                <source>flash.social_post_publishing</source>
+                <target>Slanje ove objave već je u tijeku: pričekajte da završi.</target>
+            </trans-unit>
+            <trans-unit id="1ZZu95h">
+                <source>flash.social_series_delete_sending</source>
+                <target>Slanje jedne objave iz niza je u tijeku: pokušajte ponovno za koji trenutak.</target>
+            </trans-unit>
+            <trans-unit id="rf6o3Oc">
+                <source>flash.social_series_deleted</source>
+                <target>Niz „%title%” je izbrisan. Otkazane objave: %cancelled%, zadržane: %kept%.</target>
+            </trans-unit>
+            <trans-unit id="BmODYyf">
+                <source>flash.social_series_generated</source>
+                <target>Broj izrađenih skica za pregled i odobrenje: %count%.</target>
+            </trans-unit>
+            <trans-unit id="wGkF9zA">
+                <source>flash.social_series_none</source>
+                <target>Nema aktivnih nizova: izradite ga s „Izradi niz”.</target>
+            </trans-unit>
+            <trans-unit id="sHVtxBx">
+                <source>flash.social_series_skipped</source>
+                <target>Preskočeni termini, već zauzeti drugom objavom: %moments%.</target>
+            </trans-unit>
+            <trans-unit id="zXemgpG">
+                <source>flash.social_slot_deleted</source>
+                <target>Termin je izbrisan.</target>
+            </trans-unit>
+            <trans-unit id="Dwd77pE">
+                <source>flash.social_slot_relayed</source>
+                <target>Broj skica ponovno raspoređenih u termine niza: %count%.</target>
+            </trans-unit>
+            <trans-unit id="RH00bQq">
+                <source>flash.social_slot_saved</source>
+                <target>Termin je spremljen.</target>
+            </trans-unit>
+            <trans-unit id="K4CZlG4">
+                <source>flash.tiktok_connected</source>
+                <target>TikTok je povezan s računom %name%.</target>
+            </trans-unit>
+            <trans-unit id="D4sXXDX">
+                <source>flash.tiktok_not_configured</source>
+                <target>Najprije u konfiguraciju upišite ključ i tajni ključ svoje TikTok aplikacije.</target>
+            </trans-unit>
+            <trans-unit id="a4J.l97">
+                <source>flash.tiktok_refused</source>
+                <target>Povezivanje s TikTokom odbijeno je ili prekinuto.</target>
+            </trans-unit>
+            <trans-unit id="cjgig6f">
+                <source>flash.youtube_connected</source>
+                <target>YouTube kanal „%name%” je povezan.</target>
+            </trans-unit>
+            <trans-unit id="zdX6Mym">
+                <source>flash.youtube_not_configured</source>
+                <target>Najprije u konfiguraciju upišite identifikator i tajni ključ Google OAuth klijenta.</target>
+            </trans-unit>
+            <trans-unit id="CQahOw1">
+                <source>flash.youtube_refused</source>
+                <target>Povezivanje s YouTubeom odbijeno je ili prekinuto.</target>
+            </trans-unit>
+            <trans-unit id="r8RnTTk">
+                <source>help.social_calendar_drop</source>
+                <target>Dodaju se iza medija objave. JPEG, PNG, WebP, GIF, MP4 ili MOV.</target>
+            </trans-unit>
+            <trans-unit id="MtGVTQR">
+                <source>help.social_calendar_feed</source>
+                <target>Kopirajte ovu adresu u svoj kalendar: Evolution, Novo pa kalendar „Na webu”; Google kalendar, Ostali kalendari pa „Putem URL-a” (zatim vidljivo na Androidu); Outlook, Dodaj kalendar pa „Pretplati se s weba”. Samo za čitanje, kalendar ga ažurira vlastitim tempom. Čuvajte adresu u tajnosti: njezina obnova isključuje staru. Za kalendar zajednički za više web-mjesta zalijepite adresu svakoga od njih u „Kalendar: zajednička web-mjesta” na web-mjestu koje ih objedinjuje.</target>
+            </trans-unit>
+            <trans-unit id="hs5kZPn">
+                <source>help.social_calendar_feed_none</source>
+                <target>Izradite tajnu adresu da biste objave vidjeli u svojem kalendaru, samo za čitanje.</target>
+            </trans-unit>
+            <trans-unit id="8ZHKXrI">
+                <source>help.social_calendar_medias</source>
+                <target>Povucite jedan medij na drugi da biste im promijenili redoslijed.</target>
+            </trans-unit>
+            <trans-unit id="ab2SmZ5">
+                <source>help.social_calendar_plan</source>
+                <target>Odaberite datum i vrijeme (u koracima od četvrt sata), a zatim kliknite Promijeni vrijeme.</target>
+            </trans-unit>
+            <trans-unit id="g2.GYCB">
+                <source>help.social_highlight_instructions</source>
+                <target>Što tog dana treba objaviti, na kojim mrežama i iz kojeg sadržaja.</target>
+            </trans-unit>
+            <trans-unit id="DK6lXje">
+                <source>help.social_media_network</source>
+                <target>Namijenjen samo ovoj mreži, ondje zamjenjuje medije svih mreža; ostale ga mreže ne dobivaju.</target>
+            </trans-unit>
+            <trans-unit id="TRKXywk">
+                <source>help.social_media_reference</source>
+                <target>Datoteka web-mjesta (medijska zbirka, galerija): mijenja se ondje gdje je spremljena i nikad se ne briše s objavom.</target>
+            </trans-unit>
+            <trans-unit id="pIwpMTT">
+                <source>help.social_post_comment</source>
+                <target>Objavljuje se odmah nakon objave, u vaše ime. Ako je ispunjeno, objava odlazi bez kartice s poveznicom: poveznicu upišite ovdje, nakon kratke rečenice.</target>
+            </trans-unit>
+            <trans-unit id="eLp064i">
+                <source>help.social_post_locale</source>
+                <target>Jezik na kojem je objava napisana. Bluesky je svrstava pod taj jezik; ako je prazno, vrijedi jezik web-mjesta.</target>
+            </trans-unit>
+            <trans-unit id="MzBnBYd">
+                <source>help.social_post_medias</source>
+                <target>Redoslijedom kojim odlaze. Fotografija se sprema kao JPEG, jedini format koji prihvaćaju sve mreže. „Dodaj s web-mjesta” preuzima fotografiju ili videozapis iz medijske zbirke ili iz galerije ako je web-mjesto ima. Bez fotografije i videozapisa objava pripremljena iz nekog sadržaja odlazi sa slikom tog sadržaja. Pravila svake označene mreže provjeravaju se pri spremanju, a odobrenje se odbija dok neka mreža ne prihvaća medije. Medij namijenjen jednoj mreži ondje zamjenjuje ostale: jedna slika za jednu, vrtuljak za drugu.</target>
+            </trans-unit>
+            <trans-unit id="6dpEFVs">
+                <source>help.social_post_planned_at</source>
+                <target>Datum i vrijeme u koje objava odlazi nakon odobrenja, u koracima od četvrt sata.</target>
+            </trans-unit>
+            <trans-unit id="SXWNZZj">
+                <source>help.social_post_reshare</source>
+                <target>Objava odlazi na Stranicu, a zatim se ponovno dijeli na vašem profilu s ovim tekstom iznad nje. Ako ostane prazno, ne dijeli se.</target>
+            </trans-unit>
+            <trans-unit id="PoY.WA0">
+                <source>help.social_post_send_on</source>
+                <target>Poništite oznaku mreže da ondje ne biste objavili ovu objavu; označite mrežu da bi se za nju napisao tekst, koji će se pojaviti pri sljedećem otvaranju. Zasivljena mreža nije povezana: pogledajte „Povezani računi”.</target>
+            </trans-unit>
+            <trans-unit id="UvEM6_l">
+                <source>help.social_post_story</source>
+                <target>Odmah nakon objave odlazi i kao priča, vidljiva 24 sata, bez poveznice na objavu, koju API ne dopušta: njezin videozapis ako ga ima (okomit, najviše 60 s), a inače njezina prva slika ili slika sadržaja, u omjeru 9:16 (1080 × 1920) na pozadini web-mjesta, s njezinim naslovom i nazivom web-mjesta u fontovima teme. Zadana slika web-mjesta ne odlazi kao priča, a slika koja već ispunjava zaslon nosi te tekstove u traci.</target>
+            </trans-unit>
+            <trans-unit id="BPzQBuz">
+                <source>help.social_post_text</source>
+                <target>Tekst objave, preoblikovan ili preveden uz Donovana. Svaka mreža dobiva kopiju skraćenu na svoju duljinu, koja se zatim može mijenjati za svaku mrežu zasebno; promjena ovog teksta ponovno ih sve prepisuje.</target>
+            </trans-unit>
+            <trans-unit id="6EH5xQL">
+                <source>help.social_series_interval</source>
+                <target>U danima, za „Svakih N dana”: 1 svaki dan, 2 svaki drugi dan, 7 svaki tjedan.</target>
+            </trans-unit>
+            <trans-unit id="OixUWN1">
+                <source>help.social_series_media</source>
+                <target>Neobavezno: prilaže se svakoj objavi napisanoj ovdje, sprema se samo jednom, umjesto fotografija označenih sadržaja.</target>
+            </trans-unit>
+            <trans-unit id="a1xocww">
+                <source>help.social_series_sources</source>
+                <target>Uz sadržaje web-mjesta, ako ništa nije označeno, uzimaju se svi, redom. Uz tekst ili AI svaka objava uzima nasumičnu fotografiju među označenima, rezerviranu do njezina objavljivanja i promjenjivu na njezinu zaslonu. Sadržaj vezan uz datum izlazi samo tog dana, a dan bez sadržaja se preskače. Preskače se i sadržaj bez slike, osim ako niz ima vlastiti medij.</target>
+            </trans-unit>
+            <trans-unit id="J69dshv">
+                <source>help.social_series_story</source>
+                <target>Svaka objava niza i njegovih produljenja odlazi i kao priča na Facebook i Instagram: njezin videozapis, a inače njezina slika.</target>
+            </trans-unit>
+            <trans-unit id="4h1xjIz">
+                <source>help.social_series_text</source>
+                <target>Tekst svake objave ili, uz AI, ono o čemu govore: AI za svaku piše drukčiju verziju, u duljini najkraće označene mreže. Nije potrebno za sadržaje web-mjesta.</target>
+            </trans-unit>
+            <trans-unit id="ID5.WEL">
+                <source>help.social_slot_instructions</source>
+                <target>Što odlazi u ovom terminu, odakle dolazi sadržaj i kako je napravljen.</target>
+            </trans-unit>
+            <trans-unit id="pg.lFOS">
+                <source>help.social_slot_key</source>
+                <target>Naziv koji navodi uvezena datoteka („slot”), malim slovima, brojkama i crticama.</target>
+            </trans-unit>
+            <trans-unit id="4akQ51G">
+                <source>help.social_slot_month_day</source>
+                <target>Za „jednom mjesečno, na stalan datum”: posljednji dan mjeseca kad je mjesec kraći.</target>
+            </trans-unit>
+            <trans-unit id="Vo194QS">
+                <source>help.social_slot_rank</source>
+                <target>Za „jednom mjesečno, prema rednom broju”: 1., 2., 3., 4. ili posljednji odabrani dan u mjesecu.</target>
+            </trans-unit>
+            <trans-unit id="gkhKT6j">
+                <source>help.social_slot_series</source>
+                <target>Niz se produžuje na svojim terminima, a ne u vrijeme svoje posljednje objave.</target>
+            </trans-unit>
+            <trans-unit id="DJg9Zl7">
+                <source>help.social_slot_starts_on</source>
+                <target>Za „svaki drugi tjedan”: jedan dan prvog tjedna u koji termin pada.</target>
+            </trans-unit>
+            <trans-unit id="cp157Z.">
+                <source>help.social_slot_weekday</source>
+                <target>Ne koristi se za stalan datum u mjesecu.</target>
+            </trans-unit>
+            <trans-unit id="I8AKzzK">
+                <source>help.social_tiktok_account</source>
+                <target>Objavljuje se na TikTok računu %name%.</target>
+            </trans-unit>
+            <trans-unit id="A798mEK">
+                <source>help.social_tiktok_brand_content</source>
+                <target>Promovirate drugi brend ili treću stranu. Videozapis će nositi oznaku „Plaćeno partnerstvo” i ne može biti privatan: po potrebi se prebacuje na „Svi”.</target>
+            </trans-unit>
+            <trans-unit id="Chxpur_">
+                <source>help.social_tiktok_brand_organic</source>
+                <target>Promovirate sebe ili vlastitu tvrtku. Videozapis će nositi oznaku „Promotivni sadržaj”.</target>
+            </trans-unit>
+            <trans-unit id="aPHYhn1">
+                <source>help.social_tiktok_commercial</source>
+                <target>Navedite promovira li ovaj videozapis vas, treću stranu ili oboje.</target>
+            </trans-unit>
+            <trans-unit id="Z23.ypc">
+                <source>help.social_tiktok_interaction_disabled</source>
+                <target>Isključeno u postavkama TikTok računa.</target>
+            </trans-unit>
+            <trans-unit id="Em2VFga">
+                <source>help.social_tiktok_processing</source>
+                <target>Nakon slanja TikTok nekoliko minuta obrađuje videozapis: možda se neće odmah pojaviti na profilu.</target>
+            </trans-unit>
+            <trans-unit id="eqiNMyu">
+                <source>help.social_youtube_kids</source>
+                <target>„Ne” za videozapis koji se obraća roditeljima (aplikacija, knjige, iza kulisa): zadržava komentare i obavijesti. Videozapis namijenjen djeci mora ostati na „Da”, YouTube to zahtijeva.</target>
+            </trans-unit>
+            <trans-unit id="PmT6SQr">
+                <source>label.anchor</source>
+                <target>Sidro</target>
+            </trans-unit>
+            <trans-unit id="ufovuez">
+                <source>label.anchor_help</source>
+                <target>Kratak identifikator za povezivanje stavke izbornika s ovom trakom (npr. „dijeljenje”). Bez sidra do nje se ne može doći iz izbornika.</target>
+            </trans-unit>
+            <trans-unit id="tKFuD86">
+                <source>label.category_navigation</source>
+                <target>Navigacija</target>
+            </trans-unit>
+            <trans-unit id="h7bW5vi">
+                <source>label.connection_connect</source>
+                <target>Poveži</target>
+            </trans-unit>
+            <trans-unit id="gzBt7O4">
+                <source>label.connection_connect_page</source>
+                <target>Poveži Stranicu</target>
+            </trans-unit>
+            <trans-unit id="DBPgQhx">
+                <source>label.connection_connect_profile</source>
+                <target>Poveži profil</target>
+            </trans-unit>
+            <trans-unit id="aIBoIFC">
+                <source>label.connection_connected</source>
+                <target>Povezano</target>
+            </trans-unit>
+            <trans-unit id="vlvWStb">
+                <source>label.connection_expires</source>
+                <target>Vrijedi do %date%.</target>
+            </trans-unit>
+            <trans-unit id="eYUcNRk">
+                <source>label.connection_instagram_missing</source>
+                <target>S Facebook Stranicom nije povezan nijedan profesionalni Instagram račun: objave će primati samo Facebook.</target>
+            </trans-unit>
+            <trans-unit id="UxBN9pJ">
+                <source>label.connection_not_configured</source>
+                <target>Aplikaciju treba konfigurirati</target>
+            </trans-unit>
+            <trans-unit id="ovlfB2H">
+                <source>label.connection_not_connected</source>
+                <target>Nije povezano</target>
+            </trans-unit>
+            <trans-unit id="JOD96Pj">
+                <source>label.connection_pinterest_board_missing</source>
+                <target>Nije odabrana nijedna ploča: dok je nema, ne dodaje se nijedan pin.</target>
+            </trans-unit>
+            <trans-unit id="B8XG1pX">
+                <source>label.connection_reconnect</source>
+                <target>Ponovno poveži</target>
+            </trans-unit>
+            <trans-unit id="bc8ME_G">
+                <source>label.connection_scope_outdated</source>
+                <target>Veza je starija od sadašnjih dopuštenja (uključujući videozapise): ponovno je uspostavite kako bi onamo odlazilo sve.</target>
+            </trans-unit>
+            <trans-unit id="JQ_3soN">
+                <source>label.connection_wrong_host</source>
+                <target>Bluesky poznaje web-mjesto samo po njegovoj adresi: povežite ga s %url%.</target>
+            </trans-unit>
+            <trans-unit id="QVohPpC">
+                <source>label.copy_link</source>
+                <target>Kopiraj poveznicu</target>
+            </trans-unit>
+            <trans-unit id="cnGpTz.">
+                <source>label.display_label</source>
+                <target>Prikaži oznaku</target>
+            </trans-unit>
+            <trans-unit id="rw_F3pR">
+                <source>label.display_share_intro</source>
+                <target>Prikaži pozivni tekst</target>
+            </trans-unit>
+            <trans-unit id="K89VtQk">
+                <source>label.display_share_intro_help</source>
+                <target>Redak prikazan iznad gumba - pogledajte pregled u nastavku.</target>
+            </trans-unit>
+            <trans-unit id="ShygsJr">
+                <source>label.fill</source>
+                <target>Ispuna</target>
+            </trans-unit>
+            <trans-unit id="5qL7rY1">
+                <source>label.fill_help</source>
+                <target>„Prozirno” nema vlastitu boju: vidi se samo na traci obojenoj putem --social-share-background</target>
+            </trans-unit>
+            <trans-unit id="aCKBcFm">
+                <source>label.fill_minimal</source>
+                <target>Minimalistički</target>
+            </trans-unit>
+            <trans-unit id="qgzorvj">
+                <source>label.fill_outline</source>
+                <target>Obrub</target>
+            </trans-unit>
+            <trans-unit id="jF.QrcU">
+                <source>label.fill_solid</source>
+                <target>Boja brenda</target>
+            </trans-unit>
+            <trans-unit id="p42povi">
+                <source>label.fill_transparent</source>
+                <target>Prozirno</target>
+            </trans-unit>
+            <trans-unit id="2Lwfwsw">
+                <source>label.gallery_showcase_google_reviews</source>
+                <target>Google recenzije</target>
+            </trans-unit>
+            <trans-unit id="EtUmQgH">
+                <source>label.gallery_showcase_google_reviews_description</source>
+                <target>Recenzije s Google poslovnog profila u vrtuljku, s prosječnom ocjenom i izvorom.</target>
+            </trans-unit>
+            <trans-unit id="hZcDv5c">
+                <source>label.gallery_showcase_google_reviews_sample_1</source>
+                <target>Srdačan doček i pažljivo obavljen posao, preporučujem bez oklijevanja.</target>
+            </trans-unit>
+            <trans-unit id="4rcDWYJ">
+                <source>label.gallery_showcase_google_reviews_sample_2</source>
+                <target>Brzo, jasno u pogledu cijena, a rezultat je savršen.</target>
+            </trans-unit>
+            <trans-unit id="BZjPMO7">
+                <source>label.gallery_showcase_google_reviews_sample_3</source>
+                <target>Vrlo dobra usluga, malo se čeka na termin.</target>
+            </trans-unit>
+            <trans-unit id="iWUyO.e">
+                <source>label.gallery_showcase_google_reviews_sample_4</source>
+                <target>Uvijek dobar savjet, vraćamo se zatvorenih očiju.</target>
+            </trans-unit>
+            <trans-unit id="QI77jSF">
+                <source>label.gallery_showcase_share_buttons</source>
+                <target>Gumbi za dijeljenje</target>
+            </trans-unit>
+            <trans-unit id="1oW5S0c">
+                <source>label.gallery_showcase_share_buttons_description</source>
+                <target>Dostupni stilovi gumba za dijeljenje.</target>
+            </trans-unit>
+            <trans-unit id="nhQVvug">
+                <source>label.gallery_showcase_social_links</source>
+                <target>Društvene mreže</target>
+            </trans-unit>
+            <trans-unit id="nECqDP1">
+                <source>label.gallery_showcase_social_links_description</source>
+                <target>Dostupni stilovi poveznica na društvene mreže.</target>
+            </trans-unit>
+            <trans-unit id="uPwqG0b">
+                <source>label.google_reviews_average</source>
+                <target>Prosječna ocjena: %average% od 5, na temelju %count% recenzije|Prosječna ocjena: %average% od 5, na temelju %count% recenzije|Prosječna ocjena: %average% od 5, na temelju %count% recenzija</target>
+            </trans-unit>
+            <trans-unit id="RfNflLq">
+                <source>label.google_reviews_count</source>
+                <target>%count% recenzija|%count% recenzije|%count% recenzija</target>
+            </trans-unit>
+            <trans-unit id="sFFqrHJ">
+                <source>label.google_reviews_duration</source>
+                <target>Broj sekundi između dva pomicanja</target>
+            </trans-unit>
+            <trans-unit id=".Q7GrOI">
+                <source>label.google_reviews_duration_help</source>
+                <target>0 za ručno pomicanje, strelicama.</target>
+            </trans-unit>
+            <trans-unit id="IhVUFIX">
+                <source>label.google_reviews_limit</source>
+                <target>Broj recenzija</target>
+            </trans-unit>
+            <trans-unit id=".Qlrbbe">
+                <source>label.google_reviews_limit_help</source>
+                <target>Najprije najnovije. Ako ostane prazno, pokazuju se sve prikazane recenzije.</target>
+            </trans-unit>
+            <trans-unit id="qSa3Ka2">
+                <source>label.google_reviews_see_all</source>
+                <target>Pogledaj sve recenzije na Googleu</target>
+            </trans-unit>
+            <trans-unit id="1zdyp5b">
+                <source>label.google_reviews_slider</source>
+                <target>Google recenzije</target>
+            </trans-unit>
+            <trans-unit id="REMQqyu">
+                <source>label.google_reviews_source</source>
+                <target>Recenzije preuzete s našeg Google poslovnog profila.</target>
+            </trans-unit>
+            <trans-unit id="wgImOkz">
+                <source>label.google_reviews_title</source>
+                <target>Naslov</target>
+            </trans-unit>
+            <trans-unit id="tf7xOaW">
+                <source>label.guided_project_social_bluesky_connect</source>
+                <target>Poveži Bluesky račun</target>
+            </trans-unit>
+            <trans-unit id="4Y81vK8">
+                <source>label.guided_project_social_calendar</source>
+                <target>Planiraj objave u kalendaru</target>
+            </trans-unit>
+            <trans-unit id="lSKhzC_">
+                <source>label.guided_project_social_comments_alert</source>
+                <target>Primaj obavijesti o komentarima</target>
+            </trans-unit>
+            <trans-unit id="viNLaDg">
+                <source>label.guided_project_social_google_connect</source>
+                <target>Poveži Google poslovni profil tvrtke</target>
+            </trans-unit>
+            <trans-unit id="9gMwOTb">
+                <source>label.guided_project_social_google_reviews</source>
+                <target>Pregledaj i prikaži Google recenzije</target>
+            </trans-unit>
+            <trans-unit id="VIajr34">
+                <source>label.guided_project_social_instagram_connect</source>
+                <target>Poveži Instagram bez Stranice</target>
+            </trans-unit>
+            <trans-unit id="M.lArB1">
+                <source>label.guided_project_social_linkedin_connect</source>
+                <target>Poveži LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="__S_HiT">
+                <source>label.guided_project_social_links</source>
+                <target>Postavi poveznice na svoje mreže</target>
+            </trans-unit>
+            <trans-unit id="vmn9fNr">
+                <source>label.guided_project_social_meta_connect</source>
+                <target>Poveži Facebook Stranicu i Instagram</target>
+            </trans-unit>
+            <trans-unit id="gd7_sA.">
+                <source>label.guided_project_social_pinterest_connect</source>
+                <target>Poveži Pinterest</target>
+            </trans-unit>
+            <trans-unit id="Wh.sgxE">
+                <source>label.guided_project_social_posts</source>
+                <target>Pregledaj i objavi na svojim mrežama</target>
+            </trans-unit>
+            <trans-unit id="xnZAeX8">
+                <source>label.guided_project_social_series</source>
+                <target>Izradi niz objava</target>
+            </trans-unit>
+            <trans-unit id="QAWYjtj">
+                <source>label.guided_project_social_share_buttons</source>
+                <target>Podesi gumbe za dijeljenje</target>
+            </trans-unit>
+            <trans-unit id="FWLJ19H">
+                <source>label.guided_project_social_slots</source>
+                <target>Vodi komunikacijski plan</target>
+            </trans-unit>
+            <trans-unit id="K_sxbNO">
+                <source>label.guided_project_social_tiktok_connect</source>
+                <target>Poveži TikTok</target>
+            </trans-unit>
+            <trans-unit id="iENBvgq">
+                <source>label.guided_project_social_youtube_connect</source>
+                <target>Poveži YouTube kanal</target>
+            </trans-unit>
+            <trans-unit id="FCqhtF4">
+                <source>label.guided_step_social_bluesky_connect</source>
+                <target>Pokreni povezivanje</target>
+            </trans-unit>
+            <trans-unit id="WAKi3s4">
+                <source>label.guided_step_social_bluesky_handle</source>
+                <target>Navedi račun</target>
+            </trans-unit>
+            <trans-unit id="AU4DMuj">
+                <source>label.guided_step_social_bluesky_outdated</source>
+                <target>Ponovno poveži po potrebi</target>
+            </trans-unit>
+            <trans-unit id="lfXvHb6">
+                <source>label.guided_step_social_calendar_drafts</source>
+                <target>Odobri sve odjednom</target>
+            </trans-unit>
+            <trans-unit id="TL21sYA">
+                <source>label.guided_step_social_calendar_feed</source>
+                <target>Pretplata iz kalendara</target>
+            </trans-unit>
+            <trans-unit id="CF6D8_T">
+                <source>label.guided_step_social_calendar_move</source>
+                <target>Premjesti objavu</target>
+            </trans-unit>
+            <trans-unit id="vTQDiCm">
+                <source>label.guided_step_social_calendar_networks</source>
+                <target>Odaberi mreže</target>
+            </trans-unit>
+            <trans-unit id="k.rSJli">
+                <source>label.guided_step_social_calendar_new</source>
+                <target>Napiši objavu</target>
+            </trans-unit>
+            <trans-unit id="a8cneSW">
+                <source>label.guided_step_social_calendar_open</source>
+                <target>Otvori kalendar</target>
+            </trans-unit>
+            <trans-unit id="9fHDZ.c">
+                <source>label.guided_step_social_calendar_panel</source>
+                <target>Otvori objavu</target>
+            </trans-unit>
+            <trans-unit id="7.d72qh">
+                <source>label.guided_step_social_calendar_texts</source>
+                <target>Ispravi tekstove</target>
+            </trans-unit>
+            <trans-unit id="cDFiImd">
+                <source>label.guided_step_social_comments_days</source>
+                <target>Podesi trajanje praćenja</target>
+            </trans-unit>
+            <trans-unit id="VxEP_J1">
+                <source>label.guided_step_social_comments_email</source>
+                <target>Pročitaj poruku e-pošte</target>
+            </trans-unit>
+            <trans-unit id="tVdTpfQ">
+                <source>label.guided_step_social_connections_open</source>
+                <target>Otvori povezane račune</target>
+            </trans-unit>
+            <trans-unit id="WWlxIlv">
+                <source>label.guided_step_social_google_connect</source>
+                <target>Pokreni povezivanje</target>
+            </trans-unit>
+            <trans-unit id="mAuOzTf">
+                <source>label.guided_step_social_google_credentials</source>
+                <target>Upiši dva OAuth ključa</target>
+            </trans-unit>
+            <trans-unit id="jO4qa1.">
+                <source>label.guided_step_social_google_display</source>
+                <target>Prikaži recenzije na stranici</target>
+            </trans-unit>
+            <trans-unit id="zE1MrrB">
+                <source>label.guided_step_social_google_hide</source>
+                <target>Sakrij recenziju</target>
+            </trans-unit>
+            <trans-unit id="drgfQ6H">
+                <source>label.guided_step_social_google_posts</source>
+                <target>Objavi na poslovnom profilu, objavu po objavu</target>
+            </trans-unit>
+            <trans-unit id="ilGA6aD">
+                <source>label.guided_step_social_google_prerequisites</source>
+                <target>Pripremi pristup kod Googlea</target>
+            </trans-unit>
+            <trans-unit id="cZJLDf8">
+                <source>label.guided_step_social_google_reply</source>
+                <target>Odgovori na recenziju</target>
+            </trans-unit>
+            <trans-unit id="SupTUqT">
+                <source>label.guided_step_social_google_reviews</source>
+                <target>Pregledaj uvezene recenzije</target>
+            </trans-unit>
+            <trans-unit id="oqWYK8u">
+                <source>label.guided_step_social_google_sync</source>
+                <target>Prepusti ostalo sinkronizaciji</target>
+            </trans-unit>
+            <trans-unit id="m2ayELo">
+                <source>label.guided_step_social_instagram_connect</source>
+                <target>Odobri račun</target>
+            </trans-unit>
+            <trans-unit id=".CR3q_I">
+                <source>label.guided_step_social_instagram_credentials</source>
+                <target>Upiši dva ključa</target>
+            </trans-unit>
+            <trans-unit id="Ja1bSVB">
+                <source>label.guided_step_social_instagram_prerequisites</source>
+                <target>Postavi Instagram u Meta aplikaciji</target>
+            </trans-unit>
+            <trans-unit id="Qr2OOFV">
+                <source>label.guided_step_social_linkedin_connect</source>
+                <target>Pokreni povezivanje</target>
+            </trans-unit>
+            <trans-unit id="vKAjE7P">
+                <source>label.guided_step_social_linkedin_credentials</source>
+                <target>Upiši dva ključa aplikacije</target>
+            </trans-unit>
+            <trans-unit id="n1.S19b">
+                <source>label.guided_step_social_linkedin_prerequisites</source>
+                <target>Izradi LinkedIn aplikaciju</target>
+            </trans-unit>
+            <trans-unit id="xNJPblz">
+                <source>label.guided_step_social_links_display_label</source>
+                <target>Prikaži ili sakrij naziv mreže</target>
+            </trans-unit>
+            <trans-unit id="PjuQ1t4">
+                <source>label.guided_step_social_links_edit</source>
+                <target>Otvori popis</target>
+            </trans-unit>
+            <trans-unit id="bVVoZ2.">
+                <source>label.guided_step_social_links_entries</source>
+                <target>Dodaj mrežu</target>
+            </trans-unit>
+            <trans-unit id="3ATLUxM">
+                <source>label.guided_step_social_links_icon_style</source>
+                <target>Odaberi stil ikona</target>
+            </trans-unit>
+            <trans-unit id="Hvrgr.T">
+                <source>label.guided_step_social_links_intro</source>
+                <target>Dodaj uvodnu rečenicu</target>
+            </trans-unit>
+            <trans-unit id="X38SgbN">
+                <source>label.guided_step_social_links_open</source>
+                <target>Otvori poveznice na društvene mreže</target>
+            </trans-unit>
+            <trans-unit id="pHgHpAK">
+                <source>label.guided_step_social_links_place</source>
+                <target>Postavi ih na web-mjesto</target>
+            </trans-unit>
+            <trans-unit id="VwEvHxL">
+                <source>label.guided_step_social_links_save</source>
+                <target>Spremi</target>
+            </trans-unit>
+            <trans-unit id="hkmOdgD">
+                <source>label.guided_step_social_meta_connect</source>
+                <target>Pokreni povezivanje</target>
+            </trans-unit>
+            <trans-unit id="Ahhq3XF">
+                <source>label.guided_step_social_meta_credentials</source>
+                <target>Upiši dva ključa aplikacije</target>
+            </trans-unit>
+            <trans-unit id="BzznW61">
+                <source>label.guided_step_social_meta_prerequisites</source>
+                <target>Izradi Meta aplikaciju</target>
+            </trans-unit>
+            <trans-unit id="3zgWo9F">
+                <source>label.guided_step_social_pinterest_board</source>
+                <target>Odaberi ploču</target>
+            </trans-unit>
+            <trans-unit id="Jgkpl7L">
+                <source>label.guided_step_social_pinterest_connect</source>
+                <target>Pokreni povezivanje</target>
+            </trans-unit>
+            <trans-unit id="Em24tUV">
+                <source>label.guided_step_social_pinterest_credentials</source>
+                <target>Upiši dva ključa aplikacije</target>
+            </trans-unit>
+            <trans-unit id="VXe0gNo">
+                <source>label.guided_step_social_pinterest_prerequisites</source>
+                <target>Izradi Pinterest aplikaciju</target>
+            </trans-unit>
+            <trans-unit id="bIP872E">
+                <source>label.guided_step_social_posts_approve</source>
+                <target>Odobri</target>
+            </trans-unit>
+            <trans-unit id="XkyAGQR">
+                <source>label.guided_step_social_posts_change_content</source>
+                <target>Promijeni sadržaj</target>
+            </trans-unit>
+            <trans-unit id="cC4fId_">
+                <source>label.guided_step_social_posts_comment</source>
+                <target>Dodaj prvi komentar</target>
+            </trans-unit>
+            <trans-unit id="9zRMIWa">
+                <source>label.guided_step_social_posts_edit</source>
+                <target>Pregledaj tekstove</target>
+            </trans-unit>
+            <trans-unit id="fvKKV3M">
+                <source>label.guided_step_social_posts_medias</source>
+                <target>Dodaj fotografije ili videozapis</target>
+            </trans-unit>
+            <trans-unit id="P_m5tZm">
+                <source>label.guided_step_social_posts_networks</source>
+                <target>Odaberi mreže</target>
+            </trans-unit>
+            <trans-unit id="WTphy6s">
+                <source>label.guided_step_social_posts_open</source>
+                <target>Otvori kalendar</target>
+            </trans-unit>
+            <trans-unit id="P0gG9kM">
+                <source>label.guided_step_social_posts_planned_at</source>
+                <target>Odaberi datum</target>
+            </trans-unit>
+            <trans-unit id="2IN5mPN">
+                <source>label.guided_step_social_posts_prepare</source>
+                <target>Pripremi s adrese</target>
+            </trans-unit>
+            <trans-unit id="SPmUXau">
+                <source>label.guided_step_social_posts_publish</source>
+                <target>Objavi</target>
+            </trans-unit>
+            <trans-unit id="P5REh5X">
+                <source>label.guided_step_social_posts_reshare</source>
+                <target>Ponovno podijeli na svojem profilu</target>
+            </trans-unit>
+            <trans-unit id="M9j6s0Y">
+                <source>label.guided_step_social_posts_save</source>
+                <target>Spremi</target>
+            </trans-unit>
+            <trans-unit id="IhPZtGG">
+                <source>label.guided_step_social_posts_series</source>
+                <target>Izradi niz</target>
+            </trans-unit>
+            <trans-unit id="8rAjvT7">
+                <source>label.guided_step_social_posts_story</source>
+                <target>Objavi i kao priču</target>
+            </trans-unit>
+            <trans-unit id="JFghIOt">
+                <source>label.guided_step_social_posts_youtube_options</source>
+                <target>Navedi je li YouTube videozapis za djecu</target>
+            </trans-unit>
+            <trans-unit id="OSuwsuF">
+                <source>label.guided_step_social_series_approve_picked</source>
+                <target>Odobri odabrano</target>
+            </trans-unit>
+            <trans-unit id="zOe8TYJ">
+                <source>label.guided_step_social_series_delete</source>
+                <target>Izbriši niz</target>
+            </trans-unit>
+            <trans-unit id="KrkNKln">
+                <source>label.guided_step_social_series_ended</source>
+                <target>Pronađi završeni niz</target>
+            </trans-unit>
+            <trans-unit id="auA9NI7">
+                <source>label.guided_step_social_series_frequency</source>
+                <target>Odaberi učestalost</target>
+            </trans-unit>
+            <trans-unit id="2T0pkTO">
+                <source>label.guided_step_social_series_generate</source>
+                <target>Izradi skice</target>
+            </trans-unit>
+            <trans-unit id="7D1JXLf">
+                <source>label.guided_step_social_series_media</source>
+                <target>Dodaj fotografiju ili videozapis</target>
+            </trans-unit>
+            <trans-unit id="_PTnfm9">
+                <source>label.guided_step_social_series_mode</source>
+                <target>Odaberi tekstove</target>
+            </trans-unit>
+            <trans-unit id="MrMnSQv">
+                <source>label.guided_step_social_series_open</source>
+                <target>Otvori izradu niza</target>
+            </trans-unit>
+            <trans-unit id="K1iVkKH">
+                <source>label.guided_step_social_series_open_panel</source>
+                <target>Otvori objavu iz niza</target>
+            </trans-unit>
+            <trans-unit id="T2cR_XR">
+                <source>label.guided_step_social_series_prolong</source>
+                <target>Produži niz</target>
+            </trans-unit>
+            <trans-unit id="hccR_22">
+                <source>label.guided_step_social_series_review</source>
+                <target>Pregledaj niz</target>
+            </trans-unit>
+            <trans-unit id="G5A1L8U">
+                <source>label.guided_step_social_series_text</source>
+                <target>Napiši tekst</target>
+            </trans-unit>
+            <trans-unit id="GHatm_S">
+                <source>label.guided_step_social_share_buttons_anchor</source>
+                <target>Imenuj traku</target>
+            </trans-unit>
+            <trans-unit id="eSKLNGw">
+                <source>label.guided_step_social_share_buttons_check</source>
+                <target>Provjeri na stranici</target>
+            </trans-unit>
+            <trans-unit id="Vk569UO">
+                <source>label.guided_step_social_share_buttons_display_intro</source>
+                <target>Prikaži ili sakrij pozivnu rečenicu</target>
+            </trans-unit>
+            <trans-unit id="mMv1zf_">
+                <source>label.guided_step_social_share_buttons_edit</source>
+                <target>Otvori postavke</target>
+            </trans-unit>
+            <trans-unit id="pTxyhi3">
+                <source>label.guided_step_social_share_buttons_fill</source>
+                <target>Odaberi ispunu</target>
+            </trans-unit>
+            <trans-unit id="88vw93b">
+                <source>label.guided_step_social_share_buttons_networks</source>
+                <target>Odaberi mreže</target>
+            </trans-unit>
+            <trans-unit id="WKTLxCm">
+                <source>label.guided_step_social_share_buttons_open</source>
+                <target>Otvori postavke dijeljenja</target>
+            </trans-unit>
+            <trans-unit id="YIUIIz9">
+                <source>label.guided_step_social_share_buttons_save</source>
+                <target>Spremi</target>
+            </trans-unit>
+            <trans-unit id="YskjhFu">
+                <source>label.guided_step_social_share_buttons_shape</source>
+                <target>Odaberi oblik</target>
+            </trans-unit>
+            <trans-unit id="xWe8GeB">
+                <source>label.guided_step_social_slots_highlights</source>
+                <target>Dodaj istaknuti događaj</target>
+            </trans-unit>
+            <trans-unit id="EFL00Z1">
+                <source>label.guided_step_social_slots_instructions</source>
+                <target>Napiši uputu</target>
+            </trans-unit>
+            <trans-unit id="gQpCmqi">
+                <source>label.guided_step_social_slots_new</source>
+                <target>Dodaj termin</target>
+            </trans-unit>
+            <trans-unit id="hf7HiQU">
+                <source>label.guided_step_social_slots_open</source>
+                <target>Otvori komunikacijski plan</target>
+            </trans-unit>
+            <trans-unit id="FgWbhhH">
+                <source>label.guided_step_social_slots_relay</source>
+                <target>Ponovno rasporedi skice</target>
+            </trans-unit>
+            <trans-unit id="A1NoepV">
+                <source>label.guided_step_social_slots_series</source>
+                <target>Poveži niz</target>
+            </trans-unit>
+            <trans-unit id="a5R1HzE">
+                <source>label.guided_step_social_tiktok_connect</source>
+                <target>Pokreni povezivanje</target>
+            </trans-unit>
+            <trans-unit id="2jIg5Ds">
+                <source>label.guided_step_social_tiktok_credentials</source>
+                <target>Upiši dva ključa aplikacije</target>
+            </trans-unit>
+            <trans-unit id="h_KwCrF">
+                <source>label.guided_step_social_tiktok_options</source>
+                <target>Odaberi TikTok opcije za svaku objavu</target>
+            </trans-unit>
+            <trans-unit id="v9cLa_x">
+                <source>label.guided_step_social_tiktok_prerequisites</source>
+                <target>Izradi TikTok aplikaciju</target>
+            </trans-unit>
+            <trans-unit id="DYt2MRn">
+                <source>label.guided_step_social_youtube_connect</source>
+                <target>Pokreni povezivanje</target>
+            </trans-unit>
+            <trans-unit id="ZjuJYl5">
+                <source>label.guided_step_social_youtube_credentials</source>
+                <target>Upiši podatke klijenta i postavku za djecu</target>
+            </trans-unit>
+            <trans-unit id=".diy02V">
+                <source>label.guided_step_social_youtube_prerequisites</source>
+                <target>Otvori Google klijent za YouTube</target>
+            </trans-unit>
+            <trans-unit id="lqEFtzf">
+                <source>label.icon</source>
+                <target>Ikona</target>
+            </trans-unit>
+            <trans-unit id="6oOiQbB">
+                <source>label.icon_style</source>
+                <target>Stil ikona</target>
+            </trans-unit>
+            <trans-unit id="JYZqOsl">
+                <source>label.icon_style_colored</source>
+                <target>Obojena verzija</target>
+            </trans-unit>
+            <trans-unit id="M_AiKSK">
+                <source>label.icon_style_minimal</source>
+                <target>Minimalistički (neutralna ikona)</target>
+            </trans-unit>
+            <trans-unit id="eu0IPxW">
+                <source>label.icon_style_outline</source>
+                <target>Obrub</target>
+            </trans-unit>
+            <trans-unit id="eTKzqbN">
+                <source>label.icon_style_text</source>
+                <target>Samo tekst</target>
+            </trans-unit>
+            <trans-unit id="KowqnWD">
+                <source>label.info_bluesky_connect</source>
+                <target>Povezuje web-mjesto s vašim Bluesky računom: pristup odobravate na Blueskyju, bez izrade aplikacije i bez upisivanja lozinke. Radi se jednom, a zatim ponovno ako se pristup povuče.</target>
+            </trans-unit>
+            <trans-unit id="stDBjT.">
+                <source>label.info_google_connect</source>
+                <target>Dopušta web-mjestu da čita recenzije s vašeg Google poslovnog profila, odgovara na njih i ondje objavljuje objave za koje ga označite.</target>
+            </trans-unit>
+            <trans-unit id="8MsrPrS">
+                <source>label.info_google_not_configured</source>
+                <target>Najprije u konfiguraciju upišite identifikator i tajni ključ Google OAuth klijenta („social-google-oauth-client-id” i „social-google-oauth-client-secret”).</target>
+            </trans-unit>
+            <trans-unit id="jhpef3t">
+                <source>label.info_instagram_connect</source>
+                <target>Povezuje web-mjesto s profesionalnim Instagram računom bez Facebook Stranice, za račun koji Meta odbija povezati sa Stranicom. Kad se poveže, zamjenjuje račun povezan sa Stranicom. Token se obnavlja svake noći.</target>
+            </trans-unit>
+            <trans-unit id="0cTMFAS">
+                <source>label.info_linkedin_connect</source>
+                <target>Povezuje web-mjesto s vašim osobnim LinkedIn profilom ili sa Stranicom kojom upravljate putem zasebne aplikacije. Na Stranici se pristup sam obnavlja godinu dana; na profilu traje 60 dana: ponovno se povežite prije isteka.</target>
+            </trans-unit>
+            <trans-unit id="95gY_Ya">
+                <source>label.info_linkedin_not_configured</source>
+                <target>Najprije u konfiguraciju upišite identifikator i tajni ključ LinkedIn aplikacije („social-linkedin-client-id” i „social-linkedin-client-secret”).</target>
+            </trans-unit>
+            <trans-unit id="QtqwtAv">
+                <source>label.info_meta_connect</source>
+                <target>Povezuje web-mjesto s vašom Facebook Stranicom i profesionalnim Instagram računom koji joj je pridružen: radi se jednom, a zatim ponovno ako se pristup povuče. Nakon promjene naziva Instagram računa ponovno uspostavite vezu kako bi se poveznica ažurirala.</target>
+            </trans-unit>
+            <trans-unit id="to_3wK2">
+                <source>label.info_meta_not_configured</source>
+                <target>Najprije u konfiguraciju upišite identifikator i tajni ključ Meta aplikacije („social-meta-app-id” i „social-meta-app-secret”).</target>
+            </trans-unit>
+            <trans-unit id="C_Ulqfe">
+                <source>label.info_no_connected_network</source>
+                <target>Još nije povezana nijedna mreža: ništa se neće objavljivati dok se ne poveže barem jedna.</target>
+            </trans-unit>
+            <trans-unit id="QGfKhEv">
+                <source>label.info_pinterest_connect</source>
+                <target>Povezuje web-mjesto s poslovnim Pinterest računom: svaka objava postaje pin, sa svojom slikom ili videozapisom i poveznicom, na odabranoj ploči. Tokeni se sami obnavljaju svake noći.</target>
+            </trans-unit>
+            <trans-unit id="tu1qmPl">
+                <source>label.info_pinterest_not_configured</source>
+                <target>Najprije u konfiguraciju upišite identifikator i tajni ključ Pinterest aplikacije („social-pinterest-client-id” i „social-pinterest-client-secret”).</target>
+            </trans-unit>
+            <trans-unit id="lZ1hyGi">
+                <source>label.info_share_buttons_disabled</source>
+                <target>Gumbi za dijeljenje isključeni su za cijelo web-mjesto: ne prikazuje ih nijedna stranica, pa ove postavke zasad nemaju učinka.</target>
+            </trans-unit>
+            <trans-unit id="AuLTjz5">
+                <source>label.info_share_buttons_settings</source>
+                <target>Zadane mreže i stil gumba za dijeljenje - samo jedan zapis, koji se na pojedinoj stranici može nadjačati blokom „share_buttons_display”. Uredite aktivne mreže, njihov redoslijed i stil prikaza.</target>
+            </trans-unit>
+            <trans-unit id="k1q7HYe">
+                <source>label.info_social_calendar</source>
+                <target>Kalendar objava: ono što je otišlo i svaka nadolazeća objava na svoj datum i u svoje vrijeme. Kliknite objavu da biste je otvorili, odobrili ili odmah objavili; gumbi na vrhu izrađuju objavu, pripremaju je s adrese, izrađuju niz, otvaraju nizove ili skice za odobrenje.</target>
+            </trans-unit>
+            <trans-unit id="G03WcyU">
+                <source>label.info_social_connections</source>
+                <target>Mreže s kojima se web-mjesto povezuje. Kad se povežu, primaju objave pripremljene na zaslonu „Kalendar”, bez ikakve druge postavke. Google daje pristup recenzijama vašeg poslovnog profila.</target>
+            </trans-unit>
+            <trans-unit id="CJ1xpE7">
+                <source>label.info_social_content_change</source>
+                <target>„%title%”: nasumično izvucite drugi sadržaj iz iste kategorije ili odaberite jedan od onih koji nisu ni rezervirani ni objavljeni. Stari se oslobađa.</target>
+            </trans-unit>
+            <trans-unit id="Rj7wVTQ">
+                <source>label.info_social_drafts_review</source>
+                <target>Sve nadolazeće objave do odabranog dana, iz svih nizova, dan po dan: svaka se pregleda, označe joj se mreže, a zatim se odobrava sama, s odabranima ili sa svima zajedno.</target>
+            </trans-unit>
+            <trans-unit id="UuyJ_zq">
+                <source>label.info_social_highlights</source>
+                <target>Datumi važni za web-mjesto, jednokratni ili svake godine: plan nadolazećih dana upozorava na one koji nemaju objavu.</target>
+            </trans-unit>
+            <trans-unit id="lvU0n1T">
+                <source>label.info_social_linkedin_page</source>
+                <target>Ovaj LinkedIn račun upravlja s više Stranica: odaberite onu na kojoj web-mjesto objavljuje.</target>
+            </trans-unit>
+            <trans-unit id="RKLGNte">
+                <source>label.info_social_links</source>
+                <target>Poveznice na društvene mreže prikazane u podnožju - samo jedan zapis, jedan skup poveznica. Uredite popis da biste dodali ili uklonili društvenu mrežu ili promijenili redoslijed.</target>
+            </trans-unit>
+            <trans-unit id="LYuSraW">
+                <source>label.info_social_media_pick</source>
+                <target>Označite fotografije ili videozapise web-mjesta koje želite dodati objavi „%title%”, iza njezinih medija. Fotografija se za objavu kopira kao JPEG, a videozapis ostaje onaj web-mjesta. Najprije spremite objavu: nespremljene izmjene ne preuzimaju se.</target>
+            </trans-unit>
+            <trans-unit id="eZ5rH.c">
+                <source>label.info_social_meta_page</source>
+                <target>Ovaj Facebook račun upravlja s više Stranica: odaberite onu na kojoj web-mjesto objavljuje. Instagram račun onaj je koji Meta povezuje sa Stranicom; ako ga želite promijeniti, uredite tu vezu u Meta Business Suite, a zatim ponovno povežite.</target>
+            </trans-unit>
+            <trans-unit id="O2FzWfg">
+                <source>label.info_social_pinterest_board</source>
+                <target>Račun %name% ima više javnih ploča: odaberite onu na koju web-mjesto dodaje pinove.</target>
+            </trans-unit>
+            <trans-unit id="td4VA3T">
+                <source>label.info_social_post_prepare_url</source>
+                <target>Adresa stranice, ovog ili drugog web-mjesta: njezin naslov, sažetak i slika za dijeljenje postaju objava, koju treba pregledati prije objavljivanja.</target>
+            </trans-unit>
+            <trans-unit id="68T_uBv">
+                <source>label.info_social_series</source>
+                <target>Odjednom priprema niz skica u pravilnim razmacima. U kalendaru su prikazane crvenom bojom: pregledajte ih, ispravite, a zatim ih odobrite jednu po jednu ili zajedno sa stranice niza. Kad niz ode, izradite novi.</target>
+            </trans-unit>
+            <trans-unit id="eC05Jip">
+                <source>label.info_social_series_delete</source>
+                <target>„%title%”: objave koje još nisu otišle i brišu se: %cancelled%; već objavljene koje se zadržavaju izvan niza: %kept%. Brisanje je trajno.</target>
+            </trans-unit>
+            <trans-unit id="UQgKT5o">
+                <source>label.info_social_series_prolong</source>
+                <target>„%title%”: broj dodatnih skica, s istim postavkama, nakon posljednje objave od %date%: %count%.</target>
+            </trans-unit>
+            <trans-unit id="6QJC8SM">
+                <source>label.info_social_series_review</source>
+                <target>Nadolazeće objave niza jedna uz drugu: svaka se pregleda, označe joj se mreže, a zatim se odobrava sama ili s ostalima.</target>
+            </trans-unit>
+            <trans-unit id="TwS1CzI">
+                <source>label.info_social_slots</source>
+                <target>Termini za objavljivanje u tjednu. Kliknite termin da biste ga otvorili.</target>
+            </trans-unit>
+            <trans-unit id="WjZtbyj">
+                <source>label.info_tiktok_connect</source>
+                <target>Povezuje web-mjesto s TikTok računom: ondje se objavljuje videozapis svake objave, s njezinim tekstom kao opisom i izborima koje TikTok traži na zaslonu objave. Tokeni se sami obnavljaju svake noći.</target>
+            </trans-unit>
+            <trans-unit id="Q9cY5V4">
+                <source>label.info_tiktok_not_configured</source>
+                <target>Najprije u konfiguraciju upišite ključ i tajni ključ TikTok aplikacije („social-tiktok-client-key” i „social-tiktok-client-secret”).</target>
+            </trans-unit>
+            <trans-unit id="E9Dv0_T">
+                <source>label.info_youtube_connect</source>
+                <target>Povezuje web-mjesto s YouTube kanalom: onamo se šalje objava koja sadrži videozapis, kao Short ako je videozapis okomit i kraći od tri minute.</target>
+            </trans-unit>
+            <trans-unit id="04m7CjR">
+                <source>label.info_youtube_not_configured</source>
+                <target>Najprije u konfiguraciju upišite identifikator i tajni ključ Google OAuth klijenta („social-google-oauth-client-id” i „social-google-oauth-client-secret”), istog klijenta kao za Google poslovni profil.</target>
+            </trans-unit>
+            <trans-unit id="YtqDGiK">
+                <source>label.intro</source>
+                <target>Uvodni tekst</target>
+            </trans-unit>
+            <trans-unit id="4f9lXsG">
+                <source>label.intro_help</source>
+                <target>Prikazuje se centrirano iznad ikona. Ako ostane prazno, ne prikazuje se ništa.</target>
+            </trans-unit>
+            <trans-unit id="y.9x3G.">
+                <source>label.label</source>
+                <target>Oznaka</target>
+            </trans-unit>
+            <trans-unit id="FBmE4L8">
+                <source>label.link_copied</source>
+                <target>Poveznica je kopirana</target>
+            </trans-unit>
+            <trans-unit id="qW0z.EV">
+                <source>label.network</source>
+                <target>Mreža</target>
+            </trans-unit>
+            <trans-unit id="duvrD74">
+                <source>label.network_bluesky</source>
+                <target>Bluesky</target>
+            </trans-unit>
+            <trans-unit id="D77Jgwt">
+                <source>label.network_google</source>
+                <target>Google poslovni profil</target>
+            </trans-unit>
+            <trans-unit id="CUspUFH">
+                <source>label.network_instagram</source>
+                <target>Instagram bez Stranice</target>
+            </trans-unit>
+            <trans-unit id="aMSshQf">
+                <source>label.network_linkedin</source>
+                <target>LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="BgAx0DX">
+                <source>label.network_meta</source>
+                <target>Facebook i Instagram</target>
+            </trans-unit>
+            <trans-unit id="MnnG0dN">
+                <source>label.network_not_connected</source>
+                <target>%network% (nije povezano)</target>
+            </trans-unit>
+            <trans-unit id="o71OlA1">
+                <source>label.network_off</source>
+                <target>nije povezano</target>
+            </trans-unit>
+            <trans-unit id="tvLY2Yw">
+                <source>label.network_pinterest</source>
+                <target>Pinterest</target>
+            </trans-unit>
+            <trans-unit id="SBF0gXI">
+                <source>label.network_tiktok</source>
+                <target>TikTok</target>
+            </trans-unit>
+            <trans-unit id="ROhCU6T">
+                <source>label.network_youtube</source>
+                <target>YouTube</target>
+            </trans-unit>
+            <trans-unit id="NFkKnJC">
+                <source>label.networks</source>
+                <target>Mreže</target>
+            </trans-unit>
+            <trans-unit id="Fa3jTj1">
+                <source>label.preview</source>
+                <target>Pregled</target>
+            </trans-unit>
+            <trans-unit id="TRS_z2w">
+                <source>label.shape</source>
+                <target>Oblik</target>
+            </trans-unit>
+            <trans-unit id="SUMjBUS">
+                <source>label.shape_circle</source>
+                <target>Krug</target>
+            </trans-unit>
+            <trans-unit id="29fwXaP">
+                <source>label.shape_ellipse</source>
+                <target>Elipsa</target>
+            </trans-unit>
+            <trans-unit id="OKH2tFU">
+                <source>label.shape_rounded</source>
+                <target>Zaobljeno</target>
+            </trans-unit>
+            <trans-unit id="5MAcXvo">
+                <source>label.shape_square</source>
+                <target>Četvrtasto</target>
+            </trans-unit>
+            <trans-unit id=".NVRNIf">
+                <source>label.shape_wide</source>
+                <target>Široko</target>
+            </trans-unit>
+            <trans-unit id="evThGHm">
+                <source>label.share_buttons_enable</source>
+                <target>Uključi ih</target>
+            </trans-unit>
+            <trans-unit id="QGQ5OoP">
+                <source>label.share_buttons_settings</source>
+                <target>Gumbi za dijeljenje</target>
+            </trans-unit>
+            <trans-unit id="HxmLC3v">
+                <source>label.share_intro</source>
+                <target>Svidjela vam se ova stranica? Podijelite je!</target>
+            </trans-unit>
+            <trans-unit id="YKoIXTJ">
+                <source>label.share_on</source>
+                <target>Podijeli na %network%</target>
+            </trans-unit>
+            <trans-unit id="ihLkvSa">
+                <source>label.social</source>
+                <target>Društvene mreže</target>
+            </trans-unit>
+            <trans-unit id="sEl8agd">
+                <source>label.social_calendar</source>
+                <target>Kalendar</target>
+            </trans-unit>
+            <trans-unit id="s2WL6hD">
+                <source>label.social_calendar_approve_series</source>
+                <target>Odobri niz (%count%)</target>
+            </trans-unit>
+            <trans-unit id="bSspzgN">
+                <source>label.social_calendar_close</source>
+                <target>Zatvori</target>
+            </trans-unit>
+            <trans-unit id="7W.yGmo">
+                <source>label.social_calendar_day</source>
+                <target>Dan</target>
+            </trans-unit>
+            <trans-unit id="sUdZ_OX">
+                <source>label.social_calendar_delete</source>
+                <target>Izbriši</target>
+            </trans-unit>
+            <trans-unit id="hYDcRDD">
+                <source>label.social_calendar_delete_confirm</source>
+                <target>Izbrisati ovu objavu? Neće otići.</target>
+            </trans-unit>
+            <trans-unit id="Cc91PTx">
+                <source>label.social_calendar_dialog_cancel</source>
+                <target>Odustani</target>
+            </trans-unit>
+            <trans-unit id="N.h9cl0">
+                <source>label.social_calendar_dialog_close</source>
+                <target>U redu</target>
+            </trans-unit>
+            <trans-unit id="k7nV2Ju">
+                <source>label.social_calendar_dialog_confirm</source>
+                <target>Potvrdi</target>
+            </trans-unit>
+            <trans-unit id="l0Dqa_D">
+                <source>label.social_calendar_drag_hint</source>
+                <target>Dvaput kliknite neki nadolazeći sat, ili dan u mjesečnom prikazu, da biste ondje napisali objavu; povucite objavu na drugi sat ili drugi dan da biste je premjestili, njezino se odobrenje ne mijenja.</target>
+            </trans-unit>
+            <trans-unit id="6NlEPFx">
+                <source>label.social_calendar_drop</source>
+                <target>Ovdje ispustite slike ili videozapise ili kliknite da biste ih odabrali</target>
+            </trans-unit>
+            <trans-unit id="Pf81mFx">
+                <source>label.social_calendar_duplicate</source>
+                <target>Dupliciraj</target>
+            </trans-unit>
+            <trans-unit id="6zf3y2m">
+                <source>label.social_calendar_edit_texts</source>
+                <target>Cijeli zaslon</target>
+            </trans-unit>
+            <trans-unit id="mGq6bLy">
+                <source>label.social_calendar_feed</source>
+                <target>Pretplata iz kalendara (Outlook, Evolution, Google kalendar)</target>
+            </trans-unit>
+            <trans-unit id="xkmGyUz">
+                <source>label.social_calendar_feed_create</source>
+                <target>Izradi adresu</target>
+            </trans-unit>
+            <trans-unit id="hK45uK1">
+                <source>label.social_calendar_feed_renew</source>
+                <target>Obnovi adresu</target>
+            </trans-unit>
+            <trans-unit id="9jS6kqH">
+                <source>label.social_calendar_has_video</source>
+                <target>Uz objavu ide videozapis</target>
+            </trans-unit>
+            <trans-unit id="GP4H_YZ">
+                <source>label.social_calendar_media_play</source>
+                <target>Pokreni videozapis</target>
+            </trans-unit>
+            <trans-unit id="ok5Kn2u">
+                <source>label.social_calendar_media_remove</source>
+                <target>Ukloni ovaj medij</target>
+            </trans-unit>
+            <trans-unit id="8DF.bv2">
+                <source>label.social_calendar_media_remove_confirm</source>
+                <target>Ukloniti ovaj medij iz objave?</target>
+            </trans-unit>
+            <trans-unit id="I.gKrUL">
+                <source>label.social_calendar_media_zoom</source>
+                <target>Povećaj</target>
+            </trans-unit>
+            <trans-unit id="quz2fN2">
+                <source>label.social_calendar_month</source>
+                <target>Mjesec</target>
+            </trans-unit>
+            <trans-unit id="o6LGnzr">
+                <source>label.social_calendar_move_failed</source>
+                <target>Premještanje nije spremljeno. Stranica će se ponovno učitati.</target>
+            </trans-unit>
+            <trans-unit id="kH3__25">
+                <source>label.social_calendar_new</source>
+                <target>Nova objava</target>
+            </trans-unit>
+            <trans-unit id="NUU5AmN">
+                <source>label.social_calendar_next</source>
+                <target>Dalje</target>
+            </trans-unit>
+            <trans-unit id="7xBlqmM">
+                <source>label.social_calendar_open_failed</source>
+                <target>Ovu objavu nije moguće otvoriti: možda je u međuvremenu izbrisana.</target>
+            </trans-unit>
+            <trans-unit id="cr3425p">
+                <source>label.social_calendar_options_pending</source>
+                <target>Podesi izbore za %network% na zaslonu objave</target>
+            </trans-unit>
+            <trans-unit id="m2MIvc9">
+                <source>label.social_calendar_panel_next</source>
+                <target>Sljedeća objava iz niza</target>
+            </trans-unit>
+            <trans-unit id="tHvvxwV">
+                <source>label.social_calendar_panel_previous</source>
+                <target>Prethodna objava iz niza</target>
+            </trans-unit>
+            <trans-unit id="oZ_OaKV">
+                <source>label.social_calendar_plan</source>
+                <target>Promijeni vrijeme</target>
+            </trans-unit>
+            <trans-unit id="mVWRLZ8">
+                <source>label.social_calendar_plan_at</source>
+                <target>Objava planirana za</target>
+            </trans-unit>
+            <trans-unit id="x_A7kw0">
+                <source>label.social_calendar_previous</source>
+                <target>Natrag</target>
+            </trans-unit>
+            <trans-unit id="S_ODLRf">
+                <source>label.social_calendar_retry</source>
+                <target>Ponovno objavi na %network%</target>
+            </trans-unit>
+            <trans-unit id="ceizl1c">
+                <source>label.social_calendar_retry_comment</source>
+                <target>Ponovno pošalji komentar na %network%</target>
+            </trans-unit>
+            <trans-unit id="rQdsc_U">
+                <source>label.social_calendar_retry_failed</source>
+                <target>Objavu nije moguće ponovno poslati.</target>
+            </trans-unit>
+            <trans-unit id="3xEccVy">
+                <source>label.social_calendar_retry_nothing</source>
+                <target>Na ovoj mreži nema se što ponovno poslati: ponovno učitajte stranicu.</target>
+            </trans-unit>
+            <trans-unit id="IlTsjzj">
+                <source>label.social_calendar_retry_reshare</source>
+                <target>Ponovi dijeljenje na %network%</target>
+            </trans-unit>
+            <trans-unit id="rVjecu_">
+                <source>label.social_calendar_retry_story</source>
+                <target>Ponovno pošalji priču na %network%</target>
+            </trans-unit>
+            <trans-unit id="Tbz6Hmi">
+                <source>label.social_calendar_save_networks</source>
+                <target>Spremi mreže</target>
+            </trans-unit>
+            <trans-unit id="D8RSkan">
+                <source>label.social_calendar_save_texts</source>
+                <target>Spremi tekstove</target>
+            </trans-unit>
+            <trans-unit id="Oh3g0mi">
+                <source>label.social_calendar_series_view</source>
+                <target>Prikaži niz</target>
+            </trans-unit>
+            <trans-unit id="fjAINU5">
+                <source>label.social_calendar_shared_failed</source>
+                <target>Broj zajedničkih kalendara koji nisu pročitani: %count%</target>
+            </trans-unit>
+            <trans-unit id="Gtmv2ay">
+                <source>label.social_calendar_shared_invalid</source>
+                <target>Kanal web-mjesta %site% nije čitljiv</target>
+            </trans-unit>
+            <trans-unit id="Yhxhwl0">
+                <source>label.social_calendar_shared_malformed</source>
+                <target>Unos „%site%” nema valjanu adresu kanala</target>
+            </trans-unit>
+            <trans-unit id="hr3egGJ">
+                <source>label.social_calendar_shared_refused</source>
+                <target>Kalendar web-mjesta %site%: adresa je odbijena, ponovno je zalijepite s tog web-mjesta</target>
+            </trans-unit>
+            <trans-unit id="1SxQDNO">
+                <source>label.social_calendar_shared_unreachable</source>
+                <target>Kalendar web-mjesta %site% nije dostupan</target>
+            </trans-unit>
+            <trans-unit id="q59uuo1">
+                <source>label.social_calendar_state_approved</source>
+                <target>Odobreno</target>
+            </trans-unit>
+            <trans-unit id="XoPg4k5">
+                <source>label.social_calendar_state_draft</source>
+                <target>Za odobrenje</target>
+            </trans-unit>
+            <trans-unit id="T6Xt2Wg">
+                <source>label.social_calendar_state_failed</source>
+                <target>Neuspjelo</target>
+            </trans-unit>
+            <trans-unit id="gifHQBY">
+                <source>label.social_calendar_state_failed_on</source>
+                <target>Neuspjelo: %networks%</target>
+            </trans-unit>
+            <trans-unit id="1FWwu6R">
+                <source>label.social_calendar_state_published</source>
+                <target>Objavljeno</target>
+            </trans-unit>
+            <trans-unit id="yJ1wHuh">
+                <source>label.social_calendar_text_empty</source>
+                <target>tekst ne može biti prazan.</target>
+            </trans-unit>
+            <trans-unit id=".wi1q9a">
+                <source>label.social_calendar_text_refused</source>
+                <target>%network%: %reason%</target>
+            </trans-unit>
+            <trans-unit id="Ai8R5VZ">
+                <source>label.social_calendar_texts_failed</source>
+                <target>Tekstovi nisu spremljeni.</target>
+            </trans-unit>
+            <trans-unit id="PBdq0dl">
+                <source>label.social_calendar_texts_saved</source>
+                <target>Tekstovi su spremljeni.</target>
+            </trans-unit>
+            <trans-unit id="zGk8.GX">
+                <source>label.social_calendar_today</source>
+                <target>Danas</target>
+            </trans-unit>
+            <trans-unit id="6sKyWv4">
+                <source>label.social_calendar_upload_refused</source>
+                <target>%name%: ova datoteka nije prihvaćena slika ni videozapis ili nije stigla u cijelosti. Ništa nije dodano.</target>
+            </trans-unit>
+            <trans-unit id="X6hDpRL">
+                <source>label.social_calendar_uploading</source>
+                <target>Slanje u tijeku…</target>
+            </trans-unit>
+            <trans-unit id="9cqH5Ke">
+                <source>label.social_calendar_week</source>
+                <target>Tjedan</target>
+            </trans-unit>
+            <trans-unit id="J4QK2iR">
+                <source>label.social_connections</source>
+                <target>Povezani računi</target>
+            </trans-unit>
+            <trans-unit id="FPjmrw6">
+                <source>label.social_content_all_scopes</source>
+                <target>Sve kategorije</target>
+            </trans-unit>
+            <trans-unit id="hFURYrF">
+                <source>label.social_content_change</source>
+                <target>Promijeni sadržaj</target>
+            </trans-unit>
+            <trans-unit id="2RhuuI2">
+                <source>label.social_content_choose</source>
+                <target>Uzmi ovu</target>
+            </trans-unit>
+            <trans-unit id="uLb8Dsy">
+                <source>label.social_content_none</source>
+                <target>Ovdje nema slobodnog sadržaja.</target>
+            </trans-unit>
+            <trans-unit id=".AP7YxM">
+                <source>label.social_content_redraw</source>
+                <target>Izvuci drugu</target>
+            </trans-unit>
+            <trans-unit id="CPMj.aO">
+                <source>label.social_drafts_due</source>
+                <target>Broj objava koje u sljedeća 24 sata imaju mrežu još u skici: %count%</target>
+            </trans-unit>
+            <trans-unit id="yjMBwsH">
+                <source>label.social_drafts_review</source>
+                <target>Skice za odobrenje</target>
+            </trans-unit>
+            <trans-unit id="0fwXRbF">
+                <source>label.social_drafts_review_approve_all</source>
+                <target>Odobri sve (%count%)</target>
+            </trans-unit>
+            <trans-unit id="FJUYCpZ">
+                <source>label.social_drafts_review_approve_all_confirm</source>
+                <target>Odobriti sve skice iz ovog razdoblja (%count%), svaku za njezino vrijeme?</target>
+            </trans-unit>
+            <trans-unit id="DM20_Gv">
+                <source>label.social_drafts_review_empty</source>
+                <target>Nema nadolazećih objava u ovom razdoblju.</target>
+            </trans-unit>
+            <trans-unit id="U0MrjEY">
+                <source>label.social_drafts_review_menu</source>
+                <target>Skice za odobrenje</target>
+            </trans-unit>
+            <trans-unit id="4x1kfEJ">
+                <source>label.social_drafts_review_period</source>
+                <target>Od %from% do %until%: za odobrenje %to_approve%, odobreno %approved%</target>
+            </trans-unit>
+            <trans-unit id="XGCvNAR">
+                <source>label.social_drafts_review_until</source>
+                <target>Do</target>
+            </trans-unit>
+            <trans-unit id="FVl8DfW">
+                <source>label.social_drafts_review_until_submit</source>
+                <target>Prikaži</target>
+            </trans-unit>
+            <trans-unit id="Uh22XWf">
+                <source>label.social_highlight_day</source>
+                <target>Dan</target>
+            </trans-unit>
+            <trans-unit id="M0PKvaS">
+                <source>label.social_highlight_edit</source>
+                <target>Uredi istaknuti događaj</target>
+            </trans-unit>
+            <trans-unit id="BFfb7um">
+                <source>label.social_highlight_instructions</source>
+                <target>Upute</target>
+            </trans-unit>
+            <trans-unit id="eLPze79">
+                <source>label.social_highlight_new</source>
+                <target>Dodaj istaknuti događaj</target>
+            </trans-unit>
+            <trans-unit id="YrmUdSx">
+                <source>label.social_highlight_title</source>
+                <target>Naslov</target>
+            </trans-unit>
+            <trans-unit id="MgRvbn5">
+                <source>label.social_highlight_yearly</source>
+                <target>Svake godine</target>
+            </trans-unit>
+            <trans-unit id="wuRGyoM">
+                <source>label.social_highlights</source>
+                <target>Istaknuti događaji</target>
+            </trans-unit>
+            <trans-unit id="Mo2pr83">
+                <source>label.social_highlights_none</source>
+                <target>Zasad nema istaknutih događaja.</target>
+            </trans-unit>
+            <trans-unit id="hqYGPbp">
+                <source>label.social_linkedin_page</source>
+                <target>Odaberi LinkedIn Stranicu</target>
+            </trans-unit>
+            <trans-unit id="XCvVrcB">
+                <source>label.social_linkedin_page_current</source>
+                <target>Trenutačna Stranica</target>
+            </trans-unit>
+            <trans-unit id="MBLODuu">
+                <source>label.social_linkedin_page_pick</source>
+                <target>Odaberi ovu Stranicu</target>
+            </trans-unit>
+            <trans-unit id="Eyn1gXP">
+                <source>label.social_links</source>
+                <target>Društvene mreže</target>
+            </trans-unit>
+            <trans-unit id="WW4VPUW">
+                <source>label.social_links_none</source>
+                <target>Zasad nema poveznica</target>
+            </trans-unit>
+            <trans-unit id="w1pJ779">
+                <source>label.social_media_alt</source>
+                <target>Opis (zamjenski tekst)</target>
+            </trans-unit>
+            <trans-unit id="Z_lnag3">
+                <source>label.social_media_file</source>
+                <target>Datoteka</target>
+            </trans-unit>
+            <trans-unit id="CbaMOYf">
+                <source>label.social_media_image_too_big</source>
+                <target>jedna fotografija prelazi %max% MB</target>
+            </trans-unit>
+            <trans-unit id="bJsgnXw">
+                <source>label.social_media_network</source>
+                <target>Mreža</target>
+            </trans-unit>
+            <trans-unit id="DDIce8Y">
+                <source>label.social_media_network_all</source>
+                <target>Sve mreže</target>
+            </trans-unit>
+            <trans-unit id="LLCgoW3">
+                <source>label.social_media_network_unticked</source>
+                <target>više nije označeno</target>
+            </trans-unit>
+            <trans-unit id="f6SQAxN">
+                <source>label.social_media_no_mix</source>
+                <target>fotografije i videozapis ne mogu zajedno u istoj objavi</target>
+            </trans-unit>
+            <trans-unit id="yL9PkO5">
+                <source>label.social_media_no_video</source>
+                <target>bez videozapisa</target>
+            </trans-unit>
+            <trans-unit id="jAaAgEa">
+                <source>label.social_media_one_video</source>
+                <target>samo jedan videozapis po objavi</target>
+            </trans-unit>
+            <trans-unit id="dEEIWOF">
+                <source>label.social_media_pick</source>
+                <target>Dodaj s web-mjesta</target>
+            </trans-unit>
+            <trans-unit id="feTTKlo">
+                <source>label.social_media_pick_none</source>
+                <target>Nema medija.</target>
+            </trans-unit>
+            <trans-unit id="t3sCURf">
+                <source>label.social_media_pick_search</source>
+                <target>Traži po naslovu</target>
+            </trans-unit>
+            <trans-unit id="4iYsdqL">
+                <source>label.social_media_pick_submit</source>
+                <target>Dodaj objavi</target>
+            </trans-unit>
+            <trans-unit id="wtfHnvu">
+                <source>label.social_media_position</source>
+                <target>Redoslijed</target>
+            </trans-unit>
+            <trans-unit id="R0yQQrM">
+                <source>label.social_media_required</source>
+                <target>obavezna je fotografija ili videozapis</target>
+            </trans-unit>
+            <trans-unit id="QH5X4ep">
+                <source>label.social_media_too_many</source>
+                <target>najveći broj fotografija: %max%</target>
+            </trans-unit>
+            <trans-unit id="RuMGVAu">
+                <source>label.social_media_video_required</source>
+                <target>Ova mreža prihvaća samo videozapise: dodajte videozapis objavi.</target>
+            </trans-unit>
+            <trans-unit id="kXejKxZ">
+                <source>label.social_media_video_too_big</source>
+                <target>videozapis prelazi %max% MB</target>
+            </trans-unit>
+            <trans-unit id="U70TJeB">
+                <source>label.social_media_video_too_long</source>
+                <target>videozapis traje dulje od %max% min</target>
+            </trans-unit>
+            <trans-unit id="aFKhq.k">
+                <source>label.social_media_video_too_short</source>
+                <target>videozapis traje kraće od %min% s</target>
+            </trans-unit>
+            <trans-unit id="Ehl11pZ">
+                <source>label.social_media_video_type</source>
+                <target>videozapis se prihvaća samo kao %types%</target>
+            </trans-unit>
+            <trans-unit id="kbi4aVg">
+                <source>label.social_meta_page</source>
+                <target>Odaberi Stranicu</target>
+            </trans-unit>
+            <trans-unit id="ywnN0CZ">
+                <source>label.social_meta_page_current</source>
+                <target>Trenutačna Stranica</target>
+            </trans-unit>
+            <trans-unit id="Q9Z8sF0">
+                <source>label.social_meta_page_instagram_linked</source>
+                <target>Povezan je profesionalni Instagram račun</target>
+            </trans-unit>
+            <trans-unit id="O.QWmc1">
+                <source>label.social_meta_page_pick</source>
+                <target>Odaberi ovu Stranicu</target>
+            </trans-unit>
+            <trans-unit id="L3B3.jU">
+                <source>label.social_pinterest_board</source>
+                <target>Odaberi Pinterest ploču</target>
+            </trans-unit>
+            <trans-unit id="Ic7_UrU">
+                <source>label.social_pinterest_board_current</source>
+                <target>Trenutačna ploča</target>
+            </trans-unit>
+            <trans-unit id="iLpaHNv">
+                <source>label.social_pinterest_board_pick</source>
+                <target>Odaberi ovu ploču</target>
+            </trans-unit>
+            <trans-unit id="z6GkQvQ">
+                <source>label.social_plan_tone</source>
+                <target>Ton</target>
+            </trans-unit>
+            <trans-unit id="yn8Otuj">
+                <source>label.social_plan_tone_none</source>
+                <target>Ton nije određen: podešava se u konfiguraciji web-mjesta (social-ai-guidelines).</target>
+            </trans-unit>
+            <trans-unit id="tiqhi.Y">
+                <source>label.social_post</source>
+                <target>Objava</target>
+            </trans-unit>
+            <trans-unit id="cCYS3xz">
+                <source>label.social_post_approve</source>
+                <target>Odobri</target>
+            </trans-unit>
+            <trans-unit id="1K_xpba">
+                <source>label.social_post_comment</source>
+                <target>Prvi komentar</target>
+            </trans-unit>
+            <trans-unit id="BDnUgUx">
+                <source>label.social_post_created_at</source>
+                <target>Pripremljeno</target>
+            </trans-unit>
+            <trans-unit id="SKEd7Fa">
+                <source>label.social_post_failed_help</source>
+                <target>Mreža je odbila objavu: %error%</target>
+            </trans-unit>
+            <trans-unit id="2vvsd7Y">
+                <source>label.social_post_locale</source>
+                <target>Jezik</target>
+            </trans-unit>
+            <trans-unit id="3pF3BRH">
+                <source>label.social_post_medias</source>
+                <target>Fotografije i videozapisi</target>
+            </trans-unit>
+            <trans-unit id="kXR9uwq">
+                <source>label.social_post_minute_held</source>
+                <target>To je vrijeme već zauzela objava „%title%”: dvije objave nikad ne odlaze u istoj minuti.</target>
+            </trans-unit>
+            <trans-unit id="6O9YNYV">
+                <source>label.social_post_networks</source>
+                <target>Mreže</target>
+            </trans-unit>
+            <trans-unit id=".4ENbZd">
+                <source>label.social_post_planned_at</source>
+                <target>Planirano za</target>
+            </trans-unit>
+            <trans-unit id="1wEVf6X">
+                <source>label.social_post_prepare</source>
+                <target>Pripremi</target>
+            </trans-unit>
+            <trans-unit id="Ajfb2GE">
+                <source>label.social_post_prepare_url</source>
+                <target>S adrese</target>
+            </trans-unit>
+            <trans-unit id="0b4w2zz">
+                <source>label.social_post_publish</source>
+                <target>Objavi</target>
+            </trans-unit>
+            <trans-unit id="dW0chIk">
+                <source>label.social_post_repost_help</source>
+                <target>Ponovno dijeli objavu računa %account% koja sadrži poveznicu ove objave: ovaj se tekst nikad ne šalje.</target>
+            </trans-unit>
+            <trans-unit id="pvdNhMC">
+                <source>label.social_post_reshare</source>
+                <target>Ponovno podijeli na mojem profilu</target>
+            </trans-unit>
+            <trans-unit id="k5F77xT">
+                <source>label.social_post_retry</source>
+                <target>Ponovno pošalji objavu</target>
+            </trans-unit>
+            <trans-unit id="kOWAu6X">
+                <source>label.social_post_retry_edit</source>
+                <target>Otvori za ispravak</target>
+            </trans-unit>
+            <trans-unit id="Xl5hMfH">
+                <source>label.social_post_retry_none</source>
+                <target>Nijedna je mreža nije odbila: nema se što ponovno poslati.</target>
+            </trans-unit>
+            <trans-unit id="mOYoCdT">
+                <source>label.social_post_retry_submit</source>
+                <target>Ponovno pošalji odmah</target>
+            </trans-unit>
+            <trans-unit id="bFuD5Vi">
+                <source>label.social_post_send_on</source>
+                <target>Objavi na</target>
+            </trans-unit>
+            <trans-unit id="3sXk__W">
+                <source>label.social_post_status_approved</source>
+                <target>Odobreno</target>
+            </trans-unit>
+            <trans-unit id="NEMzvnD">
+                <source>label.social_post_status_draft</source>
+                <target>Skica</target>
+            </trans-unit>
+            <trans-unit id="tucv7yH">
+                <source>label.social_post_status_failed</source>
+                <target>Neuspjelo</target>
+            </trans-unit>
+            <trans-unit id="1TUVASP">
+                <source>label.social_post_status_published</source>
+                <target>Objavljeno</target>
+            </trans-unit>
+            <trans-unit id="LOFdBAg">
+                <source>label.social_post_story</source>
+                <target>I kao priča</target>
+            </trans-unit>
+            <trans-unit id="dlGt4a2">
+                <source>label.social_post_text</source>
+                <target>Tekst</target>
+            </trans-unit>
+            <trans-unit id="HcZTdf9">
+                <source>label.social_post_text_help</source>
+                <target>Najveći broj znakova: %max%.</target>
+            </trans-unit>
+            <trans-unit id="bn7.hzs">
+                <source>label.social_post_title</source>
+                <target>Sadržaj</target>
+            </trans-unit>
+            <trans-unit id="3.CrzT8">
+                <source>label.social_post_unapprove</source>
+                <target>Vrati u skicu</target>
+            </trans-unit>
+            <trans-unit id="L40zOCk">
+                <source>label.social_post_url</source>
+                <target>Adresa</target>
+            </trans-unit>
+            <trans-unit id="ie73Hib">
+                <source>label.social_posts</source>
+                <target>Objave</target>
+            </trans-unit>
+            <trans-unit id="BOri2_L">
+                <source>label.social_sample_review_answered_author</source>
+                <target>Nadia Berthomieu</target>
+            </trans-unit>
+            <trans-unit id="lnVv1gI">
+                <source>label.social_sample_review_answered_comment</source>
+                <target>Naišli smo slučajno, u prolazu, i drago nam je da smo stali. Sve su nam strpljivo objasnili, bez nagovaranja na kupnju.</target>
+            </trans-unit>
+            <trans-unit id="Bbw1Ga1">
+                <source>label.social_sample_review_answered_reply</source>
+                <target>Hvala, Nadia, veselimo se ponovnom susretu. Svratite kad god želite, čak i ako ništa ne kupite.</target>
+            </trans-unit>
+            <trans-unit id="gAkADpU">
+                <source>label.social_sample_review_waiting_author</source>
+                <target>Thierry Combaz</target>
+            </trans-unit>
+            <trans-unit id="LlZoHrF">
+                <source>label.social_sample_review_waiting_comment</source>
+                <target>Posao je ozbiljno obavljen, tu nema zamjerki. Parkiranje ispred je, međutim, subotom problem.</target>
+            </trans-unit>
+            <trans-unit id="xyJjbQD">
+                <source>label.social_series_all_sources</source>
+                <target>Sadržaji web-mjesta</target>
+            </trans-unit>
+            <trans-unit id="_olmR8R">
+                <source>label.social_series_count</source>
+                <target>Broj objava</target>
+            </trans-unit>
+            <trans-unit id="P.6OKDc">
+                <source>label.social_series_delete</source>
+                <target>Izbriši niz</target>
+            </trans-unit>
+            <trans-unit id="NMEQBct">
+                <source>label.social_series_frequency</source>
+                <target>Učestalost</target>
+            </trans-unit>
+            <trans-unit id="oCTC_nE">
+                <source>label.social_series_frequency_days</source>
+                <target>Svakih N dana</target>
+            </trans-unit>
+            <trans-unit id="rNFxPxN">
+                <source>label.social_series_frequency_month</source>
+                <target>Svaki mjesec</target>
+            </trans-unit>
+            <trans-unit id="OA845Cz">
+                <source>label.social_series_frequency_weekdays</source>
+                <target>Određenim danima u tjednu</target>
+            </trans-unit>
+            <trans-unit id="LZyHW4t">
+                <source>label.social_series_generate</source>
+                <target>Izradi niz</target>
+            </trans-unit>
+            <trans-unit id="D1GuluD">
+                <source>label.social_series_interval</source>
+                <target>Svakih</target>
+            </trans-unit>
+            <trans-unit id="7rBrUdC">
+                <source>label.social_series_media</source>
+                <target>Fotografija ili videozapis</target>
+            </trans-unit>
+            <trans-unit id="Iq_6JNH">
+                <source>label.social_series_mode</source>
+                <target>Tekstovi</target>
+            </trans-unit>
+            <trans-unit id="W_3Bcge">
+                <source>label.social_series_mode_ai</source>
+                <target>Piše ih AI prema uputi</target>
+            </trans-unit>
+            <trans-unit id="HFEEXZa">
+                <source>label.social_series_mode_source</source>
+                <target>Sljedeći sadržaji web-mjesta (galerija, stranice…)</target>
+            </trans-unit>
+            <trans-unit id="Sm7UvXD">
+                <source>label.social_series_mode_text</source>
+                <target>Isti tekst za sve</target>
+            </trans-unit>
+            <trans-unit id="UI867RG">
+                <source>label.social_series_prolong</source>
+                <target>Produži niz</target>
+            </trans-unit>
+            <trans-unit id="hCTzTyg">
+                <source>label.social_series_review_all</source>
+                <target>Sve (%count%)</target>
+            </trans-unit>
+            <trans-unit id="T.CHxdk">
+                <source>label.social_series_review_approve_picked</source>
+                <target>Odobri odabrano</target>
+            </trans-unit>
+            <trans-unit id="faaOpFd">
+                <source>label.social_series_review_approved</source>
+                <target>Odobreno (%count%)</target>
+            </trans-unit>
+            <trans-unit id="KlrVFwi">
+                <source>label.social_series_review_approved_button</source>
+                <target>Odobreno</target>
+            </trans-unit>
+            <trans-unit id="YJGoSRF">
+                <source>label.social_series_review_empty</source>
+                <target>U ovom nizu nema nadolazećih objava.</target>
+            </trans-unit>
+            <trans-unit id="tJaYuhR">
+                <source>label.social_series_review_ended</source>
+                <target>Završeni nizovi (%count%)</target>
+            </trans-unit>
+            <trans-unit id="d35TKuO">
+                <source>label.social_series_review_ended_at</source>
+                <target>završeno %date%</target>
+            </trans-unit>
+            <trans-unit id="kVjSgHZ">
+                <source>label.social_series_review_last</source>
+                <target>Posljednja objava: %date%</target>
+            </trans-unit>
+            <trans-unit id="B075NnB">
+                <source>label.social_series_review_menu</source>
+                <target>Nizovi</target>
+            </trans-unit>
+            <trans-unit id="Uhp7wZ6">
+                <source>label.social_series_review_no_image</source>
+                <target>Bez slike</target>
+            </trans-unit>
+            <trans-unit id="5ej7CCE">
+                <source>label.social_series_review_others</source>
+                <target>Aktivni nizovi</target>
+            </trans-unit>
+            <trans-unit id="mNaPyds">
+                <source>label.social_series_review_pick</source>
+                <target>Odaberi „%title%”</target>
+            </trans-unit>
+            <trans-unit id="vQDK.B_">
+                <source>label.social_series_review_pick_all</source>
+                <target>Odaberi sve</target>
+            </trans-unit>
+            <trans-unit id="Rfyxs7q">
+                <source>label.social_series_review_repost</source>
+                <target>Ponovno podijeljena objava računa %account%</target>
+            </trans-unit>
+            <trans-unit id="ZZMxgeB">
+                <source>label.social_series_review_skipped</source>
+                <target>Broj objava koje više nisu bile nadolazeće skice i ostale su kakve jesu: %count%.</target>
+            </trans-unit>
+            <trans-unit id="jgSzGJ0">
+                <source>label.social_series_review_text</source>
+                <target>Tekst niza, koristi se u svakoj objavi</target>
+            </trans-unit>
+            <trans-unit id="c6beyQV">
+                <source>label.social_series_review_to_approve</source>
+                <target>Za odobrenje (%count%)</target>
+            </trans-unit>
+            <trans-unit id="qCi9qFI">
+                <source>label.social_series_sources</source>
+                <target>Sadržaji</target>
+            </trans-unit>
+            <trans-unit id="IfcRk0.">
+                <source>label.social_series_start</source>
+                <target>Prva objava</target>
+            </trans-unit>
+            <trans-unit id="qsVRukQ">
+                <source>label.social_series_story</source>
+                <target>I kao priča</target>
+            </trans-unit>
+            <trans-unit id="UKWcsrC">
+                <source>label.social_series_submit</source>
+                <target>Izradi skice</target>
+            </trans-unit>
+            <trans-unit id="i7_9dBk">
+                <source>label.social_series_text</source>
+                <target>Tekst ili uputa</target>
+            </trans-unit>
+            <trans-unit id="tZ0rqIs">
+                <source>label.social_series_text_required</source>
+                <target>Napišite tekst ili uputu.</target>
+            </trans-unit>
+            <trans-unit id="q8ovzU6">
+                <source>label.social_series_weekday_1</source>
+                <target>ponedjeljak</target>
+            </trans-unit>
+            <trans-unit id="SWNLeBx">
+                <source>label.social_series_weekday_2</source>
+                <target>utorak</target>
+            </trans-unit>
+            <trans-unit id="bt1UcVO">
+                <source>label.social_series_weekday_3</source>
+                <target>srijeda</target>
+            </trans-unit>
+            <trans-unit id=".htUwlJ">
+                <source>label.social_series_weekday_4</source>
+                <target>četvrtak</target>
+            </trans-unit>
+            <trans-unit id="mSnumel">
+                <source>label.social_series_weekday_5</source>
+                <target>petak</target>
+            </trans-unit>
+            <trans-unit id="eoBgU68">
+                <source>label.social_series_weekday_6</source>
+                <target>subota</target>
+            </trans-unit>
+            <trans-unit id="OCRQTTx">
+                <source>label.social_series_weekday_7</source>
+                <target>nedjelja</target>
+            </trans-unit>
+            <trans-unit id="ax51BiJ">
+                <source>label.social_series_weekdays</source>
+                <target>Dani</target>
+            </trans-unit>
+            <trans-unit id="6prrGwu">
+                <source>label.social_series_weekdays_required</source>
+                <target>Označite barem jedan dan u tjednu.</target>
+            </trans-unit>
+            <trans-unit id="vTSiaj4">
+                <source>label.social_slot_clash</source>
+                <target>Ista minuta kao: %slots%</target>
+            </trans-unit>
+            <trans-unit id="tIiuu1x">
+                <source>label.social_slot_edit</source>
+                <target>Uredi termin</target>
+            </trans-unit>
+            <trans-unit id="EM5JfCR">
+                <source>label.social_slot_instructions</source>
+                <target>Upute</target>
+            </trans-unit>
+            <trans-unit id="EgHh_wY">
+                <source>label.social_slot_key</source>
+                <target>Ključ za uvoz</target>
+            </trans-unit>
+            <trans-unit id="0sfUu_U">
+                <source>label.social_slot_label</source>
+                <target>Naziv termina</target>
+            </trans-unit>
+            <trans-unit id="c1ew3Vg">
+                <source>label.social_slot_missing</source>
+                <target>Odabrana učestalost zahtijeva ovo polje.</target>
+            </trans-unit>
+            <trans-unit id="DbfLLYb">
+                <source>label.social_slot_month_day</source>
+                <target>Dan u mjesecu</target>
+            </trans-unit>
+            <trans-unit id="zeuWXNa">
+                <source>label.social_slot_month_day_short</source>
+                <target>%day%. u mjesecu</target>
+            </trans-unit>
+            <trans-unit id="K3LNbJD">
+                <source>label.social_slot_new</source>
+                <target>Novi termin</target>
+            </trans-unit>
+            <trans-unit id="FDeiXkb">
+                <source>label.social_slot_pace</source>
+                <target>Učestalost</target>
+            </trans-unit>
+            <trans-unit id="gtCl62r">
+                <source>label.social_slot_pace_fortnight</source>
+                <target>Svaki drugi tjedan</target>
+            </trans-unit>
+            <trans-unit id="dDaQZPV">
+                <source>label.social_slot_pace_month_day</source>
+                <target>Jednom mjesečno, na stalan datum</target>
+            </trans-unit>
+            <trans-unit id="gZUmcel">
+                <source>label.social_slot_pace_month_rank</source>
+                <target>Jednom mjesečno, prema rednom broju</target>
+            </trans-unit>
+            <trans-unit id="RaGID0E">
+                <source>label.social_slot_pace_week</source>
+                <target>Svaki tjedan</target>
+            </trans-unit>
+            <trans-unit id="cJ8I9kO">
+                <source>label.social_slot_rank</source>
+                <target>Redni broj u mjesecu</target>
+            </trans-unit>
+            <trans-unit id="WOG4hXo">
+                <source>label.social_slot_rank_1</source>
+                <target>1.</target>
+            </trans-unit>
+            <trans-unit id="D5algYP">
+                <source>label.social_slot_rank_2</source>
+                <target>2.</target>
+            </trans-unit>
+            <trans-unit id="D5aUYmt">
+                <source>label.social_slot_rank_3</source>
+                <target>3.</target>
+            </trans-unit>
+            <trans-unit id="Q7NTxkM">
+                <source>label.social_slot_rank_4</source>
+                <target>4.</target>
+            </trans-unit>
+            <trans-unit id="5x5ZV7K">
+                <source>label.social_slot_rank_last</source>
+                <target>Posljednji</target>
+            </trans-unit>
+            <trans-unit id="Ezf3G30">
+                <source>label.social_slot_series</source>
+                <target>Niz koji se produžuje u ovom terminu</target>
+            </trans-unit>
+            <trans-unit id="OnesdLu">
+                <source>label.social_slot_starts_on</source>
+                <target>Prvi tjedan</target>
+            </trans-unit>
+            <trans-unit id="ufaZLKK">
+                <source>label.social_slot_time</source>
+                <target>Vrijeme</target>
+            </trans-unit>
+            <trans-unit id="AKl_Ij9">
+                <source>label.social_slot_weekday</source>
+                <target>Dan</target>
+            </trans-unit>
+            <trans-unit id="y57XJtU">
+                <source>label.social_slots</source>
+                <target>Komunikacijski plan</target>
+            </trans-unit>
+            <trans-unit id="GD6uz0h">
+                <source>label.social_slots_none</source>
+                <target>Zasad nema termina: dodajte prvi pomoću obrasca.</target>
+            </trans-unit>
+            <trans-unit id="auiEfOB">
+                <source>label.social_slots_off</source>
+                <target>Broj skica izvan termina: %count%</target>
+            </trans-unit>
+            <trans-unit id="zJXlNFv">
+                <source>label.social_slots_on</source>
+                <target>Skice u svojim terminima</target>
+            </trans-unit>
+            <trans-unit id="caT4.08">
+                <source>label.social_slots_relay</source>
+                <target>Ponovno rasporedi skice</target>
+            </trans-unit>
+            <trans-unit id="eO1TOZd">
+                <source>label.social_slots_series</source>
+                <target>Nizovi koji se produžuju na terminima</target>
+            </trans-unit>
+            <trans-unit id="OHJ769G">
+                <source>label.social_tiktok_brand_content</source>
+                <target>Brendirani sadržaj</target>
+            </trans-unit>
+            <trans-unit id="PZCutA0">
+                <source>label.social_tiktok_brand_organic</source>
+                <target>Vaš brend</target>
+            </trans-unit>
+            <trans-unit id="u4DoElc">
+                <source>label.social_tiktok_branded_private</source>
+                <target>Brendirani sadržaj na TikToku ne može biti privatan.</target>
+            </trans-unit>
+            <trans-unit id="Pk9awg.">
+                <source>label.social_tiktok_cannot_post</source>
+                <target>TikTok trenutačno ne dopušta objavljivanje na ovom računu: %error%</target>
+            </trans-unit>
+            <trans-unit id="TQSdAwx">
+                <source>label.social_tiktok_comment</source>
+                <target>Dopusti komentare</target>
+            </trans-unit>
+            <trans-unit id="RXOUwnj">
+                <source>label.social_tiktok_commercial</source>
+                <target>Otkrij komercijalni sadržaj</target>
+            </trans-unit>
+            <trans-unit id="8bqQfDZ">
+                <source>label.social_tiktok_commercial_required</source>
+                <target>Označite „Vaš brend”, „Brendirani sadržaj” ili oboje ili poništite oznaku otkrivanja komercijalnog sadržaja.</target>
+            </trans-unit>
+            <trans-unit id="2PtEV.F">
+                <source>label.social_tiktok_consent</source>
+                <target>Objavljivanjem prihvaćam TikTokov &lt;a href="%music%" target="_blank" rel="noopener noreferrer"&gt;Music Usage Confirmation&lt;/a&gt;, a za brendirani sadržaj i njegov &lt;a href="%branded%" target="_blank" rel="noopener noreferrer"&gt;Branded Content Policy&lt;/a&gt;.</target>
+            </trans-unit>
+            <trans-unit id="ymVqNgY">
+                <source>label.social_tiktok_consent_required</source>
+                <target>Označite privolu za TikTok.</target>
+            </trans-unit>
+            <trans-unit id="ErsI2fh">
+                <source>label.social_tiktok_duet</source>
+                <target>Dopusti Duet</target>
+            </trans-unit>
+            <trans-unit id="BHTiLZZ">
+                <source>label.social_tiktok_options</source>
+                <target>Izbor za TikTok</target>
+            </trans-unit>
+            <trans-unit id="Bni75m3">
+                <source>label.social_tiktok_privacy</source>
+                <target>Tko može vidjeti ovaj videozapis</target>
+            </trans-unit>
+            <trans-unit id="WmyP1L3">
+                <source>label.social_tiktok_privacy_follower_of_creator</source>
+                <target>Pratitelji</target>
+            </trans-unit>
+            <trans-unit id="xNEDPdU">
+                <source>label.social_tiktok_privacy_mutual_follow_friends</source>
+                <target>Prijatelji</target>
+            </trans-unit>
+            <trans-unit id="6tBajV6">
+                <source>label.social_tiktok_privacy_pick</source>
+                <target>Odaberi…</target>
+            </trans-unit>
+            <trans-unit id="JwGpP59">
+                <source>label.social_tiktok_privacy_public_to_everyone</source>
+                <target>Svi</target>
+            </trans-unit>
+            <trans-unit id="SEvvsxi">
+                <source>label.social_tiktok_privacy_required</source>
+                <target>Odaberite tko može vidjeti videozapis na TikToku.</target>
+            </trans-unit>
+            <trans-unit id="lqqTDCI">
+                <source>label.social_tiktok_privacy_self_only</source>
+                <target>Samo ja</target>
+            </trans-unit>
+            <trans-unit id="Uyi0lAE">
+                <source>label.social_tiktok_privacy_unavailable</source>
+                <target>TikTok račun više ne nudi tu postavku privatnosti: odaberite drugu.</target>
+            </trans-unit>
+            <trans-unit id="IeKT3He">
+                <source>label.social_tiktok_stitch</source>
+                <target>Dopusti Stitch</target>
+            </trans-unit>
+            <trans-unit id="8gwiHSV">
+                <source>label.social_tiktok_video_too_long</source>
+                <target>Ovaj TikTok račun prihvaća videozapise od najviše %max% s.</target>
+            </trans-unit>
+            <trans-unit id="jSl6lvB">
+                <source>label.social_youtube_kids</source>
+                <target>Videozapis napravljen za djecu</target>
+            </trans-unit>
+            <trans-unit id="nxxT0SP">
+                <source>label.social_youtube_kids_default_no</source>
+                <target>Postavka web-mjesta: ne</target>
+            </trans-unit>
+            <trans-unit id="EGasBmz">
+                <source>label.social_youtube_kids_default_yes</source>
+                <target>Postavka web-mjesta: da</target>
+            </trans-unit>
+            <trans-unit id="yfl7BhB">
+                <source>label.social_youtube_kids_no</source>
+                <target>Ne, namijenjen je odraslima</target>
+            </trans-unit>
+            <trans-unit id="Q71O6VX">
+                <source>label.social_youtube_kids_yes</source>
+                <target>Da, namijenjen je djeci</target>
+            </trans-unit>
+            <trans-unit id="YcB96RE">
+                <source>label.social_youtube_options</source>
+                <target>Izbor za YouTube</target>
+            </trans-unit>
+            <trans-unit id="XWMpUxP">
+                <source>label.style</source>
+                <target>Stil</target>
+            </trans-unit>
+            <trans-unit id="kOYnrgC">
+                <source>label.style_preview</source>
+                <target>Pregled</target>
+            </trans-unit>
+            <trans-unit id="mcQ1Bzu">
+                <source>label.url</source>
+                <target>URL</target>
+            </trans-unit>
+            <trans-unit id="rau13w0">
+                <source>review.google_authorization_refused</source>
+                <target>Googleovo odobrenje je odbijeno.</target>
+            </trans-unit>
+            <trans-unit id="R5rv6GX">
+                <source>review.google_connected</source>
+                <target>Web-mjesto je povezano s Googleom: recenzije će se uvesti pri sljedećoj sinkronizaciji.</target>
+            </trans-unit>
+            <trans-unit id="TQ449uD">
+                <source>review.google_not_configured</source>
+                <target>Najprije upišite identifikator i tajni ključ Google OAuth klijenta.</target>
+            </trans-unit>
+            <trans-unit id="Vbjyj2g">
+                <source>review.google_state_mismatch</source>
+                <target>Povezivanje s Googleom je prekinuto: ponovno ga pokrenite s nadzorne ploče.</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

@@ -1,0 +1,2815 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="sk" datatype="plaintext" original="social.fr.xlf">
+        <body>
+            <trans-unit id="H7R6pn9">
+                <source>block.google_reviews</source>
+                <target>Recenzie z Googlu</target>
+            </trans-unit>
+            <trans-unit id="Zc6TsoF">
+                <source>block.google_reviews_description</source>
+                <target>Karusel recenzií importovaných z firemného profilu na Googli s ich priemerným hodnotením</target>
+            </trans-unit>
+            <trans-unit id="7SpI0nW">
+                <source>block.share_buttons_display</source>
+                <target>Tlačidlá na zdieľanie</target>
+            </trans-unit>
+            <trans-unit id="5psnf9R">
+                <source>block.share_buttons_display_description</source>
+                <target>Vloží tlačidlá na zdieľanie nastavené v riadiacom paneli</target>
+            </trans-unit>
+            <trans-unit id="frNa1k9">
+                <source>block.social_links</source>
+                <target>Sociálne siete</target>
+            </trans-unit>
+            <trans-unit id="LV_GO1c">
+                <source>block.social_links_description</source>
+                <target>Ikony sociálnych sietí, každá s odkazom na URL adresu podľa vášho výberu</target>
+            </trans-unit>
+            <trans-unit id="Xdf5gBw">
+                <source>block.social_links_display</source>
+                <target>Sociálne siete</target>
+            </trans-unit>
+            <trans-unit id="v3cHlpZ">
+                <source>block.social_links_display_description</source>
+                <target>Vloží sociálne siete nastavené v riadiacom paneli, odkazy sa tu nemenia</target>
+            </trans-unit>
+            <trans-unit id="hc2yGuH">
+                <source>description.guided_project_social_bluesky_connect</source>
+                <target>Prepojte web so svojím účtom na Bluesky: netreba vytvárať aplikáciu ani zadávať heslo. Stačí to urobiť raz a potom znova, ak sa prístup odoberie alebo ak dlaždica upozorní na neaktuálne povolenia.</target>
+            </trans-unit>
+            <trans-unit id="DmlLCtb">
+                <source>description.guided_project_social_calendar</source>
+                <target>Pozrite si každý príspevok v jeho dátume a čase a presuňte ho potiahnutím myšou.</target>
+            </trans-unit>
+            <trans-unit id="iWPxVLo">
+                <source>description.guided_project_social_comments_alert</source>
+                <target>Dostávajte e-mail, keď k vašim príspevkom pribudnú nové komentáre, tam, kde ho siete neposielajú.</target>
+            </trans-unit>
+            <trans-unit id="Z4mtym8">
+                <source>description.guided_project_social_google_connect</source>
+                <target>Časť pre agentúru: prístup u Googlu, dva kľúče a súhlas. Stačí to urobiť raz a potom znova, keď sa token zruší.</target>
+            </trans-unit>
+            <trans-unit id="VNxe2Mo">
+                <source>description.guided_project_social_google_reviews</source>
+                <target>Prečítajte si, čo prišlo z Googlu, odpovedzte, skryte recenziu a vložte blok s recenziami na stránku.</target>
+            </trans-unit>
+            <trans-unit id="yD3qstr">
+                <source>description.guided_project_social_instagram_connect</source>
+                <target>Časť pre agentúru, pre účet, ktorý Meta odmieta prepojiť so stránkou: nastavenie Instagramu v aplikácii Meta, jej dva kľúče a súhlas. Stačí to urobiť raz: prístup sa potom obnovuje každú noc.</target>
+            </trans-unit>
+            <trans-unit id="1Qxr9lg">
+                <source>description.guided_project_social_linkedin_connect</source>
+                <target>Časť pre agentúru: aplikácia LinkedIn, jej dva kľúče a súhlas. Stačí to urobiť raz: pri stránke sa prístup potom jeden rok obnovuje sám, pri profile ho treba prepojiť znova každých 60 dní.</target>
+            </trans-unit>
+            <trans-unit id="FrDtWdT">
+                <source>description.guided_project_social_links</source>
+                <target>Jediný zoznam pre celý web, zobrazí sa všade, kde je vložený blok „Sociálne siete“</target>
+            </trans-unit>
+            <trans-unit id="WjNRnbT">
+                <source>description.guided_project_social_meta_connect</source>
+                <target>Časť pre agentúru: aplikácia Meta, jej dva kľúče a súhlas. Stačí to urobiť raz a potom znova, ak sa prístup odoberie.</target>
+            </trans-unit>
+            <trans-unit id="Vd8mLw7">
+                <source>description.guided_project_social_pinterest_connect</source>
+                <target>Časť pre agentúru: aplikácia Pinterest, jej dva kľúče, súhlas a nástenka. Stačí to urobiť raz: prístup sa potom sám obnovuje každú noc.</target>
+            </trans-unit>
+            <trans-unit id="osYKEjU">
+                <source>description.guided_project_social_posts</source>
+                <target>Vaše príspevky na sociálne siete: vygenerujte ich sériu alebo pripravte jeden, prečítajte si jeho texty a skontrolujte médiá, potom ho schváľte alebo odošlite.</target>
+            </trans-unit>
+            <trans-unit id="eIR76HP">
+                <source>description.guided_project_social_series</source>
+                <target>Viac konceptov naraz v pravidelnom rytme: vyberte rytmus, odkiaľ pochádzajú texty a médium, a potom vygenerujte koncepty na kontrolu.</target>
+            </trans-unit>
+            <trans-unit id="GjyFwm5">
+                <source>description.guided_project_social_share_buttons</source>
+                <target>Vyberte siete, ktoré ponúknete návštevníkom, ich poradie a vzhľad</target>
+            </trans-unit>
+            <trans-unit id="vXJnSyN">
+                <source>description.guided_project_social_slots</source>
+                <target>Rozmiestnite termíny webu do týždňa aj s ich pokynmi, priraďte k nim série, zaznačte si významné dni roka a zosúlaďte koncepty, keď sa termín posunie.</target>
+            </trans-unit>
+            <trans-unit id="ot1_rRx">
+                <source>description.guided_project_social_tiktok_connect</source>
+                <target>Časť pre agentúru: aplikácia TikTok, jej dva kľúče a súhlas. Stačí to urobiť raz: prístup sa potom sám obnovuje každú noc.</target>
+            </trans-unit>
+            <trans-unit id="IsHF91L">
+                <source>description.guided_project_social_youtube_connect</source>
+                <target>Časť pre agentúru: klient Google OAuth sprístupnený pre YouTube a potom súhlas kanála. Stačí to urobiť raz.</target>
+            </trans-unit>
+            <trans-unit id="0CvXFm7">
+                <source>description.guided_step_social_bluesky_connect</source>
+                <target>Na dlaždici „Bluesky“ kliknite na „Prepojiť“ (alebo „Prepojiť znova“) a potom na Bluesky povoľte prístup. Web si reláciu uloží sám.</target>
+            </trans-unit>
+            <trans-unit id="opsSET4">
+                <source>description.guided_step_social_bluesky_handle</source>
+                <target>Nepovinné, v konfigurácii: vyhľadajte „social-bluesky-handle“ a zadajte používateľské meno účtu, napríklad priklad.bsky.social, aby ho ďalšie prepojenie hneď ponúklo. Ak pole zostane prázdne, účet sa vyberá na stránke Bluesky.</target>
+            </trans-unit>
+            <trans-unit id="pX_uYzK">
+                <source>description.guided_step_social_bluesky_outdated</source>
+                <target>Ak dlaždica „Bluesky“ upozorňuje na neaktuálne povolenia (pripomína to aj e-mail) alebo ak má web opätovne zdieľať príspevky, na čo sa povolenie žiada iba pri novom prepojení, zopakujte krok prepojenia cez „Prepojiť znova“.</target>
+            </trans-unit>
+            <trans-unit id="L8sqUEj">
+                <source>description.guided_step_social_calendar_drafts</source>
+                <target>„Koncepty na schválenie“ zobrazia deň po dni všetky nadchádzajúce príspevky do 5. dňa budúceho mesiaca zo všetkých sérií: prečítajte si ich a potom schváľte výber alebo všetko naraz.</target>
+            </trans-unit>
+            <trans-unit id="6i891bK">
+                <source>description.guided_step_social_calendar_feed</source>
+                <target>Rozbaľte „Odoberať v kalendári“ a vytvorte tajnú adresu: po vložení do Outlooku, Evolution alebo Kalendára Google v ňom uvidíte naplánované príspevky. Jej obnovením prestane stará adresa fungovať. Publikuje viac webov na tých istých účtoch? Vložte ich adresy do poľa „Kalendár: zdieľané weby“ na jednom z nich: jeho kalendár aj kanál potom ukážu všetko.</target>
+            </trans-unit>
+            <trans-unit id="y3lKM_7">
+                <source>description.guided_step_social_calendar_move</source>
+                <target>Potiahnite príspevok na nadchádzajúcu hodinu v týždni alebo dni, prípadne na nadchádzajúci deň v mesiaci, kde si ponechá svoj čas: naplánuje sa tam a jeho schválenie sa nezmení.</target>
+            </trans-unit>
+            <trans-unit id="H0wxayG">
+                <source>description.guided_step_social_calendar_networks</source>
+                <target>Na paneli sú začiarknuté prepojené siete, na ktoré príspevok pôjde: začiarknite ďalšie alebo začiarknutie zrušte a potom kliknite na „Uložiť siete“; začiarknutá sieť dostane svoj text. Keď už príspevok niekam odišiel, jeho siete sa nemenia.</target>
+            </trans-unit>
+            <trans-unit id="QikFj7G">
+                <source>description.guided_step_social_calendar_new</source>
+                <target>„Nový príspevok“ otvorí príspevok na napísanie, naplánovaný na najbližšiu štvrťhodinu. Dvojité kliknutie na nadchádzajúcu hodinu v týždni alebo dni, prípadne na deň v mesiaci, ho otvorí priamo na tento čas.</target>
+            </trans-unit>
+            <trans-unit id="17dUjo3">
+                <source>description.guided_step_social_calendar_open</source>
+                <target>Týždeň príspevkov: tie, ktoré už odišli, a všetky nadchádzajúce v ich dátume a čase, červené čakajú na schválenie, zelené sú schválené. „Deň“ zobrazí jediný deň, „Mesiac“ celý mesiac; kliknutím na dátum dňa ho otvoríte. Zobrazené hodiny sa nastavujú v konfigurácii.</target>
+            </trans-unit>
+            <trans-unit id="UA0SeWu">
+                <source>description.guided_step_social_calendar_panel</source>
+                <target>Kliknite na príspevok: na jeho paneli možno zmeniť dátum a čas, schváliť ho alebo vrátiť medzi koncepty, naraz schváliť celú jeho sériu alebo ju otvoriť a prečítať si príspevky vedľa seba, prejsť šípkami na predchádzajúci alebo nasledujúci príspevok, zmeniť poradie médií alebo ich odobrať, vyhradiť médium pre jednu sieť, zväčšiť ho alebo kliknutím prehrať video, pridať ďalšie z webu alebo presunutím súborov na panel, zmeniť obsah, hneď ho znova odoslať na sieť, ktorá ho odmietla, duplikovať ho na nasledujúci deň alebo ho odstrániť.</target>
+            </trans-unit>
+            <trans-unit id="DKossy4">
+                <source>description.guided_step_social_calendar_texts</source>
+                <target>Panel zobrazuje text pre každú sieť: opravte ho priamo na mieste a potom kliknite na „Uložiť texty“; už publikovaný text je len na čítanie. „Celá obrazovka“ otvorí celý príspevok s jeho spoločným textom a možnosťou preformulovania.</target>
+            </trans-unit>
+            <trans-unit id="uqOW6UK">
+                <source>description.guided_step_social_comments_days</source>
+                <target>V konfigurácii vyhľadajte „social-comments-alert-days“ a zadajte počet dní, počas ktorých sa má príspevok sledovať. Pri hodnote 0 sa nesleduje nič.</target>
+            </trans-unit>
+            <trans-unit id="LxI8f0T">
+                <source>description.guided_step_social_comments_email</source>
+                <target>Web každé tri hodiny prečíta komentáre na Bluesky, Instagrame a YouTube a na „email-to“ pošle jediný e-mail, v ktorom cituje každý nový komentár s jeho adresou, aby ste naň mohli odpovedať alebo ho odstrániť, a s adresou príspevku. LinkedIn a Facebook upozorňujú samy.</target>
+            </trans-unit>
+            <trans-unit id="hLyq6N2">
+                <source>description.guided_step_social_connections_open</source>
+                <target>Obrazovka „Prepojenia“ v ponuke „Sociálne siete“ na bočnom paneli: každá sieť tu má svoju dlaždicu so stavom, s účtami, na ktoré má dosah (kliknutím sa otvoria na danej sieti), a s tlačidlom „Prepojiť“.</target>
+            </trans-unit>
+            <trans-unit id="Q2.88W1">
+                <source>description.guided_step_social_google_connect</source>
+                <target>Na dlaždici „Firemný profil na Googli“ kliknite na „Prepojiť“ a potom povoľte prístup účtom Google, ktorému firemný profil patrí. Web si token, účet aj firemný profil uloží sám.</target>
+            </trans-unit>
+            <trans-unit id="XzEU5fT">
+                <source>description.guided_step_social_google_credentials</source>
+                <target>V zozname vyhľadajte „social-google-oauth-client-id“ a „social-google-oauth-client-secret“ a vložte do nich dve hodnoty z konzoly Google Cloud. Tajný kľúč sa zobrazí iba tlačidlom „Zobraziť citlivé údaje“. Token, účet a firemný profil sa vyplnia samy v nasledujúcom kroku.</target>
+            </trans-unit>
+            <trans-unit id="RJQ_vuA">
+                <source>description.guided_step_social_google_display</source>
+                <target>Na požadovanú stránku pridajte blok „Recenzie z Googlu“: karusel zobrazených recenzií s ich priemerným hodnotením a odkazom na firemný profil na Googli. Ak nie je čo ukázať, blok sa nezobrazí. Tlačidlo „skryť“ na jeho lište ho zo stránky odoberie.</target>
+            </trans-unit>
+            <trans-unit id="a8hhPTh">
+                <source>description.guided_step_social_google_hide</source>
+                <target>Prepínač Zobrazené v riadku jediným kliknutím recenziu na webe skryje alebo znova zobrazí. Skrytá recenzia zostane skrytá: nočný import ju znova nezverejní. Blok pripomína, že recenzie pochádzajú z Googlu, a odkazuje na všetky ostatné.</target>
+            </trans-unit>
+            <trans-unit id="ae2tGGD">
+                <source>description.guided_step_social_google_posts</source>
+                <target>Firemný profil na Googli sa pridáva k sieťam príspevku, no nikdy nie je začiarknutý automaticky: začiarknite ho pri príspevkoch, na ktorých záleží (novinka, ponuka, podujatie), približne raz za týždeň. Text odíde bez odkazu, na stránku vedie tlačidlo „Zistiť viac“.</target>
+            </trans-unit>
+            <trans-unit id="6xgYazB">
+                <source>description.guided_step_social_google_prerequisites</source>
+                <target>Táto prvá časť prebieha u Googlu a trvá 7 až 10 pracovných dní: prístup k rozhraniu Business Profile API a potom zverejnenie aplikácie OAuth. Odkazy a presné poradie nájdete v návode „Zobraziť recenzie vášho podniku z Googlu“. Vráťte sa sem, keď prístup získate.</target>
+            </trans-unit>
+            <trans-unit id="cFM7OuY">
+                <source>description.guided_step_social_google_reply</source>
+                <target>Tlačidlo v tvare šípky otvorí verejnú odpoveď, ktorá sa na Google odošle hneď po uložení. Text a hodnotenie recenzie patria jej autorovi: nemožno ich upraviť ani odstrániť. Nevhodnú recenziu možno nahlásiť Googlu.</target>
+            </trans-unit>
+            <trans-unit id="pu1hp1o">
+                <source>description.guided_step_social_google_reviews</source>
+                <target>Všetky recenzie na webe bez ohľadu na platformu. Recenzie z Googlu prichádzajú samy každú noc: zoznam zostane prázdny, kým neprebehne prvá synchronizácia.</target>
+            </trans-unit>
+            <trans-unit id="r_RYin.">
+                <source>description.guided_step_social_google_sync</source>
+                <target>Recenzie prichádzajú samy každú noc, úlohu „c975l:social:reviews:sync“ plánuje samotný bundle. Zostáva jeden nepovinný kľúč, „social-google-listing-url“: verejná adresa firemného profilu, ktorá sa preberá do štruktúrovaných údajov webu.</target>
+            </trans-unit>
+            <trans-unit id="QOWDZgK">
+                <source>description.guided_step_social_instagram_connect</source>
+                <target>Na dlaždici „Instagram bez stránky“ kliknite na „Prepojiť“, potom sa prihláste účtom, ktorý publikuje, a povoľte prístup. Web si token aj účet uloží sám a odteraz na ňom publikuje.</target>
+            </trans-unit>
+            <trans-unit id="2ldAs97">
+                <source>description.guided_step_social_instagram_credentials</source>
+                <target>V zozname vyhľadajte „social-instagram-app-id“ a „social-instagram-app-secret“ a vložte ID a tajný kľúč aplikácie Instagram. Tajný kľúč sa zobrazí iba tlačidlom „Zobraziť citlivé údaje“. Dlaždica „Instagram bez stránky“ sa v časti „Prepojenia“ objaví až po vyplnení oboch kľúčov. Token a účet sa vyplnia v nasledujúcom kroku.</target>
+            </trans-unit>
+            <trans-unit id="sP4YKFK">
+                <source>description.guided_step_social_instagram_prerequisites</source>
+                <target>Táto časť prebieha na developers.facebook.com, v aplikácii Meta, pod „Nastavenie rozhrania API s prihlásením cez Instagram“: pridajte povolenia instagram_business_basic, instagram_business_content_publish a instagram_business_manage_comments, ako URI presmerovania uveďte adresu webu, za ktorou nasleduje „/social/instagram/callback“, potom pozvite účet ako testera Instagramu a prijmite pozvánku v nastaveniach Instagramu „Aplikácie a webové stránky“. Vráťte sa sem s ID a tajným kľúčom aplikácie Instagram.</target>
+            </trans-unit>
+            <trans-unit id="2BLT8wV">
+                <source>description.guided_step_social_linkedin_connect</source>
+                <target>Na dlaždici „LinkedIn“ kliknite na „Prepojiť profil“, alebo na „Prepojiť stránku“, ak máte aplikáciu pre stránky, a potom povoľte prístup príslušným účtom LinkedIn. Web si token, člena a prípadne aj stránku uloží sám; ak ich účet spravuje viac, stránka sa vyberie na nasledujúcej obrazovke.</target>
+            </trans-unit>
+            <trans-unit id="w.Eq8PT">
+                <source>description.guided_step_social_linkedin_credentials</source>
+                <target>V zozname vyhľadajte „social-linkedin-client-id“ a „social-linkedin-client-secret“ a vložte do nich dve hodnoty aplikácie. Tajný kľúč sa zobrazí iba tlačidlom „Zobraziť citlivé údaje“. Token a účet sa vyplnia samy v nasledujúcom kroku.</target>
+            </trans-unit>
+            <trans-unit id="h8ze_vb">
+                <source>description.guided_step_social_linkedin_prerequisites</source>
+                <target>Táto časť prebieha na linkedin.com/developers: vytvorte aplikáciu priradenú k stránke na LinkedIn, ktorú spravujete, pridajte jej produkty „Share on LinkedIn“ a „Sign In with LinkedIn using OpenID Connect“ a ako adresu presmerovania uveďte adresu webu, za ktorou nasleduje „/social/linkedin/callback“. Ak chcete publikovať na stránke, nie na profile, vytvorte samostatnú aplikáciu len s produktom „Community Management API“, ktorý LinkedIn udeľuje po posúdení žiadosti. Vráťte sa sem s identifikátorom a tajným kľúčom aplikácie.</target>
+            </trans-unit>
+            <trans-unit id="vgXH0gX">
+                <source>description.guided_step_social_links_display_label</source>
+                <target>Po zrušení začiarknutia názov naďalej čítajú čítačky obrazovky: zmizne z obrazovky, no prístupnosť zostane zachovaná.</target>
+            </trans-unit>
+            <trans-unit id="TOBz.H3">
+                <source>description.guided_step_social_links_edit</source>
+                <target>Ak zoznam ešte neexistuje, vytvorte ho, inak ho otvorte: pre celý web je len jeden.</target>
+            </trans-unit>
+            <trans-unit id="ajiJRR8">
+                <source>description.guided_step_social_links_entries</source>
+                <target>Jeden riadok na každú sieť: jej ikona, adresa vašej stránky na nej a označenie, ak chcete nahradiť predvolený názov siete. Poradie zobrazenia zmeníte potiahnutím riadka za úchyt.</target>
+            </trans-unit>
+            <trans-unit id="CbQbxws">
+                <source>description.guided_step_social_links_icon_style</source>
+                <target>Samotná ikona, farebný odznak vo farbách siete, krúžok, ktorý sa pri prejdení myšou vyplní, alebo len text bez ikony. Výsledok ukazuje ukážka hneď pod tým.</target>
+            </trans-unit>
+            <trans-unit id="XKnrijD">
+                <source>description.guided_step_social_links_intro</source>
+                <target>Nepovinné: riadok nad ikonami, ktorý pozýva sledovať vás. Ak zostane prázdny, nezobrazí sa vôbec nič.</target>
+            </trans-unit>
+            <trans-unit id="IiZiN6F">
+                <source>description.guided_step_social_links_open</source>
+                <target>Vaše siete nie sú obsahom stránky: zadávajú sa raz na tomto mieste a web ich preberá všade.</target>
+            </trans-unit>
+            <trans-unit id="qTr5m1O">
+                <source>description.guided_step_social_links_place</source>
+                <target>Pridajte blok „Sociálne siete“ na stránku alebo do päty: zobrazí tento zoznam, nech je kdekoľvek.</target>
+            </trans-unit>
+            <trans-unit id="a4QkcYj">
+                <source>description.guided_step_social_meta_connect</source>
+                <target>Na dlaždici „Facebook a Instagram“ kliknite na „Prepojiť“, potom povoľte prístup účtom na Facebooku, ktorý stránku spravuje, a pod „Upraviť prístup“ začiarknite stránku a jej účet na Instagrame. Ak účet spravuje viac stránok, web sa potom opýta, ktorú vybrať. Stránku, jej token aj účet na Instagrame si uloží sám a na dlaždici ich zobrazí pod ich názvami.</target>
+            </trans-unit>
+            <trans-unit id="0xEpiaR">
+                <source>description.guided_step_social_meta_credentials</source>
+                <target>V zozname vyhľadajte „social-meta-app-id“ a „social-meta-app-secret“ a vložte do nich dve hodnoty aplikácie. Tajný kľúč sa zobrazí iba tlačidlom „Zobraziť citlivé údaje“. Token a účet na Instagrame sa vyplnia samy v nasledujúcom kroku.</target>
+            </trans-unit>
+            <trans-unit id="JCFGCmV">
+                <source>description.guided_step_social_meta_prerequisites</source>
+                <target>Táto časť prebieha na developers.facebook.com: vytvorte aplikáciu, pridajte do nej prihlásenie cez Facebook, ako adresu presmerovania uveďte adresu webu, za ktorou nasleduje „/social/meta/callback“, a nechajte ju vo vývojárskom režime. Stránka musí byť prepojená s profesionálnym účtom na Instagrame. Vráťte sa sem s identifikátorom a tajným kľúčom aplikácie.</target>
+            </trans-unit>
+            <trans-unit id="r5uBYQS">
+                <source>description.guided_step_social_pinterest_board</source>
+                <target>Na obrazovke, ktorá sa otvorí po povolení prístupu, kliknite na „Vybrať túto nástenku“ pod tou, na ktorú majú piny ísť. Ak je verejná nástenka len jedna, vyberie sa automaticky. Ak nemáte žiadnu verejnú nástenku, najprv ju vytvorte na Pintereste. Ak ju budete chcieť neskôr zmeniť, privedie vás sem tlačidlo „Vybrať nástenku na Pintereste“ na dlaždici.</target>
+            </trans-unit>
+            <trans-unit id="OBOzS8E">
+                <source>description.guided_step_social_pinterest_connect</source>
+                <target>Na dlaždici „Pinterest“ kliknite na „Prepojiť“ a potom povoľte prístup firemným účtom, ktorý pripína. Web si tokeny aj účet uloží sám a potom vyberie nástenku, ak je len jedna.</target>
+            </trans-unit>
+            <trans-unit id="R_0tjWV">
+                <source>description.guided_step_social_pinterest_credentials</source>
+                <target>V zozname vyhľadajte „social-pinterest-client-id“ a „social-pinterest-client-secret“ a vložte do nich App ID a App secret key. Tajný kľúč sa zobrazí iba tlačidlom „Zobraziť citlivé údaje“. Tokeny, účet a nástenka sa vyplnia samy v nasledujúcich krokoch.</target>
+            </trans-unit>
+            <trans-unit id="08tI43H">
+                <source>description.guided_step_social_pinterest_prerequisites</source>
+                <target>Táto časť prebieha na developers.pinterest.com s firemným účtom na Pintereste: vytvorte aplikáciu a ako adresu presmerovania uveďte adresu webu, za ktorou nasleduje „/social/pinterest/callback“. So skúšobným prístupom (Trial) prejdú iba piny účtu, ktorému aplikácia patrí, a vidí ich len on; o prístup Standard sa potom žiada s ukážkovým videom. Vráťte sa sem s App ID a App secret key.</target>
+            </trans-unit>
+            <trans-unit id="2_2asy8">
+                <source>description.guided_step_social_posts_approve</source>
+                <target>Späť v kalendári príspevok znova otvorte: „Schváliť“ na jeho paneli ho pripraví na naplánovaný dátum a odíde sám, neodošle sa hneď. „Koncepty na schválenie“ umožnia schváliť viac príspevkov naraz. Na koncept vás každé ráno upozorní e-mail, a to od dvoch dní vopred až do jeho schválenia.</target>
+            </trans-unit>
+            <trans-unit id="cJ_J6x4">
+                <source>description.guided_step_social_posts_change_content</source>
+                <target>Pri príspevku pripravenom z webu „Zmeniť obsah“ použije inú fotografiu: znova náhodne vybranú z tej istej galérie alebo takú, ktorú si vyberiete z ešte voľných. Texty sa pre ňu napíšu nanovo.</target>
+            </trans-unit>
+            <trans-unit id="hq1t6co">
+                <source>description.guided_step_social_posts_edit</source>
+                <target>Kliknite na príspevok a potom na jeho paneli na „Celá obrazovka“: jeden text pre každú sieť, každý obmedzený na dĺžku, ktorú daná sieť prijíma, pod fotografiami alebo videom, ktoré s ním odídu.</target>
+            </trans-unit>
+            <trans-unit id="xXIWC.O">
+                <source>description.guided_step_social_posts_open</source>
+                <target>Každý príspevok má v kalendári svoje miesto podľa dátumu a času. Koncepty, zobrazené červenou, čakajú na vašu kontrolu a potom na schválenie.</target>
+            </trans-unit>
+            <trans-unit id="hc6ecvb">
+                <source>description.guided_step_social_posts_prepare</source>
+                <target>„Z adresy“ pripraví koncept z ľubovoľnej stránky, z tohto alebo iného webu, na základe jej značiek Open Graph, na zvolený dátum.</target>
+            </trans-unit>
+            <trans-unit id="SvQRq5R">
+                <source>description.guided_step_social_posts_publish</source>
+                <target>„Publikovať“ na paneli príspevku ho hneď odošle na každú sieť, ktorá ho ešte nedostala. Sieť, ktorá ho odmietne, si ponechá chybové hlásenie a „Publikovať“ to skúsi znova.</target>
+            </trans-unit>
+            <trans-unit id="QWFdKJe">
+                <source>description.guided_step_social_posts_series</source>
+                <target>Pripraví viac konceptov naraz, na každý deň, týždeň alebo mesiac: jeden spoločný text, texty napísané umelou inteligenciou podľa pokynu alebo najbližší obsah webu. Potom sa prečítajú a schvália, po jednom alebo spoločne.</target>
+            </trans-unit>
+            <trans-unit id="6zlzogz">
+                <source>description.guided_step_social_posts_youtube_options</source>
+                <target>YouTube sa pri každom videu pýta, či je vytvorené pre deti. Na obrazovke príspevku, ktorý ide na YouTube, sa blok „Voľby pre YouTube“ riadi nastavením webu, ak tu neodpoviete inak: detský kanál sa tak môže vo videu obrátiť na rodičov. Video určené deťom zostáva „vytvorené pre deti“.</target>
+            </trans-unit>
+            <trans-unit id="OFmbv9e">
+                <source>description.guided_step_social_series_approve_picked</source>
+                <target>Na začiatku sú začiarknuté všetky koncepty: zrušte začiarknutie tých, ktoré majú zostať konceptmi, a „Schváliť výber“ potom schváli ostatné naraz, každý na jeho čas. „Vybrať všetko“ začiarkne všetky alebo začiarknutie všetkých zruší.</target>
+            </trans-unit>
+            <trans-unit id="hdT6lTG">
+                <source>description.guided_step_social_series_delete</source>
+                <target>„Odstrániť sériu“ v hornej časti jej stránky po potvrdení zruší príspevky, ktoré ešte neodišli, a ponechá tie, ktoré už odišli, mimo série.</target>
+            </trans-unit>
+            <trans-unit id="T.dB46C">
+                <source>description.guided_step_social_series_ended</source>
+                <target>Skončená séria zmizne zo zoznamu prebiehajúcich sérií: zostane v zbalenej časti „Ukončené série“ na stránke série aj s dátumom ukončenia, aby ste si ju mohli prečítať, predĺžiť ju alebo odstrániť.</target>
+            </trans-unit>
+            <trans-unit id="Sr07Dp3">
+                <source>description.guided_step_social_series_frequency</source>
+                <target>Jeden koncept každých N dní (1 každý deň, 2 každý druhý deň, 7 každý týždeň), v určité dni týždňa alebo každý mesiac, od zvoleného času.</target>
+            </trans-unit>
+            <trans-unit id="lAe7DDv">
+                <source>description.guided_step_social_series_generate</source>
+                <target>Koncepty sa vytvoria a kalendár sa otvorí na prvom z nich: prečítajte si ich a potom ich schváľte po jednom alebo všetky naraz cez „Schváliť sériu“ na paneli ktoréhokoľvek z nich.</target>
+            </trans-unit>
+            <trans-unit id="3sBXLnS">
+                <source>description.guided_step_social_series_mode</source>
+                <target>Jeden spoločný text pre všetky, texty napísané umelou inteligenciou podľa pokynu alebo najbližší obsah webu, vždy s vlastným textom.</target>
+            </trans-unit>
+            <trans-unit id="9.bO7zc">
+                <source>description.guided_step_social_series_open</source>
+                <target>Obrazovka série, ktorú z kalendára otvára aj „Vygenerovať sériu“: koľko konceptov, odkedy a na ktorých sieťach.</target>
+            </trans-unit>
+            <trans-unit id="bP6r1Lp">
+                <source>description.guided_step_social_series_open_panel</source>
+                <target>Kliknite na obrázok alebo názov príspevku: na stránke série sa otvorí panel kalendára, šípky prechádzajú na predchádzajúci alebo nasledujúci príspevok a „Schváliť“ hneď otvorí ďalší koncept na kontrolu. Čo na paneli zmeníte, to sa hneď prejaví na karte príspevku.</target>
+            </trans-unit>
+            <trans-unit id="YQtvut9">
+                <source>description.guided_step_social_series_prolong</source>
+                <target>Keď sa séria blíži ku koncu, upozorní vás e-mail. „Predĺžiť sériu“ v hornej časti jej stránky („Zobraziť sériu“ na paneli niektorého jej príspevku) alebo na obrazovke príspevku vytvorí ďalších toľko v rovnakom rytme – pri sérii, ktorá sa skončila už dávnejšie, od dnešného dňa, nikdy nie v minulosti.</target>
+            </trans-unit>
+            <trans-unit id="1LrVmDy">
+                <source>description.guided_step_social_series_review</source>
+                <target>„Série“ v hornej časti kalendára alebo „Zobraziť sériu“ na paneli niektorého jej príspevku ukáže všetky nadchádzajúce príspevky vedľa seba: schváľte ich po jednom, sieť začiarknite alebo zrušte jej začiarknutie na jej odznaku, video prehrajte kliknutím. Príspevok bez obrázka na to upozorní. Filtre oddeľujú príspevky na schválenie od schválených.</target>
+            </trans-unit>
+            <trans-unit id="i3T88kV">
+                <source>description.guided_step_social_share_buttons_anchor</source>
+                <target>Nepovinné: krátky identifikátor („zdielanie“), aby mohla položka ponuky odkazovať priamo na pás. Bez kotvy sa k nemu dá stále dostať posúvaním stránky.</target>
+            </trans-unit>
+            <trans-unit id="qRGp6fm">
+                <source>description.guided_step_social_share_buttons_check</source>
+                <target>Otvorte ľubovoľnú publikovanú stránku: tlačidlá sú na nej a vyzerajú tak, ako ste ich práve nastavili. Keď na pás prejdete myšou, zobrazí sa tlačidlo, ktoré vás vráti priamo sem.</target>
+            </trans-unit>
+            <trans-unit id="XoOi0Jd">
+                <source>description.guided_step_social_share_buttons_display_intro</source>
+                <target>Riadok „zdieľajte túto stránku“ nad tlačidlami: jeho text určuje web, tu sa nastavuje len to, či sa zobrazí.</target>
+            </trans-unit>
+            <trans-unit id="dcxhtln">
+                <source>description.guided_step_social_share_buttons_edit</source>
+                <target>Ak tlačidlá ešte neexistujú, vytvorte ich, inak ich otvorte: pre celý web je len jedna sada.</target>
+            </trans-unit>
+            <trans-unit id="k0_UuQi">
+                <source>description.guided_step_social_share_buttons_fill</source>
+                <target>Ukážka hneď pod tým sa aktualizuje pri každej zmene, ešte pred uložením.</target>
+            </trans-unit>
+            <trans-unit id="XwJ3XNI">
+                <source>description.guided_step_social_share_buttons_networks</source>
+                <target>Začiarknite tie, ktoré chcete, a potiahnutím ich zoraďte: poradie v zozname je poradie na stránke.</target>
+            </trans-unit>
+            <trans-unit id="LxtX23p">
+                <source>description.guided_step_social_share_buttons_open</source>
+                <target>Tlačidlá na zdieľanie sa zobrazujú na vašich stránkach: tu sa nastavuje, ktoré to sú a ako vyzerajú. Ak upozornenie hlási, že sú vypnuté, najprv ich znova zapnite.</target>
+            </trans-unit>
+            <trans-unit id="bRoisnG">
+                <source>description.guided_step_social_share_buttons_shape</source>
+                <target>Široké, štvorcové alebo okrúhle tlačidlo: od toho závisí, koľko miesta tlačidlá pod vašimi stránkami zaberú.</target>
+            </trans-unit>
+            <trans-unit id="w9By57C">
+                <source>description.guided_step_social_slots_highlights</source>
+                <target>Rozbaľte „Významné dni“ a kliknite na „Pridať významný deň“. Významný deň je dátum, na ktorom záleží, raz alebo každý rok, spolu s tým, čo treba publikovať: plán najbližších dní naň upozorňuje, kým k nemu neexistuje príspevok.</target>
+            </trans-unit>
+            <trans-unit id="H2E3UgN">
+                <source>description.guided_step_social_slots_instructions</source>
+                <target>Pokyny hovoria, čo v danom termíne odíde, odkiaľ pochádza obsah a ako sa pripravuje: práve tie si prečítate pred plánovaním mesiaca.</target>
+            </trans-unit>
+            <trans-unit id="Yaw_48M">
+                <source>description.guided_step_social_slots_new</source>
+                <target>Kliknite na „Nový termín“ a zadajte názov, frekvenciu (každý týždeň, každý druhý týždeň, raz za mesiac podľa poradia alebo v pevný deň) a čas s presnosťou na štvrťhodinu.</target>
+            </trans-unit>
+            <trans-unit id="sJEZ3fW">
+                <source>description.guided_step_social_slots_open</source>
+                <target>Každý termín je umiestnený pod svojím dňom vo svojom čase; termín, ktorý pripadne na tú istú minútu ako iný, je označený červenou.</target>
+            </trans-unit>
+            <trans-unit id="lzMAB3p">
+                <source>description.guided_step_social_slots_relay</source>
+                <target>Po presunutí termínu „Presunúť koncepty na termíny“ vráti nadchádzajúce koncepty série na jej termíny; schválený príspevok zostane na svojom mieste.</target>
+            </trans-unit>
+            <trans-unit id="uUlopHU">
+                <source>description.guided_step_social_slots_series</source>
+                <target>Séria priradená k svojim termínom sa predlžuje podľa nich. Pri importovanom súbore dajte radšej termínu kľúč: súbor ho uvádza len s dátumom.</target>
+            </trans-unit>
+            <trans-unit id="UmUOu7_">
+                <source>description.guided_step_social_tiktok_connect</source>
+                <target>Na dlaždici „TikTok“ kliknite na „Prepojiť“ a potom povoľte prístup účtom, ktorý publikuje. Web si tokeny aj názov účtu uloží sám.</target>
+            </trans-unit>
+            <trans-unit id="X4u3z5G">
+                <source>description.guided_step_social_tiktok_credentials</source>
+                <target>V zozname vyhľadajte „social-tiktok-client-key“ a „social-tiktok-client-secret“ a vložte do nich Client key a Client secret, kým aplikácia nie je skontrolovaná, tie zo sandboxu. Tajný kľúč sa zobrazí iba tlačidlom „Zobraziť citlivé údaje“. Tokeny a účet sa vyplnia samy v nasledujúcom kroku.</target>
+            </trans-unit>
+            <trans-unit id="0Gnq4vD">
+                <source>description.guided_step_social_tiktok_options</source>
+                <target>TikTok vyžaduje voľby pri každom príspevku: na obrazovke príspevku, ktorý ide na TikTok, uvádza blok „Voľby pre TikTok“ účet, kto môže video vidieť, povolené interakcie, označenie komerčného obsahu a súhlas. Bez nich sa príspevok nedá schváliť. Video sa musí poskytovať z domény overenej v aplikácii.</target>
+            </trans-unit>
+            <trans-unit id="253geAg">
+                <source>description.guided_step_social_tiktok_prerequisites</source>
+                <target>Táto časť prebieha na developers.tiktok.com: vytvorte aplikáciu s produktmi Login Kit a Content Posting API (so zapnutým priamym publikovaním), ako adresu presmerovania uveďte adresu webu, za ktorou nasleduje „/social/tiktok/callback“, a overte doménu webu, z ktorej si TikTok videá sťahuje. Kým TikTok aplikáciu neskontroluje, všetko prebieha v jej sandboxe: účet, ktorý publikuje, sa do neho pridá ako testovací používateľ, prepne sa na súkromný a jeho videá zostanú súkromné. Vráťte sa sem s kľúčom a tajným kľúčom.</target>
+            </trans-unit>
+            <trans-unit id="2LBFP3E">
+                <source>description.guided_step_social_youtube_connect</source>
+                <target>Na dlaždici „YouTube“ kliknite na „Prepojiť“, vyberte účet, ktorému kanál patrí (kanál značky sa vyberá v zozname od Googlu), a potom povoľte prístup. Dlaždica potom zobrazí názov kanála: overte, či je to ten správny.</target>
+            </trans-unit>
+            <trans-unit id="WMePrm1">
+                <source>description.guided_step_social_youtube_credentials</source>
+                <target>Ak ste to ešte neurobili pre firemný profil na Googli, vložte dve hodnoty klienta do „social-google-oauth-client-id“ a „social-google-oauth-client-secret“. Pri detskom kanáli začiarknite „social-youtube-made-for-kids“. Token a kanál sa vyplnia samy v nasledujúcom kroku.</target>
+            </trans-unit>
+            <trans-unit id="7jaXTbn">
+                <source>description.guided_step_social_youtube_prerequisites</source>
+                <target>Táto časť prebieha na console.cloud.google.com, v projekte klienta Google OAuth (toho, ktorý sa používa pre firemný profil, alebo nového): zapnite „YouTube Data API v3“, na obrazovku súhlasu pridajte rozsahy youtube.upload, youtube.readonly a youtube.force-ssl a prepnite ju do stavu „V produkcii“, potom v klientovi OAuth uveďte adresu webu, za ktorou nasleduje „/social/youtube/callback“.</target>
+            </trans-unit>
+            <trans-unit id="yuPeBS_">
+                <source>description.social_drafts_due</source>
+                <target>Koncept sa neodošle: schváľte ho pred jeho časom. Prvý: „%title%“, čas: %time%.</target>
+            </trans-unit>
+            <trans-unit id="SPQyqak">
+                <source>email.social_bluesky_reminder_body</source>
+                <target>Bluesky teraz vyžaduje povolenia, ktoré prepojenie webu nedostalo (napríklad na nahrávanie videí): príspevky, ktoré ich potrebujú, odmieta. V časti „Prepojenia“ kliknite na dlaždici Bluesky na „Prepojiť znova“ a potvrďte nový súhlas:</target>
+            </trans-unit>
+            <trans-unit id="StIQtBJ">
+                <source>email.social_bluesky_reminder_subject</source>
+                <target>Prepojte Bluesky znova</target>
+            </trans-unit>
+            <trans-unit id="08Si0qd">
+                <source>email.social_comments_body</source>
+                <target>Na odpoveď čakajú nové komentáre. Adresa komentára ho otvorí, aby ste naň mohli odpovedať alebo ho odstrániť, tlačidlo otvorí jeho príspevok:</target>
+            </trans-unit>
+            <trans-unit id="eJCBQmL">
+                <source>email.social_comments_quote</source>
+                <target>„%text%“</target>
+            </trans-unit>
+            <trans-unit id="9p8rLGp">
+                <source>email.social_comments_subject</source>
+                <target>Nové komentáre k vašim príspevkom: %count%</target>
+            </trans-unit>
+            <trans-unit id="D.UQAAl">
+                <source>email.social_comments_unread</source>
+                <target>Text sa nepodarilo načítať: aby sa tu citoval, prepojte túto sieť znova v časti „Prepojenia“:</target>
+            </trans-unit>
+            <trans-unit id="h2bpfmG">
+                <source>email.social_drafts_reminder_body</source>
+                <target>Tieto príspevky sú naplánované najneskôr na pozajtra, ale na uvedených sieťach stále čakajú na vaše schválenie: koncept sa nikdy neodošle. Odkaz pri každom z nich otvorí jeho panel v kalendári:</target>
+            </trans-unit>
+            <trans-unit id="V15sv54">
+                <source>email.social_drafts_reminder_subject</source>
+                <target>Koncepty príspevkov na schválenie do pozajtra: %count%</target>
+            </trans-unit>
+            <trans-unit id="jdGTNCS">
+                <source>email.social_instagram_refresh_failed_body</source>
+                <target>Instagram odmietol obnoviť prístup webu (%error%). Po vypršaní tokenu sa naň už nič neodošle, kým účet znova neprepojíte v časti „Prepojenia“:</target>
+            </trans-unit>
+            <trans-unit id="2Eb1h7d">
+                <source>email.social_instagram_refresh_failed_subject</source>
+                <target>Prepojte Instagram znova</target>
+            </trans-unit>
+            <trans-unit id="fcDzyeM">
+                <source>email.social_linkedin_reminder_body</source>
+                <target>Prístup webu k LinkedIn sa končí %date%. Po tomto dátume sa naň už nič neodošle. V časti „Prepojenia“ kliknite na dlaždici LinkedIn na „Prepojiť profil“ alebo na „Prepojiť stránku“ podľa účtu, na ktorom web publikuje:</target>
+            </trans-unit>
+            <trans-unit id="D5AHhy9">
+                <source>email.social_linkedin_reminder_subject</source>
+                <target>Prepojte LinkedIn znova, prístup sa končí %date%</target>
+            </trans-unit>
+            <trans-unit id="qmfkMYq">
+                <source>email.social_pinterest_refresh_failed_body</source>
+                <target>Pinterest odmietol obnoviť prístup webu (%error%). Nič sa nepripne, kým účet znova neprepojíte v časti „Prepojenia“:</target>
+            </trans-unit>
+            <trans-unit id="Z4dMkeM">
+                <source>email.social_pinterest_refresh_failed_subject</source>
+                <target>Prepojte Pinterest znova</target>
+            </trans-unit>
+            <trans-unit id="Zcn3ppA">
+                <source>email.social_post_comment_failed</source>
+                <target>príspevok odišiel, jeho prvý komentár bol odmietnutý (%error%): znova sa odošle iba komentár</target>
+            </trans-unit>
+            <trans-unit id="nVJ6Jbx">
+                <source>email.social_post_failed_body</source>
+                <target>Sieť tieto príspevky v naplánovanom čase odmietla. Otvorte odkaz, pozrite si dôvod a odošlite príspevok znova alebo ho najprv opravte:</target>
+            </trans-unit>
+            <trans-unit id="fKPJ625">
+                <source>email.social_post_failed_subject</source>
+                <target>Príspevky, ktoré sieť odmietla: %count%</target>
+            </trans-unit>
+            <trans-unit id="cEP13_X">
+                <source>email.social_post_reshare_failed</source>
+                <target>príspevok odišiel, jeho opätovné zdieľanie na vašom profile bolo odmietnuté (%error%): zopakuje sa iba toto zdieľanie</target>
+            </trans-unit>
+            <trans-unit id="VNA_ep4">
+                <source>email.social_post_story_failed</source>
+                <target>príspevok odišiel, jeho story bola odmietnutá (%error%): znova sa odošle iba story</target>
+            </trans-unit>
+            <trans-unit id="fFRxt4W">
+                <source>email.social_series_ending_body</source>
+                <target>Tieto série sa blížia k poslednému príspevku. Odkaz pri každej z nich otvorí jej stránku, kde „Predĺžiť sériu“ pokračuje s rovnakými nastaveniami:</target>
+            </trans-unit>
+            <trans-unit id="cV8_CqX">
+                <source>email.social_series_ending_import</source>
+                <target>importované koncepty: pripravte ďalšie</target>
+            </trans-unit>
+            <trans-unit id="KWHHNzs">
+                <source>email.social_series_ending_subject</source>
+                <target>Série príspevkov, ktoré sa čoskoro skončia: %count%</target>
+            </trans-unit>
+            <trans-unit id="Coi_ugY">
+                <source>email.social_tiktok_refresh_failed_body</source>
+                <target>TikTok odmietol obnoviť prístup webu (%error%). Na TikToku sa nič nepublikuje, kým účet znova neprepojíte v časti „Prepojenia“:</target>
+            </trans-unit>
+            <trans-unit id="9z3Zlp2">
+                <source>email.social_tiktok_refresh_failed_subject</source>
+                <target>Prepojte TikTok znova</target>
+            </trans-unit>
+            <trans-unit id="0h0NDdA">
+                <source>flash.bluesky_connected</source>
+                <target>Účet na Bluesky je prepojený.</target>
+            </trans-unit>
+            <trans-unit id="10Bz8lS">
+                <source>flash.bluesky_refused</source>
+                <target>Prepojenie s Bluesky sa prerušilo: spustite ho znova z riadiaceho panela.</target>
+            </trans-unit>
+            <trans-unit id="JaWFl_W">
+                <source>flash.bluesky_unreachable</source>
+                <target>So servermi Bluesky sa nepodarilo spojiť: skúste to neskôr.</target>
+            </trans-unit>
+            <trans-unit id="4_w_WZC">
+                <source>flash.bluesky_wrong_host</source>
+                <target>Bluesky možno prepojiť iba z adresy %url%, pod ktorou web pozná.</target>
+            </trans-unit>
+            <trans-unit id="AUZjEja">
+                <source>flash.instagram_connected</source>
+                <target>Instagram je prepojený s účtom %name%.</target>
+            </trans-unit>
+            <trans-unit id="8TQgf3S">
+                <source>flash.instagram_not_configured</source>
+                <target>Najprv v konfigurácii vyplňte ID a tajný kľúč svojej aplikácie Instagram.</target>
+            </trans-unit>
+            <trans-unit id="Pcga9Dd">
+                <source>flash.instagram_refused</source>
+                <target>Prepojenie s Instagramom bolo odmietnuté alebo prerušené.</target>
+            </trans-unit>
+            <trans-unit id="ZAt717E">
+                <source>flash.linkedin_connected</source>
+                <target>Profil na LinkedIn je prepojený: %name%. Platí do %date%.</target>
+            </trans-unit>
+            <trans-unit id="JwEE9Ar">
+                <source>flash.linkedin_no_page</source>
+                <target>Účet na LinkedIn (%name%) nespravuje žiadnu stránku: nič sa nezmenilo.</target>
+            </trans-unit>
+            <trans-unit id="r5XMty8">
+                <source>flash.linkedin_not_configured</source>
+                <target>Najprv v konfigurácii vyplňte identifikátor a tajný kľúč svojej aplikácie LinkedIn.</target>
+            </trans-unit>
+            <trans-unit id="O5Ratfy">
+                <source>flash.linkedin_page_connected</source>
+                <target>Stránka na LinkedIn je prepojená: %name%. Platí do %date%.</target>
+            </trans-unit>
+            <trans-unit id="8bBT9e3">
+                <source>flash.linkedin_page_invalid</source>
+                <target>Túto voľbu sa nepodarilo uložiť: znova načítajte stránku a vyberte ešte raz.</target>
+            </trans-unit>
+            <trans-unit id="kYVRLNI">
+                <source>flash.linkedin_refused</source>
+                <target>Prepojenie s LinkedIn bolo odmietnuté alebo prerušené.</target>
+            </trans-unit>
+            <trans-unit id="yx.oG_O">
+                <source>flash.linkedin_wrong_app</source>
+                <target>Nastavená aplikácia LinkedIn tento typ prepojenia neumožňuje: použite druhé tlačidlo alebo aplikáciu, ktorá je preň určená.</target>
+            </trans-unit>
+            <trans-unit id="iOFL8AK">
+                <source>flash.meta_connected</source>
+                <target>Stránka na Facebooku a účet na Instagrame sú prepojené.</target>
+            </trans-unit>
+            <trans-unit id="YHOn7V4">
+                <source>flash.meta_connected_without_instagram</source>
+                <target>Stránka na Facebooku je prepojená. K tejto stránke nie je priradený žiadny profesionálny účet na Instagrame.</target>
+            </trans-unit>
+            <trans-unit id="im1osly">
+                <source>flash.meta_not_configured</source>
+                <target>Najprv v konfigurácii vyplňte identifikátor a tajný kľúč svojej aplikácie Meta.</target>
+            </trans-unit>
+            <trans-unit id="VUEJdjL">
+                <source>flash.meta_page_invalid</source>
+                <target>Túto voľbu sa nepodarilo uložiť: znova načítajte stránku a vyberte ešte raz.</target>
+            </trans-unit>
+            <trans-unit id="XAjNZmW">
+                <source>flash.meta_refused</source>
+                <target>Prepojenie s Metou bolo odmietnuté alebo prerušené.</target>
+            </trans-unit>
+            <trans-unit id="UFJQCAs">
+                <source>flash.pinterest_board_invalid</source>
+                <target>Túto nástenku sa nepodarilo vybrať: znova načítajte stránku a skúste to ešte raz.</target>
+            </trans-unit>
+            <trans-unit id="MMzQZm4">
+                <source>flash.pinterest_board_picked</source>
+                <target>Piny pôjdu na nástenku „%name%“.</target>
+            </trans-unit>
+            <trans-unit id="jiRwSLU">
+                <source>flash.pinterest_connected</source>
+                <target>Pinterest je prepojený s účtom %name%.</target>
+            </trans-unit>
+            <trans-unit id="R3wxs8E">
+                <source>flash.pinterest_no_board</source>
+                <target>Tento účet na Pintereste nemá žiadnu verejnú nástenku: vytvorte ju na Pintereste a potom ju vyberte tu.</target>
+            </trans-unit>
+            <trans-unit id="aKOIwUl">
+                <source>flash.pinterest_not_configured</source>
+                <target>Najprv v konfigurácii vyplňte identifikátor a tajný kľúč svojej aplikácie Pinterest.</target>
+            </trans-unit>
+            <trans-unit id="SEFk2aH">
+                <source>flash.pinterest_refused</source>
+                <target>Prepojenie s Pinterestom bolo odmietnuté alebo prerušené.</target>
+            </trans-unit>
+            <trans-unit id="sgZ4.jB">
+                <source>flash.social_calendar_feed_created</source>
+                <target>Nová adresa na odber je vytvorená: stará už nefunguje.</target>
+            </trans-unit>
+            <trans-unit id="iZFVnLR">
+                <source>flash.social_content_changed</source>
+                <target>Príspevok je priradený k inému obsahu, predchádzajúci je opäť voľný.</target>
+            </trans-unit>
+            <trans-unit id="XKmpGCm">
+                <source>flash.social_content_unchanged</source>
+                <target>Žiadny ďalší voľný obsah: príspevok si ponecháva svoj.</target>
+            </trans-unit>
+            <trans-unit id="j31Wjl1">
+                <source>flash.social_highlight_deleted</source>
+                <target>Významný deň bol odstránený.</target>
+            </trans-unit>
+            <trans-unit id="dGPaQBa">
+                <source>flash.social_highlight_saved</source>
+                <target>Významný deň bol uložený.</target>
+            </trans-unit>
+            <trans-unit id="IAy1Rxc">
+                <source>flash.social_media_picked</source>
+                <target>Pridané médiá: %count%.</target>
+            </trans-unit>
+            <trans-unit id="87Pcbcr">
+                <source>flash.social_post_draft</source>
+                <target>Pripravený koncept pre sieť %network%, čaká na vašu kontrolu.</target>
+            </trans-unit>
+            <trans-unit id="k5cHJcN">
+                <source>flash.social_post_failed</source>
+                <target>Sieť %network% príspevok odmietla: %error%</target>
+            </trans-unit>
+            <trans-unit id="oa5njhM">
+                <source>flash.social_post_gone_out</source>
+                <target>Tento príspevok už odišiel: zostáva ako záznam toho, čo sa odoslalo.</target>
+            </trans-unit>
+            <trans-unit id="14WGC.k">
+                <source>flash.social_post_nothing</source>
+                <target>Nie je čo pripraviť: nie je nastavená žiadna sieť alebo už nezostal obsah na publikovanie.</target>
+            </trans-unit>
+            <trans-unit id="WiyMFq7">
+                <source>flash.social_post_published</source>
+                <target>Publikované na sieti %network%.</target>
+            </trans-unit>
+            <trans-unit id="CfxlZSK">
+                <source>flash.social_post_publishing</source>
+                <target>Tento príspevok sa práve odosiela: počkajte, kým sa odosielanie skončí.</target>
+            </trans-unit>
+            <trans-unit id="1ZZu95h">
+                <source>flash.social_series_delete_sending</source>
+                <target>Niektorý príspevok série sa práve odosiela: skúste to o chvíľu.</target>
+            </trans-unit>
+            <trans-unit id="rf6o3Oc">
+                <source>flash.social_series_deleted</source>
+                <target>Séria „%title%“ bola odstránená. Zrušené príspevky: %cancelled%, ponechané: %kept%.</target>
+            </trans-unit>
+            <trans-unit id="BmODYyf">
+                <source>flash.social_series_generated</source>
+                <target>Vytvorené koncepty na kontrolu a schválenie: %count%.</target>
+            </trans-unit>
+            <trans-unit id="wGkF9zA">
+                <source>flash.social_series_none</source>
+                <target>Neprebieha žiadna séria: vytvorte ju cez „Vygenerovať sériu“.</target>
+            </trans-unit>
+            <trans-unit id="sHVtxBx">
+                <source>flash.social_series_skipped</source>
+                <target>Vynechané termíny, ktoré už obsadil iný príspevok: %moments%.</target>
+            </trans-unit>
+            <trans-unit id="zXemgpG">
+                <source>flash.social_slot_deleted</source>
+                <target>Termín bol odstránený.</target>
+            </trans-unit>
+            <trans-unit id="Dwd77pE">
+                <source>flash.social_slot_relayed</source>
+                <target>Koncepty presunuté na termíny série: %count%.</target>
+            </trans-unit>
+            <trans-unit id="RH00bQq">
+                <source>flash.social_slot_saved</source>
+                <target>Termín bol uložený.</target>
+            </trans-unit>
+            <trans-unit id="K4CZlG4">
+                <source>flash.tiktok_connected</source>
+                <target>TikTok je prepojený s účtom %name%.</target>
+            </trans-unit>
+            <trans-unit id="D4sXXDX">
+                <source>flash.tiktok_not_configured</source>
+                <target>Najprv v konfigurácii vyplňte kľúč a tajný kľúč svojej aplikácie TikTok.</target>
+            </trans-unit>
+            <trans-unit id="a4J.l97">
+                <source>flash.tiktok_refused</source>
+                <target>Prepojenie s TikTokom bolo odmietnuté alebo prerušené.</target>
+            </trans-unit>
+            <trans-unit id="cjgig6f">
+                <source>flash.youtube_connected</source>
+                <target>Kanál YouTube „%name%“ je prepojený.</target>
+            </trans-unit>
+            <trans-unit id="zdX6Mym">
+                <source>flash.youtube_not_configured</source>
+                <target>Najprv v konfigurácii vyplňte identifikátor a tajný kľúč klienta Google OAuth.</target>
+            </trans-unit>
+            <trans-unit id="CQahOw1">
+                <source>flash.youtube_refused</source>
+                <target>Prepojenie s YouTube bolo odmietnuté alebo prerušené.</target>
+            </trans-unit>
+            <trans-unit id="r8RnTTk">
+                <source>help.social_calendar_drop</source>
+                <target>Pridajú sa za médiá príspevku. JPEG, PNG, WebP, GIF, MP4 alebo MOV.</target>
+            </trans-unit>
+            <trans-unit id="MtGVTQR">
+                <source>help.social_calendar_feed</source>
+                <target>Skopírujte túto adresu do svojho kalendára: Evolution, Nový a potom kalendár „Na webe“; Kalendár Google, Iné kalendáre a potom „Z webovej adresy“ (následne viditeľný aj v Androide); Outlook, Pridať kalendár a potom „Prihlásiť na odber z webu“. Len na čítanie, kalendár ho aktualizuje vo vlastnom rytme. Adresu držte v tajnosti: jej obnovením prestane stará fungovať. Ak chcete mať spoločný kalendár pre viac webov, vložte adresu každého z nich do poľa „Kalendár: zdieľané weby“ na webe, ktorý ich spája.</target>
+            </trans-unit>
+            <trans-unit id="hs5kZPn">
+                <source>help.social_calendar_feed_none</source>
+                <target>Vytvorte tajnú adresu, aby ste príspevky videli vo svojom kalendári, len na čítanie.</target>
+            </trans-unit>
+            <trans-unit id="8ZHKXrI">
+                <source>help.social_calendar_medias</source>
+                <target>Potiahnutím média na iné zmeníte ich poradie.</target>
+            </trans-unit>
+            <trans-unit id="ab2SmZ5">
+                <source>help.social_calendar_plan</source>
+                <target>Vyberte dátum a čas (s presnosťou na štvrťhodinu) a potom kliknite na Preplánovať.</target>
+            </trans-unit>
+            <trans-unit id="g2.GYCB">
+                <source>help.social_highlight_instructions</source>
+                <target>Čo treba v ten deň publikovať, na ktorých sieťach a na základe akého obsahu.</target>
+            </trans-unit>
+            <trans-unit id="DK6lXje">
+                <source>help.social_media_network</source>
+                <target>Médium vyhradené pre túto sieť na nej nahrádza médiá pre všetky siete; ostatné siete ho nedostanú.</target>
+            </trans-unit>
+            <trans-unit id="TRKXywk">
+                <source>help.social_media_reference</source>
+                <target>Súbor webu (knižnica médií, galéria): mení sa tam, kde je uložený, a nikdy sa neodstráni spolu s príspevkom.</target>
+            </trans-unit>
+            <trans-unit id="pIwpMTT">
+                <source>help.social_post_comment</source>
+                <target>Zverejní sa hneď po príspevku vo vašom mene. Ak ho vyplníte, príspevok odíde bez karty s odkazom: odkaz napíšte sem, za krátku vetu.</target>
+            </trans-unit>
+            <trans-unit id="eLp064i">
+                <source>help.social_post_locale</source>
+                <target>Jazyk, v ktorom je príspevok napísaný. Bluesky ho podľa neho zaradí; ak zostane prázdny, použije sa jazyk webu.</target>
+            </trans-unit>
+            <trans-unit id="MzBnBYd">
+                <source>help.social_post_medias</source>
+                <target>V poradí, v akom odídu. Fotografia sa ukladá ako JPEG, jediný formát, ktorý prijímajú všetky siete. „Pridať z webu“ použije fotografiu alebo video z knižnice médií alebo z galérie, ak ju web má. Bez fotografie a videa odíde príspevok pripravený z obsahu s obrázkom tohto obsahu. Pravidlá každej začiarknutej siete sa overujú pri ukladaní a schválenie nie je možné, kým niektorá sieť médiá neprijíma. Médium vyhradené pre jednu sieť na nej nahrádza ostatné: pre jednu jediný obrázok, pre inú karusel.</target>
+            </trans-unit>
+            <trans-unit id="6dpEFVs">
+                <source>help.social_post_planned_at</source>
+                <target>Dátum a čas, keď príspevok po schválení odíde, s presnosťou na štvrťhodinu.</target>
+            </trans-unit>
+            <trans-unit id="SXWNZZj">
+                <source>help.social_post_reshare</source>
+                <target>Príspevok odíde na stránku a potom sa s týmto textom opätovne zdieľa na vašom profile. Ak pole zostane prázdne, zdieľať sa nebude.</target>
+            </trans-unit>
+            <trans-unit id="PoY.WA0">
+                <source>help.social_post_send_on</source>
+                <target>Zrušte začiarknutie siete, na ktorej tento príspevok nechcete publikovať; začiarknite sieť, pre ktorú sa má napísať text, zobrazí sa pri ďalšom otvorení. Sieť zobrazená sivou nie je prepojená: pozrite časť „Prepojenia“.</target>
+            </trans-unit>
+            <trans-unit id="UvEM6_l">
+                <source>help.social_post_story</source>
+                <target>Hneď po príspevku odíde aj ako story viditeľná 24 h, bez odkazu na príspevok, ktorý rozhranie API neumožňuje: jeho video, ak nejaké má (zvislé, najviac 60 s), inak jeho prvý obrázok alebo obrázok obsahu, vo formáte 9:16 (1080 × 1920) na pozadí webu, s jeho názvom a názvom webu v písmach motívu. Predvolený obrázok webu sa ako story neodosiela a obrázok, ktorý už vypĺňa celú obrazovku, má tieto texty v páse.</target>
+            </trans-unit>
+            <trans-unit id="BPzQBuz">
+                <source>help.social_post_text</source>
+                <target>Text príspevku, možno ho preformulovať alebo preložiť s Donovanom. Každá sieť dostane kópiu skrátenú na svoju dĺžku, ktorú možno potom upraviť pre každú sieť zvlášť; zmenou tohto textu sa všetky prepíšu.</target>
+            </trans-unit>
+            <trans-unit id="6EH5xQL">
+                <source>help.social_series_interval</source>
+                <target>V dňoch, pre „Každých N dní“: 1 každý deň, 2 každý druhý deň, 7 každý týždeň.</target>
+            </trans-unit>
+            <trans-unit id="OixUWN1">
+                <source>help.social_series_media</source>
+                <target>Nepovinné: priloží sa ku každému príspevku napísanému tu, uloží sa iba raz, namiesto fotografií začiarknutého obsahu.</target>
+            </trans-unit>
+            <trans-unit id="a1xocww">
+                <source>help.social_series_sources</source>
+                <target>Pri obsahu webu sa bez začiarknutia použije všetok, postupne. Pri texte alebo AI dostane každý príspevok náhodnú fotografiu zo začiarknutého obsahu, vyhradenú až do publikovania; zmeniť ju možno na jeho obrazovke. Obsah viazaný na dátum vyjde iba v ten deň a deň bez obsahu sa preskočí. Preskočí sa aj obsah bez obrázka, ak séria nemá vlastné médium.</target>
+            </trans-unit>
+            <trans-unit id="J69dshv">
+                <source>help.social_series_story</source>
+                <target>Každý príspevok série a jej predĺžení odíde aj ako story na Facebook a Instagram: jeho video, inak jeho obrázok.</target>
+            </trans-unit>
+            <trans-unit id="4h1xjIz">
+                <source>help.social_series_text</source>
+                <target>Text každého príspevku alebo, pri použití AI, to, o čom príspevky hovoria: AI napíše pre každý inú verziu v dĺžke najkratšej začiarknutej siete. Pri obsahu webu netreba vypĺňať.</target>
+            </trans-unit>
+            <trans-unit id="ID5.WEL">
+                <source>help.social_slot_instructions</source>
+                <target>Čo v tomto termíne odíde, odkiaľ pochádza obsah a ako sa pripravuje.</target>
+            </trans-unit>
+            <trans-unit id="pg.lFOS">
+                <source>help.social_slot_key</source>
+                <target>Názov, ktorý uvádza importovaný súbor ("slot"), malé písmená, číslice a spojovníky.</target>
+            </trans-unit>
+            <trans-unit id="4akQ51G">
+                <source>help.social_slot_month_day</source>
+                <target>Pre „raz za mesiac, v pevný deň“: posledný deň mesiaca, ak je mesiac kratší.</target>
+            </trans-unit>
+            <trans-unit id="Vo194QS">
+                <source>help.social_slot_rank</source>
+                <target>Pre „raz za mesiac, podľa poradia“: 1., 2., 3., 4. alebo posledný výskyt zvoleného dňa v mesiaci.</target>
+            </trans-unit>
+            <trans-unit id="gkhKT6j">
+                <source>help.social_slot_series</source>
+                <target>Séria sa predlžuje podľa svojich termínov, nie podľa času posledného príspevku.</target>
+            </trans-unit>
+            <trans-unit id="DJg9Zl7">
+                <source>help.social_slot_starts_on</source>
+                <target>Pre „každý druhý týždeň“: niektorý deň prvého týždňa, na ktorý termín pripadá.</target>
+            </trans-unit>
+            <trans-unit id="cp157Z.">
+                <source>help.social_slot_weekday</source>
+                <target>Pri pevnom dni v mesiaci sa nepoužíva.</target>
+            </trans-unit>
+            <trans-unit id="I8AKzzK">
+                <source>help.social_tiktok_account</source>
+                <target>Publikuje sa na účte TikTok: %name%.</target>
+            </trans-unit>
+            <trans-unit id="A798mEK">
+                <source>help.social_tiktok_brand_content</source>
+                <target>Propagujete inú značku alebo tretiu stranu. Video bude mať označenie „Platené partnerstvo“ a nemôže byť súkromné: v prípade potreby sa prepne na „Všetci“.</target>
+            </trans-unit>
+            <trans-unit id="Chxpur_">
+                <source>help.social_tiktok_brand_organic</source>
+                <target>Propagujete seba alebo vlastnú firmu. Video bude mať označenie „Propagačný obsah“.</target>
+            </trans-unit>
+            <trans-unit id="aPHYhn1">
+                <source>help.social_tiktok_commercial</source>
+                <target>Uveďte, či toto video propaguje vás, tretiu stranu alebo oboje.</target>
+            </trans-unit>
+            <trans-unit id="Z23.ypc">
+                <source>help.social_tiktok_interaction_disabled</source>
+                <target>Vypnuté v nastaveniach účtu TikTok.</target>
+            </trans-unit>
+            <trans-unit id="Em2VFga">
+                <source>help.social_tiktok_processing</source>
+                <target>Po odoslaní TikTok video niekoľko minút spracúva: na profile sa nemusí objaviť hneď.</target>
+            </trans-unit>
+            <trans-unit id="eqiNMyu">
+                <source>help.social_youtube_kids</source>
+                <target>„Nie“ pre video, ktoré sa obracia na rodičov (aplikácia, knihy, zákulisie): zachová si komentáre a upozornenia. Pri videu určenom deťom musí zostať „Áno“, YouTube to vyžaduje.</target>
+            </trans-unit>
+            <trans-unit id="PmT6SQr">
+                <source>label.anchor</source>
+                <target>Kotva</target>
+            </trans-unit>
+            <trans-unit id="ufovuez">
+                <source>label.anchor_help</source>
+                <target>Krátky identifikátor, ktorým možno položku ponuky prepojiť s týmto pásom (napr. „zdielanie“). Bez kotvy sa naň z ponuky odkázať nedá.</target>
+            </trans-unit>
+            <trans-unit id="tKFuD86">
+                <source>label.category_navigation</source>
+                <target>Navigácia</target>
+            </trans-unit>
+            <trans-unit id="h7bW5vi">
+                <source>label.connection_connect</source>
+                <target>Prepojiť</target>
+            </trans-unit>
+            <trans-unit id="gzBt7O4">
+                <source>label.connection_connect_page</source>
+                <target>Prepojiť stránku</target>
+            </trans-unit>
+            <trans-unit id="DBPgQhx">
+                <source>label.connection_connect_profile</source>
+                <target>Prepojiť profil</target>
+            </trans-unit>
+            <trans-unit id="aIBoIFC">
+                <source>label.connection_connected</source>
+                <target>Prepojené</target>
+            </trans-unit>
+            <trans-unit id="vlvWStb">
+                <source>label.connection_expires</source>
+                <target>Platí do %date%.</target>
+            </trans-unit>
+            <trans-unit id="eYUcNRk">
+                <source>label.connection_instagram_missing</source>
+                <target>So stránkou na Facebooku nie je prepojený žiadny profesionálny účet na Instagrame: príspevky dostane iba Facebook.</target>
+            </trans-unit>
+            <trans-unit id="UxBN9pJ">
+                <source>label.connection_not_configured</source>
+                <target>Aplikáciu treba nastaviť</target>
+            </trans-unit>
+            <trans-unit id="ovlfB2H">
+                <source>label.connection_not_connected</source>
+                <target>Neprepojené</target>
+            </trans-unit>
+            <trans-unit id="JOD96Pj">
+                <source>label.connection_pinterest_board_missing</source>
+                <target>Nie je vybraná nástenka: kým ju nevyberiete, nič sa nepripne.</target>
+            </trans-unit>
+            <trans-unit id="B8XG1pX">
+                <source>label.connection_reconnect</source>
+                <target>Prepojiť znova</target>
+            </trans-unit>
+            <trans-unit id="bc8ME_G">
+                <source>label.connection_scope_outdated</source>
+                <target>Prepojenie je staršie než súčasné povolenia (vrátane videí): prepojte sieť znova, aby na ňu odchádzalo všetko.</target>
+            </trans-unit>
+            <trans-unit id="JQ_3soN">
+                <source>label.connection_wrong_host</source>
+                <target>Bluesky pozná web iba podľa jeho adresy: prepojte ho z adresy %url%.</target>
+            </trans-unit>
+            <trans-unit id="QVohPpC">
+                <source>label.copy_link</source>
+                <target>Kopírovať odkaz</target>
+            </trans-unit>
+            <trans-unit id="cnGpTz.">
+                <source>label.display_label</source>
+                <target>Zobraziť označenie</target>
+            </trans-unit>
+            <trans-unit id="rw_F3pR">
+                <source>label.display_share_intro</source>
+                <target>Zobraziť text s výzvou</target>
+            </trans-unit>
+            <trans-unit id="K89VtQk">
+                <source>label.display_share_intro_help</source>
+                <target>Riadok zobrazený nad tlačidlami – pozrite ukážku nižšie.</target>
+            </trans-unit>
+            <trans-unit id="ShygsJr">
+                <source>label.fill</source>
+                <target>Výplň</target>
+            </trans-unit>
+            <trans-unit id="5qL7rY1">
+                <source>label.fill_help</source>
+                <target>„Priehľadná“ nemá vlastnú farbu: zobrazí sa iba na páse zafarbenom cez --social-share-background</target>
+            </trans-unit>
+            <trans-unit id="aCKBcFm">
+                <source>label.fill_minimal</source>
+                <target>Minimalistická</target>
+            </trans-unit>
+            <trans-unit id="qgzorvj">
+                <source>label.fill_outline</source>
+                <target>Obrys</target>
+            </trans-unit>
+            <trans-unit id="jF.QrcU">
+                <source>label.fill_solid</source>
+                <target>Farba značky</target>
+            </trans-unit>
+            <trans-unit id="p42povi">
+                <source>label.fill_transparent</source>
+                <target>Priehľadná</target>
+            </trans-unit>
+            <trans-unit id="2Lwfwsw">
+                <source>label.gallery_showcase_google_reviews</source>
+                <target>Recenzie z Googlu</target>
+            </trans-unit>
+            <trans-unit id="EtUmQgH">
+                <source>label.gallery_showcase_google_reviews_description</source>
+                <target>Recenzie z firemného profilu na Googli v karuseli, s priemerným hodnotením a uvedením pôvodu.</target>
+            </trans-unit>
+            <trans-unit id="hZcDv5c">
+                <source>label.gallery_showcase_google_reviews_sample_1</source>
+                <target>Milé prijatie a dôkladná práca, bez váhania odporúčam.</target>
+            </trans-unit>
+            <trans-unit id="4rcDWYJ">
+                <source>label.gallery_showcase_google_reviews_sample_2</source>
+                <target>Rýchle vybavenie, jasné ceny a výsledok je dokonalý.</target>
+            </trans-unit>
+            <trans-unit id="BZjPMO7">
+                <source>label.gallery_showcase_google_reviews_sample_3</source>
+                <target>Veľmi dobré služby, na termín sa trochu čaká.</target>
+            </trans-unit>
+            <trans-unit id="iWUyO.e">
+                <source>label.gallery_showcase_google_reviews_sample_4</source>
+                <target>Vždy dobre poradia, vraciame sa sem bez obáv.</target>
+            </trans-unit>
+            <trans-unit id="QI77jSF">
+                <source>label.gallery_showcase_share_buttons</source>
+                <target>Tlačidlá na zdieľanie</target>
+            </trans-unit>
+            <trans-unit id="1oW5S0c">
+                <source>label.gallery_showcase_share_buttons_description</source>
+                <target>Dostupné štýly tlačidiel na zdieľanie.</target>
+            </trans-unit>
+            <trans-unit id="nhQVvug">
+                <source>label.gallery_showcase_social_links</source>
+                <target>Sociálne siete</target>
+            </trans-unit>
+            <trans-unit id="nECqDP1">
+                <source>label.gallery_showcase_social_links_description</source>
+                <target>Dostupné štýly odkazov na sociálne siete.</target>
+            </trans-unit>
+            <trans-unit id="uPwqG0b">
+                <source>label.google_reviews_average</source>
+                <target>Priemerné hodnotenie: %average% z 5, na základe %count% recenzie|Priemerné hodnotenie: %average% z 5, na základe %count% recenzií|Priemerné hodnotenie: %average% z 5, na základe %count% recenzií</target>
+            </trans-unit>
+            <trans-unit id="RfNflLq">
+                <source>label.google_reviews_count</source>
+                <target>%count% recenzia|%count% recenzie|%count% recenzií</target>
+            </trans-unit>
+            <trans-unit id="sFFqrHJ">
+                <source>label.google_reviews_duration</source>
+                <target>Počet sekúnd medzi dvoma posunmi</target>
+            </trans-unit>
+            <trans-unit id=".Q7GrOI">
+                <source>label.google_reviews_duration_help</source>
+                <target>0 pre ručné posúvanie šípkami.</target>
+            </trans-unit>
+            <trans-unit id="IhVUFIX">
+                <source>label.google_reviews_limit</source>
+                <target>Počet recenzií</target>
+            </trans-unit>
+            <trans-unit id=".Qlrbbe">
+                <source>label.google_reviews_limit_help</source>
+                <target>Najprv najnovšie. Ak pole zostane prázdne, ukážu sa všetky zobrazené recenzie.</target>
+            </trans-unit>
+            <trans-unit id="qSa3Ka2">
+                <source>label.google_reviews_see_all</source>
+                <target>Zobraziť všetky recenzie na Googli</target>
+            </trans-unit>
+            <trans-unit id="1zdyp5b">
+                <source>label.google_reviews_slider</source>
+                <target>Recenzie z Googlu</target>
+            </trans-unit>
+            <trans-unit id="REMQqyu">
+                <source>label.google_reviews_source</source>
+                <target>Recenzie z nášho firemného profilu na Googli.</target>
+            </trans-unit>
+            <trans-unit id="wgImOkz">
+                <source>label.google_reviews_title</source>
+                <target>Názov</target>
+            </trans-unit>
+            <trans-unit id="tf7xOaW">
+                <source>label.guided_project_social_bluesky_connect</source>
+                <target>Prepojiť účet na Bluesky</target>
+            </trans-unit>
+            <trans-unit id="4Y81vK8">
+                <source>label.guided_project_social_calendar</source>
+                <target>Naplánovať príspevky v kalendári</target>
+            </trans-unit>
+            <trans-unit id="lSKhzC_">
+                <source>label.guided_project_social_comments_alert</source>
+                <target>Dostávať upozornenia na komentáre</target>
+            </trans-unit>
+            <trans-unit id="viNLaDg">
+                <source>label.guided_project_social_google_connect</source>
+                <target>Prepojiť firemný profil podniku na Googli</target>
+            </trans-unit>
+            <trans-unit id="9gMwOTb">
+                <source>label.guided_project_social_google_reviews</source>
+                <target>Prezerať a zobraziť recenzie z Googlu</target>
+            </trans-unit>
+            <trans-unit id="VIajr34">
+                <source>label.guided_project_social_instagram_connect</source>
+                <target>Prepojiť Instagram bez stránky</target>
+            </trans-unit>
+            <trans-unit id="M.lArB1">
+                <source>label.guided_project_social_linkedin_connect</source>
+                <target>Prepojiť LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="__S_HiT">
+                <source>label.guided_project_social_links</source>
+                <target>Pridať odkazy na vaše siete</target>
+            </trans-unit>
+            <trans-unit id="vmn9fNr">
+                <source>label.guided_project_social_meta_connect</source>
+                <target>Prepojiť stránku na Facebooku a Instagram</target>
+            </trans-unit>
+            <trans-unit id="gd7_sA.">
+                <source>label.guided_project_social_pinterest_connect</source>
+                <target>Prepojiť Pinterest</target>
+            </trans-unit>
+            <trans-unit id="Wh.sgxE">
+                <source>label.guided_project_social_posts</source>
+                <target>Skontrolovať a publikovať na vašich sieťach</target>
+            </trans-unit>
+            <trans-unit id="xnZAeX8">
+                <source>label.guided_project_social_series</source>
+                <target>Vygenerovať sériu príspevkov</target>
+            </trans-unit>
+            <trans-unit id="QAWYjtj">
+                <source>label.guided_project_social_share_buttons</source>
+                <target>Nastaviť tlačidlá na zdieľanie</target>
+            </trans-unit>
+            <trans-unit id="FWLJ19H">
+                <source>label.guided_project_social_slots</source>
+                <target>Viesť komunikačný plán</target>
+            </trans-unit>
+            <trans-unit id="K_sxbNO">
+                <source>label.guided_project_social_tiktok_connect</source>
+                <target>Prepojiť TikTok</target>
+            </trans-unit>
+            <trans-unit id="iENBvgq">
+                <source>label.guided_project_social_youtube_connect</source>
+                <target>Prepojiť kanál YouTube</target>
+            </trans-unit>
+            <trans-unit id="FCqhtF4">
+                <source>label.guided_step_social_bluesky_connect</source>
+                <target>Spustite prepojenie</target>
+            </trans-unit>
+            <trans-unit id="WAKi3s4">
+                <source>label.guided_step_social_bluesky_handle</source>
+                <target>Uveďte účet</target>
+            </trans-unit>
+            <trans-unit id="AU4DMuj">
+                <source>label.guided_step_social_bluesky_outdated</source>
+                <target>V prípade potreby prepojte znova</target>
+            </trans-unit>
+            <trans-unit id="lfXvHb6">
+                <source>label.guided_step_social_calendar_drafts</source>
+                <target>Schváľte všetko naraz</target>
+            </trans-unit>
+            <trans-unit id="TL21sYA">
+                <source>label.guided_step_social_calendar_feed</source>
+                <target>Odoberajte príspevky v kalendári</target>
+            </trans-unit>
+            <trans-unit id="CF6D8_T">
+                <source>label.guided_step_social_calendar_move</source>
+                <target>Presuňte príspevok</target>
+            </trans-unit>
+            <trans-unit id="vTQDiCm">
+                <source>label.guided_step_social_calendar_networks</source>
+                <target>Vyberte siete</target>
+            </trans-unit>
+            <trans-unit id="k.rSJli">
+                <source>label.guided_step_social_calendar_new</source>
+                <target>Napíšte príspevok</target>
+            </trans-unit>
+            <trans-unit id="a8cneSW">
+                <source>label.guided_step_social_calendar_open</source>
+                <target>Otvorte kalendár</target>
+            </trans-unit>
+            <trans-unit id="9fHDZ.c">
+                <source>label.guided_step_social_calendar_panel</source>
+                <target>Otvorte príspevok</target>
+            </trans-unit>
+            <trans-unit id="7.d72qh">
+                <source>label.guided_step_social_calendar_texts</source>
+                <target>Opravte texty</target>
+            </trans-unit>
+            <trans-unit id="cDFiImd">
+                <source>label.guided_step_social_comments_days</source>
+                <target>Nastavte dĺžku sledovania</target>
+            </trans-unit>
+            <trans-unit id="VxEP_J1">
+                <source>label.guided_step_social_comments_email</source>
+                <target>Prečítajte si e-mail</target>
+            </trans-unit>
+            <trans-unit id="tVdTpfQ">
+                <source>label.guided_step_social_connections_open</source>
+                <target>Otvorte prepojenia</target>
+            </trans-unit>
+            <trans-unit id="WWlxIlv">
+                <source>label.guided_step_social_google_connect</source>
+                <target>Spustite prepojenie</target>
+            </trans-unit>
+            <trans-unit id="mAuOzTf">
+                <source>label.guided_step_social_google_credentials</source>
+                <target>Vyplňte dva kľúče OAuth</target>
+            </trans-unit>
+            <trans-unit id="jO4qa1.">
+                <source>label.guided_step_social_google_display</source>
+                <target>Zobrazte recenzie na stránke</target>
+            </trans-unit>
+            <trans-unit id="zE1MrrB">
+                <source>label.guided_step_social_google_hide</source>
+                <target>Skryte recenziu</target>
+            </trans-unit>
+            <trans-unit id="drgfQ6H">
+                <source>label.guided_step_social_google_posts</source>
+                <target>Publikujte na firemnom profile, príspevok po príspevku</target>
+            </trans-unit>
+            <trans-unit id="ilGA6aD">
+                <source>label.guided_step_social_google_prerequisites</source>
+                <target>Pripravte prístup u Googlu</target>
+            </trans-unit>
+            <trans-unit id="cZJLDf8">
+                <source>label.guided_step_social_google_reply</source>
+                <target>Odpovedzte na recenziu</target>
+            </trans-unit>
+            <trans-unit id="SupTUqT">
+                <source>label.guided_step_social_google_reviews</source>
+                <target>Pozrite si importované recenzie</target>
+            </trans-unit>
+            <trans-unit id="oqWYK8u">
+                <source>label.guided_step_social_google_sync</source>
+                <target>Zvyšok nechajte na synchronizáciu</target>
+            </trans-unit>
+            <trans-unit id="m2ayELo">
+                <source>label.guided_step_social_instagram_connect</source>
+                <target>Povoľte účet</target>
+            </trans-unit>
+            <trans-unit id=".CR3q_I">
+                <source>label.guided_step_social_instagram_credentials</source>
+                <target>Zadajte dva kľúče</target>
+            </trans-unit>
+            <trans-unit id="Ja1bSVB">
+                <source>label.guided_step_social_instagram_prerequisites</source>
+                <target>Nastavte Instagram v aplikácii Meta</target>
+            </trans-unit>
+            <trans-unit id="Qr2OOFV">
+                <source>label.guided_step_social_linkedin_connect</source>
+                <target>Spustite prepojenie</target>
+            </trans-unit>
+            <trans-unit id="vKAjE7P">
+                <source>label.guided_step_social_linkedin_credentials</source>
+                <target>Vyplňte dva kľúče aplikácie</target>
+            </trans-unit>
+            <trans-unit id="n1.S19b">
+                <source>label.guided_step_social_linkedin_prerequisites</source>
+                <target>Vytvorte aplikáciu LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="xNJPblz">
+                <source>label.guided_step_social_links_display_label</source>
+                <target>Zobrazte alebo skryte názov siete</target>
+            </trans-unit>
+            <trans-unit id="PjuQ1t4">
+                <source>label.guided_step_social_links_edit</source>
+                <target>Otvorte zoznam</target>
+            </trans-unit>
+            <trans-unit id="bVVoZ2.">
+                <source>label.guided_step_social_links_entries</source>
+                <target>Pridajte sieť</target>
+            </trans-unit>
+            <trans-unit id="3ATLUxM">
+                <source>label.guided_step_social_links_icon_style</source>
+                <target>Vyberte štýl ikon</target>
+            </trans-unit>
+            <trans-unit id="Hvrgr.T">
+                <source>label.guided_step_social_links_intro</source>
+                <target>Pridajte úvodnú vetu</target>
+            </trans-unit>
+            <trans-unit id="X38SgbN">
+                <source>label.guided_step_social_links_open</source>
+                <target>Otvorte odkazy na sociálne siete</target>
+            </trans-unit>
+            <trans-unit id="pHgHpAK">
+                <source>label.guided_step_social_links_place</source>
+                <target>Umiestnite ich na web</target>
+            </trans-unit>
+            <trans-unit id="VwEvHxL">
+                <source>label.guided_step_social_links_save</source>
+                <target>Uložte</target>
+            </trans-unit>
+            <trans-unit id="hkmOdgD">
+                <source>label.guided_step_social_meta_connect</source>
+                <target>Spustite prepojenie</target>
+            </trans-unit>
+            <trans-unit id="Ahhq3XF">
+                <source>label.guided_step_social_meta_credentials</source>
+                <target>Vyplňte dva kľúče aplikácie</target>
+            </trans-unit>
+            <trans-unit id="BzznW61">
+                <source>label.guided_step_social_meta_prerequisites</source>
+                <target>Vytvorte aplikáciu Meta</target>
+            </trans-unit>
+            <trans-unit id="3zgWo9F">
+                <source>label.guided_step_social_pinterest_board</source>
+                <target>Vyberte nástenku</target>
+            </trans-unit>
+            <trans-unit id="Jgkpl7L">
+                <source>label.guided_step_social_pinterest_connect</source>
+                <target>Spustite prepojenie</target>
+            </trans-unit>
+            <trans-unit id="Em24tUV">
+                <source>label.guided_step_social_pinterest_credentials</source>
+                <target>Vyplňte dva kľúče aplikácie</target>
+            </trans-unit>
+            <trans-unit id="VXe0gNo">
+                <source>label.guided_step_social_pinterest_prerequisites</source>
+                <target>Vytvorte aplikáciu Pinterest</target>
+            </trans-unit>
+            <trans-unit id="bIP872E">
+                <source>label.guided_step_social_posts_approve</source>
+                <target>Schváliť</target>
+            </trans-unit>
+            <trans-unit id="XkyAGQR">
+                <source>label.guided_step_social_posts_change_content</source>
+                <target>Zmeniť obsah</target>
+            </trans-unit>
+            <trans-unit id="cC4fId_">
+                <source>label.guided_step_social_posts_comment</source>
+                <target>Pridajte prvý komentár</target>
+            </trans-unit>
+            <trans-unit id="9zRMIWa">
+                <source>label.guided_step_social_posts_edit</source>
+                <target>Prečítajte si texty</target>
+            </trans-unit>
+            <trans-unit id="fvKKV3M">
+                <source>label.guided_step_social_posts_medias</source>
+                <target>Pridajte fotografie alebo video</target>
+            </trans-unit>
+            <trans-unit id="P_m5tZm">
+                <source>label.guided_step_social_posts_networks</source>
+                <target>Vyberte siete</target>
+            </trans-unit>
+            <trans-unit id="WTphy6s">
+                <source>label.guided_step_social_posts_open</source>
+                <target>Otvorte kalendár</target>
+            </trans-unit>
+            <trans-unit id="P0gG9kM">
+                <source>label.guided_step_social_posts_planned_at</source>
+                <target>Vyberte dátum</target>
+            </trans-unit>
+            <trans-unit id="2IN5mPN">
+                <source>label.guided_step_social_posts_prepare</source>
+                <target>Pripravte príspevok z adresy</target>
+            </trans-unit>
+            <trans-unit id="SPmUXau">
+                <source>label.guided_step_social_posts_publish</source>
+                <target>Publikovať</target>
+            </trans-unit>
+            <trans-unit id="P5REh5X">
+                <source>label.guided_step_social_posts_reshare</source>
+                <target>Zdieľajte ho aj na svojom profile</target>
+            </trans-unit>
+            <trans-unit id="M9j6s0Y">
+                <source>label.guided_step_social_posts_save</source>
+                <target>Uložte</target>
+            </trans-unit>
+            <trans-unit id="IhPZtGG">
+                <source>label.guided_step_social_posts_series</source>
+                <target>Vygenerovať sériu</target>
+            </trans-unit>
+            <trans-unit id="8rAjvT7">
+                <source>label.guided_step_social_posts_story</source>
+                <target>Publikujte aj ako story</target>
+            </trans-unit>
+            <trans-unit id="JFghIOt">
+                <source>label.guided_step_social_posts_youtube_options</source>
+                <target>Uveďte, či je video na YouTube pre deti</target>
+            </trans-unit>
+            <trans-unit id="OSuwsuF">
+                <source>label.guided_step_social_series_approve_picked</source>
+                <target>Schváliť výber</target>
+            </trans-unit>
+            <trans-unit id="zOe8TYJ">
+                <source>label.guided_step_social_series_delete</source>
+                <target>Odstrániť sériu</target>
+            </trans-unit>
+            <trans-unit id="KrkNKln">
+                <source>label.guided_step_social_series_ended</source>
+                <target>Nájdite ukončenú sériu</target>
+            </trans-unit>
+            <trans-unit id="auA9NI7">
+                <source>label.guided_step_social_series_frequency</source>
+                <target>Vyberte rytmus</target>
+            </trans-unit>
+            <trans-unit id="2T0pkTO">
+                <source>label.guided_step_social_series_generate</source>
+                <target>Vygenerovať koncepty</target>
+            </trans-unit>
+            <trans-unit id="7D1JXLf">
+                <source>label.guided_step_social_series_media</source>
+                <target>Pridajte fotografiu alebo video</target>
+            </trans-unit>
+            <trans-unit id="_PTnfm9">
+                <source>label.guided_step_social_series_mode</source>
+                <target>Vyberte texty</target>
+            </trans-unit>
+            <trans-unit id="MrMnSQv">
+                <source>label.guided_step_social_series_open</source>
+                <target>Otvorte generovanie</target>
+            </trans-unit>
+            <trans-unit id="K1iVkKH">
+                <source>label.guided_step_social_series_open_panel</source>
+                <target>Otvorte príspevok série</target>
+            </trans-unit>
+            <trans-unit id="T2cR_XR">
+                <source>label.guided_step_social_series_prolong</source>
+                <target>Predĺžiť sériu</target>
+            </trans-unit>
+            <trans-unit id="hccR_22">
+                <source>label.guided_step_social_series_review</source>
+                <target>Prečítajte si sériu</target>
+            </trans-unit>
+            <trans-unit id="G5A1L8U">
+                <source>label.guided_step_social_series_text</source>
+                <target>Napíšte text</target>
+            </trans-unit>
+            <trans-unit id="GHatm_S">
+                <source>label.guided_step_social_share_buttons_anchor</source>
+                <target>Pomenujte pás</target>
+            </trans-unit>
+            <trans-unit id="eSKLNGw">
+                <source>label.guided_step_social_share_buttons_check</source>
+                <target>Skontrolujte to na stránke</target>
+            </trans-unit>
+            <trans-unit id="Vk569UO">
+                <source>label.guided_step_social_share_buttons_display_intro</source>
+                <target>Zobrazte alebo skryte vetu s výzvou</target>
+            </trans-unit>
+            <trans-unit id="mMv1zf_">
+                <source>label.guided_step_social_share_buttons_edit</source>
+                <target>Otvorte nastavenia</target>
+            </trans-unit>
+            <trans-unit id="pTxyhi3">
+                <source>label.guided_step_social_share_buttons_fill</source>
+                <target>Vyberte výplň</target>
+            </trans-unit>
+            <trans-unit id="88vw93b">
+                <source>label.guided_step_social_share_buttons_networks</source>
+                <target>Vyberte siete</target>
+            </trans-unit>
+            <trans-unit id="WKTLxCm">
+                <source>label.guided_step_social_share_buttons_open</source>
+                <target>Otvorte nastavenia zdieľania</target>
+            </trans-unit>
+            <trans-unit id="YIUIIz9">
+                <source>label.guided_step_social_share_buttons_save</source>
+                <target>Uložte</target>
+            </trans-unit>
+            <trans-unit id="YskjhFu">
+                <source>label.guided_step_social_share_buttons_shape</source>
+                <target>Vyberte tvar</target>
+            </trans-unit>
+            <trans-unit id="xWe8GeB">
+                <source>label.guided_step_social_slots_highlights</source>
+                <target>Pridať významný deň</target>
+            </trans-unit>
+            <trans-unit id="EFL00Z1">
+                <source>label.guided_step_social_slots_instructions</source>
+                <target>Napíšte pokyny</target>
+            </trans-unit>
+            <trans-unit id="gQpCmqi">
+                <source>label.guided_step_social_slots_new</source>
+                <target>Pridajte termín</target>
+            </trans-unit>
+            <trans-unit id="hf7HiQU">
+                <source>label.guided_step_social_slots_open</source>
+                <target>Otvorte komunikačný plán</target>
+            </trans-unit>
+            <trans-unit id="FgWbhhH">
+                <source>label.guided_step_social_slots_relay</source>
+                <target>Presuňte koncepty na termíny</target>
+            </trans-unit>
+            <trans-unit id="A1NoepV">
+                <source>label.guided_step_social_slots_series</source>
+                <target>Priraďte sériu</target>
+            </trans-unit>
+            <trans-unit id="a5R1HzE">
+                <source>label.guided_step_social_tiktok_connect</source>
+                <target>Spustite prepojenie</target>
+            </trans-unit>
+            <trans-unit id="2jIg5Ds">
+                <source>label.guided_step_social_tiktok_credentials</source>
+                <target>Vyplňte dva kľúče aplikácie</target>
+            </trans-unit>
+            <trans-unit id="h_KwCrF">
+                <source>label.guided_step_social_tiktok_options</source>
+                <target>Nastavte voľby pre TikTok pri každom príspevku</target>
+            </trans-unit>
+            <trans-unit id="v9cLa_x">
+                <source>label.guided_step_social_tiktok_prerequisites</source>
+                <target>Vytvorte aplikáciu TikTok</target>
+            </trans-unit>
+            <trans-unit id="DYt2MRn">
+                <source>label.guided_step_social_youtube_connect</source>
+                <target>Spustite prepojenie</target>
+            </trans-unit>
+            <trans-unit id="ZjuJYl5">
+                <source>label.guided_step_social_youtube_credentials</source>
+                <target>Vyplňte klienta a nastavenie pre deti</target>
+            </trans-unit>
+            <trans-unit id=".diy02V">
+                <source>label.guided_step_social_youtube_prerequisites</source>
+                <target>Sprístupnite klienta Google pre YouTube</target>
+            </trans-unit>
+            <trans-unit id="lqEFtzf">
+                <source>label.icon</source>
+                <target>Ikona</target>
+            </trans-unit>
+            <trans-unit id="6oOiQbB">
+                <source>label.icon_style</source>
+                <target>Štýl ikon</target>
+            </trans-unit>
+            <trans-unit id="JYZqOsl">
+                <source>label.icon_style_colored</source>
+                <target>Farebná verzia</target>
+            </trans-unit>
+            <trans-unit id="M_AiKSK">
+                <source>label.icon_style_minimal</source>
+                <target>Minimalistický (neutrálna ikona)</target>
+            </trans-unit>
+            <trans-unit id="eu0IPxW">
+                <source>label.icon_style_outline</source>
+                <target>Obrys</target>
+            </trans-unit>
+            <trans-unit id="eTKzqbN">
+                <source>label.icon_style_text</source>
+                <target>Len text</target>
+            </trans-unit>
+            <trans-unit id="KowqnWD">
+                <source>label.info_bluesky_connect</source>
+                <target>Prepojí web s vaším účtom na Bluesky: prístup povolíte na Bluesky, netreba vytvárať aplikáciu ani zadávať heslo. Stačí to urobiť raz a potom znova, ak sa prístup odoberie.</target>
+            </trans-unit>
+            <trans-unit id="stDBjT.">
+                <source>label.info_google_connect</source>
+                <target>Povolí webu čítať recenzie z vášho firemného profilu na Googli, odpovedať na ne a publikovať na ňom príspevky, pri ktorých ho začiarknete.</target>
+            </trans-unit>
+            <trans-unit id="8MsrPrS">
+                <source>label.info_google_not_configured</source>
+                <target>Najprv v konfigurácii vyplňte identifikátor a tajný kľúč klienta Google OAuth („social-google-oauth-client-id“ a „social-google-oauth-client-secret“).</target>
+            </trans-unit>
+            <trans-unit id="jhpef3t">
+                <source>label.info_instagram_connect</source>
+                <target>Prepojí web s profesionálnym účtom na Instagrame bez stránky na Facebooku, pre účet, ktorý Meta odmieta prepojiť so stránkou. Po prepojení nahradí účet priradený k stránke. Token sa obnovuje každú noc.</target>
+            </trans-unit>
+            <trans-unit id="0cTMFAS">
+                <source>label.info_linkedin_connect</source>
+                <target>Prepojí web s vaším osobným profilom na LinkedIn alebo so stránkou, ktorú spravujete, cez samostatnú aplikáciu. Pri stránke sa prístup jeden rok obnovuje sám, pri profile trvá 60 dní: prepojte ho znova, skôr než vyprší.</target>
+            </trans-unit>
+            <trans-unit id="95gY_Ya">
+                <source>label.info_linkedin_not_configured</source>
+                <target>Najprv v konfigurácii vyplňte identifikátor a tajný kľúč aplikácie LinkedIn („social-linkedin-client-id“ a „social-linkedin-client-secret“).</target>
+            </trans-unit>
+            <trans-unit id="QtqwtAv">
+                <source>label.info_meta_connect</source>
+                <target>Prepojí web s vašou stránkou na Facebooku a s profesionálnym účtom na Instagrame, ktorý k nej patrí: stačí to urobiť raz a potom znova, ak sa prístup odoberie. Po zmene názvu účtu na Instagrame prepojte sieť znova, aby sa odkaz aktualizoval.</target>
+            </trans-unit>
+            <trans-unit id="to_3wK2">
+                <source>label.info_meta_not_configured</source>
+                <target>Najprv v konfigurácii vyplňte identifikátor a tajný kľúč aplikácie Meta („social-meta-app-id“ a „social-meta-app-secret“).</target>
+            </trans-unit>
+            <trans-unit id="C_Ulqfe">
+                <source>label.info_no_connected_network</source>
+                <target>Zatiaľ nie je prepojená žiadna sieť: kým neprepojíte aspoň jednu, nič sa nepublikuje.</target>
+            </trans-unit>
+            <trans-unit id="QGfKhEv">
+                <source>label.info_pinterest_connect</source>
+                <target>Prepojí web s firemným účtom na Pintereste: z každého príspevku sa stane pin s obrázkom alebo videom a s odkazom, na vybranej nástenke. Tokeny sa samy obnovujú každú noc.</target>
+            </trans-unit>
+            <trans-unit id="tu1qmPl">
+                <source>label.info_pinterest_not_configured</source>
+                <target>Najprv v konfigurácii vyplňte identifikátor a tajný kľúč aplikácie Pinterest („social-pinterest-client-id“ a „social-pinterest-client-secret“).</target>
+            </trans-unit>
+            <trans-unit id="lZ1hyGi">
+                <source>label.info_share_buttons_disabled</source>
+                <target>Tlačidlá na zdieľanie sú vypnuté pre celý web: nezobrazuje ich žiadna stránka, tieto nastavenia preto zatiaľ nemajú účinok.</target>
+            </trans-unit>
+            <trans-unit id="AuLTjz5">
+                <source>label.info_share_buttons_settings</source>
+                <target>Predvolené siete a štýl tlačidiel na zdieľanie – jediné nastavenie pre celý web, na jednotlivých stránkach ho možno prepísať blokom "share_buttons_display". Upravte aktívne siete, ich poradie a štýl zobrazenia.</target>
+            </trans-unit>
+            <trans-unit id="k1q7HYe">
+                <source>label.info_social_calendar</source>
+                <target>Kalendár príspevkov: čo už odišlo a každý nadchádzajúci príspevok v jeho dátume a čase. Kliknutím na príspevok ho otvoríte, schválite alebo hneď publikujete; tlačidlami hore príspevok vytvoríte, pripravíte ho z adresy, vygenerujete sériu, otvoríte série alebo koncepty na schválenie.</target>
+            </trans-unit>
+            <trans-unit id="G03WcyU">
+                <source>label.info_social_connections</source>
+                <target>Siete, s ktorými sa web prepája. Po prepojení dostávajú príspevky pripravené v časti „Kalendár“, nič ďalšie netreba zapínať. Google sprístupňuje recenzie z vášho firemného profilu.</target>
+            </trans-unit>
+            <trans-unit id="CJ1xpE7">
+                <source>label.info_social_content_change</source>
+                <target>„%title%“: náhodne vyberte iný obsah z tej istej kategórie alebo si vyberte z toho, ktorý nie je vyhradený ani publikovaný. Predchádzajúci sa uvoľní.</target>
+            </trans-unit>
+            <trans-unit id="Rj7wVTQ">
+                <source>label.info_social_drafts_review</source>
+                <target>Všetky nadchádzajúce príspevky do zvoleného dňa, zo všetkých sérií, deň po dni: každý si prečítajte, začiarknite jeho siete a potom ho schváľte samostatne, s výberom alebo všetky spoločne.</target>
+            </trans-unit>
+            <trans-unit id="UuyJ_zq">
+                <source>label.info_social_highlights</source>
+                <target>Dátumy, na ktorých webu záleží, raz alebo každý rok: plán najbližších dní upozorňuje na tie, ktoré nemajú príspevok.</target>
+            </trans-unit>
+            <trans-unit id="lvU0n1T">
+                <source>label.info_social_linkedin_page</source>
+                <target>Tento účet na LinkedIn spravuje viac stránok: vyberte tú, na ktorej web publikuje.</target>
+            </trans-unit>
+            <trans-unit id="RKLGNte">
+                <source>label.info_social_links</source>
+                <target>Odkazy na sociálne siete zobrazené v päte stránky – jediná sada odkazov pre celý web. Upravte zoznam a sociálnu sieť pridajte, odoberte alebo zmeňte jej poradie.</target>
+            </trans-unit>
+            <trans-unit id="LYuSraW">
+                <source>label.info_social_media_pick</source>
+                <target>Začiarknite fotografie alebo videá webu, ktoré sa majú pridať za médiá príspevku „%title%“. Fotografia sa pre príspevok skopíruje ako JPEG, video zostáva tým z webu. Najprv príspevok uložte: neuložené zmeny sa neprenesú.</target>
+            </trans-unit>
+            <trans-unit id="eZ5rH.c">
+                <source>label.info_social_meta_page</source>
+                <target>Tento účet na Facebooku spravuje viac stránok: vyberte tú, na ktorej web publikuje. Účet na Instagrame je ten, ktorý k stránke priradila Meta; ak ho chcete zmeniť, upravte toto priradenie v Meta Business Suite a potom sieť prepojte znova.</target>
+            </trans-unit>
+            <trans-unit id="O2FzWfg">
+                <source>label.info_social_pinterest_board</source>
+                <target>Účet %name% má viac verejných násteniek: vyberte tú, na ktorú web pripína.</target>
+            </trans-unit>
+            <trans-unit id="td4VA3T">
+                <source>label.info_social_post_prepare_url</source>
+                <target>Adresa stránky z tohto alebo iného webu: z jej názvu, zhrnutia a obrázka na zdieľanie vznikne príspevok, ktorý si pred publikovaním skontrolujete.</target>
+            </trans-unit>
+            <trans-unit id="68T_uBv">
+                <source>label.info_social_series</source>
+                <target>Naraz pripraví sériu konceptov v pravidelnom intervale. V kalendári sa zobrazia červenou: prečítajte si ich, opravte a potom schváľte po jednom alebo spoločne zo stránky série. Keď séria odíde, vygenerujte novú.</target>
+            </trans-unit>
+            <trans-unit id="eC05Jip">
+                <source>label.info_social_series_delete</source>
+                <target>„%title%“: odstránené budú príspevky, ktoré ešte neodišli (%cancelled%), už odoslané (%kept%) zostanú mimo série. Odstránenie je definitívne.</target>
+            </trans-unit>
+            <trans-unit id="UQgKT5o">
+                <source>label.info_social_series_prolong</source>
+                <target>„%title%“: počet ďalších konceptov s rovnakými nastaveniami: %count%, po poslednom príspevku (%date%).</target>
+            </trans-unit>
+            <trans-unit id="6QJC8SM">
+                <source>label.info_social_series_review</source>
+                <target>Nadchádzajúce príspevky série vedľa seba: každý si prečítajte, začiarknite jeho siete a potom ho schváľte samostatne alebo s ostatnými.</target>
+            </trans-unit>
+            <trans-unit id="TwS1CzI">
+                <source>label.info_social_slots</source>
+                <target>Termíny publikovania v týždni. Kliknutím na termín ho otvoríte.</target>
+            </trans-unit>
+            <trans-unit id="WjZtbyj">
+                <source>label.info_tiktok_connect</source>
+                <target>Prepojí web s účtom TikTok: publikuje sa na ňom video z každého príspevku, jeho text ako popis, s voľbami, ktoré TikTok vyžaduje na obrazovke príspevku. Tokeny sa samy obnovujú každú noc.</target>
+            </trans-unit>
+            <trans-unit id="Q9cY5V4">
+                <source>label.info_tiktok_not_configured</source>
+                <target>Najprv v konfigurácii vyplňte kľúč a tajný kľúč aplikácie TikTok („social-tiktok-client-key“ a „social-tiktok-client-secret“).</target>
+            </trans-unit>
+            <trans-unit id="E9Dv0_T">
+                <source>label.info_youtube_connect</source>
+                <target>Prepojí web s kanálom YouTube: príspevok s videom sa naň odošle, ako Short, ak je video zvislé a kratšie než tri minúty.</target>
+            </trans-unit>
+            <trans-unit id="04m7CjR">
+                <source>label.info_youtube_not_configured</source>
+                <target>Najprv v konfigurácii vyplňte identifikátor a tajný kľúč klienta Google OAuth („social-google-oauth-client-id“ a „social-google-oauth-client-secret“), toho istého klienta ako pre firemný profil na Googli.</target>
+            </trans-unit>
+            <trans-unit id="YtqDGiK">
+                <source>label.intro</source>
+                <target>Úvodný text</target>
+            </trans-unit>
+            <trans-unit id="4f9lXsG">
+                <source>label.intro_help</source>
+                <target>Zobrazí sa na stred nad ikonami. Ak pole zostane prázdne, nezobrazí sa nič.</target>
+            </trans-unit>
+            <trans-unit id="y.9x3G.">
+                <source>label.label</source>
+                <target>Označenie</target>
+            </trans-unit>
+            <trans-unit id="FBmE4L8">
+                <source>label.link_copied</source>
+                <target>Odkaz je skopírovaný</target>
+            </trans-unit>
+            <trans-unit id="qW0z.EV">
+                <source>label.network</source>
+                <target>Sieť</target>
+            </trans-unit>
+            <trans-unit id="duvrD74">
+                <source>label.network_bluesky</source>
+                <target>Bluesky</target>
+            </trans-unit>
+            <trans-unit id="D77Jgwt">
+                <source>label.network_google</source>
+                <target>Firemný profil na Googli</target>
+            </trans-unit>
+            <trans-unit id="CUspUFH">
+                <source>label.network_instagram</source>
+                <target>Instagram bez stránky</target>
+            </trans-unit>
+            <trans-unit id="aMSshQf">
+                <source>label.network_linkedin</source>
+                <target>LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="BgAx0DX">
+                <source>label.network_meta</source>
+                <target>Facebook a Instagram</target>
+            </trans-unit>
+            <trans-unit id="MnnG0dN">
+                <source>label.network_not_connected</source>
+                <target>%network% (neprepojené)</target>
+            </trans-unit>
+            <trans-unit id="o71OlA1">
+                <source>label.network_off</source>
+                <target>neprepojené</target>
+            </trans-unit>
+            <trans-unit id="tvLY2Yw">
+                <source>label.network_pinterest</source>
+                <target>Pinterest</target>
+            </trans-unit>
+            <trans-unit id="SBF0gXI">
+                <source>label.network_tiktok</source>
+                <target>TikTok</target>
+            </trans-unit>
+            <trans-unit id="ROhCU6T">
+                <source>label.network_youtube</source>
+                <target>YouTube</target>
+            </trans-unit>
+            <trans-unit id="NFkKnJC">
+                <source>label.networks</source>
+                <target>Siete</target>
+            </trans-unit>
+            <trans-unit id="Fa3jTj1">
+                <source>label.preview</source>
+                <target>Ukážka</target>
+            </trans-unit>
+            <trans-unit id="TRS_z2w">
+                <source>label.shape</source>
+                <target>Tvar</target>
+            </trans-unit>
+            <trans-unit id="SUMjBUS">
+                <source>label.shape_circle</source>
+                <target>Kruh</target>
+            </trans-unit>
+            <trans-unit id="29fwXaP">
+                <source>label.shape_ellipse</source>
+                <target>Elipsa</target>
+            </trans-unit>
+            <trans-unit id="OKH2tFU">
+                <source>label.shape_rounded</source>
+                <target>Zaoblený</target>
+            </trans-unit>
+            <trans-unit id="5MAcXvo">
+                <source>label.shape_square</source>
+                <target>Štvorec</target>
+            </trans-unit>
+            <trans-unit id=".NVRNIf">
+                <source>label.shape_wide</source>
+                <target>Široký</target>
+            </trans-unit>
+            <trans-unit id="evThGHm">
+                <source>label.share_buttons_enable</source>
+                <target>Zapnúť ich</target>
+            </trans-unit>
+            <trans-unit id="QGQ5OoP">
+                <source>label.share_buttons_settings</source>
+                <target>Tlačidlá na zdieľanie</target>
+            </trans-unit>
+            <trans-unit id="HxmLC3v">
+                <source>label.share_intro</source>
+                <target>Páčila sa vám táto stránka? Zdieľajte ju!</target>
+            </trans-unit>
+            <trans-unit id="YKoIXTJ">
+                <source>label.share_on</source>
+                <target>Zdieľať cez %network%</target>
+            </trans-unit>
+            <trans-unit id="ihLkvSa">
+                <source>label.social</source>
+                <target>Sociálne siete</target>
+            </trans-unit>
+            <trans-unit id="sEl8agd">
+                <source>label.social_calendar</source>
+                <target>Kalendár</target>
+            </trans-unit>
+            <trans-unit id="s2WL6hD">
+                <source>label.social_calendar_approve_series</source>
+                <target>Schváliť sériu (%count%)</target>
+            </trans-unit>
+            <trans-unit id="bSspzgN">
+                <source>label.social_calendar_close</source>
+                <target>Zavrieť</target>
+            </trans-unit>
+            <trans-unit id="7W.yGmo">
+                <source>label.social_calendar_day</source>
+                <target>Deň</target>
+            </trans-unit>
+            <trans-unit id="sUdZ_OX">
+                <source>label.social_calendar_delete</source>
+                <target>Odstráňte</target>
+            </trans-unit>
+            <trans-unit id="hYDcRDD">
+                <source>label.social_calendar_delete_confirm</source>
+                <target>Odstrániť tento príspevok? Neodošle sa.</target>
+            </trans-unit>
+            <trans-unit id="Cc91PTx">
+                <source>label.social_calendar_dialog_cancel</source>
+                <target>Zrušiť</target>
+            </trans-unit>
+            <trans-unit id="N.h9cl0">
+                <source>label.social_calendar_dialog_close</source>
+                <target>OK</target>
+            </trans-unit>
+            <trans-unit id="k7nV2Ju">
+                <source>label.social_calendar_dialog_confirm</source>
+                <target>Potvrdiť</target>
+            </trans-unit>
+            <trans-unit id="l0Dqa_D">
+                <source>label.social_calendar_drag_hint</source>
+                <target>Dvojitým kliknutím na nadchádzajúcu hodinu alebo na deň v mesačnom zobrazení napíšete príspevok; potiahnutím na inú hodinu alebo iný deň ho presuniete, jeho schválenie sa nezmení.</target>
+            </trans-unit>
+            <trans-unit id="6NlEPFx">
+                <source>label.social_calendar_drop</source>
+                <target>Presuňte sem obrázky alebo videá alebo ich kliknutím vyberte</target>
+            </trans-unit>
+            <trans-unit id="Pf81mFx">
+                <source>label.social_calendar_duplicate</source>
+                <target>Duplikovať</target>
+            </trans-unit>
+            <trans-unit id="6zf3y2m">
+                <source>label.social_calendar_edit_texts</source>
+                <target>Celá obrazovka</target>
+            </trans-unit>
+            <trans-unit id="mGq6bLy">
+                <source>label.social_calendar_feed</source>
+                <target>Odoberať v kalendári (Outlook, Evolution, Kalendár Google)</target>
+            </trans-unit>
+            <trans-unit id="xkmGyUz">
+                <source>label.social_calendar_feed_create</source>
+                <target>Vytvoriť adresu</target>
+            </trans-unit>
+            <trans-unit id="hK45uK1">
+                <source>label.social_calendar_feed_renew</source>
+                <target>Obnoviť adresu</target>
+            </trans-unit>
+            <trans-unit id="9jS6kqH">
+                <source>label.social_calendar_has_video</source>
+                <target>Súčasťou je video</target>
+            </trans-unit>
+            <trans-unit id="GP4H_YZ">
+                <source>label.social_calendar_media_play</source>
+                <target>Prehrať video</target>
+            </trans-unit>
+            <trans-unit id="ok5Kn2u">
+                <source>label.social_calendar_media_remove</source>
+                <target>Odobrať toto médium</target>
+            </trans-unit>
+            <trans-unit id="8DF.bv2">
+                <source>label.social_calendar_media_remove_confirm</source>
+                <target>Odobrať toto médium z príspevku?</target>
+            </trans-unit>
+            <trans-unit id="I.gKrUL">
+                <source>label.social_calendar_media_zoom</source>
+                <target>Zobraziť vo väčšej veľkosti</target>
+            </trans-unit>
+            <trans-unit id="quz2fN2">
+                <source>label.social_calendar_month</source>
+                <target>Mesiac</target>
+            </trans-unit>
+            <trans-unit id="o6LGnzr">
+                <source>label.social_calendar_move_failed</source>
+                <target>Presun sa neuložil. Stránka sa znova načíta.</target>
+            </trans-unit>
+            <trans-unit id="kH3__25">
+                <source>label.social_calendar_new</source>
+                <target>Nový príspevok</target>
+            </trans-unit>
+            <trans-unit id="NUU5AmN">
+                <source>label.social_calendar_next</source>
+                <target>Ďalej</target>
+            </trans-unit>
+            <trans-unit id="7xBlqmM">
+                <source>label.social_calendar_open_failed</source>
+                <target>Tento príspevok sa nepodarilo otvoriť: medzitým mohol byť odstránený.</target>
+            </trans-unit>
+            <trans-unit id="cr3425p">
+                <source>label.social_calendar_options_pending</source>
+                <target>Nastaviť voľby pre %network% na obrazovke príspevku</target>
+            </trans-unit>
+            <trans-unit id="m2MIvc9">
+                <source>label.social_calendar_panel_next</source>
+                <target>Nasledujúci príspevok série</target>
+            </trans-unit>
+            <trans-unit id="tHvvxwV">
+                <source>label.social_calendar_panel_previous</source>
+                <target>Predchádzajúci príspevok série</target>
+            </trans-unit>
+            <trans-unit id="oZ_OaKV">
+                <source>label.social_calendar_plan</source>
+                <target>Preplánovať</target>
+            </trans-unit>
+            <trans-unit id="mVWRLZ8">
+                <source>label.social_calendar_plan_at</source>
+                <target>Publikovanie naplánované na</target>
+            </trans-unit>
+            <trans-unit id="x_A7kw0">
+                <source>label.social_calendar_previous</source>
+                <target>Späť</target>
+            </trans-unit>
+            <trans-unit id="S_ODLRf">
+                <source>label.social_calendar_retry</source>
+                <target>Znova publikovať na sieti %network%</target>
+            </trans-unit>
+            <trans-unit id="ceizl1c">
+                <source>label.social_calendar_retry_comment</source>
+                <target>Znova odoslať komentár na sieť %network%</target>
+            </trans-unit>
+            <trans-unit id="rQdsc_U">
+                <source>label.social_calendar_retry_failed</source>
+                <target>Príspevok sa nepodarilo znova odoslať.</target>
+            </trans-unit>
+            <trans-unit id="3xEccVy">
+                <source>label.social_calendar_retry_nothing</source>
+                <target>Na tejto sieti nie je čo znova odoslať: načítajte stránku znova.</target>
+            </trans-unit>
+            <trans-unit id="IlTsjzj">
+                <source>label.social_calendar_retry_reshare</source>
+                <target>Zopakovať opätovné zdieľanie na sieti %network%</target>
+            </trans-unit>
+            <trans-unit id="rVjecu_">
+                <source>label.social_calendar_retry_story</source>
+                <target>Znova odoslať story na sieť %network%</target>
+            </trans-unit>
+            <trans-unit id="Tbz6Hmi">
+                <source>label.social_calendar_save_networks</source>
+                <target>Uložiť siete</target>
+            </trans-unit>
+            <trans-unit id="D8RSkan">
+                <source>label.social_calendar_save_texts</source>
+                <target>Uložiť texty</target>
+            </trans-unit>
+            <trans-unit id="Oh3g0mi">
+                <source>label.social_calendar_series_view</source>
+                <target>Zobraziť sériu</target>
+            </trans-unit>
+            <trans-unit id="fjAINU5">
+                <source>label.social_calendar_shared_failed</source>
+                <target>Zdieľané kalendáre, ktoré sa nepodarilo načítať: %count%</target>
+            </trans-unit>
+            <trans-unit id="Gtmv2ay">
+                <source>label.social_calendar_shared_invalid</source>
+                <target>Kanál webu %site% sa nedá prečítať</target>
+            </trans-unit>
+            <trans-unit id="Yhxhwl0">
+                <source>label.social_calendar_shared_malformed</source>
+                <target>Položka „%site%“ nemá platnú adresu kanála</target>
+            </trans-unit>
+            <trans-unit id="hr3egGJ">
+                <source>label.social_calendar_shared_refused</source>
+                <target>Kalendár webu %site%: adresa bola odmietnutá, skopírujte ju znova z daného webu</target>
+            </trans-unit>
+            <trans-unit id="1SxQDNO">
+                <source>label.social_calendar_shared_unreachable</source>
+                <target>Kalendár webu %site% je nedostupný</target>
+            </trans-unit>
+            <trans-unit id="q59uuo1">
+                <source>label.social_calendar_state_approved</source>
+                <target>Schválené</target>
+            </trans-unit>
+            <trans-unit id="XoPg4k5">
+                <source>label.social_calendar_state_draft</source>
+                <target>Na schválenie</target>
+            </trans-unit>
+            <trans-unit id="T6Xt2Wg">
+                <source>label.social_calendar_state_failed</source>
+                <target>Zlyhalo</target>
+            </trans-unit>
+            <trans-unit id="gifHQBY">
+                <source>label.social_calendar_state_failed_on</source>
+                <target>Zlyhalo: %networks%</target>
+            </trans-unit>
+            <trans-unit id="1FWwu6R">
+                <source>label.social_calendar_state_published</source>
+                <target>Publikované</target>
+            </trans-unit>
+            <trans-unit id="yJ1wHuh">
+                <source>label.social_calendar_text_empty</source>
+                <target>text nemôže byť prázdny.</target>
+            </trans-unit>
+            <trans-unit id=".wi1q9a">
+                <source>label.social_calendar_text_refused</source>
+                <target>%network%: %reason%</target>
+            </trans-unit>
+            <trans-unit id="Ai8R5VZ">
+                <source>label.social_calendar_texts_failed</source>
+                <target>Texty sa neuložili.</target>
+            </trans-unit>
+            <trans-unit id="PBdq0dl">
+                <source>label.social_calendar_texts_saved</source>
+                <target>Texty sú uložené.</target>
+            </trans-unit>
+            <trans-unit id="zGk8.GX">
+                <source>label.social_calendar_today</source>
+                <target>Dnes</target>
+            </trans-unit>
+            <trans-unit id="6sKyWv4">
+                <source>label.social_calendar_upload_refused</source>
+                <target>%name%: tento súbor nie je podporovaný obrázok ani video alebo neprišiel celý. Nič sa nepridalo.</target>
+            </trans-unit>
+            <trans-unit id="X6hDpRL">
+                <source>label.social_calendar_uploading</source>
+                <target>Nahráva sa…</target>
+            </trans-unit>
+            <trans-unit id="9cqH5Ke">
+                <source>label.social_calendar_week</source>
+                <target>Týždeň</target>
+            </trans-unit>
+            <trans-unit id="J4QK2iR">
+                <source>label.social_connections</source>
+                <target>Prepojenia</target>
+            </trans-unit>
+            <trans-unit id="FPjmrw6">
+                <source>label.social_content_all_scopes</source>
+                <target>Všetky kategórie</target>
+            </trans-unit>
+            <trans-unit id="hFURYrF">
+                <source>label.social_content_change</source>
+                <target>Zmeniť obsah</target>
+            </trans-unit>
+            <trans-unit id="2RhuuI2">
+                <source>label.social_content_choose</source>
+                <target>Použiť tento obsah</target>
+            </trans-unit>
+            <trans-unit id="uLb8Dsy">
+                <source>label.social_content_none</source>
+                <target>Nie je tu žiadny voľný obsah.</target>
+            </trans-unit>
+            <trans-unit id=".AP7YxM">
+                <source>label.social_content_redraw</source>
+                <target>Náhodne vybrať iný</target>
+            </trans-unit>
+            <trans-unit id="CPMj.aO">
+                <source>label.social_drafts_due</source>
+                <target>Príspevky, ktoré sú na niektorej sieti ešte konceptom a majú odísť do 24 h: %count%</target>
+            </trans-unit>
+            <trans-unit id="yjMBwsH">
+                <source>label.social_drafts_review</source>
+                <target>Koncepty na schválenie</target>
+            </trans-unit>
+            <trans-unit id="0fwXRbF">
+                <source>label.social_drafts_review_approve_all</source>
+                <target>Schváliť všetko (%count%)</target>
+            </trans-unit>
+            <trans-unit id="FJUYCpZ">
+                <source>label.social_drafts_review_approve_all_confirm</source>
+                <target>Schváliť všetky koncepty za toto obdobie (%count%), každý na jeho čas?</target>
+            </trans-unit>
+            <trans-unit id="DM20_Gv">
+                <source>label.social_drafts_review_empty</source>
+                <target>V tomto období nie je žiadny nadchádzajúci príspevok.</target>
+            </trans-unit>
+            <trans-unit id="U0MrjEY">
+                <source>label.social_drafts_review_menu</source>
+                <target>Koncepty na schválenie</target>
+            </trans-unit>
+            <trans-unit id="4x1kfEJ">
+                <source>label.social_drafts_review_period</source>
+                <target>Od %from% do %until%: na schválenie %to_approve%, schválené %approved%</target>
+            </trans-unit>
+            <trans-unit id="XGCvNAR">
+                <source>label.social_drafts_review_until</source>
+                <target>Do dátumu</target>
+            </trans-unit>
+            <trans-unit id="FVl8DfW">
+                <source>label.social_drafts_review_until_submit</source>
+                <target>Zobraziť</target>
+            </trans-unit>
+            <trans-unit id="Uh22XWf">
+                <source>label.social_highlight_day</source>
+                <target>Deň</target>
+            </trans-unit>
+            <trans-unit id="M0PKvaS">
+                <source>label.social_highlight_edit</source>
+                <target>Upraviť významný deň</target>
+            </trans-unit>
+            <trans-unit id="BFfb7um">
+                <source>label.social_highlight_instructions</source>
+                <target>Zadanie</target>
+            </trans-unit>
+            <trans-unit id="eLPze79">
+                <source>label.social_highlight_new</source>
+                <target>Pridať významný deň</target>
+            </trans-unit>
+            <trans-unit id="YrmUdSx">
+                <source>label.social_highlight_title</source>
+                <target>Názov</target>
+            </trans-unit>
+            <trans-unit id="MgRvbn5">
+                <source>label.social_highlight_yearly</source>
+                <target>Každý rok</target>
+            </trans-unit>
+            <trans-unit id="wuRGyoM">
+                <source>label.social_highlights</source>
+                <target>Významné dni</target>
+            </trans-unit>
+            <trans-unit id="Mo2pr83">
+                <source>label.social_highlights_none</source>
+                <target>Zatiaľ žiadny významný deň.</target>
+            </trans-unit>
+            <trans-unit id="hqYGPbp">
+                <source>label.social_linkedin_page</source>
+                <target>Vybrať stránku na LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="XCvVrcB">
+                <source>label.social_linkedin_page_current</source>
+                <target>Aktuálna stránka</target>
+            </trans-unit>
+            <trans-unit id="MBLODuu">
+                <source>label.social_linkedin_page_pick</source>
+                <target>Vybrať túto stránku</target>
+            </trans-unit>
+            <trans-unit id="Eyn1gXP">
+                <source>label.social_links</source>
+                <target>Sociálne siete</target>
+            </trans-unit>
+            <trans-unit id="WW4VPUW">
+                <source>label.social_links_none</source>
+                <target>Zatiaľ žiadny odkaz</target>
+            </trans-unit>
+            <trans-unit id="w1pJ779">
+                <source>label.social_media_alt</source>
+                <target>Opis (alternatívny text)</target>
+            </trans-unit>
+            <trans-unit id="Z_lnag3">
+                <source>label.social_media_file</source>
+                <target>Súbor</target>
+            </trans-unit>
+            <trans-unit id="CbaMOYf">
+                <source>label.social_media_image_too_big</source>
+                <target>fotografia má viac než %max% MB</target>
+            </trans-unit>
+            <trans-unit id="bJsgnXw">
+                <source>label.social_media_network</source>
+                <target>Sieť</target>
+            </trans-unit>
+            <trans-unit id="DDIce8Y">
+                <source>label.social_media_network_all</source>
+                <target>Všetky siete</target>
+            </trans-unit>
+            <trans-unit id="LLCgoW3">
+                <source>label.social_media_network_unticked</source>
+                <target>už nie je začiarknuté</target>
+            </trans-unit>
+            <trans-unit id="f6SQAxN">
+                <source>label.social_media_no_mix</source>
+                <target>fotografie a video nemožno spojiť v jednom príspevku</target>
+            </trans-unit>
+            <trans-unit id="yL9PkO5">
+                <source>label.social_media_no_video</source>
+                <target>bez videa</target>
+            </trans-unit>
+            <trans-unit id="jAaAgEa">
+                <source>label.social_media_one_video</source>
+                <target>iba jedno video na príspevok</target>
+            </trans-unit>
+            <trans-unit id="dEEIWOF">
+                <source>label.social_media_pick</source>
+                <target>Pridať z webu</target>
+            </trans-unit>
+            <trans-unit id="feTTKlo">
+                <source>label.social_media_pick_none</source>
+                <target>Žiadne médiá.</target>
+            </trans-unit>
+            <trans-unit id="t3sCURf">
+                <source>label.social_media_pick_search</source>
+                <target>Hľadať podľa názvu</target>
+            </trans-unit>
+            <trans-unit id="4iYsdqL">
+                <source>label.social_media_pick_submit</source>
+                <target>Pridať k príspevku</target>
+            </trans-unit>
+            <trans-unit id="wtfHnvu">
+                <source>label.social_media_position</source>
+                <target>Poradie</target>
+            </trans-unit>
+            <trans-unit id="R0yQQrM">
+                <source>label.social_media_required</source>
+                <target>fotografia alebo video sú povinné</target>
+            </trans-unit>
+            <trans-unit id="QH5X4ep">
+                <source>label.social_media_too_many</source>
+                <target>maximálny počet fotografií: %max%</target>
+            </trans-unit>
+            <trans-unit id="RuMGVAu">
+                <source>label.social_media_video_required</source>
+                <target>Táto sieť prijíma iba videá: pridajte k príspevku video.</target>
+            </trans-unit>
+            <trans-unit id="kXejKxZ">
+                <source>label.social_media_video_too_big</source>
+                <target>video má viac než %max% MB</target>
+            </trans-unit>
+            <trans-unit id="U70TJeB">
+                <source>label.social_media_video_too_long</source>
+                <target>video trvá viac než %max% min</target>
+            </trans-unit>
+            <trans-unit id="aFKhq.k">
+                <source>label.social_media_video_too_short</source>
+                <target>video trvá menej než %min% s</target>
+            </trans-unit>
+            <trans-unit id="Ehl11pZ">
+                <source>label.social_media_video_type</source>
+                <target>podporované formáty videa: iba %types%</target>
+            </trans-unit>
+            <trans-unit id="kbi4aVg">
+                <source>label.social_meta_page</source>
+                <target>Vybrať stránku</target>
+            </trans-unit>
+            <trans-unit id="ywnN0CZ">
+                <source>label.social_meta_page_current</source>
+                <target>Aktuálna stránka</target>
+            </trans-unit>
+            <trans-unit id="Q9Z8sF0">
+                <source>label.social_meta_page_instagram_linked</source>
+                <target>Priradený profesionálny účet na Instagrame</target>
+            </trans-unit>
+            <trans-unit id="O.QWmc1">
+                <source>label.social_meta_page_pick</source>
+                <target>Vybrať túto stránku</target>
+            </trans-unit>
+            <trans-unit id="L3B3.jU">
+                <source>label.social_pinterest_board</source>
+                <target>Vybrať nástenku na Pintereste</target>
+            </trans-unit>
+            <trans-unit id="Ic7_UrU">
+                <source>label.social_pinterest_board_current</source>
+                <target>Aktuálna nástenka</target>
+            </trans-unit>
+            <trans-unit id="iLpaHNv">
+                <source>label.social_pinterest_board_pick</source>
+                <target>Vybrať túto nástenku</target>
+            </trans-unit>
+            <trans-unit id="z6GkQvQ">
+                <source>label.social_plan_tone</source>
+                <target>Tón</target>
+            </trans-unit>
+            <trans-unit id="yn8Otuj">
+                <source>label.social_plan_tone_none</source>
+                <target>Tón nie je určený: nastavuje sa v konfigurácii webu (social-ai-guidelines).</target>
+            </trans-unit>
+            <trans-unit id="tiqhi.Y">
+                <source>label.social_post</source>
+                <target>Príspevok</target>
+            </trans-unit>
+            <trans-unit id="cCYS3xz">
+                <source>label.social_post_approve</source>
+                <target>Schváliť</target>
+            </trans-unit>
+            <trans-unit id="1K_xpba">
+                <source>label.social_post_comment</source>
+                <target>Prvý komentár</target>
+            </trans-unit>
+            <trans-unit id="BDnUgUx">
+                <source>label.social_post_created_at</source>
+                <target>Pripravené</target>
+            </trans-unit>
+            <trans-unit id="SKEd7Fa">
+                <source>label.social_post_failed_help</source>
+                <target>Sieť príspevok odmietla: %error%</target>
+            </trans-unit>
+            <trans-unit id="2vvsd7Y">
+                <source>label.social_post_locale</source>
+                <target>Jazyk</target>
+            </trans-unit>
+            <trans-unit id="3pF3BRH">
+                <source>label.social_post_medias</source>
+                <target>Fotografie a videá</target>
+            </trans-unit>
+            <trans-unit id="kXR9uwq">
+                <source>label.social_post_minute_held</source>
+                <target>Tento čas už obsadil príspevok „%title%“: dva príspevky nikdy neodídu v tej istej minúte.</target>
+            </trans-unit>
+            <trans-unit id="6O9YNYV">
+                <source>label.social_post_networks</source>
+                <target>Siete</target>
+            </trans-unit>
+            <trans-unit id=".4ENbZd">
+                <source>label.social_post_planned_at</source>
+                <target>Naplánované na</target>
+            </trans-unit>
+            <trans-unit id="1wEVf6X">
+                <source>label.social_post_prepare</source>
+                <target>Pripraviť</target>
+            </trans-unit>
+            <trans-unit id="Ajfb2GE">
+                <source>label.social_post_prepare_url</source>
+                <target>Z adresy</target>
+            </trans-unit>
+            <trans-unit id="0b4w2zz">
+                <source>label.social_post_publish</source>
+                <target>Publikovať</target>
+            </trans-unit>
+            <trans-unit id="dW0chIk">
+                <source>label.social_post_repost_help</source>
+                <target>Opätovne zdieľa príspevok účtu %account% s odkazom z tohto príspevku: tento text sa nikdy neodošle.</target>
+            </trans-unit>
+            <trans-unit id="pvdNhMC">
+                <source>label.social_post_reshare</source>
+                <target>Zdieľať aj na mojom profile</target>
+            </trans-unit>
+            <trans-unit id="k5F77xT">
+                <source>label.social_post_retry</source>
+                <target>Odoslať príspevok znova</target>
+            </trans-unit>
+            <trans-unit id="kOWAu6X">
+                <source>label.social_post_retry_edit</source>
+                <target>Otvoriť a opraviť</target>
+            </trans-unit>
+            <trans-unit id="Xl5hMfH">
+                <source>label.social_post_retry_none</source>
+                <target>Žiadna sieť ho neodmietla: nie je čo odoslať znova.</target>
+            </trans-unit>
+            <trans-unit id="mOYoCdT">
+                <source>label.social_post_retry_submit</source>
+                <target>Odoslať znova teraz</target>
+            </trans-unit>
+            <trans-unit id="bFuD5Vi">
+                <source>label.social_post_send_on</source>
+                <target>Publikovať na</target>
+            </trans-unit>
+            <trans-unit id="3sXk__W">
+                <source>label.social_post_status_approved</source>
+                <target>Schválené</target>
+            </trans-unit>
+            <trans-unit id="NEMzvnD">
+                <source>label.social_post_status_draft</source>
+                <target>Koncept</target>
+            </trans-unit>
+            <trans-unit id="tucv7yH">
+                <source>label.social_post_status_failed</source>
+                <target>Zlyhanie</target>
+            </trans-unit>
+            <trans-unit id="1TUVASP">
+                <source>label.social_post_status_published</source>
+                <target>Publikované</target>
+            </trans-unit>
+            <trans-unit id="LOFdBAg">
+                <source>label.social_post_story</source>
+                <target>Aj ako story</target>
+            </trans-unit>
+            <trans-unit id="dlGt4a2">
+                <source>label.social_post_text</source>
+                <target>Text</target>
+            </trans-unit>
+            <trans-unit id="HcZTdf9">
+                <source>label.social_post_text_help</source>
+                <target>Maximálny počet znakov: %max%.</target>
+            </trans-unit>
+            <trans-unit id="bn7.hzs">
+                <source>label.social_post_title</source>
+                <target>Obsah</target>
+            </trans-unit>
+            <trans-unit id="3.CrzT8">
+                <source>label.social_post_unapprove</source>
+                <target>Vrátiť medzi koncepty</target>
+            </trans-unit>
+            <trans-unit id="L40zOCk">
+                <source>label.social_post_url</source>
+                <target>Adresa</target>
+            </trans-unit>
+            <trans-unit id="ie73Hib">
+                <source>label.social_posts</source>
+                <target>Príspevky</target>
+            </trans-unit>
+            <trans-unit id="BOri2_L">
+                <source>label.social_sample_review_answered_author</source>
+                <target>Nadia Berthomieu</target>
+            </trans-unit>
+            <trans-unit id="lnVv1gI">
+                <source>label.social_sample_review_answered_comment</source>
+                <target>Objavili sme ich náhodou, keď sme šli okolo, a sme radi, že sme sa zastavili. Všetko nám v pokoji vysvetlili a do nákupu nás netlačili.</target>
+            </trans-unit>
+            <trans-unit id="Bbw1Ga1">
+                <source>label.social_sample_review_answered_reply</source>
+                <target>Ďakujeme, Nadia, tešíme sa na ďalšiu návštevu. Príďte kedykoľvek, aj keď nič nekúpite.</target>
+            </trans-unit>
+            <trans-unit id="gAkADpU">
+                <source>label.social_sample_review_waiting_author</source>
+                <target>Thierry Combaz</target>
+            </trans-unit>
+            <trans-unit id="LlZoHrF">
+                <source>label.social_sample_review_waiting_comment</source>
+                <target>Práca je poctivá, k tomu niet čo dodať. Zaparkovať pred obchodom je však v sobotu zložité.</target>
+            </trans-unit>
+            <trans-unit id="xyJjbQD">
+                <source>label.social_series_all_sources</source>
+                <target>Obsah webu</target>
+            </trans-unit>
+            <trans-unit id="_olmR8R">
+                <source>label.social_series_count</source>
+                <target>Počet príspevkov</target>
+            </trans-unit>
+            <trans-unit id="P.6OKDc">
+                <source>label.social_series_delete</source>
+                <target>Odstrániť sériu</target>
+            </trans-unit>
+            <trans-unit id="NMEQBct">
+                <source>label.social_series_frequency</source>
+                <target>Rytmus</target>
+            </trans-unit>
+            <trans-unit id="oCTC_nE">
+                <source>label.social_series_frequency_days</source>
+                <target>Každých N dní</target>
+            </trans-unit>
+            <trans-unit id="rNFxPxN">
+                <source>label.social_series_frequency_month</source>
+                <target>Každý mesiac</target>
+            </trans-unit>
+            <trans-unit id="OA845Cz">
+                <source>label.social_series_frequency_weekdays</source>
+                <target>V určité dni týždňa</target>
+            </trans-unit>
+            <trans-unit id="LZyHW4t">
+                <source>label.social_series_generate</source>
+                <target>Vygenerovať sériu</target>
+            </trans-unit>
+            <trans-unit id="D1GuluD">
+                <source>label.social_series_interval</source>
+                <target>Interval</target>
+            </trans-unit>
+            <trans-unit id="7rBrUdC">
+                <source>label.social_series_media</source>
+                <target>Fotografia alebo video</target>
+            </trans-unit>
+            <trans-unit id="Iq_6JNH">
+                <source>label.social_series_mode</source>
+                <target>Texty</target>
+            </trans-unit>
+            <trans-unit id="W_3Bcge">
+                <source>label.social_series_mode_ai</source>
+                <target>Napísané umelou inteligenciou podľa pokynu</target>
+            </trans-unit>
+            <trans-unit id="HFEEXZa">
+                <source>label.social_series_mode_source</source>
+                <target>Najbližší obsah webu (galéria, stránky…)</target>
+            </trans-unit>
+            <trans-unit id="Sm7UvXD">
+                <source>label.social_series_mode_text</source>
+                <target>Jeden spoločný text pre všetky</target>
+            </trans-unit>
+            <trans-unit id="UI867RG">
+                <source>label.social_series_prolong</source>
+                <target>Predĺžiť sériu</target>
+            </trans-unit>
+            <trans-unit id="hCTzTyg">
+                <source>label.social_series_review_all</source>
+                <target>Všetky (%count%)</target>
+            </trans-unit>
+            <trans-unit id="T.CHxdk">
+                <source>label.social_series_review_approve_picked</source>
+                <target>Schváliť výber</target>
+            </trans-unit>
+            <trans-unit id="faaOpFd">
+                <source>label.social_series_review_approved</source>
+                <target>Schválené (%count%)</target>
+            </trans-unit>
+            <trans-unit id="KlrVFwi">
+                <source>label.social_series_review_approved_button</source>
+                <target>Schválené</target>
+            </trans-unit>
+            <trans-unit id="YJGoSRF">
+                <source>label.social_series_review_empty</source>
+                <target>V tejto sérii nie je žiadny nadchádzajúci príspevok.</target>
+            </trans-unit>
+            <trans-unit id="tJaYuhR">
+                <source>label.social_series_review_ended</source>
+                <target>Ukončené série (%count%)</target>
+            </trans-unit>
+            <trans-unit id="d35TKuO">
+                <source>label.social_series_review_ended_at</source>
+                <target>koniec: %date%</target>
+            </trans-unit>
+            <trans-unit id="kVjSgHZ">
+                <source>label.social_series_review_last</source>
+                <target>Posledný príspevok: %date%</target>
+            </trans-unit>
+            <trans-unit id="B075NnB">
+                <source>label.social_series_review_menu</source>
+                <target>Série</target>
+            </trans-unit>
+            <trans-unit id="Uhp7wZ6">
+                <source>label.social_series_review_no_image</source>
+                <target>Bez obrázka</target>
+            </trans-unit>
+            <trans-unit id="5ej7CCE">
+                <source>label.social_series_review_others</source>
+                <target>Prebiehajúce série</target>
+            </trans-unit>
+            <trans-unit id="mNaPyds">
+                <source>label.social_series_review_pick</source>
+                <target>Vybrať „%title%“</target>
+            </trans-unit>
+            <trans-unit id="vQDK.B_">
+                <source>label.social_series_review_pick_all</source>
+                <target>Vybrať všetko</target>
+            </trans-unit>
+            <trans-unit id="Rfyxs7q">
+                <source>label.social_series_review_repost</source>
+                <target>Opätovne zdieľaný príspevok účtu %account%</target>
+            </trans-unit>
+            <trans-unit id="ZZMxgeB">
+                <source>label.social_series_review_skipped</source>
+                <target>Príspevky, ktoré už neboli nadchádzajúcimi konceptmi a zostali bez zmeny: %count%.</target>
+            </trans-unit>
+            <trans-unit id="jgSzGJ0">
+                <source>label.social_series_review_text</source>
+                <target>Text série, použije sa v každom príspevku</target>
+            </trans-unit>
+            <trans-unit id="c6beyQV">
+                <source>label.social_series_review_to_approve</source>
+                <target>Na schválenie (%count%)</target>
+            </trans-unit>
+            <trans-unit id="qCi9qFI">
+                <source>label.social_series_sources</source>
+                <target>Obsah</target>
+            </trans-unit>
+            <trans-unit id="IfcRk0.">
+                <source>label.social_series_start</source>
+                <target>Prvý príspevok</target>
+            </trans-unit>
+            <trans-unit id="qsVRukQ">
+                <source>label.social_series_story</source>
+                <target>Aj ako story</target>
+            </trans-unit>
+            <trans-unit id="UKWcsrC">
+                <source>label.social_series_submit</source>
+                <target>Vygenerovať koncepty</target>
+            </trans-unit>
+            <trans-unit id="i7_9dBk">
+                <source>label.social_series_text</source>
+                <target>Text alebo pokyn</target>
+            </trans-unit>
+            <trans-unit id="tZ0rqIs">
+                <source>label.social_series_text_required</source>
+                <target>Napíšte text alebo pokyn.</target>
+            </trans-unit>
+            <trans-unit id="q8ovzU6">
+                <source>label.social_series_weekday_1</source>
+                <target>pondelok</target>
+            </trans-unit>
+            <trans-unit id="SWNLeBx">
+                <source>label.social_series_weekday_2</source>
+                <target>utorok</target>
+            </trans-unit>
+            <trans-unit id="bt1UcVO">
+                <source>label.social_series_weekday_3</source>
+                <target>streda</target>
+            </trans-unit>
+            <trans-unit id=".htUwlJ">
+                <source>label.social_series_weekday_4</source>
+                <target>štvrtok</target>
+            </trans-unit>
+            <trans-unit id="mSnumel">
+                <source>label.social_series_weekday_5</source>
+                <target>piatok</target>
+            </trans-unit>
+            <trans-unit id="eoBgU68">
+                <source>label.social_series_weekday_6</source>
+                <target>sobota</target>
+            </trans-unit>
+            <trans-unit id="OCRQTTx">
+                <source>label.social_series_weekday_7</source>
+                <target>nedeľa</target>
+            </trans-unit>
+            <trans-unit id="ax51BiJ">
+                <source>label.social_series_weekdays</source>
+                <target>Dni</target>
+            </trans-unit>
+            <trans-unit id="6prrGwu">
+                <source>label.social_series_weekdays_required</source>
+                <target>Začiarknite aspoň jeden deň v týždni.</target>
+            </trans-unit>
+            <trans-unit id="vTSiaj4">
+                <source>label.social_slot_clash</source>
+                <target>Rovnaká minúta ako: %slots%</target>
+            </trans-unit>
+            <trans-unit id="tIiuu1x">
+                <source>label.social_slot_edit</source>
+                <target>Upraviť termín</target>
+            </trans-unit>
+            <trans-unit id="EM5JfCR">
+                <source>label.social_slot_instructions</source>
+                <target>Zadanie</target>
+            </trans-unit>
+            <trans-unit id="EgHh_wY">
+                <source>label.social_slot_key</source>
+                <target>Kľúč pre importy</target>
+            </trans-unit>
+            <trans-unit id="0sfUu_U">
+                <source>label.social_slot_label</source>
+                <target>Názov termínu</target>
+            </trans-unit>
+            <trans-unit id="c1ew3Vg">
+                <source>label.social_slot_missing</source>
+                <target>Zvolená frekvencia si vyžaduje vyplnenie tohto poľa.</target>
+            </trans-unit>
+            <trans-unit id="DbfLLYb">
+                <source>label.social_slot_month_day</source>
+                <target>Deň v mesiaci</target>
+            </trans-unit>
+            <trans-unit id="zeuWXNa">
+                <source>label.social_slot_month_day_short</source>
+                <target>%day%. deň v mesiaci</target>
+            </trans-unit>
+            <trans-unit id="K3LNbJD">
+                <source>label.social_slot_new</source>
+                <target>Nový termín</target>
+            </trans-unit>
+            <trans-unit id="FDeiXkb">
+                <source>label.social_slot_pace</source>
+                <target>Frekvencia</target>
+            </trans-unit>
+            <trans-unit id="gtCl62r">
+                <source>label.social_slot_pace_fortnight</source>
+                <target>Každý druhý týždeň</target>
+            </trans-unit>
+            <trans-unit id="dDaQZPV">
+                <source>label.social_slot_pace_month_day</source>
+                <target>Raz za mesiac, v pevný deň</target>
+            </trans-unit>
+            <trans-unit id="gZUmcel">
+                <source>label.social_slot_pace_month_rank</source>
+                <target>Raz za mesiac, podľa poradia</target>
+            </trans-unit>
+            <trans-unit id="RaGID0E">
+                <source>label.social_slot_pace_week</source>
+                <target>Každý týždeň</target>
+            </trans-unit>
+            <trans-unit id="cJ8I9kO">
+                <source>label.social_slot_rank</source>
+                <target>Poradie v mesiaci</target>
+            </trans-unit>
+            <trans-unit id="WOG4hXo">
+                <source>label.social_slot_rank_1</source>
+                <target>1.</target>
+            </trans-unit>
+            <trans-unit id="D5algYP">
+                <source>label.social_slot_rank_2</source>
+                <target>2.</target>
+            </trans-unit>
+            <trans-unit id="D5aUYmt">
+                <source>label.social_slot_rank_3</source>
+                <target>3.</target>
+            </trans-unit>
+            <trans-unit id="Q7NTxkM">
+                <source>label.social_slot_rank_4</source>
+                <target>4.</target>
+            </trans-unit>
+            <trans-unit id="5x5ZV7K">
+                <source>label.social_slot_rank_last</source>
+                <target>Posledný</target>
+            </trans-unit>
+            <trans-unit id="Ezf3G30">
+                <source>label.social_slot_series</source>
+                <target>Séria, ktorá sa predlžuje v tomto termíne</target>
+            </trans-unit>
+            <trans-unit id="OnesdLu">
+                <source>label.social_slot_starts_on</source>
+                <target>Prvý týždeň</target>
+            </trans-unit>
+            <trans-unit id="ufaZLKK">
+                <source>label.social_slot_time</source>
+                <target>Čas</target>
+            </trans-unit>
+            <trans-unit id="AKl_Ij9">
+                <source>label.social_slot_weekday</source>
+                <target>Deň</target>
+            </trans-unit>
+            <trans-unit id="y57XJtU">
+                <source>label.social_slots</source>
+                <target>Komunikačný plán</target>
+            </trans-unit>
+            <trans-unit id="GD6uz0h">
+                <source>label.social_slots_none</source>
+                <target>Zatiaľ žiadny termín: prvý pridajte pomocou formulára.</target>
+            </trans-unit>
+            <trans-unit id="auiEfOB">
+                <source>label.social_slots_off</source>
+                <target>Koncepty mimo termínov: %count%</target>
+            </trans-unit>
+            <trans-unit id="zJXlNFv">
+                <source>label.social_slots_on</source>
+                <target>Koncepty sú na svojich termínoch</target>
+            </trans-unit>
+            <trans-unit id="caT4.08">
+                <source>label.social_slots_relay</source>
+                <target>Presunúť koncepty na termíny</target>
+            </trans-unit>
+            <trans-unit id="eO1TOZd">
+                <source>label.social_slots_series</source>
+                <target>Série, ktoré sa predlžujú podľa termínov</target>
+            </trans-unit>
+            <trans-unit id="OHJ769G">
+                <source>label.social_tiktok_brand_content</source>
+                <target>Obsah značky</target>
+            </trans-unit>
+            <trans-unit id="PZCutA0">
+                <source>label.social_tiktok_brand_organic</source>
+                <target>Vaša značka</target>
+            </trans-unit>
+            <trans-unit id="u4DoElc">
+                <source>label.social_tiktok_branded_private</source>
+                <target>Obsah značky nemôže byť na TikToku súkromný.</target>
+            </trans-unit>
+            <trans-unit id="Pk9awg.">
+                <source>label.social_tiktok_cannot_post</source>
+                <target>TikTok momentálne neumožňuje publikovať na tomto účte: %error%</target>
+            </trans-unit>
+            <trans-unit id="TQSdAwx">
+                <source>label.social_tiktok_comment</source>
+                <target>Povoliť komentáre</target>
+            </trans-unit>
+            <trans-unit id="RXOUwnj">
+                <source>label.social_tiktok_commercial</source>
+                <target>Označiť komerčný obsah</target>
+            </trans-unit>
+            <trans-unit id="8bqQfDZ">
+                <source>label.social_tiktok_commercial_required</source>
+                <target>Začiarknite „Vaša značka“, „Obsah značky“ alebo oboje, prípadne zrušte začiarknutie označenia komerčného obsahu.</target>
+            </trans-unit>
+            <trans-unit id="2PtEV.F">
+                <source>label.social_tiktok_consent</source>
+                <target>Publikovaním prijímam &lt;a href="%music%" target="_blank" rel="noopener noreferrer"&gt;Music Usage Confirmation&lt;/a&gt; TikToku a pri obsahu značky aj jeho &lt;a href="%branded%" target="_blank" rel="noopener noreferrer"&gt;Branded Content Policy&lt;/a&gt;.</target>
+            </trans-unit>
+            <trans-unit id="ymVqNgY">
+                <source>label.social_tiktok_consent_required</source>
+                <target>Začiarknite súhlas pre TikTok.</target>
+            </trans-unit>
+            <trans-unit id="ErsI2fh">
+                <source>label.social_tiktok_duet</source>
+                <target>Povoliť duetá</target>
+            </trans-unit>
+            <trans-unit id="BHTiLZZ">
+                <source>label.social_tiktok_options</source>
+                <target>Voľby pre TikTok</target>
+            </trans-unit>
+            <trans-unit id="Bni75m3">
+                <source>label.social_tiktok_privacy</source>
+                <target>Kto môže vidieť toto video</target>
+            </trans-unit>
+            <trans-unit id="WmyP1L3">
+                <source>label.social_tiktok_privacy_follower_of_creator</source>
+                <target>Sledovatelia</target>
+            </trans-unit>
+            <trans-unit id="xNEDPdU">
+                <source>label.social_tiktok_privacy_mutual_follow_friends</source>
+                <target>Priatelia</target>
+            </trans-unit>
+            <trans-unit id="6tBajV6">
+                <source>label.social_tiktok_privacy_pick</source>
+                <target>Vybrať…</target>
+            </trans-unit>
+            <trans-unit id="JwGpP59">
+                <source>label.social_tiktok_privacy_public_to_everyone</source>
+                <target>Všetci</target>
+            </trans-unit>
+            <trans-unit id="SEvvsxi">
+                <source>label.social_tiktok_privacy_required</source>
+                <target>Vyberte, kto môže vidieť video na TikToku.</target>
+            </trans-unit>
+            <trans-unit id="lqqTDCI">
+                <source>label.social_tiktok_privacy_self_only</source>
+                <target>Iba ja</target>
+            </trans-unit>
+            <trans-unit id="Uyi0lAE">
+                <source>label.social_tiktok_privacy_unavailable</source>
+                <target>Účet TikTok už toto nastavenie súkromia neponúka: vyberte iné.</target>
+            </trans-unit>
+            <trans-unit id="IeKT3He">
+                <source>label.social_tiktok_stitch</source>
+                <target>Povoliť spájanie videí (Stitch)</target>
+            </trans-unit>
+            <trans-unit id="8gwiHSV">
+                <source>label.social_tiktok_video_too_long</source>
+                <target>Maximálna dĺžka videa na tomto účte TikTok v sekundách: %max%.</target>
+            </trans-unit>
+            <trans-unit id="jSl6lvB">
+                <source>label.social_youtube_kids</source>
+                <target>Video vytvorené pre deti</target>
+            </trans-unit>
+            <trans-unit id="nxxT0SP">
+                <source>label.social_youtube_kids_default_no</source>
+                <target>Nastavenie webu: nie</target>
+            </trans-unit>
+            <trans-unit id="EGasBmz">
+                <source>label.social_youtube_kids_default_yes</source>
+                <target>Nastavenie webu: áno</target>
+            </trans-unit>
+            <trans-unit id="yfl7BhB">
+                <source>label.social_youtube_kids_no</source>
+                <target>Nie, je určené dospelým</target>
+            </trans-unit>
+            <trans-unit id="Q71O6VX">
+                <source>label.social_youtube_kids_yes</source>
+                <target>Áno, je určené deťom</target>
+            </trans-unit>
+            <trans-unit id="YcB96RE">
+                <source>label.social_youtube_options</source>
+                <target>Voľby pre YouTube</target>
+            </trans-unit>
+            <trans-unit id="XWMpUxP">
+                <source>label.style</source>
+                <target>Štýl</target>
+            </trans-unit>
+            <trans-unit id="kOYnrgC">
+                <source>label.style_preview</source>
+                <target>Ukážka</target>
+            </trans-unit>
+            <trans-unit id="mcQ1Bzu">
+                <source>label.url</source>
+                <target>URL</target>
+            </trans-unit>
+            <trans-unit id="rau13w0">
+                <source>review.google_authorization_refused</source>
+                <target>Povolenie od Googlu bolo odmietnuté.</target>
+            </trans-unit>
+            <trans-unit id="R5rv6GX">
+                <source>review.google_connected</source>
+                <target>Web je prepojený s Googlom: recenzie sa importujú pri najbližšej synchronizácii.</target>
+            </trans-unit>
+            <trans-unit id="TQ449uD">
+                <source>review.google_not_configured</source>
+                <target>Najprv vyplňte identifikátor a tajný kľúč klienta Google OAuth.</target>
+            </trans-unit>
+            <trans-unit id="Vbjyj2g">
+                <source>review.google_state_mismatch</source>
+                <target>Prepojenie s Googlom sa prerušilo: spustite ho znova z riadiaceho panela.</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

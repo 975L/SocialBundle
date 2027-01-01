@@ -1,0 +1,2815 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="hu" datatype="plaintext" original="social.fr.xlf">
+        <body>
+            <trans-unit id="H7R6pn9">
+                <source>block.google_reviews</source>
+                <target>Google-vélemények</target>
+            </trans-unit>
+            <trans-unit id="Zc6TsoF">
+                <source>block.google_reviews_description</source>
+                <target>A Google Cégprofilból importált vélemények lapozható sávja, az átlagos értékeléssel</target>
+            </trans-unit>
+            <trans-unit id="7SpI0nW">
+                <source>block.share_buttons_display</source>
+                <target>Megosztási gombok</target>
+            </trans-unit>
+            <trans-unit id="5psnf9R">
+                <source>block.share_buttons_display_description</source>
+                <target>Beilleszti a vezérlőpulton beállított megosztási gombokat</target>
+            </trans-unit>
+            <trans-unit id="frNa1k9">
+                <source>block.social_links</source>
+                <target>Közösségi oldalak</target>
+            </trans-unit>
+            <trans-unit id="LV_GO1c">
+                <source>block.social_links_description</source>
+                <target>Közösségi oldalak ikonjai, mindegyik az Ön által választott URL-re mutat</target>
+            </trans-unit>
+            <trans-unit id="Xdf5gBw">
+                <source>block.social_links_display</source>
+                <target>Közösségi oldalak</target>
+            </trans-unit>
+            <trans-unit id="v3cHlpZ">
+                <source>block.social_links_display_description</source>
+                <target>Beilleszti a vezérlőpulton megadott közösségi oldalakat, a linkek újbóli megadása nélkül</target>
+            </trans-unit>
+            <trans-unit id="hc2yGuH">
+                <source>description.guided_project_social_bluesky_connect</source>
+                <target>A webhely összekapcsolása a Bluesky-fiókjával, alkalmazás létrehozása és jelszó megadása nélkül. Egyszer kell elvégezni, majd újra, ha a hozzáférést visszavonják, vagy ha a csempe elavult engedélyeket jelez.</target>
+            </trans-unit>
+            <trans-unit id="DmlLCtb">
+                <source>description.guided_project_social_calendar</source>
+                <target>Minden bejegyzés a saját dátumánál és időpontjánál látható, és húzással áthelyezhető.</target>
+            </trans-unit>
+            <trans-unit id="iWPxVLo">
+                <source>description.guided_project_social_comments_alert</source>
+                <target>E-mail érkezik, ha a bejegyzéseihez új hozzászólás érkezik, ott, ahol a közösségi oldalak nem küldenek ilyet.</target>
+            </trans-unit>
+            <trans-unit id="Z4mtym8">
+                <source>description.guided_project_social_google_connect</source>
+                <target>Az ügynökség feladata: a hozzáférés a Google-nál, a két kulcs és a hozzájárulás. Egyszer kell elvégezni, majd újra azon a napon, amikor a tokent visszavonják.</target>
+            </trans-unit>
+            <trans-unit id="VNxe2Mo">
+                <source>description.guided_project_social_google_reviews</source>
+                <target>A Google-tól érkezett vélemények elolvasása, megválaszolása, elrejtése, és a vélemények blokkjának elhelyezése egy oldalon.</target>
+            </trans-unit>
+            <trans-unit id="yD3qstr">
+                <source>description.guided_project_social_instagram_connect</source>
+                <target>Az ügynökség feladata olyan fióknál, amelyet a Meta nem enged oldalhoz kapcsolni: a Meta-alkalmazás Instagram-beállítása, a két kulcsa és a hozzájárulás. Egyszer kell elvégezni: a hozzáférés ezután minden éjjel megújul.</target>
+            </trans-unit>
+            <trans-unit id="1Qxr9lg">
+                <source>description.guided_project_social_linkedin_connect</source>
+                <target>Az ügynökség feladata: a LinkedIn-alkalmazás, a két kulcsa és a hozzájárulás. Egyszer kell elvégezni: oldal esetén a hozzáférés ezután egy évig magától megújul; profil esetén 60 naponta újra össze kell kapcsolni.</target>
+            </trans-unit>
+            <trans-unit id="FrDtWdT">
+                <source>description.guided_project_social_links</source>
+                <target>Egyetlen lista az egész webhelyhez, amely mindenhol megjelenik, ahol a „Közösségi oldalak” blokk szerepel</target>
+            </trans-unit>
+            <trans-unit id="WjNRnbT">
+                <source>description.guided_project_social_meta_connect</source>
+                <target>Az ügynökség feladata: a Meta-alkalmazás, a két kulcsa és a hozzájárulás. Egyszer kell elvégezni, majd újra, ha a hozzáférést visszavonják.</target>
+            </trans-unit>
+            <trans-unit id="Vd8mLw7">
+                <source>description.guided_project_social_pinterest_connect</source>
+                <target>Az ügynökség feladata: a Pinterest-alkalmazás, a két kulcsa, a hozzájárulás és a tábla. Egyszer kell elvégezni: a hozzáférés ezután minden éjjel magától megújul.</target>
+            </trans-unit>
+            <trans-unit id="osYKEjU">
+                <source>description.guided_project_social_posts</source>
+                <target>A közösségi oldalakra szánt bejegyzései: sorozat készítése vagy egy bejegyzés előkészítése, a szövegek és a médiafájlok átolvasása, majd jóváhagyás vagy küldés.</target>
+            </trans-unit>
+            <trans-unit id="eIR76HP">
+                <source>description.guided_project_social_series</source>
+                <target>Több piszkozat egyszerre, egyenletes ütemben: a gyakoriság, majd a szövegek és a médiafájl forrásának kiválasztása, végül az átolvasandó piszkozatok létrehozása.</target>
+            </trans-unit>
+            <trans-unit id="GjyFwm5">
+                <source>description.guided_project_social_share_buttons</source>
+                <target>A látogatóknak felkínált közösségi oldalak, a sorrendjük és a megjelenésük kiválasztása</target>
+            </trans-unit>
+            <trans-unit id="vXJnSyN">
+                <source>description.guided_project_social_slots</source>
+                <target>A webhely idősávjainak elhelyezése egy héten, az útmutatásukkal együtt, a sorozatok hozzájuk kapcsolása, az év kiemelt időszakainak feljegyzése és a piszkozatok visszaigazítása, ha egy idősáv változik.</target>
+            </trans-unit>
+            <trans-unit id="ot1_rRx">
+                <source>description.guided_project_social_tiktok_connect</source>
+                <target>Az ügynökség feladata: a TikTok-alkalmazás, a két kulcsa és a hozzájárulás. Egyszer kell elvégezni: a hozzáférés ezután minden éjjel magától megújul.</target>
+            </trans-unit>
+            <trans-unit id="IsHF91L">
+                <source>description.guided_project_social_youtube_connect</source>
+                <target>Az ügynökség feladata: a YouTube számára megnyitott Google OAuth-ügyfél, majd a csatorna hozzájárulása. Egyszer kell elvégezni.</target>
+            </trans-unit>
+            <trans-unit id="0CvXFm7">
+                <source>description.guided_step_social_bluesky_connect</source>
+                <target>Kattintson az „Összekapcsolás” (vagy „Újbóli összekapcsolás”) gombra a „Bluesky” csempén, majd engedélyezze a hozzáférést a Blueskyon. A munkamenetet a webhely maga menti.</target>
+            </trans-unit>
+            <trans-unit id="opsSET4">
+                <source>description.guided_step_social_bluesky_handle</source>
+                <target>Nem kötelező, a konfigurációban: keresse meg a „social-bluesky-handle” kulcsot, és írja be a fiók azonosítóját, például exemple.bsky.social, hogy a következő összekapcsolás rögtön ezt ajánlja fel. Üresen hagyva a fiókot a Bluesky oldalán kell kiválasztani.</target>
+            </trans-unit>
+            <trans-unit id="pX_uYzK">
+                <source>description.guided_step_social_bluesky_outdated</source>
+                <target>Ha a „Bluesky” csempe elavult engedélyeket jelez (erre e-mail is emlékeztet), vagy ha a webhelynek bejegyzéseket kell újra megosztania, végezze el újra az összekapcsolás lépését az „Újbóli összekapcsolás” gombbal: ezt az engedélyt a rendszer csak új összekapcsoláskor kéri.</target>
+            </trans-unit>
+            <trans-unit id="L8sqUEj">
+                <source>description.guided_step_social_calendar_drafts</source>
+                <target>A „Jóváhagyandó piszkozatok” a következő hónap 5. napjáig napról napra felsorolja az összes közelgő bejegyzést, minden sorozatból: olvassa át őket, majd hagyja jóvá a kijelölteket vagy egyszerre mindet.</target>
+            </trans-unit>
+            <trans-unit id="6i891bK">
+                <source>description.guided_step_social_calendar_feed</source>
+                <target>Nyissa le a „Feliratkozás naptáralkalmazásból” részt, és hozza létre a titkos címet: az Outlookba, az Evolutionbe vagy a Google Naptárba beillesztve ott is megmutatja a tervezett bejegyzéseket. Ha megújítja, a korábbi cím megszűnik. Több webhely posztol ugyanazokra a fiókokra? Illessze be a címeiket az egyik webhely „Naptár: megosztott webhelyek” mezőjébe: ekkor annak a naptára és feedje mindent megmutat.</target>
+            </trans-unit>
+            <trans-unit id="y3lKM_7">
+                <source>description.guided_step_social_calendar_move</source>
+                <target>Húzzon egy bejegyzést a hét vagy a nap egy későbbi órájára, vagy a hónap egy későbbi napjára, ahol megtartja az időpontját: oda kerül a terv szerint, a jóváhagyása nem változik.</target>
+            </trans-unit>
+            <trans-unit id="H0wxayG">
+                <source>description.guided_step_social_calendar_networks</source>
+                <target>A panelen be vannak jelölve azok az összekapcsolt közösségi oldalak, amelyekre a bejegyzés kikerül: jelöljön be továbbiakat, vagy törölje a jelölést, majd kattintson a „Közösségi oldalak mentése” gombra; az újonnan bejelölt oldal megkapja a szövegét. Ha a bejegyzés valahol már megjelent, a közösségi oldalai nem változnak.</target>
+            </trans-unit>
+            <trans-unit id="QikFj7G">
+                <source>description.guided_step_social_calendar_new</source>
+                <target>Az „Új bejegyzés” egy megírandó bejegyzést nyit meg, a következő negyedórára tervezve. Ha duplán kattint a hét vagy a nap egy későbbi órájára, vagy a hónap egy napjára, a bejegyzés rögtön arra az időpontra nyílik meg.</target>
+            </trans-unit>
+            <trans-unit id="17dUjo3">
+                <source>description.guided_step_social_calendar_open</source>
+                <target>A bejegyzések hete: a már megjelentek és az összes közelgő, a dátumánál és az időpontjánál, pirossal a jóváhagyandók, zölddel a jóváhagyottak. A „Nap” egyetlen napot mutat, a „Hónap” az egész hónapot; egy nap dátumára kattintva megnyílik az adott nap. A megjelenített órák a konfigurációban állíthatók be.</target>
+            </trans-unit>
+            <trans-unit id="UA0SeWu">
+                <source>description.guided_step_social_calendar_panel</source>
+                <target>Kattintson egy bejegyzésre: a panelén módosítható a dátuma és az időpontja, jóváhagyható vagy visszaállítható piszkozattá, egyszerre jóváhagyható a teljes sorozata, vagy megnyitható, hogy a bejegyzéseit egymás mellett olvassa át; a nyilakkal az előző vagy a következő bejegyzésére léphet; átrendezheti vagy eltávolíthatja a médiafájljait, egyet-egyet egyetlen közösségi oldalnak tarthat fenn, egy kattintással felnagyíthatja őket vagy lejátszhatja a videókat, újakat adhat hozzá a webhelyről vagy fájlok odahúzásával, kicserélheti a tartalmát, azonnal újraküldheti arra a közösségi oldalra, amely elutasította, másolatot készíthet belőle a következő napra, vagy törölheti.</target>
+            </trans-unit>
+            <trans-unit id="DKossy4">
+                <source>description.guided_step_social_calendar_texts</source>
+                <target>A panel minden közösségi oldal szövegét megmutatja: javítsa ki helyben, majd kattintson a „Szövegek mentése” gombra; a már közzétett szöveg csak olvasható. A „Teljes képernyő” a teljes bejegyzést megnyitja, a közös szövegéhez vagy az átfogalmazásához.</target>
+            </trans-unit>
+            <trans-unit id="uqOW6UK">
+                <source>description.guided_step_social_comments_days</source>
+                <target>A konfigurációban keresse meg a „social-comments-alert-days” kulcsot, és adja meg, hány napig legyen figyelve egy bejegyzés. 0 esetén semmi sincs figyelve.</target>
+            </trans-unit>
+            <trans-unit id="LxI8f0T">
+                <source>description.guided_step_social_comments_email</source>
+                <target>A webhely háromóránként beolvassa a hozzászólásokat a Blueskyon, az Instagramon és a YouTube-on, és egyetlen e-mailt küld az „email-to” címre, amely minden új hozzászólást idéz, a saját címével, hogy válaszolhasson rá vagy törölhesse, valamint a bejegyzése címével. A LinkedIn és a Facebook már magától is értesít.</target>
+            </trans-unit>
+            <trans-unit id="hLyq6N2">
+                <source>description.guided_step_social_connections_open</source>
+                <target>Az „Összekapcsolt fiókok” képernyő, az oldalsáv „Közösségi oldalak” menüjében: minden közösségi oldalnak van itt egy csempéje az állapotával, az elért fiókokkal (amelyek egy kattintással megnyílnak az adott oldalon) és az „Összekapcsolás” gombjával.</target>
+            </trans-unit>
+            <trans-unit id="Q2.88W1">
+                <source>description.guided_step_social_google_connect</source>
+                <target>Kattintson az „Összekapcsolás” gombra a „Google Cégprofil” csempén, majd engedélyezze a hozzáférést a cégprofilt birtokló Google-fiókkal. A tokent, a fiókot és a cégprofilt a webhely maga menti.</target>
+            </trans-unit>
+            <trans-unit id="XzEU5fT">
+                <source>description.guided_step_social_google_credentials</source>
+                <target>Keresse meg a listában a „social-google-oauth-client-id” és a „social-google-oauth-client-secret” kulcsot, és illessze be a Google Cloud konzolban talált két értéket. A titkos kulcs csak a „Bizalmas adatok megjelenítése” gombbal látható. A token, a fiók és a cégprofil a következő lépésben magától kitöltődik.</target>
+            </trans-unit>
+            <trans-unit id="RJQ_vuA">
+                <source>description.guided_step_social_google_display</source>
+                <target>A kívánt oldalon adja hozzá a „Google-vélemények” blokkot: a megjelenített vélemények lapozható sávja, az átlagos értékeléssel és a Google Cégprofilra mutató linkkel. Ha nincs megjeleníthető vélemény, a blokk nem látszik. A sávján található elrejtés gomb leveszi az oldalról.</target>
+            </trans-unit>
+            <trans-unit id="a8hhPTh">
+                <source>description.guided_step_social_google_hide</source>
+                <target>A sor „Megjelenítve” kapcsolója egy kattintással elrejti a véleményt a webhelyen, vagy újra megjeleníti. Az elrejtett vélemény rejtve marad: az éjszakai importálás nem teszi közzé újra. A blokk jelzi, hogy a vélemények a Google-tól származnak, és az összes többire is linket ad.</target>
+            </trans-unit>
+            <trans-unit id="ae2tGGD">
+                <source>description.guided_step_social_google_posts</source>
+                <target>A Google Cégprofil is ott van egy bejegyzés közösségi oldalai között, de soha nincs előre bejelölve: a fontos bejegyzéseknél jelölje be (újdonság, ajánlat, esemény), nagyjából hetente egyszer. A szöveg link nélkül megy ki, az oldalra egy „További információ” gomb vezet.</target>
+            </trans-unit>
+            <trans-unit id="6xgYazB">
+                <source>description.guided_step_social_google_prerequisites</source>
+                <target>Ez az első rész a Google-nál zajlik, és 7–10 munkanapot vesz igénybe: hozzáférés a Business Profile API-hoz, majd az OAuth-alkalmazás közzététele. „A vállalkozása Google-véleményeinek megjelenítése” című súgócikk tartalmazza a linkeket és a pontos sorrendet. Térjen vissza ide, amint megkapta a hozzáférést.</target>
+            </trans-unit>
+            <trans-unit id="cFM7OuY">
+                <source>description.guided_step_social_google_reply</source>
+                <target>A nyíl alakú gomb a nyilvános választ nyitja meg, amely a mentéskor azonnal kikerül a Google-ra. A vélemény szövege és értékelése a szerzőjéé: se nem módosítható, se nem törölhető. A visszaélésszerű véleményt a Google-nak kell bejelenteni.</target>
+            </trans-unit>
+            <trans-unit id="pu1hp1o">
+                <source>description.guided_step_social_google_reviews</source>
+                <target>A webhely összes véleménye, bármelyik platformról. A Google véleményei minden éjjel maguktól érkeznek: a lista üres marad, amíg az első szinkronizálás le nem futott.</target>
+            </trans-unit>
+            <trans-unit id="r_RYin.">
+                <source>description.guided_step_social_google_sync</source>
+                <target>A vélemények minden éjjel maguktól érkeznek, a „c975l:social:reviews:sync” feladatot ugyanis a bundle ütemezi. Egy nem kötelező kulcs marad, a „social-google-listing-url”: a cégprofil nyilvános címe, amely a webhely strukturált adataiba is bekerül.</target>
+            </trans-unit>
+            <trans-unit id="QOWDZgK">
+                <source>description.guided_step_social_instagram_connect</source>
+                <target>Kattintson az „Összekapcsolás” gombra az „Instagram oldal nélkül” csempén, majd jelentkezzen be a posztoló fiókkal, és engedélyezze a hozzáférést. A tokent és a fiókot a webhely maga menti, és ettől kezdve oda posztol.</target>
+            </trans-unit>
+            <trans-unit id="2ldAs97">
+                <source>description.guided_step_social_instagram_credentials</source>
+                <target>Keresse meg a listában a „social-instagram-app-id” és a „social-instagram-app-secret” kulcsot, és illessze be az Instagram-alkalmazás azonosítóját és titkos kulcsát. A titkos kulcs csak a „Bizalmas adatok megjelenítése” gombbal látható. Az „Instagram oldal nélkül” csempe csak akkor jelenik meg az „Összekapcsolt fiókok” képernyőn, ha mindkét kulcs meg van adva. A token és a fiók a következő lépésben töltődik ki.</target>
+            </trans-unit>
+            <trans-unit id="sP4YKFK">
+                <source>description.guided_step_social_instagram_prerequisites</source>
+                <target>Ez a rész a developers.facebook.com webhelyen, a Meta-alkalmazásban zajlik, „A Graph API beállítása Instagram-bejelentkezéssel” alatt: adja hozzá az instagram_business_basic, az instagram_business_content_publish és az instagram_business_manage_comments engedélyt, átirányítási URI-ként adja meg a webhely címét, utána a „/social/instagram/callback” résszel, majd hívja meg a fiókot Instagram-tesztelőként, és fogadja el a meghívást az Instagram „Alkalmazások és webhelyek” beállításaiban. Térjen vissza ide az Instagram-alkalmazás azonosítójával és titkos kulcsával.</target>
+            </trans-unit>
+            <trans-unit id="2BLT8wV">
+                <source>description.guided_step_social_linkedin_connect</source>
+                <target>Kattintson a „Profil összekapcsolása” gombra a „LinkedIn” csempén, vagy oldalhoz készült alkalmazás esetén az „Oldal összekapcsolása” gombra, majd engedélyezze a hozzáférést az érintett LinkedIn-fiókkal. A tokent, a tagot és adott esetben az oldalt a webhely maga menti; ha a fiók több oldalt kezel, a következő képernyőn választhat közülük.</target>
+            </trans-unit>
+            <trans-unit id="w.Eq8PT">
+                <source>description.guided_step_social_linkedin_credentials</source>
+                <target>Keresse meg a listában a „social-linkedin-client-id” és a „social-linkedin-client-secret” kulcsot, és illessze be az alkalmazás két értékét. A titkos kulcs csak a „Bizalmas adatok megjelenítése” gombbal látható. A token és a fiók a következő lépésben magától kitöltődik.</target>
+            </trans-unit>
+            <trans-unit id="h8ze_vb">
+                <source>description.guided_step_social_linkedin_prerequisites</source>
+                <target>Ez a rész a linkedin.com/developers webhelyen zajlik: hozzon létre egy olyan LinkedIn-oldalhoz rendelt alkalmazást, amelyet Ön kezel, adja hozzá a „Share on LinkedIn” és a „Sign In with LinkedIn using OpenID Connect” terméket, átirányítási címként pedig adja meg a webhely címét, utána a „/social/linkedin/callback” résszel. Ha profil helyett oldalra szeretne posztolni, hozzon létre egy külön alkalmazást kizárólag a „Community Management API” termékkel, amelyet a LinkedIn a kérelem elbírálása után engedélyez. Térjen vissza ide az alkalmazás azonosítójával és titkos kulcsával.</target>
+            </trans-unit>
+            <trans-unit id="vgXH0gX">
+                <source>description.guided_step_social_links_display_label</source>
+                <target>Ha nincs bejelölve, a képernyőolvasók akkor is felolvassák a nevet: a képernyőről eltűnik, az akadálymentes tartalomból soha.</target>
+            </trans-unit>
+            <trans-unit id="TOBz.H3">
+                <source>description.guided_step_social_links_edit</source>
+                <target>Hozza létre, ha még nem létezik, egyébként nyissa meg: az egész webhelyhez csak egy van.</target>
+            </trans-unit>
+            <trans-unit id="ajiJRR8">
+                <source>description.guided_step_social_links_entries</source>
+                <target>Közösségi oldalanként egy sor: az ikonja, az ottani oldalának címe, és egy felirat, ha le szeretné cserélni az alapértelmezettet. A megjelenítési sorrend módosításához húzza a sort a fogantyújánál.</target>
+            </trans-unit>
+            <trans-unit id="CbQbxws">
+                <source>description.guided_step_social_links_icon_style</source>
+                <target>Csak ikon, a közösségi oldal színeit viselő jelvény, rámutatáskor kitöltődő gyűrű, vagy csak szöveg ikon nélkül. A közvetlenül alatta lévő előnézet megmutatja az eredményt.</target>
+            </trans-unit>
+            <trans-unit id="XKnrijD">
+                <source>description.guided_step_social_links_intro</source>
+                <target>Nem kötelező: egy sor az ikonok fölött, amely követésre hív. Üresen hagyva semmi sem jelenik meg.</target>
+            </trans-unit>
+            <trans-unit id="IiZiN6F">
+                <source>description.guided_step_social_links_open</source>
+                <target>A közösségi oldalai nem egy oldal tartalmához tartoznak: itt egyszer kell megadni őket, és a webhely mindenhol ezeket használja.</target>
+            </trans-unit>
+            <trans-unit id="qTr5m1O">
+                <source>description.guided_step_social_links_place</source>
+                <target>Adja hozzá a „Közösségi oldalak” blokkot egy oldalhoz vagy a lábléchez: bárhol legyen is, ezt a listát jeleníti meg.</target>
+            </trans-unit>
+            <trans-unit id="a4QkcYj">
+                <source>description.guided_step_social_meta_connect</source>
+                <target>Kattintson az „Összekapcsolás” gombra a „Facebook és Instagram” csempén, majd engedélyezze a hozzáférést az oldalt kezelő Facebook-fiókkal, és a „Hozzáférés szerkesztése” alatt jelölje be az oldalt és az Instagram-fiókját. Ha a fiók több oldalt kezel, a webhely ezután megkérdezi, melyiket választja. Az oldalt, a tokenjét és az Instagram-fiókot a webhely maga menti, majd a csempén a nevükkel jelennek meg.</target>
+            </trans-unit>
+            <trans-unit id="0xEpiaR">
+                <source>description.guided_step_social_meta_credentials</source>
+                <target>Keresse meg a listában a „social-meta-app-id” és a „social-meta-app-secret” kulcsot, és illessze be az alkalmazás két értékét. A titkos kulcs csak a „Bizalmas adatok megjelenítése” gombbal látható. A token és az Instagram-fiók a következő lépésben magától kitöltődik.</target>
+            </trans-unit>
+            <trans-unit id="JCFGCmV">
+                <source>description.guided_step_social_meta_prerequisites</source>
+                <target>Ez a rész a developers.facebook.com webhelyen zajlik: hozzon létre egy alkalmazást, adja hozzá a Facebook-bejelentkezést, amelynek átirányítási címe a webhely címe, utána a „/social/meta/callback” résszel, és hagyja fejlesztői módban. Az oldalnak a professzionális Instagram-fiókhoz kell kapcsolódnia. Térjen vissza ide az alkalmazás azonosítójával és titkos kulcsával.</target>
+            </trans-unit>
+            <trans-unit id="r5uBYQS">
+                <source>description.guided_step_social_pinterest_board</source>
+                <target>Az engedélyezés után megnyíló képernyőn kattintson a „Tábla kiválasztása” gombra az alatt a tábla alatt, amelyre a pinek kerülnek. Ha csak egy nyilvános tábla van, a rendszer azt választja. Ha nincs nyilvános tábla, előbb hozzon létre egyet a Pinteresten. Ha később módosítani szeretné, a csempe „Pinterest-tábla kiválasztása” gombja ide vezet vissza.</target>
+            </trans-unit>
+            <trans-unit id="OBOzS8E">
+                <source>description.guided_step_social_pinterest_connect</source>
+                <target>Kattintson az „Összekapcsolás” gombra a „Pinterest” csempén, majd engedélyezze a hozzáférést a pineket közzétevő üzleti fiókkal. A tokeneket és a fiókot a webhely maga menti, majd kiválasztja a táblát, ha csak egy van.</target>
+            </trans-unit>
+            <trans-unit id="R_0tjWV">
+                <source>description.guided_step_social_pinterest_credentials</source>
+                <target>Keresse meg a listában a „social-pinterest-client-id” és a „social-pinterest-client-secret” kulcsot, és illessze be az App ID és az App secret key értékét. A titkos kulcs csak a „Bizalmas adatok megjelenítése” gombbal látható. A tokenek, a fiók és a tábla a következő lépésekben magától kitöltődik.</target>
+            </trans-unit>
+            <trans-unit id="08tI43H">
+                <source>description.guided_step_social_pinterest_prerequisites</source>
+                <target>Ez a rész a developers.pinterest.com webhelyen zajlik, üzleti Pinterest-fiókkal: hozzon létre egy alkalmazást, és átirányítási címként adja meg a webhely címét, utána a „/social/pinterest/callback” résszel. Próbahozzáféréssel csak az alkalmazást birtokló fiók pinjei mennek ki, és csak ő látja őket; a Standard hozzáférés ezután egy bemutató videóval igényelhető. Térjen vissza ide az App ID és az App secret key értékével.</target>
+            </trans-unit>
+            <trans-unit id="2_2asy8">
+                <source>description.guided_step_social_posts_approve</source>
+                <target>A naptárba visszatérve nyissa meg újra a bejegyzést: a paneljén a „Jóváhagyás” a tervezett időpontjára bízza, így magától megy ki, nem pedig azonnal. A „Jóváhagyandó piszkozatok” többet is jóváhagy egyszerre. A piszkozatra minden reggel e-mail emlékeztet, két nappal az időpontja előttől a jóváhagyásáig.</target>
+            </trans-unit>
+            <trans-unit id="cJ_J6x4">
+                <source>description.guided_step_social_posts_change_content</source>
+                <target>A webhelyről előkészített bejegyzésnél a „Tartalom cseréje” másik fényképet vesz: ugyanabból a galériából újra sorsolva, vagy a még szabadok közül kiválasztva. A szövegei a fényképhez igazodva újra elkészülnek.</target>
+            </trans-unit>
+            <trans-unit id="hq1t6co">
+                <source>description.guided_step_social_posts_edit</source>
+                <target>Kattintson egy bejegyzésre, majd a paneljén a „Teljes képernyő” gombra: közösségi oldalanként egy szöveg, mindegyik legfeljebb olyan hosszú, amennyit az adott oldal elfogad, a vele együtt kikerülő fényképek vagy videó alatt.</target>
+            </trans-unit>
+            <trans-unit id="xXIWC.O">
+                <source>description.guided_step_social_posts_open</source>
+                <target>Minden bejegyzésnek megvan a helye a naptárban, a dátumánál és az időpontjánál. A pirossal jelölt piszkozatok az átolvasására, majd a jóváhagyására várnak.</target>
+            </trans-unit>
+            <trans-unit id="hc6ecvb">
+                <source>description.guided_step_social_posts_prepare</source>
+                <target>Az „URL-cím alapján” bármelyik oldalból, akár ezen, akár másik webhelyen található, piszkozatot készít az Open Graph-címkéi alapján, a választott dátumra.</target>
+            </trans-unit>
+            <trans-unit id="SvQRq5R">
+                <source>description.guided_step_social_posts_publish</source>
+                <target>A bejegyzés paneljén a „Közzététel” azonnal elküldi a bejegyzést minden olyan közösségi oldalra, amely még nem kapta meg. Ha egy oldal elutasítja, a hibaüzenete megmarad, és a „Közzététel” újra próbálkozik vele.</target>
+            </trans-unit>
+            <trans-unit id="QWFdKJe">
+                <source>description.guided_step_social_posts_series</source>
+                <target>Egyszerre több piszkozatot készít elő, naponta, hetente vagy havonta: ugyanazt a szöveget, az AI által egy útmutatás alapján írt szövegeket, vagy a webhely következő tartalmait. Ezután átolvashatók és jóváhagyhatók, egyenként vagy együtt.</target>
+            </trans-unit>
+            <trans-unit id="6zlzogz">
+                <source>description.guided_step_social_posts_youtube_options</source>
+                <target>A YouTube minden videónál megkérdezi, hogy gyerekeknek készült-e. A YouTube-ra kerülő bejegyzés képernyőjén a „YouTube-beállítások” blokk a webhely beállítását követi, hacsak itt nem ad más választ: egy gyerekcsatorna így egy videóban a szülőkhöz is szólhat. A gyerekeknek szóló videó „gyerekeknek készült” marad.</target>
+            </trans-unit>
+            <trans-unit id="OFmbv9e">
+                <source>description.guided_step_social_series_approve_picked</source>
+                <target>Kezdetben minden piszkozat be van jelölve: törölje azok jelölését, amelyeket piszkozatként szeretne megtartani, majd a „Kijelöltek jóváhagyása” a többit együtt jóváhagyja, mindegyiket a saját időpontjára. Az „Összes kijelölése” mindet bejelöli, vagy mindnek törli a jelölését.</target>
+            </trans-unit>
+            <trans-unit id="hdT6lTG">
+                <source>description.guided_step_social_series_delete</source>
+                <target>A „Sorozat törlése”, a sorozat oldalának tetején, megerősítés után törli a még ki nem ment bejegyzéseit, a már kimenteket pedig megtartja, sorozaton kívül.</target>
+            </trans-unit>
+            <trans-unit id="T.dB46C">
+                <source>description.guided_step_social_series_ended</source>
+                <target>A véget ért sorozat kikerül a futó sorozatok közül: a sorozat oldalán az összecsukott „Befejezett sorozatok” rész őrzi meg a befejezése dátumával, hogy újra átolvasható, meghosszabbítható vagy törölhető legyen.</target>
+            </trans-unit>
+            <trans-unit id="Sr07Dp3">
+                <source>description.guided_step_social_series_frequency</source>
+                <target>N naponta egy piszkozat (1 = minden nap, 2 = minden második nap, 7 = minden héten), a hét bizonyos napjain vagy minden hónapban, a választott időponttól kezdve.</target>
+            </trans-unit>
+            <trans-unit id="lAe7DDv">
+                <source>description.guided_step_social_series_generate</source>
+                <target>A piszkozatok létrejönnek, és a naptár az elsőnél nyílik meg: olvassa át őket, majd hagyja jóvá egyenként, vagy egyszerre mindet, bármelyikük paneljén a „Sorozat jóváhagyása” gombbal.</target>
+            </trans-unit>
+            <trans-unit id="3sBXLnS">
+                <source>description.guided_step_social_series_mode</source>
+                <target>Ugyanaz a szöveg mindegyikhez, az AI által egy útmutatás alapján írt szövegek, vagy a webhely következő tartalmai, mindegyik a saját szövegével.</target>
+            </trans-unit>
+            <trans-unit id="9.bO7zc">
+                <source>description.guided_step_social_series_open</source>
+                <target>A sorozat képernyője, amelyet a „Sorozat készítése” a naptárból is megnyit: hány piszkozat, mikortól, mely közösségi oldalakon.</target>
+            </trans-unit>
+            <trans-unit id="bP6r1Lp">
+                <source>description.guided_step_social_series_open_panel</source>
+                <target>Kattintson egy bejegyzés képére vagy címére: a naptár panelje a sorozat oldalán nyílik meg, a nyilaival az előző vagy a következő bejegyzésre léphet, a „Jóváhagyás” pedig azonnal megnyitja a következő átolvasandó piszkozatot. Ami itt módosul, azonnal látszik a kártyáján.</target>
+            </trans-unit>
+            <trans-unit id="YQtvut9">
+                <source>description.guided_step_social_series_prolong</source>
+                <target>E-mail figyelmeztet, ha a sorozat a végéhez közeledik. A „Sorozat meghosszabbítása”, a sorozat oldalának tetején („Sorozat megtekintése” az egyik bejegyzése paneljén) vagy egy bejegyzés képernyőjén, ugyanannyit hoz létre a folytatásaként, ugyanabban az ütemben – egy régebben véget ért sorozatnál a mai naptól, soha nem a múltban.</target>
+            </trans-unit>
+            <trans-unit id="1LrVmDy">
+                <source>description.guided_step_social_series_review</source>
+                <target>A „Sorozatok”, a naptár tetején, vagy a „Sorozat megtekintése”, az egyik bejegyzése paneljén, egymás mellett mutatja az összes közelgő bejegyzését: hagyja jóvá őket egyenként, jelöljön be egy közösségi oldalt a jelvényén, vagy törölje a jelölését, és egy kattintással játssza le a videót. A kép nélküli bejegyzés ezt jelzi. A szűrők szétválasztják a jóváhagyandókat és a jóváhagyottakat.</target>
+            </trans-unit>
+            <trans-unit id="i3T88kV">
+                <source>description.guided_step_social_share_buttons_anchor</source>
+                <target>Nem kötelező: egy rövid azonosító („megosztas”), hogy egy menüpont közvetlenül a sávra mutathasson. Horgony nélkül az oldal görgetésével továbbra is elérhető.</target>
+            </trans-unit>
+            <trans-unit id="qRGp6fm">
+                <source>description.guided_step_social_share_buttons_check</source>
+                <target>Nyisson meg egy tetszőleges közzétett oldalt: ott vannak a gombok, az imént megadott megjelenéssel. Ha a sávra mutat, egy gomb közvetlenül ide hozza vissza.</target>
+            </trans-unit>
+            <trans-unit id="XoOi0Jd">
+                <source>description.guided_step_social_share_buttons_display_intro</source>
+                <target>Az oldal megosztására hívó sor a gombok fölött: a szövege a webhelyé, itt csak a megjelenítése állítható be.</target>
+            </trans-unit>
+            <trans-unit id="dcxhtln">
+                <source>description.guided_step_social_share_buttons_edit</source>
+                <target>Hozza létre őket, ha még nem léteznek, egyébként nyissa meg: az egész webhelyhez csak egy készlet van.</target>
+            </trans-unit>
+            <trans-unit id="k0_UuQi">
+                <source>description.guided_step_social_share_buttons_fill</source>
+                <target>A közvetlenül alatta lévő előnézet minden módosításkor frissül, már mentés előtt is.</target>
+            </trans-unit>
+            <trans-unit id="XwJ3XNI">
+                <source>description.guided_step_social_share_buttons_networks</source>
+                <target>Jelölje be a kívántakat, és húzza őket a helyükre: a lista sorrendje a megjelenítés sorrendje.</target>
+            </trans-unit>
+            <trans-unit id="LxtX23p">
+                <source>description.guided_step_social_share_buttons_open</source>
+                <target>A megosztási gombok az oldalain jelennek meg: itt az állítható be, hogy melyek, és hogyan nézzenek ki. Ha egy figyelmeztetés szerint ki vannak kapcsolva, előbb kapcsolja vissza őket.</target>
+            </trans-unit>
+            <trans-unit id="bRoisnG">
+                <source>description.guided_step_social_share_buttons_shape</source>
+                <target>Széles, szögletes vagy kerek gomb: ettől függ, mennyi helyet foglalnak a gombok az oldalai alján.</target>
+            </trans-unit>
+            <trans-unit id="w9By57C">
+                <source>description.guided_step_social_slots_highlights</source>
+                <target>Nyissa le a „Kiemelt időszakok” részt, majd kattintson a „Kiemelt időszak hozzáadása” gombra. A kiemelt időszak egy fontos dátum, egyszeri vagy minden évben ismétlődő, a közzéteendő tartalommal együtt: a következő napok terve mindaddig jelzi, amíg nincs hozzá bejegyzés.</target>
+            </trans-unit>
+            <trans-unit id="H2E3UgN">
+                <source>description.guided_step_social_slots_instructions</source>
+                <target>Az útmutatás megmondja, mi megy ki az idősávban, honnan származik a tartalom, és hogyan készül: ezt érdemes újra elolvasni a hónap ütemezése előtt.</target>
+            </trans-unit>
+            <trans-unit id="Yaw_48M">
+                <source>description.guided_step_social_slots_new</source>
+                <target>Kattintson az „Új idősáv” gombra, majd adjon meg neki egy nevet, egy gyakoriságot (minden héten, minden második héten, havonta egyszer, sorszám szerint vagy rögzített napon) és egy negyedórára eső időpontot.</target>
+            </trans-unit>
+            <trans-unit id="sJEZ3fW">
+                <source>description.guided_step_social_slots_open</source>
+                <target>Minden idősáv a saját napja alatt, a saját időpontjánál áll; ha egy idősáv egy másikkal azonos percre esik, piros jelzést kap.</target>
+            </trans-unit>
+            <trans-unit id="lzMAB3p">
+                <source>description.guided_step_social_slots_relay</source>
+                <target>Egy idősáv áthelyezése után a „Piszkozatok visszaigazítása” a sorozat közelgő piszkozatait visszateszi az idősávjaira; a jóváhagyott bejegyzés a helyén marad.</target>
+            </trans-unit>
+            <trans-unit id="uUlopHU">
+                <source>description.guided_step_social_slots_series</source>
+                <target>Az idősávjaihoz kapcsolt sorozat ezeken hosszabbodik meg. Importált fájlhoz inkább adjon kulcsot az idősávnak: a fájl ezzel és a puszta dátummal hivatkozik rá.</target>
+            </trans-unit>
+            <trans-unit id="UmUOu7_">
+                <source>description.guided_step_social_tiktok_connect</source>
+                <target>Kattintson az „Összekapcsolás” gombra a „TikTok” csempén, majd engedélyezze a hozzáférést a posztoló fiókkal. A tokeneket és a fiók nevét a webhely maga menti.</target>
+            </trans-unit>
+            <trans-unit id="X4u3z5G">
+                <source>description.guided_step_social_tiktok_credentials</source>
+                <target>Keresse meg a listában a „social-tiktok-client-key” és a „social-tiktok-client-secret” kulcsot, és illessze be a Client key és a Client secret értékét, a sandboxéit, amíg az alkalmazást nem auditálták. A titkos kulcs csak a „Bizalmas adatok megjelenítése” gombbal látható. A tokenek és a fiók a következő lépésben magától kitöltődik.</target>
+            </trans-unit>
+            <trans-unit id="0Gnq4vD">
+                <source>description.guided_step_social_tiktok_options</source>
+                <target>A TikTok bejegyzésenként kéri a beállításait: a TikTokra kerülő bejegyzés képernyőjén a „TikTok-beállítások” blokk tartalmazza a fiókot, a videó láthatóságát, az engedélyezett interakciókat, a kereskedelmi tartalom feltüntetését és a hozzájárulást. Ezek nélkül a bejegyzés nem hagyható jóvá. A videónak az alkalmazásban ellenőrzött domainről kell elérhetőnek lennie.</target>
+            </trans-unit>
+            <trans-unit id="253geAg">
+                <source>description.guided_step_social_tiktok_prerequisites</source>
+                <target>Ez a rész a developers.tiktok.com webhelyen zajlik: hozzon létre egy alkalmazást a Login Kit és a Content Posting API termékkel (bekapcsolt közvetlen közzététellel), átirányítási címként adja meg a webhely címét, utána a „/social/tiktok/callback” résszel, és ellenőriztesse a webhely domainjét, ahonnan a TikTok a videókat letölti. Amíg a TikTok nem auditálta az alkalmazást, minden a sandboxában történik: a posztoló fiókot ott tesztfelhasználóként kell felvenni és priváttá tenni, a videói pedig privátak maradnak. Térjen vissza ide a kulccsal és a titkos kulccsal.</target>
+            </trans-unit>
+            <trans-unit id="2LBFP3E">
+                <source>description.guided_step_social_youtube_connect</source>
+                <target>Kattintson az „Összekapcsolás” gombra a „YouTube” csempén, válassza ki a csatornát birtokló fiókot (a márkacsatorna a Google listájában választható ki), majd engedélyezze a hozzáférést. A csempén ezután megjelenik a csatorna neve: ellenőrizze, hogy a megfelelő-e.</target>
+            </trans-unit>
+            <trans-unit id="WMePrm1">
+                <source>description.guided_step_social_youtube_credentials</source>
+                <target>Ha a Google Cégprofilhoz még nem tette meg, illessze be az ügyfél két értékét a „social-google-oauth-client-id” és a „social-google-oauth-client-secret” kulcshoz. Gyerekcsatornánál jelölje be a „social-youtube-made-for-kids” kulcsot. A token és a csatorna a következő lépésben magától kitöltődik.</target>
+            </trans-unit>
+            <trans-unit id="7jaXTbn">
+                <source>description.guided_step_social_youtube_prerequisites</source>
+                <target>Ez a rész a console.cloud.google.com webhelyen, a Google OAuth-ügyfél projektjében zajlik (a Google Cégprofiléban vagy egy újban): engedélyezze a „YouTube Data API v3” szolgáltatást, adja hozzá a youtube.upload, a youtube.readonly és a youtube.force-ssl hatókört a hozzájárulási képernyőhöz, és állítsa azt éles üzemre („In production”), majd az OAuth-ügyfélnél adja meg a webhely címét, utána a „/social/youtube/callback” résszel.</target>
+            </trans-unit>
+            <trans-unit id="yuPeBS_">
+                <source>description.social_drafts_due</source>
+                <target>A piszkozat nem megy ki: hagyja jóvá az időpontja előtt. Az első: „%title%” (%time%).</target>
+            </trans-unit>
+            <trans-unit id="SPQyqak">
+                <source>email.social_bluesky_reminder_body</source>
+                <target>A Bluesky mostantól olyan engedélyeket kér, amelyeket a webhely összekapcsolása nem kapott meg (például videók feltöltése): az ezeket igénylő bejegyzéseket elutasítja. Kattintson az „Újbóli összekapcsolás” gombra az „Összekapcsolt fiókok” képernyő Bluesky csempéjén, és fogadja el az új hozzájárulást:</target>
+            </trans-unit>
+            <trans-unit id="StIQtBJ">
+                <source>email.social_bluesky_reminder_subject</source>
+                <target>Kapcsolja össze újra a Blueskyt</target>
+            </trans-unit>
+            <trans-unit id="08Si0qd">
+                <source>email.social_comments_body</source>
+                <target>Új hozzászólások várnak válaszra. Egy hozzászólás címe megnyitja azt, hogy válaszolhasson rá vagy törölhesse, a gomb a bejegyzését nyitja meg:</target>
+            </trans-unit>
+            <trans-unit id="eJCBQmL">
+                <source>email.social_comments_quote</source>
+                <target>„%text%”</target>
+            </trans-unit>
+            <trans-unit id="9p8rLGp">
+                <source>email.social_comments_subject</source>
+                <target>%count% új hozzászólás a bejegyzéseinél</target>
+            </trans-unit>
+            <trans-unit id="D.UQAAl">
+                <source>email.social_comments_unread</source>
+                <target>A szöveg nem olvasható: kapcsolja össze újra ezt a közösségi oldalt az „Összekapcsolt fiókok” képernyőn, hogy itt idézni lehessen:</target>
+            </trans-unit>
+            <trans-unit id="h2bpfmG">
+                <source>email.social_drafts_reminder_body</source>
+                <target>Ezek a bejegyzések holnaputánig esedékesek, de a feltüntetett közösségi oldalakon még a jóváhagyására várnak: a piszkozat soha nem megy ki. Mindegyik linkje megnyitja a paneljét a naptárban:</target>
+            </trans-unit>
+            <trans-unit id="V15sv54">
+                <source>email.social_drafts_reminder_subject</source>
+                <target>%count% piszkozat vár jóváhagyásra holnaputánig</target>
+            </trans-unit>
+            <trans-unit id="jdGTNCS">
+                <source>email.social_instagram_refresh_failed_body</source>
+                <target>Az Instagram megtagadta a webhely hozzáférésének megújítását (%error%). A token lejárta után semmi sem kerül ki oda, amíg a fiókot újra össze nem kapcsolja az „Összekapcsolt fiókok” képernyőn:</target>
+            </trans-unit>
+            <trans-unit id="2Eb1h7d">
+                <source>email.social_instagram_refresh_failed_subject</source>
+                <target>Kapcsolja össze újra az Instagramot</target>
+            </trans-unit>
+            <trans-unit id="fcDzyeM">
+                <source>email.social_linkedin_reminder_body</source>
+                <target>A webhely LinkedIn-hozzáférése lejár (%date%). Ezután semmi sem kerül ki oda. Az „Összekapcsolt fiókok” képernyő LinkedIn csempéjén kattintson a „Profil összekapcsolása” vagy az „Oldal összekapcsolása” gombra, attól függően, hogy a webhely melyik fiókra posztol:</target>
+            </trans-unit>
+            <trans-unit id="D5AHhy9">
+                <source>email.social_linkedin_reminder_subject</source>
+                <target>Kapcsolja össze újra a LinkedInt (határidő: %date%)</target>
+            </trans-unit>
+            <trans-unit id="qmfkMYq">
+                <source>email.social_pinterest_refresh_failed_body</source>
+                <target>A Pinterest nem újította meg a webhely hozzáférését (%error%). Semmi sem kerül ki a Pinterestre, amíg a fiókot újra össze nem kapcsolja az „Összekapcsolt fiókok” képernyőn:</target>
+            </trans-unit>
+            <trans-unit id="Z4dMkeM">
+                <source>email.social_pinterest_refresh_failed_subject</source>
+                <target>Kapcsolja össze újra a Pinterestet</target>
+            </trans-unit>
+            <trans-unit id="Zcn3ppA">
+                <source>email.social_post_comment_failed</source>
+                <target>a bejegyzés megjelent, az első hozzászólását elutasították (%error%): csak a hozzászólást küldjük újra</target>
+            </trans-unit>
+            <trans-unit id="nVJ6Jbx">
+                <source>email.social_post_failed_body</source>
+                <target>Egy közösségi oldal a tervezett időpontban elutasította ezeket a bejegyzéseket. Nyissa meg a linket: ott látja az okot, és újraküldheti vagy előbb kijavíthatja a bejegyzést:</target>
+            </trans-unit>
+            <trans-unit id="fKPJ625">
+                <source>email.social_post_failed_subject</source>
+                <target>%count% bejegyzést elutasított egy közösségi oldal</target>
+            </trans-unit>
+            <trans-unit id="cEP13_X">
+                <source>email.social_post_reshare_failed</source>
+                <target>a bejegyzés megjelent, a saját profilján való megosztását elutasították (%error%): csak a megosztást küldjük újra</target>
+            </trans-unit>
+            <trans-unit id="VNA_ep4">
+                <source>email.social_post_story_failed</source>
+                <target>a bejegyzés megjelent, a történetét elutasították (%error%): csak a történetet küldjük újra</target>
+            </trans-unit>
+            <trans-unit id="fFRxt4W">
+                <source>email.social_series_ending_body</source>
+                <target>Ezek a sorozatok az utolsó bejegyzésükhöz érnek. Mindegyik linkje a sorozat oldalát nyitja meg, ahol a „Sorozat meghosszabbítása” ugyanazokkal a beállításokkal folytatja:</target>
+            </trans-unit>
+            <trans-unit id="cV8_CqX">
+                <source>email.social_series_ending_import</source>
+                <target>importált piszkozatok: készítse elő a következőket</target>
+            </trans-unit>
+            <trans-unit id="KWHHNzs">
+                <source>email.social_series_ending_subject</source>
+                <target>%count% bejegyzéssorozat hamarosan véget ér</target>
+            </trans-unit>
+            <trans-unit id="Coi_ugY">
+                <source>email.social_tiktok_refresh_failed_body</source>
+                <target>A TikTok nem újította meg a webhely hozzáférését (%error%). Semmi sem jelenik meg a TikTokon, amíg a fiókot újra össze nem kapcsolja az „Összekapcsolt fiókok” képernyőn:</target>
+            </trans-unit>
+            <trans-unit id="9z3Zlp2">
+                <source>email.social_tiktok_refresh_failed_subject</source>
+                <target>Kapcsolja össze újra a TikTokot</target>
+            </trans-unit>
+            <trans-unit id="0h0NDdA">
+                <source>flash.bluesky_connected</source>
+                <target>A Bluesky-fiók összekapcsolva.</target>
+            </trans-unit>
+            <trans-unit id="10Bz8lS">
+                <source>flash.bluesky_refused</source>
+                <target>A Bluesky összekapcsolása megszakadt: indítsa újra a vezérlőpultról.</target>
+            </trans-unit>
+            <trans-unit id="JaWFl_W">
+                <source>flash.bluesky_unreachable</source>
+                <target>A Bluesky szerverei nem érhetők el: próbálja újra később.</target>
+            </trans-unit>
+            <trans-unit id="4_w_WZC">
+                <source>flash.bluesky_wrong_host</source>
+                <target>A Bluesky csak arról a címről kapcsolható össze, amelyen a webhelyet ismeri: %url%</target>
+            </trans-unit>
+            <trans-unit id="AUZjEja">
+                <source>flash.instagram_connected</source>
+                <target>Az Instagram összekapcsolva a következő fiókkal: %name%.</target>
+            </trans-unit>
+            <trans-unit id="8TQgf3S">
+                <source>flash.instagram_not_configured</source>
+                <target>Előbb adja meg a konfigurációban az Instagram-alkalmazása azonosítóját és titkos kulcsát.</target>
+            </trans-unit>
+            <trans-unit id="Pcga9Dd">
+                <source>flash.instagram_refused</source>
+                <target>Az Instagram összekapcsolását elutasították vagy megszakították.</target>
+            </trans-unit>
+            <trans-unit id="ZAt717E">
+                <source>flash.linkedin_connected</source>
+                <target>%name% LinkedIn-profilja összekapcsolva, érvényesség vége: %date%.</target>
+            </trans-unit>
+            <trans-unit id="JwEE9Ar">
+                <source>flash.linkedin_no_page</source>
+                <target>%name% LinkedIn-fiókja egyetlen oldalt sem kezel: semmi sem változott.</target>
+            </trans-unit>
+            <trans-unit id="r5XMty8">
+                <source>flash.linkedin_not_configured</source>
+                <target>Előbb adja meg a konfigurációban a LinkedIn-alkalmazása azonosítóját és titkos kulcsát.</target>
+            </trans-unit>
+            <trans-unit id="O5Ratfy">
+                <source>flash.linkedin_page_connected</source>
+                <target>%name% LinkedIn-oldala összekapcsolva, érvényesség vége: %date%.</target>
+            </trans-unit>
+            <trans-unit id="8bBT9e3">
+                <source>flash.linkedin_page_invalid</source>
+                <target>Ezt a választást nem sikerült menteni: töltse újra az oldalt, és válasszon újra.</target>
+            </trans-unit>
+            <trans-unit id="kYVRLNI">
+                <source>flash.linkedin_refused</source>
+                <target>A LinkedIn összekapcsolását elutasították vagy megszakították.</target>
+            </trans-unit>
+            <trans-unit id="yx.oG_O">
+                <source>flash.linkedin_wrong_app</source>
+                <target>A beállított LinkedIn-alkalmazás nem engedi ezt a fajta összekapcsolást: használja a másik gombot vagy az ehhez szánt alkalmazást.</target>
+            </trans-unit>
+            <trans-unit id="iOFL8AK">
+                <source>flash.meta_connected</source>
+                <target>A Facebook-oldal és az Instagram-fiók összekapcsolva.</target>
+            </trans-unit>
+            <trans-unit id="YHOn7V4">
+                <source>flash.meta_connected_without_instagram</source>
+                <target>A Facebook-oldal összekapcsolva. Ehhez az oldalhoz nem tartozik professzionális Instagram-fiók.</target>
+            </trans-unit>
+            <trans-unit id="im1osly">
+                <source>flash.meta_not_configured</source>
+                <target>Előbb adja meg a konfigurációban a Meta-alkalmazása azonosítóját és titkos kulcsát.</target>
+            </trans-unit>
+            <trans-unit id="VUEJdjL">
+                <source>flash.meta_page_invalid</source>
+                <target>Ezt a választást nem sikerült menteni: töltse újra az oldalt, és válasszon újra.</target>
+            </trans-unit>
+            <trans-unit id="XAjNZmW">
+                <source>flash.meta_refused</source>
+                <target>A Meta összekapcsolását elutasították vagy megszakították.</target>
+            </trans-unit>
+            <trans-unit id="UFJQCAs">
+                <source>flash.pinterest_board_invalid</source>
+                <target>Ezt a táblát nem sikerült kiválasztani: töltse újra az oldalt, és próbálja újra.</target>
+            </trans-unit>
+            <trans-unit id="MMzQZm4">
+                <source>flash.pinterest_board_picked</source>
+                <target>A pinek ebbe a táblába kerülnek: „%name%”.</target>
+            </trans-unit>
+            <trans-unit id="jiRwSLU">
+                <source>flash.pinterest_connected</source>
+                <target>A Pinterest összekapcsolva a következő fiókkal: %name%.</target>
+            </trans-unit>
+            <trans-unit id="R3wxs8E">
+                <source>flash.pinterest_no_board</source>
+                <target>Ennek a Pinterest-fióknak nincs nyilvános táblája: hozzon létre egyet a Pinteresten, majd válassza ki itt.</target>
+            </trans-unit>
+            <trans-unit id="aKOIwUl">
+                <source>flash.pinterest_not_configured</source>
+                <target>Előbb adja meg a konfigurációban a Pinterest-alkalmazása azonosítóját és titkos kulcsát.</target>
+            </trans-unit>
+            <trans-unit id="SEFk2aH">
+                <source>flash.pinterest_refused</source>
+                <target>A Pinterest összekapcsolását elutasították vagy megszakították.</target>
+            </trans-unit>
+            <trans-unit id="sgZ4.jB">
+                <source>flash.social_calendar_feed_created</source>
+                <target>Új feliratkozási cím készült: a régi már nem működik.</target>
+            </trans-unit>
+            <trans-unit id="iZFVnLR">
+                <source>flash.social_content_changed</source>
+                <target>A bejegyzés mostantól másik tartalomhoz tartozik, a régi újra szabad.</target>
+            </trans-unit>
+            <trans-unit id="XKmpGCm">
+                <source>flash.social_content_unchanged</source>
+                <target>Nincs más szabad tartalom: a bejegyzés megtartja a sajátját.</target>
+            </trans-unit>
+            <trans-unit id="j31Wjl1">
+                <source>flash.social_highlight_deleted</source>
+                <target>A kiemelt időszak törölve.</target>
+            </trans-unit>
+            <trans-unit id="dGPaQBa">
+                <source>flash.social_highlight_saved</source>
+                <target>A kiemelt időszak mentve.</target>
+            </trans-unit>
+            <trans-unit id="IAy1Rxc">
+                <source>flash.social_media_picked</source>
+                <target>%count% médiafájl hozzáadva.</target>
+            </trans-unit>
+            <trans-unit id="87Pcbcr">
+                <source>flash.social_post_draft</source>
+                <target>Előkészítve itt: %network%. Átolvasásra vár.</target>
+            </trans-unit>
+            <trans-unit id="k5cHJcN">
+                <source>flash.social_post_failed</source>
+                <target>%network%: a bejegyzést elutasították: %error%</target>
+            </trans-unit>
+            <trans-unit id="oa5njhM">
+                <source>flash.social_post_gone_out</source>
+                <target>Ez a bejegyzés már megjelent: megmarad annak nyomaként, amit elküldött.</target>
+            </trans-unit>
+            <trans-unit id="14WGC.k">
+                <source>flash.social_post_nothing</source>
+                <target>Nincs mit előkészíteni: nincs beállított közösségi oldal, vagy elfogyott a közzétehető tartalom.</target>
+            </trans-unit>
+            <trans-unit id="WiyMFq7">
+                <source>flash.social_post_published</source>
+                <target>Közzétéve itt: %network%.</target>
+            </trans-unit>
+            <trans-unit id="CfxlZSK">
+                <source>flash.social_post_publishing</source>
+                <target>Ennek a bejegyzésnek a küldése már folyamatban van: várja meg, amíg befejeződik.</target>
+            </trans-unit>
+            <trans-unit id="1ZZu95h">
+                <source>flash.social_series_delete_sending</source>
+                <target>A sorozat egyik bejegyzésének küldése folyamatban van: próbálja újra egy pillanat múlva.</target>
+            </trans-unit>
+            <trans-unit id="rf6o3Oc">
+                <source>flash.social_series_deleted</source>
+                <target>„%title%” sorozat törölve: %cancelled% bejegyzés visszavonva, %kept% megtartva.</target>
+            </trans-unit>
+            <trans-unit id="BmODYyf">
+                <source>flash.social_series_generated</source>
+                <target>%count% piszkozat elkészült, átolvasásra és jóváhagyásra vár.</target>
+            </trans-unit>
+            <trans-unit id="wGkF9zA">
+                <source>flash.social_series_none</source>
+                <target>Nincs futó sorozat: hozzon létre egyet a „Sorozat készítése” gombbal.</target>
+            </trans-unit>
+            <trans-unit id="sHVtxBx">
+                <source>flash.social_series_skipped</source>
+                <target>Kihagyott idősávok, mert már foglalja őket egy másik bejegyzés: %moments%.</target>
+            </trans-unit>
+            <trans-unit id="zXemgpG">
+                <source>flash.social_slot_deleted</source>
+                <target>Az idősáv törölve.</target>
+            </trans-unit>
+            <trans-unit id="Dwd77pE">
+                <source>flash.social_slot_relayed</source>
+                <target>%count% piszkozat visszakerült a sorozat idősávjaiba.</target>
+            </trans-unit>
+            <trans-unit id="RH00bQq">
+                <source>flash.social_slot_saved</source>
+                <target>Az idősáv mentve.</target>
+            </trans-unit>
+            <trans-unit id="K4CZlG4">
+                <source>flash.tiktok_connected</source>
+                <target>A TikTok összekapcsolva a következő fiókkal: %name%.</target>
+            </trans-unit>
+            <trans-unit id="D4sXXDX">
+                <source>flash.tiktok_not_configured</source>
+                <target>Előbb adja meg a konfigurációban a TikTok-alkalmazása kulcsát és titkos kulcsát.</target>
+            </trans-unit>
+            <trans-unit id="a4J.l97">
+                <source>flash.tiktok_refused</source>
+                <target>A TikTok összekapcsolását elutasították vagy megszakították.</target>
+            </trans-unit>
+            <trans-unit id="cjgig6f">
+                <source>flash.youtube_connected</source>
+                <target>„%name%” YouTube-csatorna összekapcsolva.</target>
+            </trans-unit>
+            <trans-unit id="zdX6Mym">
+                <source>flash.youtube_not_configured</source>
+                <target>Előbb adja meg a konfigurációban a Google OAuth-kliens azonosítóját és titkos kulcsát.</target>
+            </trans-unit>
+            <trans-unit id="CQahOw1">
+                <source>flash.youtube_refused</source>
+                <target>A YouTube összekapcsolását elutasították vagy megszakították.</target>
+            </trans-unit>
+            <trans-unit id="r8RnTTk">
+                <source>help.social_calendar_drop</source>
+                <target>A bejegyzés médiafájljai után kerülnek be. JPEG, PNG, WebP, GIF, MP4 vagy MOV.</target>
+            </trans-unit>
+            <trans-unit id="MtGVTQR">
+                <source>help.social_calendar_feed</source>
+                <target>Másolja be ezt a címet a naptáralkalmazásába: Evolution: Új, majd „A weben” naptár; Google Naptár: Más naptárak, majd „URL-címről” (ezután Androidon is látható); Outlook: Naptár hozzáadása, majd „Feliratkozás az internetről”. Csak olvasható, a naptáralkalmazás a saját ütemében frissíti. Tartsa titokban: a megújítása érvényteleníti a régit. Több webhely közös naptárához illessze be mindegyik címét az őket összefogó webhely „Naptár: megosztott webhelyek” beállításába.</target>
+            </trans-unit>
+            <trans-unit id="hs5kZPn">
+                <source>help.social_calendar_feed_none</source>
+                <target>Hozzon létre egy titkos címet, hogy a bejegyzéseket a naptáralkalmazásában is lássa, csak olvasható módon.</target>
+            </trans-unit>
+            <trans-unit id="8ZHKXrI">
+                <source>help.social_calendar_medias</source>
+                <target>A sorrend módosításához húzza az egyik médiafájlt a másikra.</target>
+            </trans-unit>
+            <trans-unit id="ab2SmZ5">
+                <source>help.social_calendar_plan</source>
+                <target>Válassza ki a dátumot és az időpontot (negyedórás pontossággal), majd kattintson az Átütemezés gombra.</target>
+            </trans-unit>
+            <trans-unit id="g2.GYCB">
+                <source>help.social_highlight_instructions</source>
+                <target>Mit kell aznap közzétenni, mely közösségi oldalakon és milyen tartalom alapján.</target>
+            </trans-unit>
+            <trans-unit id="DK6lXje">
+                <source>help.social_media_network</source>
+                <target>Csak ennek a közösségi oldalnak szól: itt felváltja az összes oldalnak szánt médiafájlokat; a többi közösségi oldal nem kapja meg.</target>
+            </trans-unit>
+            <trans-unit id="TRKXywk">
+                <source>help.social_media_reference</source>
+                <target>A webhely saját fájlja (médiatár, galéria): ott módosítható, ahol tárolva van, és a bejegyzéssel együtt soha nem törlődik.</target>
+            </trans-unit>
+            <trans-unit id="pIwpMTT">
+                <source>help.social_post_comment</source>
+                <target>Közvetlenül a bejegyzés után jelenik meg, az Ön nevében. Ha kitölti, a bejegyzés linkkártya nélkül megy ki: írja ide a linket egy rövid mondat után.</target>
+            </trans-unit>
+            <trans-unit id="eLp064i">
+                <source>help.social_post_locale</source>
+                <target>A bejegyzés nyelve. A Bluesky ehhez a nyelvhez sorolja be; üresen hagyva a webhely nyelve érvényes.</target>
+            </trans-unit>
+            <trans-unit id="MzBnBYd">
+                <source>help.social_post_medias</source>
+                <target>Abban a sorrendben, ahogyan kimennek. A fényképeket JPEG formátumban tároljuk, mert ez az egyetlen, amelyet minden közösségi oldal elfogad. A „Hozzáadás a webhelyről” a médiatárból vesz át fényképet vagy videót, illetve a galériából, ha a webhelynek van ilyen. Ha nincs se fénykép, se videó, a tartalomból előkészített bejegyzés a tartalom képével megy ki. Mentéskor minden bejelölt közösségi oldal szabályait ellenőrizzük, és a jóváhagyás nem lehetséges, amíg valamelyik nem fogadja el a médiafájlokat. Az egyetlen közösségi oldalnak szánt médiafájl ott felváltja a többit: az egyiknek egyetlen kép, a másiknak képsorozat.</target>
+            </trans-unit>
+            <trans-unit id="6dpEFVs">
+                <source>help.social_post_planned_at</source>
+                <target>Az a dátum és időpont, amikor a bejegyzés jóváhagyás után kimegy, negyedórás pontossággal.</target>
+            </trans-unit>
+            <trans-unit id="SXWNZZj">
+                <source>help.social_post_reshare</source>
+                <target>A bejegyzés az oldalon jelenik meg, majd ezzel a szöveggel megosztjuk a saját profilján is. Üresen hagyva nincs megosztás.</target>
+            </trans-unit>
+            <trans-unit id="PoY.WA0">
+                <source>help.social_post_send_on</source>
+                <target>Törölje egy közösségi oldal jelölését, ha ott nem szeretné közzétenni ezt a bejegyzést; jelöljön be egyet, hogy szöveg készüljön hozzá, amely a következő megnyitáskor jelenik meg. A szürke közösségi oldal nincs összekapcsolva: lásd az „Összekapcsolt fiókok” képernyőt.</target>
+            </trans-unit>
+            <trans-unit id="UvEM6_l">
+                <source>help.social_post_story</source>
+                <target>Közvetlenül a bejegyzés után történetként is megjelenik, 24 órán át látható, a bejegyzésre mutató link nélkül, mert ezt az API nem engedi: a videójával, ha van (álló, legfeljebb 60 mp), különben az első képével vagy a tartalom képével, 9:16 arányban (1080 × 1920), a webhely hátterén, a címével és a webhely nevével a téma betűtípusaival. A webhely alapértelmezett képe nem megy ki történetként, a képernyőt már kitöltő képen pedig ezek a szövegek egy sávban jelennek meg.</target>
+            </trans-unit>
+            <trans-unit id="BPzQBuz">
+                <source>help.social_post_text</source>
+                <target>A bejegyzés szövege, amelyet Donovan átfogalmazhat vagy lefordíthat. Minden közösségi oldal a saját hosszára vágott másolatot kap, amely utána oldalanként szerkeszthető; ha ezt a szöveget módosítja, mindegyik újraíródik.</target>
+            </trans-unit>
+            <trans-unit id="6EH5xQL">
+                <source>help.social_series_interval</source>
+                <target>Napokban, az „N naponta” beállításhoz: 1 minden nap, 2 minden második nap, 7 minden héten.</target>
+            </trans-unit>
+            <trans-unit id="OixUWN1">
+                <source>help.social_series_media</source>
+                <target>Nem kötelező: az itt írt összes bejegyzéshez csatoljuk, csak egyszer tároljuk, és a bejelölt tartalmak fényképeit váltja fel.</target>
+            </trans-unit>
+            <trans-unit id="a1xocww">
+                <source>help.social_series_sources</source>
+                <target>A webhely tartalmai esetén, ha semmi sincs bejelölve, mindegyik sorra kerül. Szöveggel vagy AI-jal minden bejegyzés véletlenszerűen kap egy fényképet a bejelöltek közül, amely a közzétételig le van foglalva számára, és az adatlapján módosítható. A dátumhoz kötött tartalom csak azon a napon jelenik meg, a tartalom nélküli nap kimarad. A kép nélküli tartalom is kimarad, kivéve, ha a sorozat saját médiafájlt ad meg.</target>
+            </trans-unit>
+            <trans-unit id="J69dshv">
+                <source>help.social_series_story</source>
+                <target>A sorozat és a meghosszabbításai minden bejegyzése történetként is megjelenik a Facebookon és az Instagramon: a videójával, annak hiányában a képével.</target>
+            </trans-unit>
+            <trans-unit id="4h1xjIz">
+                <source>help.social_series_text</source>
+                <target>Az egyes bejegyzések szövege, vagy AI esetén az, amiről szólnak: az AI mindegyikhez más változatot ír, a legrövidebb bejelölt közösségi oldal hosszához igazítva. A webhely tartalmaihoz nem szükséges.</target>
+            </trans-unit>
+            <trans-unit id="ID5.WEL">
+                <source>help.social_slot_instructions</source>
+                <target>Mi megy ki ebben az idősávban, honnan származik a tartalom, és hogyan készül.</target>
+            </trans-unit>
+            <trans-unit id="pg.lFOS">
+                <source>help.social_slot_key</source>
+                <target>Az importált fájlban szereplő név ("slot"), kisbetűkkel, számokkal és kötőjelekkel.</target>
+            </trans-unit>
+            <trans-unit id="4akQ51G">
+                <source>help.social_slot_month_day</source>
+                <target>A „Havonta egyszer, rögzített napon” beállításhoz: ha a hónap rövidebb, az utolsó napja.</target>
+            </trans-unit>
+            <trans-unit id="Vo194QS">
+                <source>help.social_slot_rank</source>
+                <target>A „Havonta egyszer, sorszám szerint” beállításhoz: a kiválasztott nap 1., 2., 3., 4. vagy utolsó előfordulása a hónapban.</target>
+            </trans-unit>
+            <trans-unit id="gkhKT6j">
+                <source>help.social_slot_series</source>
+                <target>A sorozat az idősávjaiban folytatódik, nem az utolsó bejegyzésének időpontjában.</target>
+            </trans-unit>
+            <trans-unit id="DJg9Zl7">
+                <source>help.social_slot_starts_on</source>
+                <target>A „Minden második héten” beállításhoz: az első olyan hét egyik napja, amelyre az idősáv esik.</target>
+            </trans-unit>
+            <trans-unit id="cp157Z.">
+                <source>help.social_slot_weekday</source>
+                <target>A hónap rögzített napja esetén nem használatos.</target>
+            </trans-unit>
+            <trans-unit id="I8AKzzK">
+                <source>help.social_tiktok_account</source>
+                <target>Közzététel a következő TikTok-fiókban: %name%.</target>
+            </trans-unit>
+            <trans-unit id="A798mEK">
+                <source>help.social_tiktok_brand_content</source>
+                <target>Egy másik márkát vagy harmadik felet népszerűsít. A videó „Fizetett partnerség” címkét kap, és nem lehet privát: szükség esetén „Mindenki” láthatóságra vált.</target>
+            </trans-unit>
+            <trans-unit id="Chxpur_">
+                <source>help.social_tiktok_brand_organic</source>
+                <target>Saját magát vagy a saját vállalkozását népszerűsíti. A videó „Promóciós tartalom” címkét kap.</target>
+            </trans-unit>
+            <trans-unit id="aPHYhn1">
+                <source>help.social_tiktok_commercial</source>
+                <target>Adja meg, hogy ez a videó Önt, harmadik felet vagy mindkettőt népszerűsíti-e.</target>
+            </trans-unit>
+            <trans-unit id="Z23.ypc">
+                <source>help.social_tiktok_interaction_disabled</source>
+                <target>Kikapcsolva a TikTok-fiók beállításaiban.</target>
+            </trans-unit>
+            <trans-unit id="Em2VFga">
+                <source>help.social_tiktok_processing</source>
+                <target>A küldés után a TikTok néhány percig feldolgozza a videót: lehet, hogy nem jelenik meg azonnal a profilon.</target>
+            </trans-unit>
+            <trans-unit id="eqiNMyu">
+                <source>help.social_youtube_kids</source>
+                <target>„Nem”, ha a videó a szülőknek szól (alkalmazás, könyvek, kulisszák mögött): megmaradnak a hozzászólások és az értesítések. A gyermekeknek szóló videónál az „Igen” kötelező, ezt a YouTube írja elő.</target>
+            </trans-unit>
+            <trans-unit id="PmT6SQr">
+                <source>label.anchor</source>
+                <target>Horgony</target>
+            </trans-unit>
+            <trans-unit id="ufovuez">
+                <source>label.anchor_help</source>
+                <target>Rövid azonosító, amellyel egy menüpont erre a sávra mutathat (pl. „megosztas”). Horgony nélkül a sáv nem érhető el menüből.</target>
+            </trans-unit>
+            <trans-unit id="tKFuD86">
+                <source>label.category_navigation</source>
+                <target>Navigáció</target>
+            </trans-unit>
+            <trans-unit id="h7bW5vi">
+                <source>label.connection_connect</source>
+                <target>Összekapcsolás</target>
+            </trans-unit>
+            <trans-unit id="gzBt7O4">
+                <source>label.connection_connect_page</source>
+                <target>Oldal összekapcsolása</target>
+            </trans-unit>
+            <trans-unit id="DBPgQhx">
+                <source>label.connection_connect_profile</source>
+                <target>Profil összekapcsolása</target>
+            </trans-unit>
+            <trans-unit id="aIBoIFC">
+                <source>label.connection_connected</source>
+                <target>Összekapcsolva</target>
+            </trans-unit>
+            <trans-unit id="vlvWStb">
+                <source>label.connection_expires</source>
+                <target>Érvényesség vége: %date%.</target>
+            </trans-unit>
+            <trans-unit id="eYUcNRk">
+                <source>label.connection_instagram_missing</source>
+                <target>A Facebook-oldalhoz nem tartozik professzionális Instagram-fiók: a bejegyzések csak a Facebookon jelennek meg.</target>
+            </trans-unit>
+            <trans-unit id="UxBN9pJ">
+                <source>label.connection_not_configured</source>
+                <target>Beállítandó alkalmazás</target>
+            </trans-unit>
+            <trans-unit id="ovlfB2H">
+                <source>label.connection_not_connected</source>
+                <target>Nincs összekapcsolva</target>
+            </trans-unit>
+            <trans-unit id="JOD96Pj">
+                <source>label.connection_pinterest_board_missing</source>
+                <target>Nincs kiválasztott tábla: amíg nincs, semmi sem kerül ki.</target>
+            </trans-unit>
+            <trans-unit id="B8XG1pX">
+                <source>label.connection_reconnect</source>
+                <target>Újbóli összekapcsolás</target>
+            </trans-unit>
+            <trans-unit id="bc8ME_G">
+                <source>label.connection_scope_outdated</source>
+                <target>Az összekapcsolás a jelenlegi engedélyek előtt készült (videók is): kapcsolja össze újra, hogy minden megjelenhessen ott.</target>
+            </trans-unit>
+            <trans-unit id="JQ_3soN">
+                <source>label.connection_wrong_host</source>
+                <target>A Bluesky csak a címéről ismeri a webhelyet: az összekapcsolást innen végezze el: %url%</target>
+            </trans-unit>
+            <trans-unit id="QVohPpC">
+                <source>label.copy_link</source>
+                <target>Link másolása</target>
+            </trans-unit>
+            <trans-unit id="cnGpTz.">
+                <source>label.display_label</source>
+                <target>Felirat megjelenítése</target>
+            </trans-unit>
+            <trans-unit id="rw_F3pR">
+                <source>label.display_share_intro</source>
+                <target>Meghívó szöveg megjelenítése</target>
+            </trans-unit>
+            <trans-unit id="K89VtQk">
+                <source>label.display_share_intro_help</source>
+                <target>A gombok fölött megjelenő sor – lásd az alábbi előnézetet.</target>
+            </trans-unit>
+            <trans-unit id="ShygsJr">
+                <source>label.fill</source>
+                <target>Kitöltés</target>
+            </trans-unit>
+            <trans-unit id="5qL7rY1">
+                <source>label.fill_help</source>
+                <target>Az „Átlátszó” stílusnak nincs saját színe: csak a --social-share-background változóval színezett sávon látható</target>
+            </trans-unit>
+            <trans-unit id="aCKBcFm">
+                <source>label.fill_minimal</source>
+                <target>Minimalista</target>
+            </trans-unit>
+            <trans-unit id="qgzorvj">
+                <source>label.fill_outline</source>
+                <target>Körvonal</target>
+            </trans-unit>
+            <trans-unit id="jF.QrcU">
+                <source>label.fill_solid</source>
+                <target>Márkaszín</target>
+            </trans-unit>
+            <trans-unit id="p42povi">
+                <source>label.fill_transparent</source>
+                <target>Átlátszó</target>
+            </trans-unit>
+            <trans-unit id="2Lwfwsw">
+                <source>label.gallery_showcase_google_reviews</source>
+                <target>Google-vélemények</target>
+            </trans-unit>
+            <trans-unit id="EtUmQgH">
+                <source>label.gallery_showcase_google_reviews_description</source>
+                <target>A Google Cégprofil véleményei lapozható sávban, az átlagértékelésükkel és a forrásukkal.</target>
+            </trans-unit>
+            <trans-unit id="hZcDv5c">
+                <source>label.gallery_showcase_google_reviews_sample_1</source>
+                <target>Kedves fogadtatás és gondos munka, habozás nélkül ajánlom.</target>
+            </trans-unit>
+            <trans-unit id="4rcDWYJ">
+                <source>label.gallery_showcase_google_reviews_sample_2</source>
+                <target>Gyors, egyértelmű az árakban, és az eredmény tökéletes.</target>
+            </trans-unit>
+            <trans-unit id="BZjPMO7">
+                <source>label.gallery_showcase_google_reviews_sample_3</source>
+                <target>Nagyon jó szolgáltatás, az időpontra kicsit várni kell.</target>
+            </trans-unit>
+            <trans-unit id="iWUyO.e">
+                <source>label.gallery_showcase_google_reviews_sample_4</source>
+                <target>Mindig jó tanácsot adnak, csukott szemmel is visszatérünk.</target>
+            </trans-unit>
+            <trans-unit id="QI77jSF">
+                <source>label.gallery_showcase_share_buttons</source>
+                <target>Megosztási gombok</target>
+            </trans-unit>
+            <trans-unit id="1oW5S0c">
+                <source>label.gallery_showcase_share_buttons_description</source>
+                <target>A megosztási gombok elérhető stílusai.</target>
+            </trans-unit>
+            <trans-unit id="nhQVvug">
+                <source>label.gallery_showcase_social_links</source>
+                <target>Közösségi oldalak</target>
+            </trans-unit>
+            <trans-unit id="nECqDP1">
+                <source>label.gallery_showcase_social_links_description</source>
+                <target>A közösségi oldalakra mutató linkek elérhető stílusai.</target>
+            </trans-unit>
+            <trans-unit id="uPwqG0b">
+                <source>label.google_reviews_average</source>
+                <target>Átlagértékelés: %average% / 5, %count% vélemény alapján</target>
+            </trans-unit>
+            <trans-unit id="RfNflLq">
+                <source>label.google_reviews_count</source>
+                <target>%count% vélemény</target>
+            </trans-unit>
+            <trans-unit id="sFFqrHJ">
+                <source>label.google_reviews_duration</source>
+                <target>Két görgetés közötti idő (másodperc)</target>
+            </trans-unit>
+            <trans-unit id=".Q7GrOI">
+                <source>label.google_reviews_duration_help</source>
+                <target>A 0 érték kézi görgetést jelent, a nyilakkal.</target>
+            </trans-unit>
+            <trans-unit id="IhVUFIX">
+                <source>label.google_reviews_limit</source>
+                <target>Vélemények száma</target>
+            </trans-unit>
+            <trans-unit id=".Qlrbbe">
+                <source>label.google_reviews_limit_help</source>
+                <target>A legfrissebbek elöl. Üresen hagyva minden megjelenített vélemény látható.</target>
+            </trans-unit>
+            <trans-unit id="qSa3Ka2">
+                <source>label.google_reviews_see_all</source>
+                <target>Összes vélemény megtekintése a Google-on</target>
+            </trans-unit>
+            <trans-unit id="1zdyp5b">
+                <source>label.google_reviews_slider</source>
+                <target>Google-vélemények</target>
+            </trans-unit>
+            <trans-unit id="REMQqyu">
+                <source>label.google_reviews_source</source>
+                <target>A vélemények a Google Cégprofilunkból származnak.</target>
+            </trans-unit>
+            <trans-unit id="wgImOkz">
+                <source>label.google_reviews_title</source>
+                <target>Cím</target>
+            </trans-unit>
+            <trans-unit id="tf7xOaW">
+                <source>label.guided_project_social_bluesky_connect</source>
+                <target>Bluesky-fiók összekapcsolása</target>
+            </trans-unit>
+            <trans-unit id="4Y81vK8">
+                <source>label.guided_project_social_calendar</source>
+                <target>Bejegyzések ütemezése a naptárban</target>
+            </trans-unit>
+            <trans-unit id="lSKhzC_">
+                <source>label.guided_project_social_comments_alert</source>
+                <target>Értesítés a hozzászólásokról</target>
+            </trans-unit>
+            <trans-unit id="viNLaDg">
+                <source>label.guided_project_social_google_connect</source>
+                <target>A vállalkozás Google Cégprofiljának összekapcsolása</target>
+            </trans-unit>
+            <trans-unit id="9gMwOTb">
+                <source>label.guided_project_social_google_reviews</source>
+                <target>Google-vélemények megtekintése és megjelenítése</target>
+            </trans-unit>
+            <trans-unit id="VIajr34">
+                <source>label.guided_project_social_instagram_connect</source>
+                <target>Instagram összekapcsolása oldal nélkül</target>
+            </trans-unit>
+            <trans-unit id="M.lArB1">
+                <source>label.guided_project_social_linkedin_connect</source>
+                <target>LinkedIn összekapcsolása</target>
+            </trans-unit>
+            <trans-unit id="__S_HiT">
+                <source>label.guided_project_social_links</source>
+                <target>Közösségi oldalakra mutató linkek elhelyezése</target>
+            </trans-unit>
+            <trans-unit id="vmn9fNr">
+                <source>label.guided_project_social_meta_connect</source>
+                <target>Facebook-oldal és Instagram összekapcsolása</target>
+            </trans-unit>
+            <trans-unit id="gd7_sA.">
+                <source>label.guided_project_social_pinterest_connect</source>
+                <target>Pinterest összekapcsolása</target>
+            </trans-unit>
+            <trans-unit id="Wh.sgxE">
+                <source>label.guided_project_social_posts</source>
+                <target>Átolvasás és közzététel a közösségi oldalakon</target>
+            </trans-unit>
+            <trans-unit id="xnZAeX8">
+                <source>label.guided_project_social_series</source>
+                <target>Bejegyzéssorozat készítése</target>
+            </trans-unit>
+            <trans-unit id="QAWYjtj">
+                <source>label.guided_project_social_share_buttons</source>
+                <target>Megosztási gombok beállítása</target>
+            </trans-unit>
+            <trans-unit id="FWLJ19H">
+                <source>label.guided_project_social_slots</source>
+                <target>Kommunikációs terv vezetése</target>
+            </trans-unit>
+            <trans-unit id="K_sxbNO">
+                <source>label.guided_project_social_tiktok_connect</source>
+                <target>TikTok összekapcsolása</target>
+            </trans-unit>
+            <trans-unit id="iENBvgq">
+                <source>label.guided_project_social_youtube_connect</source>
+                <target>YouTube-csatorna összekapcsolása</target>
+            </trans-unit>
+            <trans-unit id="FCqhtF4">
+                <source>label.guided_step_social_bluesky_connect</source>
+                <target>Összekapcsolás indítása</target>
+            </trans-unit>
+            <trans-unit id="WAKi3s4">
+                <source>label.guided_step_social_bluesky_handle</source>
+                <target>Fiók megadása</target>
+            </trans-unit>
+            <trans-unit id="AU4DMuj">
+                <source>label.guided_step_social_bluesky_outdated</source>
+                <target>Újbóli összekapcsolás szükség esetén</target>
+            </trans-unit>
+            <trans-unit id="lfXvHb6">
+                <source>label.guided_step_social_calendar_drafts</source>
+                <target>Minden jóváhagyása egyszerre</target>
+            </trans-unit>
+            <trans-unit id="TL21sYA">
+                <source>label.guided_step_social_calendar_feed</source>
+                <target>Feliratkozás naptáralkalmazásból</target>
+            </trans-unit>
+            <trans-unit id="CF6D8_T">
+                <source>label.guided_step_social_calendar_move</source>
+                <target>Bejegyzés áthelyezése</target>
+            </trans-unit>
+            <trans-unit id="vTQDiCm">
+                <source>label.guided_step_social_calendar_networks</source>
+                <target>Közösségi oldalak kiválasztása</target>
+            </trans-unit>
+            <trans-unit id="k.rSJli">
+                <source>label.guided_step_social_calendar_new</source>
+                <target>Bejegyzés írása</target>
+            </trans-unit>
+            <trans-unit id="a8cneSW">
+                <source>label.guided_step_social_calendar_open</source>
+                <target>Naptár megnyitása</target>
+            </trans-unit>
+            <trans-unit id="9fHDZ.c">
+                <source>label.guided_step_social_calendar_panel</source>
+                <target>Bejegyzés megnyitása</target>
+            </trans-unit>
+            <trans-unit id="7.d72qh">
+                <source>label.guided_step_social_calendar_texts</source>
+                <target>Szövegek javítása</target>
+            </trans-unit>
+            <trans-unit id="cDFiImd">
+                <source>label.guided_step_social_comments_days</source>
+                <target>Figyelési időtartam beállítása</target>
+            </trans-unit>
+            <trans-unit id="VxEP_J1">
+                <source>label.guided_step_social_comments_email</source>
+                <target>E-mail elolvasása</target>
+            </trans-unit>
+            <trans-unit id="tVdTpfQ">
+                <source>label.guided_step_social_connections_open</source>
+                <target>Összekapcsolt fiókok megnyitása</target>
+            </trans-unit>
+            <trans-unit id="WWlxIlv">
+                <source>label.guided_step_social_google_connect</source>
+                <target>Összekapcsolás indítása</target>
+            </trans-unit>
+            <trans-unit id="mAuOzTf">
+                <source>label.guided_step_social_google_credentials</source>
+                <target>A két OAuth-kulcs megadása</target>
+            </trans-unit>
+            <trans-unit id="jO4qa1.">
+                <source>label.guided_step_social_google_display</source>
+                <target>Vélemények megjelenítése egy oldalon</target>
+            </trans-unit>
+            <trans-unit id="zE1MrrB">
+                <source>label.guided_step_social_google_hide</source>
+                <target>Vélemény elrejtése</target>
+            </trans-unit>
+            <trans-unit id="drgfQ6H">
+                <source>label.guided_step_social_google_posts</source>
+                <target>Közzététel a cégprofilon, bejegyzésenként</target>
+            </trans-unit>
+            <trans-unit id="ilGA6aD">
+                <source>label.guided_step_social_google_prerequisites</source>
+                <target>Hozzáférés előkészítése a Google-nál</target>
+            </trans-unit>
+            <trans-unit id="cZJLDf8">
+                <source>label.guided_step_social_google_reply</source>
+                <target>Válasz egy véleményre</target>
+            </trans-unit>
+            <trans-unit id="SupTUqT">
+                <source>label.guided_step_social_google_reviews</source>
+                <target>Importált vélemények megtekintése</target>
+            </trans-unit>
+            <trans-unit id="oqWYK8u">
+                <source>label.guided_step_social_google_sync</source>
+                <target>A többi a szinkronizálás dolga</target>
+            </trans-unit>
+            <trans-unit id="m2ayELo">
+                <source>label.guided_step_social_instagram_connect</source>
+                <target>Fiók engedélyezése</target>
+            </trans-unit>
+            <trans-unit id=".CR3q_I">
+                <source>label.guided_step_social_instagram_credentials</source>
+                <target>A két kulcs megadása</target>
+            </trans-unit>
+            <trans-unit id="Ja1bSVB">
+                <source>label.guided_step_social_instagram_prerequisites</source>
+                <target>Instagram beállítása a Meta-alkalmazásban</target>
+            </trans-unit>
+            <trans-unit id="Qr2OOFV">
+                <source>label.guided_step_social_linkedin_connect</source>
+                <target>Összekapcsolás indítása</target>
+            </trans-unit>
+            <trans-unit id="vKAjE7P">
+                <source>label.guided_step_social_linkedin_credentials</source>
+                <target>Az alkalmazás két kulcsának megadása</target>
+            </trans-unit>
+            <trans-unit id="n1.S19b">
+                <source>label.guided_step_social_linkedin_prerequisites</source>
+                <target>LinkedIn-alkalmazás létrehozása</target>
+            </trans-unit>
+            <trans-unit id="xNJPblz">
+                <source>label.guided_step_social_links_display_label</source>
+                <target>A közösségi oldal nevének megjelenítése vagy elrejtése</target>
+            </trans-unit>
+            <trans-unit id="PjuQ1t4">
+                <source>label.guided_step_social_links_edit</source>
+                <target>Lista megnyitása</target>
+            </trans-unit>
+            <trans-unit id="bVVoZ2.">
+                <source>label.guided_step_social_links_entries</source>
+                <target>Közösségi oldal hozzáadása</target>
+            </trans-unit>
+            <trans-unit id="3ATLUxM">
+                <source>label.guided_step_social_links_icon_style</source>
+                <target>Ikonok stílusának kiválasztása</target>
+            </trans-unit>
+            <trans-unit id="Hvrgr.T">
+                <source>label.guided_step_social_links_intro</source>
+                <target>Figyelemfelkeltő mondat hozzáadása</target>
+            </trans-unit>
+            <trans-unit id="X38SgbN">
+                <source>label.guided_step_social_links_open</source>
+                <target>Közösségi linkek megnyitása</target>
+            </trans-unit>
+            <trans-unit id="pHgHpAK">
+                <source>label.guided_step_social_links_place</source>
+                <target>Elhelyezés a webhelyen</target>
+            </trans-unit>
+            <trans-unit id="VwEvHxL">
+                <source>label.guided_step_social_links_save</source>
+                <target>Mentés</target>
+            </trans-unit>
+            <trans-unit id="hkmOdgD">
+                <source>label.guided_step_social_meta_connect</source>
+                <target>Összekapcsolás indítása</target>
+            </trans-unit>
+            <trans-unit id="Ahhq3XF">
+                <source>label.guided_step_social_meta_credentials</source>
+                <target>Az alkalmazás két kulcsának megadása</target>
+            </trans-unit>
+            <trans-unit id="BzznW61">
+                <source>label.guided_step_social_meta_prerequisites</source>
+                <target>Meta-alkalmazás létrehozása</target>
+            </trans-unit>
+            <trans-unit id="3zgWo9F">
+                <source>label.guided_step_social_pinterest_board</source>
+                <target>Tábla kiválasztása</target>
+            </trans-unit>
+            <trans-unit id="Jgkpl7L">
+                <source>label.guided_step_social_pinterest_connect</source>
+                <target>Összekapcsolás indítása</target>
+            </trans-unit>
+            <trans-unit id="Em24tUV">
+                <source>label.guided_step_social_pinterest_credentials</source>
+                <target>Az alkalmazás két kulcsának megadása</target>
+            </trans-unit>
+            <trans-unit id="VXe0gNo">
+                <source>label.guided_step_social_pinterest_prerequisites</source>
+                <target>Pinterest-alkalmazás létrehozása</target>
+            </trans-unit>
+            <trans-unit id="bIP872E">
+                <source>label.guided_step_social_posts_approve</source>
+                <target>Jóváhagyás</target>
+            </trans-unit>
+            <trans-unit id="XkyAGQR">
+                <source>label.guided_step_social_posts_change_content</source>
+                <target>Tartalom cseréje</target>
+            </trans-unit>
+            <trans-unit id="cC4fId_">
+                <source>label.guided_step_social_posts_comment</source>
+                <target>Első hozzászólás hozzáadása</target>
+            </trans-unit>
+            <trans-unit id="9zRMIWa">
+                <source>label.guided_step_social_posts_edit</source>
+                <target>Szövegek átolvasása</target>
+            </trans-unit>
+            <trans-unit id="fvKKV3M">
+                <source>label.guided_step_social_posts_medias</source>
+                <target>Fényképek vagy videó hozzáadása</target>
+            </trans-unit>
+            <trans-unit id="P_m5tZm">
+                <source>label.guided_step_social_posts_networks</source>
+                <target>Közösségi oldalak kiválasztása</target>
+            </trans-unit>
+            <trans-unit id="WTphy6s">
+                <source>label.guided_step_social_posts_open</source>
+                <target>Naptár megnyitása</target>
+            </trans-unit>
+            <trans-unit id="P0gG9kM">
+                <source>label.guided_step_social_posts_planned_at</source>
+                <target>Dátum kiválasztása</target>
+            </trans-unit>
+            <trans-unit id="2IN5mPN">
+                <source>label.guided_step_social_posts_prepare</source>
+                <target>Előkészítés URL-cím alapján</target>
+            </trans-unit>
+            <trans-unit id="SPmUXau">
+                <source>label.guided_step_social_posts_publish</source>
+                <target>Közzététel</target>
+            </trans-unit>
+            <trans-unit id="P5REh5X">
+                <source>label.guided_step_social_posts_reshare</source>
+                <target>Megosztás a saját profilon</target>
+            </trans-unit>
+            <trans-unit id="M9j6s0Y">
+                <source>label.guided_step_social_posts_save</source>
+                <target>Mentés</target>
+            </trans-unit>
+            <trans-unit id="IhPZtGG">
+                <source>label.guided_step_social_posts_series</source>
+                <target>Sorozat készítése</target>
+            </trans-unit>
+            <trans-unit id="8rAjvT7">
+                <source>label.guided_step_social_posts_story</source>
+                <target>Közzététel történetként is</target>
+            </trans-unit>
+            <trans-unit id="JFghIOt">
+                <source>label.guided_step_social_posts_youtube_options</source>
+                <target>Megadás, hogy a YouTube-videó gyermekeknek szól-e</target>
+            </trans-unit>
+            <trans-unit id="OSuwsuF">
+                <source>label.guided_step_social_series_approve_picked</source>
+                <target>Kijelöltek jóváhagyása</target>
+            </trans-unit>
+            <trans-unit id="zOe8TYJ">
+                <source>label.guided_step_social_series_delete</source>
+                <target>Sorozat törlése</target>
+            </trans-unit>
+            <trans-unit id="KrkNKln">
+                <source>label.guided_step_social_series_ended</source>
+                <target>Befejezett sorozat megkeresése</target>
+            </trans-unit>
+            <trans-unit id="auA9NI7">
+                <source>label.guided_step_social_series_frequency</source>
+                <target>Gyakoriság kiválasztása</target>
+            </trans-unit>
+            <trans-unit id="2T0pkTO">
+                <source>label.guided_step_social_series_generate</source>
+                <target>Piszkozatok létrehozása</target>
+            </trans-unit>
+            <trans-unit id="7D1JXLf">
+                <source>label.guided_step_social_series_media</source>
+                <target>Fénykép vagy videó hozzáadása</target>
+            </trans-unit>
+            <trans-unit id="_PTnfm9">
+                <source>label.guided_step_social_series_mode</source>
+                <target>Szövegek kiválasztása</target>
+            </trans-unit>
+            <trans-unit id="MrMnSQv">
+                <source>label.guided_step_social_series_open</source>
+                <target>Sorozatkészítő megnyitása</target>
+            </trans-unit>
+            <trans-unit id="K1iVkKH">
+                <source>label.guided_step_social_series_open_panel</source>
+                <target>A sorozat egy bejegyzésének megnyitása</target>
+            </trans-unit>
+            <trans-unit id="T2cR_XR">
+                <source>label.guided_step_social_series_prolong</source>
+                <target>Sorozat meghosszabbítása</target>
+            </trans-unit>
+            <trans-unit id="hccR_22">
+                <source>label.guided_step_social_series_review</source>
+                <target>Sorozat átolvasása</target>
+            </trans-unit>
+            <trans-unit id="G5A1L8U">
+                <source>label.guided_step_social_series_text</source>
+                <target>Szöveg megírása</target>
+            </trans-unit>
+            <trans-unit id="GHatm_S">
+                <source>label.guided_step_social_share_buttons_anchor</source>
+                <target>Sáv elnevezése</target>
+            </trans-unit>
+            <trans-unit id="eSKLNGw">
+                <source>label.guided_step_social_share_buttons_check</source>
+                <target>Ellenőrzés egy oldalon</target>
+            </trans-unit>
+            <trans-unit id="Vk569UO">
+                <source>label.guided_step_social_share_buttons_display_intro</source>
+                <target>A meghívó mondat megjelenítése vagy elrejtése</target>
+            </trans-unit>
+            <trans-unit id="mMv1zf_">
+                <source>label.guided_step_social_share_buttons_edit</source>
+                <target>Beállítások megnyitása</target>
+            </trans-unit>
+            <trans-unit id="pTxyhi3">
+                <source>label.guided_step_social_share_buttons_fill</source>
+                <target>Kitöltés kiválasztása</target>
+            </trans-unit>
+            <trans-unit id="88vw93b">
+                <source>label.guided_step_social_share_buttons_networks</source>
+                <target>Közösségi oldalak kiválasztása</target>
+            </trans-unit>
+            <trans-unit id="WKTLxCm">
+                <source>label.guided_step_social_share_buttons_open</source>
+                <target>Megosztási beállítások megnyitása</target>
+            </trans-unit>
+            <trans-unit id="YIUIIz9">
+                <source>label.guided_step_social_share_buttons_save</source>
+                <target>Mentés</target>
+            </trans-unit>
+            <trans-unit id="YskjhFu">
+                <source>label.guided_step_social_share_buttons_shape</source>
+                <target>Forma kiválasztása</target>
+            </trans-unit>
+            <trans-unit id="xWe8GeB">
+                <source>label.guided_step_social_slots_highlights</source>
+                <target>Kiemelt időszak hozzáadása</target>
+            </trans-unit>
+            <trans-unit id="EFL00Z1">
+                <source>label.guided_step_social_slots_instructions</source>
+                <target>Utasítás megírása</target>
+            </trans-unit>
+            <trans-unit id="gQpCmqi">
+                <source>label.guided_step_social_slots_new</source>
+                <target>Idősáv hozzáadása</target>
+            </trans-unit>
+            <trans-unit id="hf7HiQU">
+                <source>label.guided_step_social_slots_open</source>
+                <target>Kommunikációs terv megnyitása</target>
+            </trans-unit>
+            <trans-unit id="FgWbhhH">
+                <source>label.guided_step_social_slots_relay</source>
+                <target>Piszkozatok visszaigazítása</target>
+            </trans-unit>
+            <trans-unit id="A1NoepV">
+                <source>label.guided_step_social_slots_series</source>
+                <target>Sorozat hozzárendelése</target>
+            </trans-unit>
+            <trans-unit id="a5R1HzE">
+                <source>label.guided_step_social_tiktok_connect</source>
+                <target>Összekapcsolás indítása</target>
+            </trans-unit>
+            <trans-unit id="2jIg5Ds">
+                <source>label.guided_step_social_tiktok_credentials</source>
+                <target>Az alkalmazás két kulcsának megadása</target>
+            </trans-unit>
+            <trans-unit id="h_KwCrF">
+                <source>label.guided_step_social_tiktok_options</source>
+                <target>TikTok-beállítások megadása bejegyzésenként</target>
+            </trans-unit>
+            <trans-unit id="v9cLa_x">
+                <source>label.guided_step_social_tiktok_prerequisites</source>
+                <target>TikTok-alkalmazás létrehozása</target>
+            </trans-unit>
+            <trans-unit id="DYt2MRn">
+                <source>label.guided_step_social_youtube_connect</source>
+                <target>Összekapcsolás indítása</target>
+            </trans-unit>
+            <trans-unit id="ZjuJYl5">
+                <source>label.guided_step_social_youtube_credentials</source>
+                <target>A kliens és a gyermekbeállítás megadása</target>
+            </trans-unit>
+            <trans-unit id=".diy02V">
+                <source>label.guided_step_social_youtube_prerequisites</source>
+                <target>A Google-kliens megnyitása a YouTube számára</target>
+            </trans-unit>
+            <trans-unit id="lqEFtzf">
+                <source>label.icon</source>
+                <target>Ikon</target>
+            </trans-unit>
+            <trans-unit id="6oOiQbB">
+                <source>label.icon_style</source>
+                <target>Ikonok stílusa</target>
+            </trans-unit>
+            <trans-unit id="JYZqOsl">
+                <source>label.icon_style_colored</source>
+                <target>Színes változat</target>
+            </trans-unit>
+            <trans-unit id="M_AiKSK">
+                <source>label.icon_style_minimal</source>
+                <target>Minimalista (semleges ikon)</target>
+            </trans-unit>
+            <trans-unit id="eu0IPxW">
+                <source>label.icon_style_outline</source>
+                <target>Körvonal</target>
+            </trans-unit>
+            <trans-unit id="eTKzqbN">
+                <source>label.icon_style_text</source>
+                <target>Csak szöveg</target>
+            </trans-unit>
+            <trans-unit id="KowqnWD">
+                <source>label.info_bluesky_connect</source>
+                <target>Összekapcsolja a webhelyet a Bluesky-fiókjával: a hozzáférést a Blueskyn engedélyezi, alkalmazás létrehozása és jelszó megadása nélkül. Egyszer kell elvégezni, majd újra, ha a hozzáférést visszavonják.</target>
+            </trans-unit>
+            <trans-unit id="stDBjT.">
+                <source>label.info_google_connect</source>
+                <target>Engedélyezi, hogy a webhely olvassa a Google Cégprofilja véleményeit, válaszoljon rájuk, és közzétegye ott azokat a bejegyzéseket, amelyeknél bejelöli.</target>
+            </trans-unit>
+            <trans-unit id="8MsrPrS">
+                <source>label.info_google_not_configured</source>
+                <target>Előbb adja meg a konfigurációban a Google OAuth-kliens azonosítóját és titkos kulcsát („social-google-oauth-client-id” és „social-google-oauth-client-secret”).</target>
+            </trans-unit>
+            <trans-unit id="jhpef3t">
+                <source>label.info_instagram_connect</source>
+                <target>Összekapcsolja a webhelyet egy Facebook-oldal nélküli professzionális Instagram-fiókkal, ha a Meta nem engedi a fiókot oldalhoz kapcsolni. Összekapcsolás után ez lép az oldalhoz tartozó fiók helyébe. A token minden éjjel megújul.</target>
+            </trans-unit>
+            <trans-unit id="0cTMFAS">
+                <source>label.info_linkedin_connect</source>
+                <target>Összekapcsolja a webhelyet a személyes LinkedIn-profiljával, vagy külön alkalmazással egy Ön által kezelt oldallal. Oldal esetén a hozzáférés egy évig magától megújul; profil esetén 60 napig tart: kapcsolja össze újra, mielőtt lejár.</target>
+            </trans-unit>
+            <trans-unit id="95gY_Ya">
+                <source>label.info_linkedin_not_configured</source>
+                <target>Előbb adja meg a konfigurációban a LinkedIn-alkalmazás azonosítóját és titkos kulcsát („social-linkedin-client-id” és „social-linkedin-client-secret”).</target>
+            </trans-unit>
+            <trans-unit id="QtqwtAv">
+                <source>label.info_meta_connect</source>
+                <target>Összekapcsolja a webhelyet a Facebook-oldalával és a hozzá tartozó professzionális Instagram-fiókkal: egyszer kell elvégezni, majd újra, ha a hozzáférést visszavonják. Ha az Instagram-fiók neve megváltozott, kapcsolja össze újra, hogy a link frissüljön.</target>
+            </trans-unit>
+            <trans-unit id="to_3wK2">
+                <source>label.info_meta_not_configured</source>
+                <target>Előbb adja meg a konfigurációban a Meta-alkalmazás azonosítóját és titkos kulcsát („social-meta-app-id” és „social-meta-app-secret”).</target>
+            </trans-unit>
+            <trans-unit id="C_Ulqfe">
+                <source>label.info_no_connected_network</source>
+                <target>Még nincs összekapcsolt közösségi oldal: amíg nincs, semmi sem jelenik meg.</target>
+            </trans-unit>
+            <trans-unit id="QGfKhEv">
+                <source>label.info_pinterest_connect</source>
+                <target>Összekapcsolja a webhelyet egy Pinterest üzleti fiókkal: minden bejegyzésből pin lesz a képével vagy videójával és a linkjével, a kiválasztott táblán. A tokenek minden éjjel maguktól megújulnak.</target>
+            </trans-unit>
+            <trans-unit id="tu1qmPl">
+                <source>label.info_pinterest_not_configured</source>
+                <target>Előbb adja meg a konfigurációban a Pinterest-alkalmazás azonosítóját és titkos kulcsát („social-pinterest-client-id” és „social-pinterest-client-secret”).</target>
+            </trans-unit>
+            <trans-unit id="lZ1hyGi">
+                <source>label.info_share_buttons_disabled</source>
+                <target>A megosztási gombok az egész webhelyen ki vannak kapcsolva: egyetlen oldal sem jeleníti meg őket, ezért ezeknek a beállításoknak egyelőre nincs hatásuk.</target>
+            </trans-unit>
+            <trans-unit id="AuLTjz5">
+                <source>label.info_share_buttons_settings</source>
+                <target>A megosztási gombok alapértelmezett közösségi oldalai és stílusa – egyetlen közös beállítás, amely oldalanként felülírható a "share_buttons_display" blokkal. Módosítsa az aktív közösségi oldalakat, a sorrendjüket és a megjelenítés stílusát.</target>
+            </trans-unit>
+            <trans-unit id="k1q7HYe">
+                <source>label.info_social_calendar</source>
+                <target>A bejegyzések naptára: ami már megjelent, és minden következő bejegyzés a maga dátumával és időpontjával. Kattintson egy bejegyzésre a megnyitásához, jóváhagyásához vagy azonnali közzétételéhez; a felső gombokkal új bejegyzést írhat, URL-cím alapján készíthet elő egyet, sorozatot készíthet, illetve megnyithatja a sorozatokat vagy a jóváhagyandó piszkozatokat.</target>
+            </trans-unit>
+            <trans-unit id="G03WcyU">
+                <source>label.info_social_connections</source>
+                <target>A webhellyel összekapcsolható közösségi oldalak. Összekapcsolás után megkapják a „Naptár” képernyőn előkészített bejegyzéseket, más beállításra nincs szükség. A Google a cégprofilja véleményeihez ad hozzáférést.</target>
+            </trans-unit>
+            <trans-unit id="CJ1xpE7">
+                <source>label.info_social_content_change</source>
+                <target>„%title%”: húzzon véletlenszerűen egy másik tartalmat ugyanabból a kategóriából, vagy válasszon egyet azok közül, amelyek nincsenek se lefoglalva, se közzétéve. A régi felszabadul.</target>
+            </trans-unit>
+            <trans-unit id="Rj7wVTQ">
+                <source>label.info_social_drafts_review</source>
+                <target>Az összes következő bejegyzés a kiválasztott napig, minden sorozatból, napról napra: mindegyiket átolvashatja, bejelölheti a közösségi oldalait, majd jóváhagyhatja egyenként, a kijelöltekkel vagy az összeset együtt.</target>
+            </trans-unit>
+            <trans-unit id="UuyJ_zq">
+                <source>label.info_social_highlights</source>
+                <target>A webhely számára fontos dátumok, egyszer vagy minden évben: a következő napok terve jelzi azokat, amelyekhez nincs bejegyzés.</target>
+            </trans-unit>
+            <trans-unit id="lvU0n1T">
+                <source>label.info_social_linkedin_page</source>
+                <target>Ez a LinkedIn-fiók több oldalt is kezel: válassza ki, melyiken tegyen közzé a webhely.</target>
+            </trans-unit>
+            <trans-unit id="RKLGNte">
+                <source>label.info_social_links</source>
+                <target>A láblécben megjelenő közösségi linkek – az egész webhelyen egyetlen linkkészlet. A lista szerkesztésével közösségi oldalt adhat hozzá, távolíthat el vagy rendezhet át.</target>
+            </trans-unit>
+            <trans-unit id="LYuSraW">
+                <source>label.info_social_media_pick</source>
+                <target>Jelölje be a webhely azon fényképeit vagy videóit, amelyeket hozzáad ehhez: „%title%”. A meglévő médiafájlok után kerülnek be. A fényképről JPEG-másolat készül a bejegyzéshez, a videó a webhelyé marad. Előbb mentse a bejegyzést: a még nem mentett módosítások nem kerülnek át.</target>
+            </trans-unit>
+            <trans-unit id="eZ5rH.c">
+                <source>label.info_social_meta_page</source>
+                <target>Ez a Facebook-fiók több oldalt is kezel: válassza ki, melyiken tegyen közzé a webhely. Az Instagram-fiók az, amelyet a Meta az oldalhoz kapcsol; ha másikat szeretne, módosítsa ezt a kapcsolatot a Meta Business Suite-ban, majd kapcsolja össze újra.</target>
+            </trans-unit>
+            <trans-unit id="O2FzWfg">
+                <source>label.info_social_pinterest_board</source>
+                <target>%name% fiókjának több nyilvános táblája van: válassza ki, melyikre kerüljenek a webhely pinjei.</target>
+            </trans-unit>
+            <trans-unit id="td4VA3T">
+                <source>label.info_social_post_prepare_url</source>
+                <target>Egy oldal URL-címe, erről vagy egy másik webhelyről: a címéből, az összefoglalójából és a megosztási képéből bejegyzés lesz, amelyet közzététel előtt át kell olvasni.</target>
+            </trans-unit>
+            <trans-unit id="68T_uBv">
+                <source>label.info_social_series</source>
+                <target>Egyszerre egy egész sorozat piszkozatot készít elő, egyenletes időközökkel. A naptárban pirossal jelennek meg: olvassa át és javítsa ki őket, majd hagyja jóvá egyenként vagy együtt a sorozat oldalán. Ha a sorozat megjelent, készítsen egy újat.</target>
+            </trans-unit>
+            <trans-unit id="eC05Jip">
+                <source>label.info_social_series_delete</source>
+                <target>„%title%”: %cancelled% még meg nem jelent bejegyzés törlődik, %kept% már megjelent bejegyzés sorozaton kívül megmarad. A törlés végleges.</target>
+            </trans-unit>
+            <trans-unit id="UQgKT5o">
+                <source>label.info_social_series_prolong</source>
+                <target>„%title%”: %count% további piszkozat, ugyanazokkal a beállításokkal, az utolsó bejegyzés után (%date%).</target>
+            </trans-unit>
+            <trans-unit id="6QJC8SM">
+                <source>label.info_social_series_review</source>
+                <target>Egy sorozat következő bejegyzései egymás mellett: mindegyiket átolvashatja, bejelölheti a közösségi oldalait, majd jóváhagyhatja egyenként vagy a többivel együtt.</target>
+            </trans-unit>
+            <trans-unit id="TwS1CzI">
+                <source>label.info_social_slots</source>
+                <target>A hét közzétételi idősávjai. Kattintson egy idősávra a megnyitásához.</target>
+            </trans-unit>
+            <trans-unit id="WjZtbyj">
+                <source>label.info_tiktok_connect</source>
+                <target>Összekapcsolja a webhelyet egy TikTok-fiókkal: minden bejegyzés videója megjelenik ott, a szövegével képaláírásként, a bejegyzés képernyőjén megadott, a TikTok által kért beállításokkal. A tokenek minden éjjel maguktól megújulnak.</target>
+            </trans-unit>
+            <trans-unit id="Q9cY5V4">
+                <source>label.info_tiktok_not_configured</source>
+                <target>Előbb adja meg a konfigurációban a TikTok-alkalmazás kulcsát és titkos kulcsát („social-tiktok-client-key” és „social-tiktok-client-secret”).</target>
+            </trans-unit>
+            <trans-unit id="E9Dv0_T">
+                <source>label.info_youtube_connect</source>
+                <target>Összekapcsolja a webhelyet egy YouTube-csatornával: a videót tartalmazó bejegyzés oda is felkerül, Short formájában, ha a videó álló és három percnél rövidebb.</target>
+            </trans-unit>
+            <trans-unit id="04m7CjR">
+                <source>label.info_youtube_not_configured</source>
+                <target>Előbb adja meg a konfigurációban a Google OAuth-kliens azonosítóját és titkos kulcsát („social-google-oauth-client-id” és „social-google-oauth-client-secret”), ugyanazt a klienst, mint a Google Cégprofilhoz.</target>
+            </trans-unit>
+            <trans-unit id="YtqDGiK">
+                <source>label.intro</source>
+                <target>Bevezető szöveg</target>
+            </trans-unit>
+            <trans-unit id="4f9lXsG">
+                <source>label.intro_help</source>
+                <target>Középre igazítva jelenik meg az ikonok fölött. Üresen hagyva semmi sem látható.</target>
+            </trans-unit>
+            <trans-unit id="y.9x3G.">
+                <source>label.label</source>
+                <target>Felirat</target>
+            </trans-unit>
+            <trans-unit id="FBmE4L8">
+                <source>label.link_copied</source>
+                <target>Link másolva</target>
+            </trans-unit>
+            <trans-unit id="qW0z.EV">
+                <source>label.network</source>
+                <target>Közösségi oldal</target>
+            </trans-unit>
+            <trans-unit id="duvrD74">
+                <source>label.network_bluesky</source>
+                <target>Bluesky</target>
+            </trans-unit>
+            <trans-unit id="D77Jgwt">
+                <source>label.network_google</source>
+                <target>Google Cégprofil</target>
+            </trans-unit>
+            <trans-unit id="CUspUFH">
+                <source>label.network_instagram</source>
+                <target>Instagram oldal nélkül</target>
+            </trans-unit>
+            <trans-unit id="aMSshQf">
+                <source>label.network_linkedin</source>
+                <target>LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="BgAx0DX">
+                <source>label.network_meta</source>
+                <target>Facebook és Instagram</target>
+            </trans-unit>
+            <trans-unit id="MnnG0dN">
+                <source>label.network_not_connected</source>
+                <target>%network% (nincs összekapcsolva)</target>
+            </trans-unit>
+            <trans-unit id="o71OlA1">
+                <source>label.network_off</source>
+                <target>nincs összekapcsolva</target>
+            </trans-unit>
+            <trans-unit id="tvLY2Yw">
+                <source>label.network_pinterest</source>
+                <target>Pinterest</target>
+            </trans-unit>
+            <trans-unit id="SBF0gXI">
+                <source>label.network_tiktok</source>
+                <target>TikTok</target>
+            </trans-unit>
+            <trans-unit id="ROhCU6T">
+                <source>label.network_youtube</source>
+                <target>YouTube</target>
+            </trans-unit>
+            <trans-unit id="NFkKnJC">
+                <source>label.networks</source>
+                <target>Közösségi oldalak</target>
+            </trans-unit>
+            <trans-unit id="Fa3jTj1">
+                <source>label.preview</source>
+                <target>Előnézet</target>
+            </trans-unit>
+            <trans-unit id="TRS_z2w">
+                <source>label.shape</source>
+                <target>Forma</target>
+            </trans-unit>
+            <trans-unit id="SUMjBUS">
+                <source>label.shape_circle</source>
+                <target>Kör</target>
+            </trans-unit>
+            <trans-unit id="29fwXaP">
+                <source>label.shape_ellipse</source>
+                <target>Ellipszis</target>
+            </trans-unit>
+            <trans-unit id="OKH2tFU">
+                <source>label.shape_rounded</source>
+                <target>Lekerekített</target>
+            </trans-unit>
+            <trans-unit id="5MAcXvo">
+                <source>label.shape_square</source>
+                <target>Négyzet</target>
+            </trans-unit>
+            <trans-unit id=".NVRNIf">
+                <source>label.shape_wide</source>
+                <target>Széles</target>
+            </trans-unit>
+            <trans-unit id="evThGHm">
+                <source>label.share_buttons_enable</source>
+                <target>Bekapcsolás</target>
+            </trans-unit>
+            <trans-unit id="QGQ5OoP">
+                <source>label.share_buttons_settings</source>
+                <target>Megosztási gombok</target>
+            </trans-unit>
+            <trans-unit id="HxmLC3v">
+                <source>label.share_intro</source>
+                <target>Tetszett ez az oldal? Ossza meg!</target>
+            </trans-unit>
+            <trans-unit id="YKoIXTJ">
+                <source>label.share_on</source>
+                <target>Megosztás itt: %network%</target>
+            </trans-unit>
+            <trans-unit id="ihLkvSa">
+                <source>label.social</source>
+                <target>Közösségi oldalak</target>
+            </trans-unit>
+            <trans-unit id="sEl8agd">
+                <source>label.social_calendar</source>
+                <target>Naptár</target>
+            </trans-unit>
+            <trans-unit id="s2WL6hD">
+                <source>label.social_calendar_approve_series</source>
+                <target>Sorozat jóváhagyása (%count%)</target>
+            </trans-unit>
+            <trans-unit id="bSspzgN">
+                <source>label.social_calendar_close</source>
+                <target>Bezárás</target>
+            </trans-unit>
+            <trans-unit id="7W.yGmo">
+                <source>label.social_calendar_day</source>
+                <target>Nap</target>
+            </trans-unit>
+            <trans-unit id="sUdZ_OX">
+                <source>label.social_calendar_delete</source>
+                <target>Törlés</target>
+            </trans-unit>
+            <trans-unit id="hYDcRDD">
+                <source>label.social_calendar_delete_confirm</source>
+                <target>Törli ezt a bejegyzést? Nem fog megjelenni.</target>
+            </trans-unit>
+            <trans-unit id="Cc91PTx">
+                <source>label.social_calendar_dialog_cancel</source>
+                <target>Mégse</target>
+            </trans-unit>
+            <trans-unit id="N.h9cl0">
+                <source>label.social_calendar_dialog_close</source>
+                <target>OK</target>
+            </trans-unit>
+            <trans-unit id="k7nV2Ju">
+                <source>label.social_calendar_dialog_confirm</source>
+                <target>Megerősítés</target>
+            </trans-unit>
+            <trans-unit id="l0Dqa_D">
+                <source>label.social_calendar_drag_hint</source>
+                <target>Kattintson duplán egy későbbi időpontra, vagy havi nézetben egy napra, ha ott bejegyzést szeretne írni; az áthelyezéshez húzza a bejegyzést másik időpontra vagy másik napra, a jóváhagyása nem változik.</target>
+            </trans-unit>
+            <trans-unit id="6NlEPFx">
+                <source>label.social_calendar_drop</source>
+                <target>Húzzon ide képeket vagy videókat, vagy kattintson a kiválasztásukhoz</target>
+            </trans-unit>
+            <trans-unit id="Pf81mFx">
+                <source>label.social_calendar_duplicate</source>
+                <target>Másolat készítése</target>
+            </trans-unit>
+            <trans-unit id="6zf3y2m">
+                <source>label.social_calendar_edit_texts</source>
+                <target>Teljes képernyő</target>
+            </trans-unit>
+            <trans-unit id="mGq6bLy">
+                <source>label.social_calendar_feed</source>
+                <target>Feliratkozás naptáralkalmazásból (Outlook, Evolution, Google Naptár)</target>
+            </trans-unit>
+            <trans-unit id="xkmGyUz">
+                <source>label.social_calendar_feed_create</source>
+                <target>Cím létrehozása</target>
+            </trans-unit>
+            <trans-unit id="hK45uK1">
+                <source>label.social_calendar_feed_renew</source>
+                <target>Cím megújítása</target>
+            </trans-unit>
+            <trans-unit id="9jS6kqH">
+                <source>label.social_calendar_has_video</source>
+                <target>Videó tartozik hozzá</target>
+            </trans-unit>
+            <trans-unit id="GP4H_YZ">
+                <source>label.social_calendar_media_play</source>
+                <target>Videó lejátszása</target>
+            </trans-unit>
+            <trans-unit id="ok5Kn2u">
+                <source>label.social_calendar_media_remove</source>
+                <target>Médiafájl eltávolítása</target>
+            </trans-unit>
+            <trans-unit id="8DF.bv2">
+                <source>label.social_calendar_media_remove_confirm</source>
+                <target>Eltávolítja ezt a médiafájlt a bejegyzésből?</target>
+            </trans-unit>
+            <trans-unit id="I.gKrUL">
+                <source>label.social_calendar_media_zoom</source>
+                <target>Megtekintés nagyban</target>
+            </trans-unit>
+            <trans-unit id="quz2fN2">
+                <source>label.social_calendar_month</source>
+                <target>Hónap</target>
+            </trans-unit>
+            <trans-unit id="o6LGnzr">
+                <source>label.social_calendar_move_failed</source>
+                <target>Az áthelyezést nem sikerült menteni. Az oldal újratöltődik.</target>
+            </trans-unit>
+            <trans-unit id="kH3__25">
+                <source>label.social_calendar_new</source>
+                <target>Új bejegyzés</target>
+            </trans-unit>
+            <trans-unit id="NUU5AmN">
+                <source>label.social_calendar_next</source>
+                <target>Tovább</target>
+            </trans-unit>
+            <trans-unit id="7xBlqmM">
+                <source>label.social_calendar_open_failed</source>
+                <target>Ezt a bejegyzést nem sikerült megnyitni: lehet, hogy időközben törölték.</target>
+            </trans-unit>
+            <trans-unit id="cr3425p">
+                <source>label.social_calendar_options_pending</source>
+                <target>%network%: beállítások megadása a bejegyzés képernyőjén</target>
+            </trans-unit>
+            <trans-unit id="m2MIvc9">
+                <source>label.social_calendar_panel_next</source>
+                <target>A sorozat következő bejegyzése</target>
+            </trans-unit>
+            <trans-unit id="tHvvxwV">
+                <source>label.social_calendar_panel_previous</source>
+                <target>A sorozat előző bejegyzése</target>
+            </trans-unit>
+            <trans-unit id="oZ_OaKV">
+                <source>label.social_calendar_plan</source>
+                <target>Átütemezés</target>
+            </trans-unit>
+            <trans-unit id="mVWRLZ8">
+                <source>label.social_calendar_plan_at</source>
+                <target>Tervezett közzététel</target>
+            </trans-unit>
+            <trans-unit id="x_A7kw0">
+                <source>label.social_calendar_previous</source>
+                <target>Vissza</target>
+            </trans-unit>
+            <trans-unit id="S_ODLRf">
+                <source>label.social_calendar_retry</source>
+                <target>Újbóli közzététel itt: %network%</target>
+            </trans-unit>
+            <trans-unit id="ceizl1c">
+                <source>label.social_calendar_retry_comment</source>
+                <target>Hozzászólás újraküldése ide: %network%</target>
+            </trans-unit>
+            <trans-unit id="rQdsc_U">
+                <source>label.social_calendar_retry_failed</source>
+                <target>A bejegyzést nem sikerült újraküldeni.</target>
+            </trans-unit>
+            <trans-unit id="3xEccVy">
+                <source>label.social_calendar_retry_nothing</source>
+                <target>Ezen a közösségi oldalon nincs mit újraküldeni: töltse újra az oldalt.</target>
+            </trans-unit>
+            <trans-unit id="IlTsjzj">
+                <source>label.social_calendar_retry_reshare</source>
+                <target>Megosztás újraküldése ide: %network%</target>
+            </trans-unit>
+            <trans-unit id="rVjecu_">
+                <source>label.social_calendar_retry_story</source>
+                <target>Történet újraküldése ide: %network%</target>
+            </trans-unit>
+            <trans-unit id="Tbz6Hmi">
+                <source>label.social_calendar_save_networks</source>
+                <target>Közösségi oldalak mentése</target>
+            </trans-unit>
+            <trans-unit id="D8RSkan">
+                <source>label.social_calendar_save_texts</source>
+                <target>Szövegek mentése</target>
+            </trans-unit>
+            <trans-unit id="Oh3g0mi">
+                <source>label.social_calendar_series_view</source>
+                <target>Sorozat megtekintése</target>
+            </trans-unit>
+            <trans-unit id="fjAINU5">
+                <source>label.social_calendar_shared_failed</source>
+                <target>%count% megosztott naptárat nem sikerült beolvasni</target>
+            </trans-unit>
+            <trans-unit id="Gtmv2ay">
+                <source>label.social_calendar_shared_invalid</source>
+                <target>%site% hírfolyama nem olvasható</target>
+            </trans-unit>
+            <trans-unit id="Yhxhwl0">
+                <source>label.social_calendar_shared_malformed</source>
+                <target>„%site%” bejegyzésében nincs érvényes hírfolyamcím</target>
+            </trans-unit>
+            <trans-unit id="hr3egGJ">
+                <source>label.social_calendar_shared_refused</source>
+                <target>%site% naptára: a címet elutasították, másolja be újra a saját webhelyéről</target>
+            </trans-unit>
+            <trans-unit id="1SxQDNO">
+                <source>label.social_calendar_shared_unreachable</source>
+                <target>%site% naptára nem érhető el</target>
+            </trans-unit>
+            <trans-unit id="q59uuo1">
+                <source>label.social_calendar_state_approved</source>
+                <target>Jóváhagyva</target>
+            </trans-unit>
+            <trans-unit id="XoPg4k5">
+                <source>label.social_calendar_state_draft</source>
+                <target>Jóváhagyandó</target>
+            </trans-unit>
+            <trans-unit id="T6Xt2Wg">
+                <source>label.social_calendar_state_failed</source>
+                <target>Sikertelen</target>
+            </trans-unit>
+            <trans-unit id="gifHQBY">
+                <source>label.social_calendar_state_failed_on</source>
+                <target>Sikertelen: %networks%</target>
+            </trans-unit>
+            <trans-unit id="1FWwu6R">
+                <source>label.social_calendar_state_published</source>
+                <target>Közzétéve</target>
+            </trans-unit>
+            <trans-unit id="yJ1wHuh">
+                <source>label.social_calendar_text_empty</source>
+                <target>a szöveg nem lehet üres.</target>
+            </trans-unit>
+            <trans-unit id=".wi1q9a">
+                <source>label.social_calendar_text_refused</source>
+                <target>%network%: %reason%</target>
+            </trans-unit>
+            <trans-unit id="Ai8R5VZ">
+                <source>label.social_calendar_texts_failed</source>
+                <target>A szövegeket nem sikerült menteni.</target>
+            </trans-unit>
+            <trans-unit id="PBdq0dl">
+                <source>label.social_calendar_texts_saved</source>
+                <target>Szövegek mentve.</target>
+            </trans-unit>
+            <trans-unit id="zGk8.GX">
+                <source>label.social_calendar_today</source>
+                <target>Ma</target>
+            </trans-unit>
+            <trans-unit id="6sKyWv4">
+                <source>label.social_calendar_upload_refused</source>
+                <target>%name%: ez a fájl nem elfogadott kép vagy videó, vagy nem érkezett meg teljesen. Semmi sem került be.</target>
+            </trans-unit>
+            <trans-unit id="X6hDpRL">
+                <source>label.social_calendar_uploading</source>
+                <target>Feltöltés folyamatban…</target>
+            </trans-unit>
+            <trans-unit id="9cqH5Ke">
+                <source>label.social_calendar_week</source>
+                <target>Hét</target>
+            </trans-unit>
+            <trans-unit id="J4QK2iR">
+                <source>label.social_connections</source>
+                <target>Összekapcsolt fiókok</target>
+            </trans-unit>
+            <trans-unit id="FPjmrw6">
+                <source>label.social_content_all_scopes</source>
+                <target>Minden kategória</target>
+            </trans-unit>
+            <trans-unit id="hFURYrF">
+                <source>label.social_content_change</source>
+                <target>Tartalom cseréje</target>
+            </trans-unit>
+            <trans-unit id="2RhuuI2">
+                <source>label.social_content_choose</source>
+                <target>Ezt választom</target>
+            </trans-unit>
+            <trans-unit id="uLb8Dsy">
+                <source>label.social_content_none</source>
+                <target>Itt nincs szabad tartalom.</target>
+            </trans-unit>
+            <trans-unit id=".AP7YxM">
+                <source>label.social_content_redraw</source>
+                <target>Másik húzása</target>
+            </trans-unit>
+            <trans-unit id="CPMj.aO">
+                <source>label.social_drafts_due</source>
+                <target>%count% bejegyzés 24 órán belül megjelenik, de legalább egy közösségi oldalon még piszkozat</target>
+            </trans-unit>
+            <trans-unit id="yjMBwsH">
+                <source>label.social_drafts_review</source>
+                <target>Jóváhagyandó piszkozatok</target>
+            </trans-unit>
+            <trans-unit id="0fwXRbF">
+                <source>label.social_drafts_review_approve_all</source>
+                <target>Összes jóváhagyása (%count%)</target>
+            </trans-unit>
+            <trans-unit id="FJUYCpZ">
+                <source>label.social_drafts_review_approve_all_confirm</source>
+                <target>Jóváhagyja az időszak %count% piszkozatát, mindegyiket a maga időpontjára?</target>
+            </trans-unit>
+            <trans-unit id="DM20_Gv">
+                <source>label.social_drafts_review_empty</source>
+                <target>Ebben az időszakban nincs következő bejegyzés.</target>
+            </trans-unit>
+            <trans-unit id="U0MrjEY">
+                <source>label.social_drafts_review_menu</source>
+                <target>Jóváhagyandó piszkozatok</target>
+            </trans-unit>
+            <trans-unit id="4x1kfEJ">
+                <source>label.social_drafts_review_period</source>
+                <target>%from% – %until%: %to_approve% jóváhagyandó, %approved% jóváhagyva</target>
+            </trans-unit>
+            <trans-unit id="XGCvNAR">
+                <source>label.social_drafts_review_until</source>
+                <target>Záró dátum</target>
+            </trans-unit>
+            <trans-unit id="FVl8DfW">
+                <source>label.social_drafts_review_until_submit</source>
+                <target>Megjelenítés</target>
+            </trans-unit>
+            <trans-unit id="Uh22XWf">
+                <source>label.social_highlight_day</source>
+                <target>Nap</target>
+            </trans-unit>
+            <trans-unit id="M0PKvaS">
+                <source>label.social_highlight_edit</source>
+                <target>Kiemelt időszak szerkesztése</target>
+            </trans-unit>
+            <trans-unit id="BFfb7um">
+                <source>label.social_highlight_instructions</source>
+                <target>Feladat</target>
+            </trans-unit>
+            <trans-unit id="eLPze79">
+                <source>label.social_highlight_new</source>
+                <target>Kiemelt időszak hozzáadása</target>
+            </trans-unit>
+            <trans-unit id="YrmUdSx">
+                <source>label.social_highlight_title</source>
+                <target>Cím</target>
+            </trans-unit>
+            <trans-unit id="MgRvbn5">
+                <source>label.social_highlight_yearly</source>
+                <target>Minden évben</target>
+            </trans-unit>
+            <trans-unit id="wuRGyoM">
+                <source>label.social_highlights</source>
+                <target>Kiemelt időszakok</target>
+            </trans-unit>
+            <trans-unit id="Mo2pr83">
+                <source>label.social_highlights_none</source>
+                <target>Még nincs kiemelt időszak.</target>
+            </trans-unit>
+            <trans-unit id="hqYGPbp">
+                <source>label.social_linkedin_page</source>
+                <target>LinkedIn-oldal kiválasztása</target>
+            </trans-unit>
+            <trans-unit id="XCvVrcB">
+                <source>label.social_linkedin_page_current</source>
+                <target>Jelenlegi oldal</target>
+            </trans-unit>
+            <trans-unit id="MBLODuu">
+                <source>label.social_linkedin_page_pick</source>
+                <target>Oldal kiválasztása</target>
+            </trans-unit>
+            <trans-unit id="Eyn1gXP">
+                <source>label.social_links</source>
+                <target>Közösségi oldalak</target>
+            </trans-unit>
+            <trans-unit id="WW4VPUW">
+                <source>label.social_links_none</source>
+                <target>Még nincs link</target>
+            </trans-unit>
+            <trans-unit id="w1pJ779">
+                <source>label.social_media_alt</source>
+                <target>Leírás (helyettesítő szöveg)</target>
+            </trans-unit>
+            <trans-unit id="Z_lnag3">
+                <source>label.social_media_file</source>
+                <target>Fájl</target>
+            </trans-unit>
+            <trans-unit id="CbaMOYf">
+                <source>label.social_media_image_too_big</source>
+                <target>az egyik fénykép nagyobb, mint %max% MB</target>
+            </trans-unit>
+            <trans-unit id="bJsgnXw">
+                <source>label.social_media_network</source>
+                <target>Közösségi oldal</target>
+            </trans-unit>
+            <trans-unit id="DDIce8Y">
+                <source>label.social_media_network_all</source>
+                <target>Minden közösségi oldal</target>
+            </trans-unit>
+            <trans-unit id="LLCgoW3">
+                <source>label.social_media_network_unticked</source>
+                <target>már nincs bejelölve</target>
+            </trans-unit>
+            <trans-unit id="f6SQAxN">
+                <source>label.social_media_no_mix</source>
+                <target>fényképek és videó nem szerepelhetnek együtt egy bejegyzésben</target>
+            </trans-unit>
+            <trans-unit id="yL9PkO5">
+                <source>label.social_media_no_video</source>
+                <target>videó nem lehetséges</target>
+            </trans-unit>
+            <trans-unit id="jAaAgEa">
+                <source>label.social_media_one_video</source>
+                <target>bejegyzésenként csak egy videó lehet</target>
+            </trans-unit>
+            <trans-unit id="dEEIWOF">
+                <source>label.social_media_pick</source>
+                <target>Hozzáadás a webhelyről</target>
+            </trans-unit>
+            <trans-unit id="feTTKlo">
+                <source>label.social_media_pick_none</source>
+                <target>Nincs médiafájl.</target>
+            </trans-unit>
+            <trans-unit id="t3sCURf">
+                <source>label.social_media_pick_search</source>
+                <target>Keresés cím szerint</target>
+            </trans-unit>
+            <trans-unit id="4iYsdqL">
+                <source>label.social_media_pick_submit</source>
+                <target>Hozzáadás a bejegyzéshez</target>
+            </trans-unit>
+            <trans-unit id="wtfHnvu">
+                <source>label.social_media_position</source>
+                <target>Sorrend</target>
+            </trans-unit>
+            <trans-unit id="R0yQQrM">
+                <source>label.social_media_required</source>
+                <target>egy fénykép vagy videó kötelező</target>
+            </trans-unit>
+            <trans-unit id="QH5X4ep">
+                <source>label.social_media_too_many</source>
+                <target>legfeljebb %max% fénykép</target>
+            </trans-unit>
+            <trans-unit id="RuMGVAu">
+                <source>label.social_media_video_required</source>
+                <target>Ez a közösségi oldal csak videót fogad el: adjon hozzá egyet a bejegyzéshez.</target>
+            </trans-unit>
+            <trans-unit id="kXejKxZ">
+                <source>label.social_media_video_too_big</source>
+                <target>a videó nagyobb, mint %max% MB</target>
+            </trans-unit>
+            <trans-unit id="U70TJeB">
+                <source>label.social_media_video_too_long</source>
+                <target>a videó hosszabb, mint %max% perc</target>
+            </trans-unit>
+            <trans-unit id="aFKhq.k">
+                <source>label.social_media_video_too_short</source>
+                <target>a videó rövidebb, mint %min% másodperc</target>
+            </trans-unit>
+            <trans-unit id="Ehl11pZ">
+                <source>label.social_media_video_type</source>
+                <target>elfogadott videóformátumok: %types%</target>
+            </trans-unit>
+            <trans-unit id="kbi4aVg">
+                <source>label.social_meta_page</source>
+                <target>Facebook-oldal kiválasztása</target>
+            </trans-unit>
+            <trans-unit id="ywnN0CZ">
+                <source>label.social_meta_page_current</source>
+                <target>Jelenlegi oldal</target>
+            </trans-unit>
+            <trans-unit id="Q9Z8sF0">
+                <source>label.social_meta_page_instagram_linked</source>
+                <target>Professzionális Instagram-fiók összekapcsolva</target>
+            </trans-unit>
+            <trans-unit id="O.QWmc1">
+                <source>label.social_meta_page_pick</source>
+                <target>Oldal kiválasztása</target>
+            </trans-unit>
+            <trans-unit id="L3B3.jU">
+                <source>label.social_pinterest_board</source>
+                <target>Pinterest-tábla kiválasztása</target>
+            </trans-unit>
+            <trans-unit id="Ic7_UrU">
+                <source>label.social_pinterest_board_current</source>
+                <target>Jelenlegi tábla</target>
+            </trans-unit>
+            <trans-unit id="iLpaHNv">
+                <source>label.social_pinterest_board_pick</source>
+                <target>Tábla kiválasztása</target>
+            </trans-unit>
+            <trans-unit id="z6GkQvQ">
+                <source>label.social_plan_tone</source>
+                <target>Hangnem</target>
+            </trans-unit>
+            <trans-unit id="yn8Otuj">
+                <source>label.social_plan_tone_none</source>
+                <target>Nincs megadva hangnem: a webhely konfigurációjában állítható be (social-ai-guidelines).</target>
+            </trans-unit>
+            <trans-unit id="tiqhi.Y">
+                <source>label.social_post</source>
+                <target>Bejegyzés</target>
+            </trans-unit>
+            <trans-unit id="cCYS3xz">
+                <source>label.social_post_approve</source>
+                <target>Jóváhagyás</target>
+            </trans-unit>
+            <trans-unit id="1K_xpba">
+                <source>label.social_post_comment</source>
+                <target>Első hozzászólás</target>
+            </trans-unit>
+            <trans-unit id="BDnUgUx">
+                <source>label.social_post_created_at</source>
+                <target>Előkészítve</target>
+            </trans-unit>
+            <trans-unit id="SKEd7Fa">
+                <source>label.social_post_failed_help</source>
+                <target>A közösségi oldal elutasította: %error%</target>
+            </trans-unit>
+            <trans-unit id="2vvsd7Y">
+                <source>label.social_post_locale</source>
+                <target>Nyelv</target>
+            </trans-unit>
+            <trans-unit id="3pF3BRH">
+                <source>label.social_post_medias</source>
+                <target>Fényképek és videók</target>
+            </trans-unit>
+            <trans-unit id="kXR9uwq">
+                <source>label.social_post_minute_held</source>
+                <target>Ezt az időpontot már foglalja egy másik bejegyzés: „%title%”. Két bejegyzés soha nem jelenik meg ugyanabban a percben.</target>
+            </trans-unit>
+            <trans-unit id="6O9YNYV">
+                <source>label.social_post_networks</source>
+                <target>Közösségi oldalak</target>
+            </trans-unit>
+            <trans-unit id=".4ENbZd">
+                <source>label.social_post_planned_at</source>
+                <target>Tervezett időpont</target>
+            </trans-unit>
+            <trans-unit id="1wEVf6X">
+                <source>label.social_post_prepare</source>
+                <target>Előkészítés</target>
+            </trans-unit>
+            <trans-unit id="Ajfb2GE">
+                <source>label.social_post_prepare_url</source>
+                <target>URL-cím alapján</target>
+            </trans-unit>
+            <trans-unit id="0b4w2zz">
+                <source>label.social_post_publish</source>
+                <target>Közzététel</target>
+            </trans-unit>
+            <trans-unit id="dW0chIk">
+                <source>label.social_post_repost_help</source>
+                <target>%account% azon bejegyzését osztja meg újra, amely ennek a bejegyzésnek a linkjét tartalmazza: ez a szöveg soha nem megy ki.</target>
+            </trans-unit>
+            <trans-unit id="pvdNhMC">
+                <source>label.social_post_reshare</source>
+                <target>Megosztás a saját profilomon</target>
+            </trans-unit>
+            <trans-unit id="k5F77xT">
+                <source>label.social_post_retry</source>
+                <target>Bejegyzés újraküldése</target>
+            </trans-unit>
+            <trans-unit id="kOWAu6X">
+                <source>label.social_post_retry_edit</source>
+                <target>Megnyitás javításhoz</target>
+            </trans-unit>
+            <trans-unit id="Xl5hMfH">
+                <source>label.social_post_retry_none</source>
+                <target>Egyetlen közösségi oldal sem utasította el: nincs mit újraküldeni.</target>
+            </trans-unit>
+            <trans-unit id="mOYoCdT">
+                <source>label.social_post_retry_submit</source>
+                <target>Újraküldés most</target>
+            </trans-unit>
+            <trans-unit id="bFuD5Vi">
+                <source>label.social_post_send_on</source>
+                <target>Közzététel itt</target>
+            </trans-unit>
+            <trans-unit id="3sXk__W">
+                <source>label.social_post_status_approved</source>
+                <target>Jóváhagyva</target>
+            </trans-unit>
+            <trans-unit id="NEMzvnD">
+                <source>label.social_post_status_draft</source>
+                <target>Piszkozat</target>
+            </trans-unit>
+            <trans-unit id="tucv7yH">
+                <source>label.social_post_status_failed</source>
+                <target>Sikertelen</target>
+            </trans-unit>
+            <trans-unit id="1TUVASP">
+                <source>label.social_post_status_published</source>
+                <target>Közzétéve</target>
+            </trans-unit>
+            <trans-unit id="LOFdBAg">
+                <source>label.social_post_story</source>
+                <target>Történetként is</target>
+            </trans-unit>
+            <trans-unit id="dlGt4a2">
+                <source>label.social_post_text</source>
+                <target>Szöveg</target>
+            </trans-unit>
+            <trans-unit id="HcZTdf9">
+                <source>label.social_post_text_help</source>
+                <target>Legfeljebb %max% karakter.</target>
+            </trans-unit>
+            <trans-unit id="bn7.hzs">
+                <source>label.social_post_title</source>
+                <target>Tartalom</target>
+            </trans-unit>
+            <trans-unit id="3.CrzT8">
+                <source>label.social_post_unapprove</source>
+                <target>Visszaállítás piszkozattá</target>
+            </trans-unit>
+            <trans-unit id="L40zOCk">
+                <source>label.social_post_url</source>
+                <target>Cím</target>
+            </trans-unit>
+            <trans-unit id="ie73Hib">
+                <source>label.social_posts</source>
+                <target>Bejegyzések</target>
+            </trans-unit>
+            <trans-unit id="BOri2_L">
+                <source>label.social_sample_review_answered_author</source>
+                <target>Nadia Berthomieu</target>
+            </trans-unit>
+            <trans-unit id="lnVv1gI">
+                <source>label.social_sample_review_answered_comment</source>
+                <target>Véletlenül bukkantunk rájuk, ahogy elsétáltunk előttük, és nagyon örülünk, hogy megálltunk. Türelmesen elmagyaráztak mindent, és nem próbáltak ránk beszélni semmit.</target>
+            </trans-unit>
+            <trans-unit id="Bbw1Ga1">
+                <source>label.social_sample_review_answered_reply</source>
+                <target>Köszönjük, Nadia, örömmel várjuk vissza. Jöjjön be bármikor, akár vásárlás nélkül is.</target>
+            </trans-unit>
+            <trans-unit id="gAkADpU">
+                <source>label.social_sample_review_waiting_author</source>
+                <target>Thierry Combaz</target>
+            </trans-unit>
+            <trans-unit id="LlZoHrF">
+                <source>label.social_sample_review_waiting_comment</source>
+                <target>A munka alapos, erre nem lehet panasz. Szombaton viszont nehéz parkolni az üzlet előtt.</target>
+            </trans-unit>
+            <trans-unit id="xyJjbQD">
+                <source>label.social_series_all_sources</source>
+                <target>A webhely tartalmai</target>
+            </trans-unit>
+            <trans-unit id="_olmR8R">
+                <source>label.social_series_count</source>
+                <target>Bejegyzések száma</target>
+            </trans-unit>
+            <trans-unit id="P.6OKDc">
+                <source>label.social_series_delete</source>
+                <target>Sorozat törlése</target>
+            </trans-unit>
+            <trans-unit id="NMEQBct">
+                <source>label.social_series_frequency</source>
+                <target>Gyakoriság</target>
+            </trans-unit>
+            <trans-unit id="oCTC_nE">
+                <source>label.social_series_frequency_days</source>
+                <target>N naponta</target>
+            </trans-unit>
+            <trans-unit id="rNFxPxN">
+                <source>label.social_series_frequency_month</source>
+                <target>Minden hónapban</target>
+            </trans-unit>
+            <trans-unit id="OA845Cz">
+                <source>label.social_series_frequency_weekdays</source>
+                <target>A hét bizonyos napjain</target>
+            </trans-unit>
+            <trans-unit id="LZyHW4t">
+                <source>label.social_series_generate</source>
+                <target>Sorozat készítése</target>
+            </trans-unit>
+            <trans-unit id="D1GuluD">
+                <source>label.social_series_interval</source>
+                <target>Ismétlés időköze</target>
+            </trans-unit>
+            <trans-unit id="7rBrUdC">
+                <source>label.social_series_media</source>
+                <target>Fénykép vagy videó</target>
+            </trans-unit>
+            <trans-unit id="Iq_6JNH">
+                <source>label.social_series_mode</source>
+                <target>Szövegek</target>
+            </trans-unit>
+            <trans-unit id="W_3Bcge">
+                <source>label.social_series_mode_ai</source>
+                <target>Az AI írja egy utasítás alapján</target>
+            </trans-unit>
+            <trans-unit id="HFEEXZa">
+                <source>label.social_series_mode_source</source>
+                <target>A webhely következő tartalmai (galéria, oldalak…)</target>
+            </trans-unit>
+            <trans-unit id="Sm7UvXD">
+                <source>label.social_series_mode_text</source>
+                <target>Ugyanaz a szöveg mindegyikhez</target>
+            </trans-unit>
+            <trans-unit id="UI867RG">
+                <source>label.social_series_prolong</source>
+                <target>Sorozat meghosszabbítása</target>
+            </trans-unit>
+            <trans-unit id="hCTzTyg">
+                <source>label.social_series_review_all</source>
+                <target>Összes (%count%)</target>
+            </trans-unit>
+            <trans-unit id="T.CHxdk">
+                <source>label.social_series_review_approve_picked</source>
+                <target>Kijelöltek jóváhagyása</target>
+            </trans-unit>
+            <trans-unit id="faaOpFd">
+                <source>label.social_series_review_approved</source>
+                <target>Jóváhagyva (%count%)</target>
+            </trans-unit>
+            <trans-unit id="KlrVFwi">
+                <source>label.social_series_review_approved_button</source>
+                <target>Jóváhagyva</target>
+            </trans-unit>
+            <trans-unit id="YJGoSRF">
+                <source>label.social_series_review_empty</source>
+                <target>Ebben a sorozatban nincs következő bejegyzés.</target>
+            </trans-unit>
+            <trans-unit id="tJaYuhR">
+                <source>label.social_series_review_ended</source>
+                <target>Befejezett sorozatok (%count%)</target>
+            </trans-unit>
+            <trans-unit id="d35TKuO">
+                <source>label.social_series_review_ended_at</source>
+                <target>befejeződött: %date%</target>
+            </trans-unit>
+            <trans-unit id="kVjSgHZ">
+                <source>label.social_series_review_last</source>
+                <target>Utolsó bejegyzés: %date%</target>
+            </trans-unit>
+            <trans-unit id="B075NnB">
+                <source>label.social_series_review_menu</source>
+                <target>Sorozatok</target>
+            </trans-unit>
+            <trans-unit id="Uhp7wZ6">
+                <source>label.social_series_review_no_image</source>
+                <target>Kép nélkül</target>
+            </trans-unit>
+            <trans-unit id="5ej7CCE">
+                <source>label.social_series_review_others</source>
+                <target>Futó sorozatok</target>
+            </trans-unit>
+            <trans-unit id="mNaPyds">
+                <source>label.social_series_review_pick</source>
+                <target>Kijelölés: „%title%”</target>
+            </trans-unit>
+            <trans-unit id="vQDK.B_">
+                <source>label.social_series_review_pick_all</source>
+                <target>Összes kijelölése</target>
+            </trans-unit>
+            <trans-unit id="Rfyxs7q">
+                <source>label.social_series_review_repost</source>
+                <target>%account% bejegyzésének megosztása</target>
+            </trans-unit>
+            <trans-unit id="ZZMxgeB">
+                <source>label.social_series_review_skipped</source>
+                <target>%count% bejegyzés már nem következő piszkozat: ezek változatlanok maradtak.</target>
+            </trans-unit>
+            <trans-unit id="jgSzGJ0">
+                <source>label.social_series_review_text</source>
+                <target>A sorozat szövege, amely minden bejegyzésben megjelenik</target>
+            </trans-unit>
+            <trans-unit id="c6beyQV">
+                <source>label.social_series_review_to_approve</source>
+                <target>Jóváhagyandó (%count%)</target>
+            </trans-unit>
+            <trans-unit id="qCi9qFI">
+                <source>label.social_series_sources</source>
+                <target>Tartalmak</target>
+            </trans-unit>
+            <trans-unit id="IfcRk0.">
+                <source>label.social_series_start</source>
+                <target>Első bejegyzés</target>
+            </trans-unit>
+            <trans-unit id="qsVRukQ">
+                <source>label.social_series_story</source>
+                <target>Történetként is</target>
+            </trans-unit>
+            <trans-unit id="UKWcsrC">
+                <source>label.social_series_submit</source>
+                <target>Piszkozatok létrehozása</target>
+            </trans-unit>
+            <trans-unit id="i7_9dBk">
+                <source>label.social_series_text</source>
+                <target>Szöveg vagy utasítás</target>
+            </trans-unit>
+            <trans-unit id="tZ0rqIs">
+                <source>label.social_series_text_required</source>
+                <target>Írja be a szöveget vagy az utasítást.</target>
+            </trans-unit>
+            <trans-unit id="q8ovzU6">
+                <source>label.social_series_weekday_1</source>
+                <target>hétfő</target>
+            </trans-unit>
+            <trans-unit id="SWNLeBx">
+                <source>label.social_series_weekday_2</source>
+                <target>kedd</target>
+            </trans-unit>
+            <trans-unit id="bt1UcVO">
+                <source>label.social_series_weekday_3</source>
+                <target>szerda</target>
+            </trans-unit>
+            <trans-unit id=".htUwlJ">
+                <source>label.social_series_weekday_4</source>
+                <target>csütörtök</target>
+            </trans-unit>
+            <trans-unit id="mSnumel">
+                <source>label.social_series_weekday_5</source>
+                <target>péntek</target>
+            </trans-unit>
+            <trans-unit id="eoBgU68">
+                <source>label.social_series_weekday_6</source>
+                <target>szombat</target>
+            </trans-unit>
+            <trans-unit id="OCRQTTx">
+                <source>label.social_series_weekday_7</source>
+                <target>vasárnap</target>
+            </trans-unit>
+            <trans-unit id="ax51BiJ">
+                <source>label.social_series_weekdays</source>
+                <target>Napok</target>
+            </trans-unit>
+            <trans-unit id="6prrGwu">
+                <source>label.social_series_weekdays_required</source>
+                <target>Jelölje be a hét legalább egy napját.</target>
+            </trans-unit>
+            <trans-unit id="vTSiaj4">
+                <source>label.social_slot_clash</source>
+                <target>Ugyanabban a percben: %slots%</target>
+            </trans-unit>
+            <trans-unit id="tIiuu1x">
+                <source>label.social_slot_edit</source>
+                <target>Idősáv szerkesztése</target>
+            </trans-unit>
+            <trans-unit id="EM5JfCR">
+                <source>label.social_slot_instructions</source>
+                <target>Feladat</target>
+            </trans-unit>
+            <trans-unit id="EgHh_wY">
+                <source>label.social_slot_key</source>
+                <target>Importálási kulcs</target>
+            </trans-unit>
+            <trans-unit id="0sfUu_U">
+                <source>label.social_slot_label</source>
+                <target>Idősáv neve</target>
+            </trans-unit>
+            <trans-unit id="c1ew3Vg">
+                <source>label.social_slot_missing</source>
+                <target>A kiválasztott gyakorisághoz ki kell tölteni ezt a mezőt.</target>
+            </trans-unit>
+            <trans-unit id="DbfLLYb">
+                <source>label.social_slot_month_day</source>
+                <target>A hónap napja</target>
+            </trans-unit>
+            <trans-unit id="zeuWXNa">
+                <source>label.social_slot_month_day_short</source>
+                <target>a hónap %day%. napján</target>
+            </trans-unit>
+            <trans-unit id="K3LNbJD">
+                <source>label.social_slot_new</source>
+                <target>Új idősáv</target>
+            </trans-unit>
+            <trans-unit id="FDeiXkb">
+                <source>label.social_slot_pace</source>
+                <target>Gyakoriság</target>
+            </trans-unit>
+            <trans-unit id="gtCl62r">
+                <source>label.social_slot_pace_fortnight</source>
+                <target>Minden második héten</target>
+            </trans-unit>
+            <trans-unit id="dDaQZPV">
+                <source>label.social_slot_pace_month_day</source>
+                <target>Havonta egyszer, rögzített napon</target>
+            </trans-unit>
+            <trans-unit id="gZUmcel">
+                <source>label.social_slot_pace_month_rank</source>
+                <target>Havonta egyszer, sorszám szerint</target>
+            </trans-unit>
+            <trans-unit id="RaGID0E">
+                <source>label.social_slot_pace_week</source>
+                <target>Minden héten</target>
+            </trans-unit>
+            <trans-unit id="cJ8I9kO">
+                <source>label.social_slot_rank</source>
+                <target>Sorszám a hónapban</target>
+            </trans-unit>
+            <trans-unit id="WOG4hXo">
+                <source>label.social_slot_rank_1</source>
+                <target>1.</target>
+            </trans-unit>
+            <trans-unit id="D5algYP">
+                <source>label.social_slot_rank_2</source>
+                <target>2.</target>
+            </trans-unit>
+            <trans-unit id="D5aUYmt">
+                <source>label.social_slot_rank_3</source>
+                <target>3.</target>
+            </trans-unit>
+            <trans-unit id="Q7NTxkM">
+                <source>label.social_slot_rank_4</source>
+                <target>4.</target>
+            </trans-unit>
+            <trans-unit id="5x5ZV7K">
+                <source>label.social_slot_rank_last</source>
+                <target>Utolsó</target>
+            </trans-unit>
+            <trans-unit id="Ezf3G30">
+                <source>label.social_slot_series</source>
+                <target>Ebben az idősávban folytatódó sorozat</target>
+            </trans-unit>
+            <trans-unit id="OnesdLu">
+                <source>label.social_slot_starts_on</source>
+                <target>Első hét</target>
+            </trans-unit>
+            <trans-unit id="ufaZLKK">
+                <source>label.social_slot_time</source>
+                <target>Időpont</target>
+            </trans-unit>
+            <trans-unit id="AKl_Ij9">
+                <source>label.social_slot_weekday</source>
+                <target>Nap</target>
+            </trans-unit>
+            <trans-unit id="y57XJtU">
+                <source>label.social_slots</source>
+                <target>Kommunikációs terv</target>
+            </trans-unit>
+            <trans-unit id="GD6uz0h">
+                <source>label.social_slots_none</source>
+                <target>Még nincs idősáv: adja hozzá az elsőt az űrlappal.</target>
+            </trans-unit>
+            <trans-unit id="auiEfOB">
+                <source>label.social_slots_off</source>
+                <target>%count% piszkozat idősávon kívül</target>
+            </trans-unit>
+            <trans-unit id="zJXlNFv">
+                <source>label.social_slots_on</source>
+                <target>A piszkozatok az idősávjaikban vannak</target>
+            </trans-unit>
+            <trans-unit id="caT4.08">
+                <source>label.social_slots_relay</source>
+                <target>Piszkozatok visszaigazítása</target>
+            </trans-unit>
+            <trans-unit id="eO1TOZd">
+                <source>label.social_slots_series</source>
+                <target>Az idősávokban folytatódó sorozatok</target>
+            </trans-unit>
+            <trans-unit id="OHJ769G">
+                <source>label.social_tiktok_brand_content</source>
+                <target>Márkázott tartalom</target>
+            </trans-unit>
+            <trans-unit id="PZCutA0">
+                <source>label.social_tiktok_brand_organic</source>
+                <target>Saját márka</target>
+            </trans-unit>
+            <trans-unit id="u4DoElc">
+                <source>label.social_tiktok_branded_private</source>
+                <target>A márkázott tartalom nem lehet privát a TikTokon.</target>
+            </trans-unit>
+            <trans-unit id="Pk9awg.">
+                <source>label.social_tiktok_cannot_post</source>
+                <target>A TikTok jelenleg nem engedi a közzétételt ebben a fiókban: %error%</target>
+            </trans-unit>
+            <trans-unit id="TQSdAwx">
+                <source>label.social_tiktok_comment</source>
+                <target>Hozzászólások engedélyezése</target>
+            </trans-unit>
+            <trans-unit id="RXOUwnj">
+                <source>label.social_tiktok_commercial</source>
+                <target>Kereskedelmi tartalom jelzése</target>
+            </trans-unit>
+            <trans-unit id="8bqQfDZ">
+                <source>label.social_tiktok_commercial_required</source>
+                <target>Jelölje be a „Saját márka” vagy a „Márkázott tartalom” lehetőséget, vagy mindkettőt, illetve törölje a kereskedelmi tartalom jelzését.</target>
+            </trans-unit>
+            <trans-unit id="2PtEV.F">
+                <source>label.social_tiktok_consent</source>
+                <target>A közzététellel elfogadom a TikTok &lt;a href="%music%" target="_blank" rel="noopener noreferrer"&gt;Music Usage Confirmation&lt;/a&gt; dokumentumát, márkázott tartalom esetén pedig a &lt;a href="%branded%" target="_blank" rel="noopener noreferrer"&gt;Branded Content Policy&lt;/a&gt; dokumentumot is.</target>
+            </trans-unit>
+            <trans-unit id="ymVqNgY">
+                <source>label.social_tiktok_consent_required</source>
+                <target>Jelölje be a TikTok-hozzájárulást.</target>
+            </trans-unit>
+            <trans-unit id="ErsI2fh">
+                <source>label.social_tiktok_duet</source>
+                <target>Duett engedélyezése</target>
+            </trans-unit>
+            <trans-unit id="BHTiLZZ">
+                <source>label.social_tiktok_options</source>
+                <target>TikTok-beállítások</target>
+            </trans-unit>
+            <trans-unit id="Bni75m3">
+                <source>label.social_tiktok_privacy</source>
+                <target>Ki nézheti meg ezt a videót</target>
+            </trans-unit>
+            <trans-unit id="WmyP1L3">
+                <source>label.social_tiktok_privacy_follower_of_creator</source>
+                <target>Követők</target>
+            </trans-unit>
+            <trans-unit id="xNEDPdU">
+                <source>label.social_tiktok_privacy_mutual_follow_friends</source>
+                <target>Ismerősök</target>
+            </trans-unit>
+            <trans-unit id="6tBajV6">
+                <source>label.social_tiktok_privacy_pick</source>
+                <target>Válasszon…</target>
+            </trans-unit>
+            <trans-unit id="JwGpP59">
+                <source>label.social_tiktok_privacy_public_to_everyone</source>
+                <target>Mindenki</target>
+            </trans-unit>
+            <trans-unit id="SEvvsxi">
+                <source>label.social_tiktok_privacy_required</source>
+                <target>Válassza ki, ki nézheti meg a videót a TikTokon.</target>
+            </trans-unit>
+            <trans-unit id="lqqTDCI">
+                <source>label.social_tiktok_privacy_self_only</source>
+                <target>Csak én</target>
+            </trans-unit>
+            <trans-unit id="Uyi0lAE">
+                <source>label.social_tiktok_privacy_unavailable</source>
+                <target>A TikTok-fiók már nem kínálja ezt a láthatóságot: válasszon másikat.</target>
+            </trans-unit>
+            <trans-unit id="IeKT3He">
+                <source>label.social_tiktok_stitch</source>
+                <target>Összefűzés engedélyezése</target>
+            </trans-unit>
+            <trans-unit id="8gwiHSV">
+                <source>label.social_tiktok_video_too_long</source>
+                <target>Ez a TikTok-fiók legfeljebb %max% másodperces videókat fogad el.</target>
+            </trans-unit>
+            <trans-unit id="jSl6lvB">
+                <source>label.social_youtube_kids</source>
+                <target>Gyermekeknek készült videó</target>
+            </trans-unit>
+            <trans-unit id="nxxT0SP">
+                <source>label.social_youtube_kids_default_no</source>
+                <target>A webhely beállítása: nem</target>
+            </trans-unit>
+            <trans-unit id="EGasBmz">
+                <source>label.social_youtube_kids_default_yes</source>
+                <target>A webhely beállítása: igen</target>
+            </trans-unit>
+            <trans-unit id="yfl7BhB">
+                <source>label.social_youtube_kids_no</source>
+                <target>Nem, felnőtteknek szól</target>
+            </trans-unit>
+            <trans-unit id="Q71O6VX">
+                <source>label.social_youtube_kids_yes</source>
+                <target>Igen, gyermekeknek szól</target>
+            </trans-unit>
+            <trans-unit id="YcB96RE">
+                <source>label.social_youtube_options</source>
+                <target>YouTube-beállítások</target>
+            </trans-unit>
+            <trans-unit id="XWMpUxP">
+                <source>label.style</source>
+                <target>Stílus</target>
+            </trans-unit>
+            <trans-unit id="kOYnrgC">
+                <source>label.style_preview</source>
+                <target>Előnézet</target>
+            </trans-unit>
+            <trans-unit id="mcQ1Bzu">
+                <source>label.url</source>
+                <target>URL</target>
+            </trans-unit>
+            <trans-unit id="rau13w0">
+                <source>review.google_authorization_refused</source>
+                <target>A Google-engedélyezést elutasították.</target>
+            </trans-unit>
+            <trans-unit id="R5rv6GX">
+                <source>review.google_connected</source>
+                <target>A webhely összekapcsolva a Google-lal: a vélemények a következő szinkronizáláskor érkeznek.</target>
+            </trans-unit>
+            <trans-unit id="TQ449uD">
+                <source>review.google_not_configured</source>
+                <target>Előbb adja meg a Google OAuth-kliens azonosítóját és titkos kulcsát.</target>
+            </trans-unit>
+            <trans-unit id="Vbjyj2g">
+                <source>review.google_state_mismatch</source>
+                <target>A Google összekapcsolása megszakadt: indítsa újra a vezérlőpultról.</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

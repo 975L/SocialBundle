@@ -1,0 +1,527 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="hu" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="ynVdtEb">
+                <source>description.social_ai_guidelines</source>
+                <target>Amit a webhely AI-jának tudnia kell a bejegyzések megírásához: közönség, hangnem, emojik, kerülendő szavak. Az átfogalmazás kulcsát használja; kulcs nélkül a fenti szövegsablon írja a bejegyzéseket.</target>
+            </trans-unit>
+            <trans-unit id="kmlwOk1">
+                <source>description.social_bluesky_handle</source>
+                <target>Annak a fióknak az azonosítója, amelyen a bejegyzések megjelennek, például exemple.bsky.social.</target>
+            </trans-unit>
+            <trans-unit id="cjp8vim">
+                <source>description.social_bluesky_label</source>
+                <target>Az egyes Bluesky-bejegyzések címkéje, hogy az alkalmazások elhomályosítsák őket azoknál, akik nem kérnek ilyen tartalmat: none (nincs), sexual (szexuálisan kihívó), nudity (meztelenség), porn (pornográf) vagy graphic-media (erőszakos vagy megrázó). A Bluesky szabályai felnőtteknek szóló tartalomnál megkövetelik.</target>
+            </trans-unit>
+            <trans-unit id="LYr0t5Y">
+                <source>description.social_bluesky_oauth_key</source>
+                <target>A webhely hozza létre az első összekapcsoláskor. Ha módosítja, a Blueskyt újra össze kell kapcsolni.</target>
+            </trans-unit>
+            <trans-unit id="4Q5pl6G">
+                <source>description.social_bluesky_oauth_session</source>
+                <target>Az „Összekapcsolás” gomb a „Bluesky” csempén az „Összekapcsolt fiókok” képernyőn tölti ki, soha ne adja meg kézzel. Ha kiüríti, a fiók összekapcsolása megszűnik.</target>
+            </trans-unit>
+            <trans-unit id="r0wZwja">
+                <source>description.social_calendar_hour_end</source>
+                <target>A heti nézet rácsának alján látható óra (alapértelmezés szerint 23). Az ezen órákon kívül eső bejegyzés a rács szélén jelenik meg.</target>
+            </trans-unit>
+            <trans-unit id="lp2codY">
+                <source>description.social_calendar_hour_start</source>
+                <target>A heti nézet rácsának tetején látható óra (alapértelmezés szerint 6).</target>
+            </trans-unit>
+            <trans-unit id="qEOm5mf">
+                <source>description.social_calendar_ics_token</source>
+                <target>A bejegyzések iCal-feedjéhez tartozó cím titkos része, amely a naptárból hozható létre vagy újítható meg. Üresen hagyva: nincs feed.</target>
+            </trans-unit>
+            <trans-unit id="MS1ymuK">
+                <source>description.social_calendar_shared_feeds</source>
+                <target>Az ugyanazokra a fiókokra posztoló többi webhely, JSON formátumban: {"Név": "az iCal-feed címe"}. Bejegyzéseik szürkén jelennek meg a naptárban, és bekerülnek ennek a webhelynek a feedjébe.</target>
+            </trans-unit>
+            <trans-unit id="7bNFF92">
+                <source>description.social_comments_alert_days</source>
+                <target>Ennyi napig figyeli a rendszer háromóránként egy bejegyzés hozzászólásait a Blueskyon, az Instagramon és a YouTube-on: az újakról e-mail érkezik az „email-to” címre. 0 esetén semmit sem figyel.</target>
+            </trans-unit>
+            <trans-unit id="qi3JaGX">
+                <source>description.social_enable_share_buttons</source>
+                <target>Minden oldalon automatikusan megjeleníti a megosztási gombokat (beállításaik: „Megosztási gombok”).</target>
+            </trans-unit>
+            <trans-unit id="TELuAM2">
+                <source>description.social_google_business_account_id</source>
+                <target>A cégprofilt birtokló Google Business Profile-fiók, amelyet az összekapcsolás után lehet kiválasztani.</target>
+            </trans-unit>
+            <trans-unit id="E7lJkTq">
+                <source>description.social_google_business_location_id</source>
+                <target>Az a cégprofil, amelynek a véleményeit a webhely importálja; az összekapcsolás után választható ki.</target>
+            </trans-unit>
+            <trans-unit id="R3dEfsB">
+                <source>description.social_google_listing_url</source>
+                <target>A cégprofil nyilvános címe, például https://www.google.com/maps?cid=... A kapcsolati blokkon sameAs értékként közzétéve egyetlen vállalkozásként kapcsolja össze a webhelyet és a cégprofilt, és a közösségi oldalak linkjei között utolsóként jelenik meg.</target>
+            </trans-unit>
+            <trans-unit id="3Uz1NWR">
+                <source>description.social_google_oauth_client_id</source>
+                <target>A Google Cloud konzolban létrehozott OAuth-ügyfélazonosító.</target>
+            </trans-unit>
+            <trans-unit id="pgmScSU">
+                <source>description.social_google_oauth_client_secret</source>
+                <target>A fenti azonosítóhoz tartozó OAuth-ügyfélkulcs.</target>
+            </trans-unit>
+            <trans-unit id="5Phnt3P">
+                <source>description.social_google_oauth_refresh_token</source>
+                <target>A Google összekapcsolásakor kapott token; ha lecseréli, leáll a vélemények importálása.</target>
+            </trans-unit>
+            <trans-unit id="00x9orl">
+                <source>description.social_image_format</source>
+                <target>framed: a kép változatlanul, csak annál a közösségi oldalnál keretezve, amelyiknek szüksége van rá (Instagram). square: minden közösségi oldalon ugyanaz az 1080 x 1080-as négyzet, a kép a webhely háttérszínén, középen.</target>
+            </trans-unit>
+            <trans-unit id="70DFApE">
+                <source>description.social_instagram_access_token</source>
+                <target>Az „Összekapcsolt fiókok” képernyőn az „Instagram oldal nélkül” csempe összekapcsolása tölti ki, és a c975l:social:instagram:refresh minden éjjel megújítja. 60 napig érvényes. Ha ki van töltve, a bejegyzések erre a fiókra kerülnek, nem az oldalhoz kapcsoltra.</target>
+            </trans-unit>
+            <trans-unit id="bjTI92W">
+                <source>description.social_instagram_app_id</source>
+                <target>A Meta-alkalmazásban „A Graph API beállítása Instagram-bejelentkezéssel” alatt látható Instagram-alkalmazásazonosító, a webhely /social/instagram/callback átirányítási URI-jával. Csak Facebook-oldal nélküli fiókhoz.</target>
+            </trans-unit>
+            <trans-unit id="y1sdAol">
+                <source>description.social_instagram_app_secret</source>
+                <target>Az Instagram-alkalmazás titkos kulcsa, ugyanarról a képernyőről.</target>
+            </trans-unit>
+            <trans-unit id="8nRvkBE">
+                <source>description.social_instagram_token_expires_at</source>
+                <target>Az összekapcsolás tölti ki: az a dátum, amely után az Instagramot újra össze kell kapcsolni, ha az éjszakai megújítás nem futott le.</target>
+            </trans-unit>
+            <trans-unit id="pdfpkOP">
+                <source>description.social_instagram_user_id</source>
+                <target>Az összekapcsolás tölti ki: az összekapcsolt Instagram-fiók azonosítója.</target>
+            </trans-unit>
+            <trans-unit id="3LzvpF6">
+                <source>description.social_instagram_username</source>
+                <target>Az összekapcsolás tölti ki: az összekapcsolt Instagram-fiók neve.</target>
+            </trans-unit>
+            <trans-unit id="BANWhG0">
+                <source>description.social_linkedin_access_token</source>
+                <target>Az „Összekapcsolt fiókok” képernyőn a LinkedIn csempe összekapcsolása tölti ki. 60 napig érvényes: oldal esetén magától megújul, profil esetén a lejárata előtt újra össze kell kapcsolni.</target>
+            </trans-unit>
+            <trans-unit id="XIOiN6Y">
+                <source>description.social_linkedin_client_id</source>
+                <target>A linkedin.com/developers webhelyen létrehozott alkalmazás Client ID-ja: profilhoz a „Share on LinkedIn” és a „Sign In with LinkedIn using OpenID Connect” termékkel, oldalhoz kizárólag a „Community Management API” termékkel.</target>
+            </trans-unit>
+            <trans-unit id="2nDJLVA">
+                <source>description.social_linkedin_client_secret</source>
+                <target>Az alkalmazás Primary Client Secret értéke, az Auth lapon.</target>
+            </trans-unit>
+            <trans-unit id="hNZKcg8">
+                <source>description.social_linkedin_member_id</source>
+                <target>Az összekapcsolás tölti ki: az összekapcsolt tag, akinek a profiljára a bejegyzések kerülnek, ha nincs összekapcsolt oldal.</target>
+            </trans-unit>
+            <trans-unit id="gcgVIxi">
+                <source>description.social_linkedin_organization_id</source>
+                <target>Az „Oldal összekapcsolása” tölti ki: az az oldal, amelyre a bejegyzések kerülnek; az összekapcsoláskor választható ki, ha a fiók több oldalt kezel. Üresen hagyva a tag profiljára kerülnek.</target>
+            </trans-unit>
+            <trans-unit id="eGCpWt7">
+                <source>description.social_linkedin_organization_name</source>
+                <target>Az összekapcsolás tölti ki: az oldal neve, amely az „Összekapcsolt fiókok” képernyő LinkedIn csempéjén jelenik meg.</target>
+            </trans-unit>
+            <trans-unit id="QeAxBQh">
+                <source>description.social_linkedin_refresh_token</source>
+                <target>Egy oldal összekapcsolása tölti ki: a profilhoz tartozó LinkedIn-alkalmazás nem kap ilyet. Egy évig érvényes.</target>
+            </trans-unit>
+            <trans-unit id="SFW30on">
+                <source>description.social_linkedin_refresh_token_expires_at</source>
+                <target>Az összekapcsolás tölti ki: az a dátum, amely után a LinkedInt újra össze kell kapcsolni.</target>
+            </trans-unit>
+            <trans-unit id="36ObS3d">
+                <source>description.social_linkedin_token_expires_at</source>
+                <target>Az összekapcsolás tölti ki: az a dátum, amely után a LinkedIn elutasítja a tokent.</target>
+            </trans-unit>
+            <trans-unit id="kjb5dLd">
+                <source>description.social_media_retention_days</source>
+                <target>Ha egy bejegyzés minden közösségi oldalán megjelent, a hozzá feltöltött fényképek és videók ennyi nap után törlődnek, a bejegyzés pedig nyomként megmarad. A közösségi oldalak megtartják a saját másolatukat. 0 esetén minden megmarad.</target>
+            </trans-unit>
+            <trans-unit id="vdijy68">
+                <source>description.social_meta_app_id</source>
+                <target>A developers.facebook.com webhelyen, fejlesztői módban létrehozott alkalmazás: se felülvizsgálat, se ellenőrzés nem kell hozzá, amíg csak Ön használja.</target>
+            </trans-unit>
+            <trans-unit id="yUDu_eU">
+                <source>description.social_meta_app_secret</source>
+                <target>Az alkalmazás Beállítások &gt; Általános oldala a developers.facebook.com webhelyen.</target>
+            </trans-unit>
+            <trans-unit id="L9TwCh5">
+                <source>description.social_meta_instagram_id</source>
+                <target>Az „Összekapcsolás” gomb a „Facebook és Instagram” csempén az „Összekapcsolt fiókok” képernyőn tölti ki: az oldalhoz kapcsolt professzionális Instagram-fiók.</target>
+            </trans-unit>
+            <trans-unit id="JO8h3d6">
+                <source>description.social_meta_instagram_username</source>
+                <target>Az „Összekapcsolás” gomb a „Facebook és Instagram” csempén tölti ki: az oldalhoz kapcsolt Instagram-fiók neve, amely az „Összekapcsolt fiókok” képernyőn jelenik meg.</target>
+            </trans-unit>
+            <trans-unit id="u6Xslj2">
+                <source>description.social_meta_page_id</source>
+                <target>Az „Összekapcsolás” gomb a „Facebook és Instagram” csempén az „Összekapcsolt fiókok” képernyőn tölti ki: az az oldal, amelyre a bejegyzések kerülnek. Az összekapcsoláskor választható ki, ha a fiók több oldalt kezel.</target>
+            </trans-unit>
+            <trans-unit id="4scQM3r">
+                <source>description.social_meta_page_name</source>
+                <target>Az „Összekapcsolás” gomb a „Facebook és Instagram” csempén tölti ki: az oldal neve, amely az „Összekapcsolt fiókok” képernyőn jelenik meg.</target>
+            </trans-unit>
+            <trans-unit id="_0D94rb">
+                <source>description.social_meta_page_token</source>
+                <target>Az „Összekapcsolás” gomb a „Facebook és Instagram” csempén az „Összekapcsolt fiókok” képernyőn tölti ki. Nem jár le, kivéve, ha megváltozik a jelszó, vagy eltávolítják az alkalmazást.</target>
+            </trans-unit>
+            <trans-unit id="Eg.B5hh">
+                <source>description.social_pinterest_access_token</source>
+                <target>Az „Összekapcsolt fiókok” képernyőn a Pinterest csempe összekapcsolása tölti ki, és a c975l:social:pinterest:refresh minden éjjel megújítja. 30 napig érvényes.</target>
+            </trans-unit>
+            <trans-unit id="7fvIquZ">
+                <source>description.social_pinterest_board_id</source>
+                <target>A „Pinterest-tábla kiválasztása” tölti ki: annak a táblának az azonosítója, amelyre a webhely pineket tesz.</target>
+            </trans-unit>
+            <trans-unit id="PRj9tx_">
+                <source>description.social_pinterest_board_name</source>
+                <target>A táblával együtt töltődik ki: a neve, amely az „Összekapcsolt fiókok” képernyőn jelenik meg.</target>
+            </trans-unit>
+            <trans-unit id="0_ccaPt">
+                <source>description.social_pinterest_client_id</source>
+                <target>A developers.pinterest.com webhelyen, üzleti fiókból létrehozott alkalmazás App ID-ja, a webhely /social/pinterest/callback visszahívási címével.</target>
+            </trans-unit>
+            <trans-unit id="qo_o3nU">
+                <source>description.social_pinterest_client_secret</source>
+                <target>Ugyanennek a Pinterest-alkalmazásnak az App secret key értéke.</target>
+            </trans-unit>
+            <trans-unit id="sdzXBsQ">
+                <source>description.social_pinterest_refresh_token</source>
+                <target>Az összekapcsolás tölti ki, és minden megújításkor lecserélődik. 60 napig érvényes.</target>
+            </trans-unit>
+            <trans-unit id="1hfQEQj">
+                <source>description.social_pinterest_refresh_token_expires_at</source>
+                <target>Az összekapcsolás tölti ki: az a dátum, amely után a Pinterestet újra össze kell kapcsolni, ha az éjszakai megújítás nem futott le.</target>
+            </trans-unit>
+            <trans-unit id="JF0EDkE">
+                <source>description.social_pinterest_sandbox</source>
+                <target>Jelölje be, amíg a Pinterest-alkalmazásnak csak próbahozzáférése (Trial) van: a pinek a Pinterest sandboxába kerülnek, csak Ön látja őket, egy „Sandbox” nevű táblán, amely a tábla kiválasztásakor jön létre. Minden váltás után kapcsolja össze újra a Pinterestet: a sandbox tokenje éles környezetben semmit sem ér, és fordítva. A Standard hozzáférés megadása után törölje a jelölést, majd kapcsolja össze újra, és válassza ki ismét a táblát.</target>
+            </trans-unit>
+            <trans-unit id="IuQbtES">
+                <source>description.social_pinterest_token_expires_at</source>
+                <target>Az összekapcsolás tölti ki: az a dátum, amely után a Pinterest elutasítja a hozzáférési tokent.</target>
+            </trans-unit>
+            <trans-unit id="0Wm6h8_">
+                <source>description.social_pinterest_username</source>
+                <target>Az összekapcsolás tölti ki: az összekapcsolt Pinterest-fiók neve.</target>
+            </trans-unit>
+            <trans-unit id="KPbdz0r">
+                <source>description.social_publish_template</source>
+                <target>A közzétett szöveg sablonja. Változók: {title}, {url}, valamint a tartalom saját változói ({category}, {description}...). Az érték nélküli változó kimarad.</target>
+            </trans-unit>
+            <trans-unit id="CNtk6sR">
+                <source>description.social_series_ending_days</source>
+                <target>Ennyi nappal egy sorozat utolsó bejegyzése előtt e-mail érkezik az „email-to” címre, hogy a sorozat meghosszabbítható legyen. 0 esetén nem megy ki semmi.</target>
+            </trans-unit>
+            <trans-unit id="PV535Z9">
+                <source>description.social_tiktok_access_token</source>
+                <target>Az „Összekapcsolt fiókok” képernyőn a TikTok csempe összekapcsolása tölti ki, és a c975l:social:tiktok:refresh minden éjjel megújítja. 2 óráig érvényes.</target>
+            </trans-unit>
+            <trans-unit id="GI90rUs">
+                <source>description.social_tiktok_client_key</source>
+                <target>A developers.tiktok.com webhelyen létrehozott alkalmazás Client key értéke (Login Kit és Content Posting API), a webhely /social/tiktok/callback visszahívási címével. A sandboxé, amíg a TikTok nem auditálta az alkalmazást.</target>
+            </trans-unit>
+            <trans-unit id="KSZU0on">
+                <source>description.social_tiktok_client_secret</source>
+                <target>Ugyanennek a TikTok-alkalmazásnak a Client secret értéke.</target>
+            </trans-unit>
+            <trans-unit id="nu.tkms">
+                <source>description.social_tiktok_display_name</source>
+                <target>Az összekapcsolás tölti ki: az összekapcsolt TikTok-fiók neve, amely az „Összekapcsolt fiókok” képernyőn jelenik meg.</target>
+            </trans-unit>
+            <trans-unit id="IPvqSFH">
+                <source>description.social_tiktok_open_id</source>
+                <target>Az összekapcsolás tölti ki: az az azonosító, amelyet a TikTok az összekapcsolt fióknak ehhez az alkalmazáshoz ad.</target>
+            </trans-unit>
+            <trans-unit id="ygs8BW8">
+                <source>description.social_tiktok_refresh_token</source>
+                <target>Az összekapcsolás tölti ki, és minden megújításkor lecserélődik. 180 napig érvényes.</target>
+            </trans-unit>
+            <trans-unit id="C0FKBx.">
+                <source>description.social_tiktok_refresh_token_expires_at</source>
+                <target>Az összekapcsolás tölti ki: az a dátum, amely után a TikTokot újra össze kell kapcsolni, ha az éjszakai megújítás nem futott le.</target>
+            </trans-unit>
+            <trans-unit id="Q8eJDTF">
+                <source>description.social_tiktok_token_expires_at</source>
+                <target>Az összekapcsolás tölti ki: az a dátum, amely után a TikTok elutasítja a hozzáférési tokent.</target>
+            </trans-unit>
+            <trans-unit id="..3_lm_">
+                <source>description.social_youtube_channel_id</source>
+                <target>Az összekapcsolás tölti ki: az a csatorna, amelyre a videók kerülnek.</target>
+            </trans-unit>
+            <trans-unit id="8rXof4B">
+                <source>description.social_youtube_channel_title</source>
+                <target>Az összekapcsolás tölti ki: a YouTube csempén megjelenő név.</target>
+            </trans-unit>
+            <trans-unit id="ZmDlFm6">
+                <source>description.social_youtube_made_for_kids</source>
+                <target>Bejelölve a YouTube-ra küldött minden videót „gyerekeknek készült” jelöléssel lát el, ahogyan a YouTube a gyerekcsatornáktól megköveteli. A YouTube ekkor kikapcsolja a videóknál a hozzászólásokat és az értesítéseket. Az egyes bejegyzések képernyőjén ettől eltérő válasz is megadható.</target>
+            </trans-unit>
+            <trans-unit id=".bHuPqM">
+                <source>description.social_youtube_oauth_refresh_token</source>
+                <target>Az „Összekapcsolt fiókok” képernyő YouTube csempéjén az „Összekapcsolás” tölti ki.</target>
+            </trans-unit>
+            <trans-unit id="cqh6P23">
+                <source>label.social_ai_guidelines</source>
+                <target>A bejegyzések hangneme (AI)</target>
+            </trans-unit>
+            <trans-unit id="EXIzXnl">
+                <source>label.social_bluesky_handle</source>
+                <target>Bluesky-azonosító</target>
+            </trans-unit>
+            <trans-unit id="MQtLh67">
+                <source>label.social_bluesky_label</source>
+                <target>Bluesky-címke</target>
+            </trans-unit>
+            <trans-unit id="lyX1njK">
+                <source>label.social_bluesky_oauth_key</source>
+                <target>A Bluesky-kliens kulcsa</target>
+            </trans-unit>
+            <trans-unit id="2MtcXuy">
+                <source>label.social_bluesky_oauth_session</source>
+                <target>Bluesky-munkamenet</target>
+            </trans-unit>
+            <trans-unit id="cQjSQul">
+                <source>label.social_calendar_hour_end</source>
+                <target>Naptár: utolsó óra</target>
+            </trans-unit>
+            <trans-unit id="ijmz2OX">
+                <source>label.social_calendar_hour_start</source>
+                <target>Naptár: első óra</target>
+            </trans-unit>
+            <trans-unit id="zo6BSQn">
+                <source>label.social_calendar_ics_token</source>
+                <target>Naptár: az iCal-feliratkozás kulcsa</target>
+            </trans-unit>
+            <trans-unit id="mvJRLvP">
+                <source>label.social_calendar_shared_feeds</source>
+                <target>Naptár: megosztott webhelyek</target>
+            </trans-unit>
+            <trans-unit id="sV2pRlV">
+                <source>label.social_comments_alert_days</source>
+                <target>Új hozzászólások: figyelés (nap)</target>
+            </trans-unit>
+            <trans-unit id="Dfr17Uy">
+                <source>label.social_enable_share_buttons</source>
+                <target>Megosztási gombok engedélyezése</target>
+            </trans-unit>
+            <trans-unit id="9BLGp.J">
+                <source>label.social_google_business_account_id</source>
+                <target>Google Business Profile-fiók</target>
+            </trans-unit>
+            <trans-unit id="yO2l7Ek">
+                <source>label.social_google_business_location_id</source>
+                <target>Google Cégprofil</target>
+            </trans-unit>
+            <trans-unit id="g3YkJT5">
+                <source>label.social_google_listing_url</source>
+                <target>A Google Cégprofil linkje</target>
+            </trans-unit>
+            <trans-unit id="hZffD1Y">
+                <source>label.social_google_oauth_client_id</source>
+                <target>Google OAuth-ügyfélazonosító (vélemények)</target>
+            </trans-unit>
+            <trans-unit id="iJJMfbS">
+                <source>label.social_google_oauth_client_secret</source>
+                <target>Google OAuth-ügyfélkulcs (vélemények)</target>
+            </trans-unit>
+            <trans-unit id="sWcVVas">
+                <source>label.social_google_oauth_refresh_token</source>
+                <target>Google frissítési token (vélemények)</target>
+            </trans-unit>
+            <trans-unit id="NHvPdOc">
+                <source>label.social_image_format</source>
+                <target>Képformátum</target>
+            </trans-unit>
+            <trans-unit id="9WLZmkD">
+                <source>label.social_instagram_access_token</source>
+                <target>Instagram hozzáférési token</target>
+            </trans-unit>
+            <trans-unit id="nPZEN4z">
+                <source>label.social_instagram_app_id</source>
+                <target>Az Instagram-alkalmazás azonosítója</target>
+            </trans-unit>
+            <trans-unit id="76eSgtv">
+                <source>label.social_instagram_app_secret</source>
+                <target>Az Instagram-alkalmazás titkos kulcsa</target>
+            </trans-unit>
+            <trans-unit id="yvfcO5e">
+                <source>label.social_instagram_token_expires_at</source>
+                <target>Az Instagram-token lejárata</target>
+            </trans-unit>
+            <trans-unit id="sj.ahHT">
+                <source>label.social_instagram_user_id</source>
+                <target>Az Instagram-fiók azonosítója</target>
+            </trans-unit>
+            <trans-unit id="5A9eXZQ">
+                <source>label.social_instagram_username</source>
+                <target>Instagram-fiók</target>
+            </trans-unit>
+            <trans-unit id="MIY6APF">
+                <source>label.social_linkedin_access_token</source>
+                <target>LinkedIn-token</target>
+            </trans-unit>
+            <trans-unit id="NNCAytt">
+                <source>label.social_linkedin_client_id</source>
+                <target>A LinkedIn-alkalmazás azonosítója</target>
+            </trans-unit>
+            <trans-unit id="zzm_PBk">
+                <source>label.social_linkedin_client_secret</source>
+                <target>A LinkedIn-alkalmazás titkos kulcsa</target>
+            </trans-unit>
+            <trans-unit id="W6z9srG">
+                <source>label.social_linkedin_member_id</source>
+                <target>LinkedIn-tag</target>
+            </trans-unit>
+            <trans-unit id="6Jue2Sy">
+                <source>label.social_linkedin_organization_id</source>
+                <target>LinkedIn-oldal</target>
+            </trans-unit>
+            <trans-unit id="cTdwkFS">
+                <source>label.social_linkedin_organization_name</source>
+                <target>A LinkedIn-oldal neve</target>
+            </trans-unit>
+            <trans-unit id="b2hgyvv">
+                <source>label.social_linkedin_refresh_token</source>
+                <target>LinkedIn megújítási token</target>
+            </trans-unit>
+            <trans-unit id="TUJgLwv">
+                <source>label.social_linkedin_refresh_token_expires_at</source>
+                <target>A LinkedIn-összekapcsolás lejárata</target>
+            </trans-unit>
+            <trans-unit id="VNIF16G">
+                <source>label.social_linkedin_token_expires_at</source>
+                <target>A LinkedIn-token lejárata</target>
+            </trans-unit>
+            <trans-unit id="Ijbvg0M">
+                <source>label.social_media_retention_days</source>
+                <target>A bejegyzések médiafájljainak megőrzési ideje (nap)</target>
+            </trans-unit>
+            <trans-unit id="5EmIqzw">
+                <source>label.social_meta_app_id</source>
+                <target>A Meta-alkalmazás azonosítója</target>
+            </trans-unit>
+            <trans-unit id="tU2YyQe">
+                <source>label.social_meta_app_secret</source>
+                <target>A Meta-alkalmazás titkos kulcsa</target>
+            </trans-unit>
+            <trans-unit id="88Fds2N">
+                <source>label.social_meta_instagram_id</source>
+                <target>Instagram-fiók</target>
+            </trans-unit>
+            <trans-unit id="W31l07z">
+                <source>label.social_meta_instagram_username</source>
+                <target>Az Instagram-fiók neve</target>
+            </trans-unit>
+            <trans-unit id="mfEfNnJ">
+                <source>label.social_meta_page_id</source>
+                <target>Facebook-oldal</target>
+            </trans-unit>
+            <trans-unit id="nImbsSp">
+                <source>label.social_meta_page_name</source>
+                <target>A Facebook-oldal neve</target>
+            </trans-unit>
+            <trans-unit id="q7doyNI">
+                <source>label.social_meta_page_token</source>
+                <target>A Facebook-oldal tokenje</target>
+            </trans-unit>
+            <trans-unit id="RruQ2jU">
+                <source>label.social_pinterest_access_token</source>
+                <target>Pinterest hozzáférési token</target>
+            </trans-unit>
+            <trans-unit id="9ctlrw9">
+                <source>label.social_pinterest_board_id</source>
+                <target>Pinterest-tábla</target>
+            </trans-unit>
+            <trans-unit id="JvWgqMq">
+                <source>label.social_pinterest_board_name</source>
+                <target>A Pinterest-tábla neve</target>
+            </trans-unit>
+            <trans-unit id="gfMTpV2">
+                <source>label.social_pinterest_client_id</source>
+                <target>A Pinterest-alkalmazás Client ID-ja</target>
+            </trans-unit>
+            <trans-unit id="q.6Gr0O">
+                <source>label.social_pinterest_client_secret</source>
+                <target>A Pinterest-alkalmazás titkos kulcsa</target>
+            </trans-unit>
+            <trans-unit id="is9XTiL">
+                <source>label.social_pinterest_refresh_token</source>
+                <target>Pinterest megújítási token</target>
+            </trans-unit>
+            <trans-unit id="Oe0aDiG">
+                <source>label.social_pinterest_refresh_token_expires_at</source>
+                <target>A Pinterest-összekapcsolás lejárata</target>
+            </trans-unit>
+            <trans-unit id="ev_6FUG">
+                <source>label.social_pinterest_sandbox</source>
+                <target>Pinterest sandbox módban</target>
+            </trans-unit>
+            <trans-unit id="mEuSNqN">
+                <source>label.social_pinterest_token_expires_at</source>
+                <target>A Pinterest-token lejárata</target>
+            </trans-unit>
+            <trans-unit id="9ym1oNy">
+                <source>label.social_pinterest_username</source>
+                <target>Pinterest-fiók</target>
+            </trans-unit>
+            <trans-unit id="XYTOV4b">
+                <source>label.social_publish_template</source>
+                <target>A bejegyzések szövege</target>
+            </trans-unit>
+            <trans-unit id="icVmnRG">
+                <source>label.social_series_ending_days</source>
+                <target>Sorozat vége: figyelmeztetés (ennyi nappal előtte)</target>
+            </trans-unit>
+            <trans-unit id="fTG7nuq">
+                <source>label.social_tiktok_access_token</source>
+                <target>TikTok hozzáférési token</target>
+            </trans-unit>
+            <trans-unit id="opsLofJ">
+                <source>label.social_tiktok_client_key</source>
+                <target>A TikTok-alkalmazás Client key értéke</target>
+            </trans-unit>
+            <trans-unit id="VL51E21">
+                <source>label.social_tiktok_client_secret</source>
+                <target>A TikTok-alkalmazás titkos kulcsa</target>
+            </trans-unit>
+            <trans-unit id="IO60Y9P">
+                <source>label.social_tiktok_display_name</source>
+                <target>TikTok-fiók</target>
+            </trans-unit>
+            <trans-unit id="o.v6aUf">
+                <source>label.social_tiktok_open_id</source>
+                <target>A TikTok-fiók azonosítója</target>
+            </trans-unit>
+            <trans-unit id="GUBlYxo">
+                <source>label.social_tiktok_refresh_token</source>
+                <target>TikTok megújítási token</target>
+            </trans-unit>
+            <trans-unit id="u35vYB5">
+                <source>label.social_tiktok_refresh_token_expires_at</source>
+                <target>A TikTok-összekapcsolás lejárata</target>
+            </trans-unit>
+            <trans-unit id="Ee7LYIn">
+                <source>label.social_tiktok_token_expires_at</source>
+                <target>A TikTok-token lejárata</target>
+            </trans-unit>
+            <trans-unit id="xz.l018">
+                <source>label.social_youtube_channel_id</source>
+                <target>A YouTube-csatorna azonosítója</target>
+            </trans-unit>
+            <trans-unit id="9oAMtMh">
+                <source>label.social_youtube_channel_title</source>
+                <target>A YouTube-csatorna neve</target>
+            </trans-unit>
+            <trans-unit id="hQ4tTEu">
+                <source>label.social_youtube_made_for_kids</source>
+                <target>Gyerekeknek készült YouTube-videók</target>
+            </trans-unit>
+            <trans-unit id="RLCbNst">
+                <source>label.social_youtube_oauth_refresh_token</source>
+                <target>YouTube-token</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

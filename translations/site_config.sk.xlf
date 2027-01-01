@@ -1,0 +1,527 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="sk" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="ynVdtEb">
+                <source>description.social_ai_guidelines</source>
+                <target>Čo má umelá inteligencia webu vedieť, aby písala vaše príspevky: publikum, tón, emoji, slová, ktorým sa treba vyhnúť. Používa kľúč na preformulovanie; bez kľúča príspevky píše textová šablóna uvedená vyššie.</target>
+            </trans-unit>
+            <trans-unit id="kmlwOk1">
+                <source>description.social_bluesky_handle</source>
+                <target>Identifikátor účtu, na ktorom sa má publikovať, napríklad exemple.bsky.social.</target>
+            </trans-unit>
+            <trans-unit id="cjp8vim">
+                <source>description.social_bluesky_label</source>
+                <target>Označenie, ktoré nesie každý príspevok na Bluesky, aby ho aplikácie rozmazali tým, ktorí taký obsah nechcú: none (žiadne), sexual (zmyselné), nudity (nahota), porn (pornografické) alebo graphic-media (násilné či šokujúce). Pravidlá Bluesky ho pri obsahu pre dospelých vyžadujú.</target>
+            </trans-unit>
+            <trans-unit id="LYr0t5Y">
+                <source>description.social_bluesky_oauth_key</source>
+                <target>Web ho vygeneruje pri prvom prepojení. Ak ho zmeníte, budete musieť Bluesky prepojiť znova.</target>
+            </trans-unit>
+            <trans-unit id="4Q5pl6G">
+                <source>description.social_bluesky_oauth_session</source>
+                <target>Vyplní sa cez „Prepojiť“ na dlaždici „Bluesky“ v časti „Prepojenia“, nikdy nie ručne. Jej vymazaním sa účet odpojí.</target>
+            </trans-unit>
+            <trans-unit id="r0wZwja">
+                <source>description.social_calendar_hour_end</source>
+                <target>Hodina na spodnom okraji mriežky v týždennom zobrazení (predvolene 23). Príspevok mimo týchto hodín sa zobrazí na okraji mriežky.</target>
+            </trans-unit>
+            <trans-unit id="lp2codY">
+                <source>description.social_calendar_hour_start</source>
+                <target>Hodina na hornom okraji mriežky v týždennom zobrazení (predvolene 6).</target>
+            </trans-unit>
+            <trans-unit id="qEOm5mf">
+                <source>description.social_calendar_ics_token</source>
+                <target>Tajná časť adresy kanála iCal s príspevkami, vytvára a obnovuje sa z kalendára. Prázdne: žiadny kanál.</target>
+            </trans-unit>
+            <trans-unit id="MS1ymuK">
+                <source>description.social_calendar_shared_feeds</source>
+                <target>Ostatné weby, ktoré publikujú na tých istých účtoch, vo formáte JSON: {"Názov": "adresa jeho kanála iCal"}. Ich príspevky sa v kalendári zobrazia sivou farbou a pridajú sa do kanála tohto webu.</target>
+            </trans-unit>
+            <trans-unit id="7bNFF92">
+                <source>description.social_comments_alert_days</source>
+                <target>Počet dní, počas ktorých sa každé tri hodiny sledujú komentáre k príspevku na Bluesky, Instagrame a YouTube: e-mail na „email-to“ oznámi nové. Pri hodnote 0 sa nesleduje nič.</target>
+            </trans-unit>
+            <trans-unit id="qi3JaGX">
+                <source>description.social_enable_share_buttons</source>
+                <target>Na každej stránke automaticky zobrazí tlačidlá na zdieľanie (nastavujú sa v časti „Tlačidlá na zdieľanie“).</target>
+            </trans-unit>
+            <trans-unit id="TELuAM2">
+                <source>description.social_google_business_account_id</source>
+                <target>Účet Google Business Profile, ktorému patrí firemný profil, vybraný po prepojení.</target>
+            </trans-unit>
+            <trans-unit id="E7lJkTq">
+                <source>description.social_google_business_location_id</source>
+                <target>Firemný profil, z ktorého sa importujú recenzie, vybraný po prepojení.</target>
+            </trans-unit>
+            <trans-unit id="R3dEfsB">
+                <source>description.social_google_listing_url</source>
+                <target>Verejná adresa firemného profilu (napríklad https://www.google.com/maps?cid=...): v bloku s kontaktnými údajmi sa publikuje ako sameAs, takže web a profil spojí do jedného podniku, a medzi odkazmi na sociálne siete sa zobrazí ako posledná.</target>
+            </trans-unit>
+            <trans-unit id="3Uz1NWR">
+                <source>description.social_google_oauth_client_id</source>
+                <target>Identifikátor klienta OAuth vytvorený v konzole Google Cloud.</target>
+            </trans-unit>
+            <trans-unit id="pgmScSU">
+                <source>description.social_google_oauth_client_secret</source>
+                <target>Tajný kľúč klienta OAuth, ktorý patrí k identifikátoru uvedenému vyššie.</target>
+            </trans-unit>
+            <trans-unit id="5Phnt3P">
+                <source>description.social_google_oauth_refresh_token</source>
+                <target>Token získaný pri prepojení s Googlom; jeho nahradením sa import recenzií preruší.</target>
+            </trans-unit>
+            <trans-unit id="00x9orl">
+                <source>description.social_image_format</source>
+                <target>framed: obrázok taký, aký je, orámovaný len pre sieť, ktorá to potrebuje (Instagram). square: rovnaký štvorec 1080 x 1080 na všetkých sieťach, s obrázkom v strede na farbe pozadia webu.</target>
+            </trans-unit>
+            <trans-unit id="70DFApE">
+                <source>description.social_instagram_access_token</source>
+                <target>Vyplní sa prepojením na dlaždici „Instagram bez stránky“ v časti „Prepojenia“, každú noc ho obnovuje c975l:social:instagram:refresh. Platí 60 dní. Keď je vyplnený, príspevky idú na tento účet, nie na účet prepojený so stránkou.</target>
+            </trans-unit>
+            <trans-unit id="bjTI92W">
+                <source>description.social_instagram_app_id</source>
+                <target>ID aplikácie Instagram zobrazené pod „Nastavenie rozhrania API s prihlásením cez Instagram“ v aplikácii Meta, s URI presmerovania /social/instagram/callback tohto webu. Len pre účet bez stránky na Facebooku.</target>
+            </trans-unit>
+            <trans-unit id="y1sdAol">
+                <source>description.social_instagram_app_secret</source>
+                <target>Tajný kľúč Instagramu z tej istej obrazovky.</target>
+            </trans-unit>
+            <trans-unit id="8nRvkBE">
+                <source>description.social_instagram_token_expires_at</source>
+                <target>Vyplní sa prepojením: dátum, po ktorom treba Instagram prepojiť znova, ak neprebehlo nočné obnovenie.</target>
+            </trans-unit>
+            <trans-unit id="pdfpkOP">
+                <source>description.social_instagram_user_id</source>
+                <target>Vyplní sa prepojením: ID prepojeného účtu na Instagrame.</target>
+            </trans-unit>
+            <trans-unit id="3LzvpF6">
+                <source>description.social_instagram_username</source>
+                <target>Vyplní sa prepojením: názov prepojeného účtu na Instagrame.</target>
+            </trans-unit>
+            <trans-unit id="BANWhG0">
+                <source>description.social_linkedin_access_token</source>
+                <target>Vyplní sa prepojením na dlaždici LinkedIn v časti „Prepojenia“. Platí 60 dní: pri stránke sa obnovuje sám, pri profile ho treba pred vypršaním prepojiť znova.</target>
+            </trans-unit>
+            <trans-unit id="XIOiN6Y">
+                <source>description.social_linkedin_client_id</source>
+                <target>Client ID aplikácie vytvorenej na linkedin.com/developers: s produktmi „Share on LinkedIn“ a „Sign In with LinkedIn using OpenID Connect“ pre profil, len s produktom „Community Management API“ pre stránku.</target>
+            </trans-unit>
+            <trans-unit id="2nDJLVA">
+                <source>description.social_linkedin_client_secret</source>
+                <target>Primary Client Secret aplikácie, karta Auth.</target>
+            </trans-unit>
+            <trans-unit id="hNZKcg8">
+                <source>description.social_linkedin_member_id</source>
+                <target>Vyplní sa prepojením: prepojený člen, na ktorého profile sa príspevky publikujú, keď nie je prepojená žiadna stránka.</target>
+            </trans-unit>
+            <trans-unit id="gcgVIxi">
+                <source>description.social_linkedin_organization_id</source>
+                <target>Vyplní sa cez „Prepojiť stránku“: stránka, na ktorej sa príspevky publikujú, vybraná pri prepojení, ak ich účet spravuje viac. Ak je pole prázdne, príspevky idú na profil člena.</target>
+            </trans-unit>
+            <trans-unit id="eGCpWt7">
+                <source>description.social_linkedin_organization_name</source>
+                <target>Vyplní sa prepojením: názov stránky zobrazený na dlaždici LinkedIn v časti „Prepojenia“.</target>
+            </trans-unit>
+            <trans-unit id="QeAxBQh">
+                <source>description.social_linkedin_refresh_token</source>
+                <target>Vyplní sa prepojením stránky: aplikácia LinkedIn pre profil ho nedostáva. Platí jeden rok.</target>
+            </trans-unit>
+            <trans-unit id="SFW30on">
+                <source>description.social_linkedin_refresh_token_expires_at</source>
+                <target>Vyplní sa prepojením: dátum, po ktorom treba LinkedIn prepojiť znova.</target>
+            </trans-unit>
+            <trans-unit id="36ObS3d">
+                <source>description.social_linkedin_token_expires_at</source>
+                <target>Vyplní sa prepojením: dátum, po ktorom LinkedIn token odmietne.</target>
+            </trans-unit>
+            <trans-unit id="kjb5dLd">
+                <source>description.social_media_retention_days</source>
+                <target>Fotografie a videá nahraté k príspevku, ktorý už vyšiel na všetkých svojich sieťach, sa po tomto počte dní odstránia, samotný príspevok zostane ako záznam. Siete si ponechávajú vlastnú kópiu. Pri hodnote 0 sa ponechá všetko.</target>
+            </trans-unit>
+            <trans-unit id="vdijy68">
+                <source>description.social_meta_app_id</source>
+                <target>Aplikácia vytvorená na developers.facebook.com vo vývojárskom režime: kým ju používate len vy, nepotrebuje kontrolu ani overenie.</target>
+            </trans-unit>
+            <trans-unit id="yUDu_eU">
+                <source>description.social_meta_app_secret</source>
+                <target>Nastavenia &gt; Základné v aplikácii na developers.facebook.com.</target>
+            </trans-unit>
+            <trans-unit id="L9TwCh5">
+                <source>description.social_meta_instagram_id</source>
+                <target>Vyplní sa cez „Prepojiť“ na dlaždici „Facebook a Instagram“ v časti „Prepojenia“: profesionálny účet na Instagrame prepojený so stránkou.</target>
+            </trans-unit>
+            <trans-unit id="JO8h3d6">
+                <source>description.social_meta_instagram_username</source>
+                <target>Vyplní sa cez „Prepojiť“ na dlaždici „Facebook a Instagram“: názov účtu na Instagrame prepojeného so stránkou, zobrazený v časti „Prepojenia“.</target>
+            </trans-unit>
+            <trans-unit id="u6Xslj2">
+                <source>description.social_meta_page_id</source>
+                <target>Vyplní sa cez „Prepojiť“ na dlaždici „Facebook a Instagram“ v časti „Prepojenia“: stránka, na ktorej sa príspevky publikujú. Vyberá sa pri prepojení, ak účet spravuje viac stránok.</target>
+            </trans-unit>
+            <trans-unit id="4scQM3r">
+                <source>description.social_meta_page_name</source>
+                <target>Vyplní sa cez „Prepojiť“ na dlaždici „Facebook a Instagram“: názov stránky zobrazený v časti „Prepojenia“.</target>
+            </trans-unit>
+            <trans-unit id="_0D94rb">
+                <source>description.social_meta_page_token</source>
+                <target>Vyplní sa cez „Prepojiť“ na dlaždici „Facebook a Instagram“ v časti „Prepojenia“. Platnosť mu nevyprší, iba ak zmeníte heslo alebo odstránite aplikáciu.</target>
+            </trans-unit>
+            <trans-unit id="Eg.B5hh">
+                <source>description.social_pinterest_access_token</source>
+                <target>Vyplní sa prepojením na dlaždici Pinterest v časti „Prepojenia“, každú noc ho obnovuje c975l:social:pinterest:refresh. Platí 30 dní.</target>
+            </trans-unit>
+            <trans-unit id="7fvIquZ">
+                <source>description.social_pinterest_board_id</source>
+                <target>Vyplní sa cez „Vybrať nástenku na Pintereste“: identifikátor nástenky, na ktorú web pripína.</target>
+            </trans-unit>
+            <trans-unit id="PRj9tx_">
+                <source>description.social_pinterest_board_name</source>
+                <target>Vyplní sa spolu s nástenkou: jej názov zobrazený v časti „Prepojenia“.</target>
+            </trans-unit>
+            <trans-unit id="0_ccaPt">
+                <source>description.social_pinterest_client_id</source>
+                <target>App ID aplikácie vytvorenej na developers.pinterest.com z firemného účtu, s adresou spätného volania /social/pinterest/callback tohto webu.</target>
+            </trans-unit>
+            <trans-unit id="qo_o3nU">
+                <source>description.social_pinterest_client_secret</source>
+                <target>App secret key tej istej aplikácie Pinterest.</target>
+            </trans-unit>
+            <trans-unit id="sdzXBsQ">
+                <source>description.social_pinterest_refresh_token</source>
+                <target>Vyplní sa prepojením a nahradí pri každom obnovení. Platí 60 dní.</target>
+            </trans-unit>
+            <trans-unit id="1hfQEQj">
+                <source>description.social_pinterest_refresh_token_expires_at</source>
+                <target>Vyplní sa prepojením: dátum, po ktorom treba Pinterest prepojiť znova, ak neprebehlo nočné obnovenie.</target>
+            </trans-unit>
+            <trans-unit id="JF0EDkE">
+                <source>description.social_pinterest_sandbox</source>
+                <target>Začiarknite, kým má aplikácia Pinterest len skúšobný prístup (Trial): piny idú do sandboxu Pinterestu, vidíte ich len vy, na nástenke „Sandbox“, ktorá sa vytvorí pri výbere nástenky. Po každej zmene Pinterest prepojte znova: token zo sandboxu v produkčnom prostredí neplatí a naopak. Keď dostanete prístup Standard, začiarknutie zrušte, Pinterest prepojte znova a opäť vyberte nástenku.</target>
+            </trans-unit>
+            <trans-unit id="IuQbtES">
+                <source>description.social_pinterest_token_expires_at</source>
+                <target>Vyplní sa prepojením: dátum, po ktorom Pinterest prístupový token odmietne.</target>
+            </trans-unit>
+            <trans-unit id="0Wm6h8_">
+                <source>description.social_pinterest_username</source>
+                <target>Vyplní sa prepojením: názov prepojeného účtu na Pintereste.</target>
+            </trans-unit>
+            <trans-unit id="KPbdz0r">
+                <source>description.social_publish_template</source>
+                <target>Šablóna publikovaného textu. Premenné: {title}, {url} a premenné obsahu ({category}, {description}...). Premenná bez hodnoty sa vynechá.</target>
+            </trans-unit>
+            <trans-unit id="CNtk6sR">
+                <source>description.social_series_ending_days</source>
+                <target>Koľko dní pred posledným príspevkom série sa na „email-to“ pošle e-mail s výzvou na jej predĺženie. Pri hodnote 0 sa neposiela nič.</target>
+            </trans-unit>
+            <trans-unit id="PV535Z9">
+                <source>description.social_tiktok_access_token</source>
+                <target>Vyplní sa prepojením na dlaždici TikTok v časti „Prepojenia“, každú noc ho obnovuje c975l:social:tiktok:refresh. Platí 2 hodiny.</target>
+            </trans-unit>
+            <trans-unit id="GI90rUs">
+                <source>description.social_tiktok_client_key</source>
+                <target>Client key aplikácie vytvorenej na developers.tiktok.com (Login Kit a Content Posting API), s adresou spätného volania /social/tiktok/callback tohto webu. Kým TikTok aplikáciu neskontroluje, použite kľúč zo sandboxu.</target>
+            </trans-unit>
+            <trans-unit id="KSZU0on">
+                <source>description.social_tiktok_client_secret</source>
+                <target>Client secret tej istej aplikácie TikTok.</target>
+            </trans-unit>
+            <trans-unit id="nu.tkms">
+                <source>description.social_tiktok_display_name</source>
+                <target>Vyplní sa prepojením: názov prepojeného účtu na TikToku, zobrazený v časti „Prepojenia“.</target>
+            </trans-unit>
+            <trans-unit id="IPvqSFH">
+                <source>description.social_tiktok_open_id</source>
+                <target>Vyplní sa prepojením: identifikátor, ktorý TikTok prideľuje prepojenému účtu pre túto aplikáciu.</target>
+            </trans-unit>
+            <trans-unit id="ygs8BW8">
+                <source>description.social_tiktok_refresh_token</source>
+                <target>Vyplní sa prepojením a nahradí pri každom obnovení. Platí 180 dní.</target>
+            </trans-unit>
+            <trans-unit id="C0FKBx.">
+                <source>description.social_tiktok_refresh_token_expires_at</source>
+                <target>Vyplní sa prepojením: dátum, po ktorom treba TikTok prepojiť znova, ak neprebehlo nočné obnovenie.</target>
+            </trans-unit>
+            <trans-unit id="Q8eJDTF">
+                <source>description.social_tiktok_token_expires_at</source>
+                <target>Vyplní sa prepojením: dátum, po ktorom TikTok prístupový token odmietne.</target>
+            </trans-unit>
+            <trans-unit id="..3_lm_">
+                <source>description.social_youtube_channel_id</source>
+                <target>Vyplní sa prepojením: kanál, na ktorý sa videá odosielajú.</target>
+            </trans-unit>
+            <trans-unit id="8rXof4B">
+                <source>description.social_youtube_channel_title</source>
+                <target>Vyplní sa prepojením: názov zobrazený na dlaždici YouTube.</target>
+            </trans-unit>
+            <trans-unit id="ZmDlFm6">
+                <source>description.social_youtube_made_for_kids</source>
+                <target>Po začiarknutí sa každé video odoslané na YouTube označí ako „vytvorené pre deti“, čo YouTube od detského kanála vyžaduje. YouTube pri ňom potom vypne komentáre a upozornenia. Pri každom príspevku možno na jeho obrazovke odpovedať inak.</target>
+            </trans-unit>
+            <trans-unit id=".bHuPqM">
+                <source>description.social_youtube_oauth_refresh_token</source>
+                <target>Vyplní sa cez „Prepojiť“ na dlaždici YouTube v časti „Prepojenia“.</target>
+            </trans-unit>
+            <trans-unit id="cqh6P23">
+                <source>label.social_ai_guidelines</source>
+                <target>Tón príspevkov (AI)</target>
+            </trans-unit>
+            <trans-unit id="EXIzXnl">
+                <source>label.social_bluesky_handle</source>
+                <target>Používateľské meno na Bluesky</target>
+            </trans-unit>
+            <trans-unit id="MQtLh67">
+                <source>label.social_bluesky_label</source>
+                <target>Označenie obsahu na Bluesky</target>
+            </trans-unit>
+            <trans-unit id="lyX1njK">
+                <source>label.social_bluesky_oauth_key</source>
+                <target>Kľúč klienta Bluesky</target>
+            </trans-unit>
+            <trans-unit id="2MtcXuy">
+                <source>label.social_bluesky_oauth_session</source>
+                <target>Relácia Bluesky</target>
+            </trans-unit>
+            <trans-unit id="cQjSQul">
+                <source>label.social_calendar_hour_end</source>
+                <target>Kalendár: posledná hodina</target>
+            </trans-unit>
+            <trans-unit id="ijmz2OX">
+                <source>label.social_calendar_hour_start</source>
+                <target>Kalendár: prvá hodina</target>
+            </trans-unit>
+            <trans-unit id="zo6BSQn">
+                <source>label.social_calendar_ics_token</source>
+                <target>Kalendár: kľúč na odber iCal</target>
+            </trans-unit>
+            <trans-unit id="mvJRLvP">
+                <source>label.social_calendar_shared_feeds</source>
+                <target>Kalendár: zdieľané weby</target>
+            </trans-unit>
+            <trans-unit id="sV2pRlV">
+                <source>label.social_comments_alert_days</source>
+                <target>Nové komentáre: sledovať (dni)</target>
+            </trans-unit>
+            <trans-unit id="Dfr17Uy">
+                <source>label.social_enable_share_buttons</source>
+                <target>Zapnúť tlačidlá na zdieľanie</target>
+            </trans-unit>
+            <trans-unit id="9BLGp.J">
+                <source>label.social_google_business_account_id</source>
+                <target>Účet Google Business Profile</target>
+            </trans-unit>
+            <trans-unit id="yO2l7Ek">
+                <source>label.social_google_business_location_id</source>
+                <target>Firemný profil na Googli</target>
+            </trans-unit>
+            <trans-unit id="g3YkJT5">
+                <source>label.social_google_listing_url</source>
+                <target>Odkaz na firemný profil na Googli</target>
+            </trans-unit>
+            <trans-unit id="hZffD1Y">
+                <source>label.social_google_oauth_client_id</source>
+                <target>Identifikátor klienta Google OAuth (recenzie)</target>
+            </trans-unit>
+            <trans-unit id="iJJMfbS">
+                <source>label.social_google_oauth_client_secret</source>
+                <target>Tajný kľúč klienta Google OAuth (recenzie)</target>
+            </trans-unit>
+            <trans-unit id="sWcVVas">
+                <source>label.social_google_oauth_refresh_token</source>
+                <target>Obnovovací token Google (recenzie)</target>
+            </trans-unit>
+            <trans-unit id="NHvPdOc">
+                <source>label.social_image_format</source>
+                <target>Formát obrázka</target>
+            </trans-unit>
+            <trans-unit id="9WLZmkD">
+                <source>label.social_instagram_access_token</source>
+                <target>Prístupový token Instagram</target>
+            </trans-unit>
+            <trans-unit id="nPZEN4z">
+                <source>label.social_instagram_app_id</source>
+                <target>ID aplikácie Instagram</target>
+            </trans-unit>
+            <trans-unit id="76eSgtv">
+                <source>label.social_instagram_app_secret</source>
+                <target>Tajný kľúč aplikácie Instagram</target>
+            </trans-unit>
+            <trans-unit id="yvfcO5e">
+                <source>label.social_instagram_token_expires_at</source>
+                <target>Vypršanie tokenu Instagram</target>
+            </trans-unit>
+            <trans-unit id="sj.ahHT">
+                <source>label.social_instagram_user_id</source>
+                <target>ID účtu na Instagrame</target>
+            </trans-unit>
+            <trans-unit id="5A9eXZQ">
+                <source>label.social_instagram_username</source>
+                <target>Účet na Instagrame</target>
+            </trans-unit>
+            <trans-unit id="MIY6APF">
+                <source>label.social_linkedin_access_token</source>
+                <target>Token LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="NNCAytt">
+                <source>label.social_linkedin_client_id</source>
+                <target>Identifikátor aplikácie LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="zzm_PBk">
+                <source>label.social_linkedin_client_secret</source>
+                <target>Tajný kľúč aplikácie LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="W6z9srG">
+                <source>label.social_linkedin_member_id</source>
+                <target>Člen LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="6Jue2Sy">
+                <source>label.social_linkedin_organization_id</source>
+                <target>Stránka na LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="cTdwkFS">
+                <source>label.social_linkedin_organization_name</source>
+                <target>Názov stránky na LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="b2hgyvv">
+                <source>label.social_linkedin_refresh_token</source>
+                <target>Obnovovací token LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="TUJgLwv">
+                <source>label.social_linkedin_refresh_token_expires_at</source>
+                <target>Vypršanie prepojenia s LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="VNIF16G">
+                <source>label.social_linkedin_token_expires_at</source>
+                <target>Vypršanie tokenu LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="Ijbvg0M">
+                <source>label.social_media_retention_days</source>
+                <target>Doba uchovávania médií z príspevkov (dni)</target>
+            </trans-unit>
+            <trans-unit id="5EmIqzw">
+                <source>label.social_meta_app_id</source>
+                <target>Identifikátor aplikácie Meta</target>
+            </trans-unit>
+            <trans-unit id="tU2YyQe">
+                <source>label.social_meta_app_secret</source>
+                <target>Tajný kľúč aplikácie Meta</target>
+            </trans-unit>
+            <trans-unit id="88Fds2N">
+                <source>label.social_meta_instagram_id</source>
+                <target>Účet na Instagrame</target>
+            </trans-unit>
+            <trans-unit id="W31l07z">
+                <source>label.social_meta_instagram_username</source>
+                <target>Názov účtu na Instagrame</target>
+            </trans-unit>
+            <trans-unit id="mfEfNnJ">
+                <source>label.social_meta_page_id</source>
+                <target>Stránka na Facebooku</target>
+            </trans-unit>
+            <trans-unit id="nImbsSp">
+                <source>label.social_meta_page_name</source>
+                <target>Názov stránky na Facebooku</target>
+            </trans-unit>
+            <trans-unit id="q7doyNI">
+                <source>label.social_meta_page_token</source>
+                <target>Token stránky na Facebooku</target>
+            </trans-unit>
+            <trans-unit id="RruQ2jU">
+                <source>label.social_pinterest_access_token</source>
+                <target>Prístupový token Pinterest</target>
+            </trans-unit>
+            <trans-unit id="9ctlrw9">
+                <source>label.social_pinterest_board_id</source>
+                <target>Nástenka na Pintereste</target>
+            </trans-unit>
+            <trans-unit id="JvWgqMq">
+                <source>label.social_pinterest_board_name</source>
+                <target>Názov nástenky na Pintereste</target>
+            </trans-unit>
+            <trans-unit id="gfMTpV2">
+                <source>label.social_pinterest_client_id</source>
+                <target>Client ID aplikácie Pinterest</target>
+            </trans-unit>
+            <trans-unit id="q.6Gr0O">
+                <source>label.social_pinterest_client_secret</source>
+                <target>Tajný kľúč aplikácie Pinterest</target>
+            </trans-unit>
+            <trans-unit id="is9XTiL">
+                <source>label.social_pinterest_refresh_token</source>
+                <target>Obnovovací token Pinterest</target>
+            </trans-unit>
+            <trans-unit id="Oe0aDiG">
+                <source>label.social_pinterest_refresh_token_expires_at</source>
+                <target>Vypršanie prepojenia s Pinterestom</target>
+            </trans-unit>
+            <trans-unit id="ev_6FUG">
+                <source>label.social_pinterest_sandbox</source>
+                <target>Pinterest v sandboxe</target>
+            </trans-unit>
+            <trans-unit id="mEuSNqN">
+                <source>label.social_pinterest_token_expires_at</source>
+                <target>Vypršanie tokenu Pinterest</target>
+            </trans-unit>
+            <trans-unit id="9ym1oNy">
+                <source>label.social_pinterest_username</source>
+                <target>Účet na Pintereste</target>
+            </trans-unit>
+            <trans-unit id="XYTOV4b">
+                <source>label.social_publish_template</source>
+                <target>Text príspevkov</target>
+            </trans-unit>
+            <trans-unit id="icVmnRG">
+                <source>label.social_series_ending_days</source>
+                <target>Koniec série: upozorniť (koľko dní vopred)</target>
+            </trans-unit>
+            <trans-unit id="fTG7nuq">
+                <source>label.social_tiktok_access_token</source>
+                <target>Prístupový token TikTok</target>
+            </trans-unit>
+            <trans-unit id="opsLofJ">
+                <source>label.social_tiktok_client_key</source>
+                <target>Client key aplikácie TikTok</target>
+            </trans-unit>
+            <trans-unit id="VL51E21">
+                <source>label.social_tiktok_client_secret</source>
+                <target>Tajný kľúč aplikácie TikTok</target>
+            </trans-unit>
+            <trans-unit id="IO60Y9P">
+                <source>label.social_tiktok_display_name</source>
+                <target>Účet na TikToku</target>
+            </trans-unit>
+            <trans-unit id="o.v6aUf">
+                <source>label.social_tiktok_open_id</source>
+                <target>Identifikátor účtu na TikToku</target>
+            </trans-unit>
+            <trans-unit id="GUBlYxo">
+                <source>label.social_tiktok_refresh_token</source>
+                <target>Obnovovací token TikTok</target>
+            </trans-unit>
+            <trans-unit id="u35vYB5">
+                <source>label.social_tiktok_refresh_token_expires_at</source>
+                <target>Vypršanie prepojenia s TikTokom</target>
+            </trans-unit>
+            <trans-unit id="Ee7LYIn">
+                <source>label.social_tiktok_token_expires_at</source>
+                <target>Vypršanie tokenu TikTok</target>
+            </trans-unit>
+            <trans-unit id="xz.l018">
+                <source>label.social_youtube_channel_id</source>
+                <target>Identifikátor kanála YouTube</target>
+            </trans-unit>
+            <trans-unit id="9oAMtMh">
+                <source>label.social_youtube_channel_title</source>
+                <target>Názov kanála YouTube</target>
+            </trans-unit>
+            <trans-unit id="hQ4tTEu">
+                <source>label.social_youtube_made_for_kids</source>
+                <target>Videá na YouTube vytvorené pre deti</target>
+            </trans-unit>
+            <trans-unit id="RLCbNst">
+                <source>label.social_youtube_oauth_refresh_token</source>
+                <target>Token YouTube</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

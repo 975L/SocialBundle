@@ -1,0 +1,527 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="is" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="ynVdtEb">
+                <source>description.social_ai_guidelines</source>
+                <target>Það sem gervigreind vefsins þarf að vita til að skrifa færslurnar þínar: markhópur, tónn, tjákn, orð sem á að forðast. Hún notar lykil umorðunarinnar; án lykils skrifar textasniðmátið hér að ofan færslurnar.</target>
+            </trans-unit>
+            <trans-unit id="kmlwOk1">
+                <source>description.social_bluesky_handle</source>
+                <target>Notandanafn aðgangsins sem birt er á, t.d. exemple.bsky.social.</target>
+            </trans-unit>
+            <trans-unit id="cjp8vim">
+                <source>description.social_bluesky_label</source>
+                <target>Merking sem fylgir hverri Bluesky-færslu svo að öppin geri hana óskýra hjá þeim sem vilja ekki sjá slíkt efni: none (engin), sexual (kynferðislegt), nudity (nekt), porn (klám) eða graphic-media (ofbeldi eða sláandi efni). Reglur Bluesky krefjast hennar fyrir efni sem er ætlað fullorðnum.</target>
+            </trans-unit>
+            <trans-unit id="LYr0t5Y">
+                <source>description.social_bluesky_oauth_key</source>
+                <target>Vefurinn býr hann til við fyrstu tengingu. Ef honum er breytt þarf að endurtengja Bluesky.</target>
+            </trans-unit>
+            <trans-unit id="4Q5pl6G">
+                <source>description.social_bluesky_oauth_session</source>
+                <target>Fyllt út með „Tengja“ í flísinni „Bluesky“ undir „Tengingar“, aldrei handvirkt. Ef reiturinn er tæmdur aftengist aðgangurinn.</target>
+            </trans-unit>
+            <trans-unit id="r0wZwja">
+                <source>description.social_calendar_hour_end</source>
+                <target>Tíminn neðst í töflu vikuyfirlitsins (sjálfgefið 23). Færsla utan þessa tíma sést við jaðar töflunnar.</target>
+            </trans-unit>
+            <trans-unit id="lp2codY">
+                <source>description.social_calendar_hour_start</source>
+                <target>Tíminn efst í töflu vikuyfirlitsins (sjálfgefið 6).</target>
+            </trans-unit>
+            <trans-unit id="qEOm5mf">
+                <source>description.social_calendar_ics_token</source>
+                <target>Leynilegur hluti slóðarinnar að iCal-streymi færslnanna, búinn til eða endurnýjaður í dagatalinu. Tómt: ekkert streymi.</target>
+            </trans-unit>
+            <trans-unit id="MS1ymuK">
+                <source>description.social_calendar_shared_feeds</source>
+                <target>Aðrir vefir sem birta á sömu aðgöngum, sem JSON: {"Heiti": "slóð iCal-streymis vefsins"}. Færslur þeirra sjást gráar í dagatalinu og bætast við streymi þessa vefs.</target>
+            </trans-unit>
+            <trans-unit id="7bNFF92">
+                <source>description.social_comments_alert_days</source>
+                <target>Fjöldi daga sem fylgst er með athugasemdum við færslu, á þriggja klukkustunda fresti, á Bluesky, Instagram og YouTube: tölvupóstur til „email-to“ segir frá þeim nýju. 0: ekki er fylgst með neinu.</target>
+            </trans-unit>
+            <trans-unit id="qi3JaGX">
+                <source>description.social_enable_share_buttons</source>
+                <target>Birtir deilihnappana sjálfkrafa á hverri síðu (stillt undir „Deilihnappar“).</target>
+            </trans-unit>
+            <trans-unit id="TELuAM2">
+                <source>description.social_google_business_account_id</source>
+                <target>Google Business Profile-aðgangurinn sem á fyrirtækjaprófílinn, valinn eftir tengingu.</target>
+            </trans-unit>
+            <trans-unit id="E7lJkTq">
+                <source>description.social_google_business_location_id</source>
+                <target>Fyrirtækjaprófíllinn sem umsagnirnar eru fluttar inn af, valinn eftir tengingu.</target>
+            </trans-unit>
+            <trans-unit id="R3dEfsB">
+                <source>description.social_google_listing_url</source>
+                <target>Opinber slóð fyrirtækjaprófílsins, t.d. https://www.google.com/maps?cid=...: hún er birt sem sameAs á samskiptablokkinni, tengir vefinn og prófílinn saman sem eitt fyrirtæki og birtist síðust tengla á samfélagsmiðla.</target>
+            </trans-unit>
+            <trans-unit id="3Uz1NWR">
+                <source>description.social_google_oauth_client_id</source>
+                <target>Auðkenni OAuth-biðlara sem er búinn til í Google Cloud-stjórnborðinu.</target>
+            </trans-unit>
+            <trans-unit id="pgmScSU">
+                <source>description.social_google_oauth_client_secret</source>
+                <target>Leynilykill OAuth-biðlarans sem tilheyrir auðkenninu hér að ofan.</target>
+            </trans-unit>
+            <trans-unit id="5Phnt3P">
+                <source>description.social_google_oauth_refresh_token</source>
+                <target>Tóki sem fæst við tengingu við Google; ef honum er skipt út stöðvast innflutningur umsagna.</target>
+            </trans-unit>
+            <trans-unit id="00x9orl">
+                <source>description.social_image_format</source>
+                <target>framed: myndin eins og hún er, aðeins sett í ramma fyrir samfélagsmiðilinn sem þarf á því að halda (Instagram). square: sami ferningur, 1080 x 1080, á öllum samfélagsmiðlum, með myndina í miðju á bakgrunnslit vefsins.</target>
+            </trans-unit>
+            <trans-unit id="70DFApE">
+                <source>description.social_instagram_access_token</source>
+                <target>Fyllt út við tengingu í flísinni „Instagram án síðu“ undir „Tengingar“, endurnýjað á hverri nóttu af c975l:social:instagram:refresh. Gildir í 60 daga. Þegar reiturinn er útfylltur fara færslurnar á þennan aðgang í stað þess sem er tengdur síðunni.</target>
+            </trans-unit>
+            <trans-unit id="bjTI92W">
+                <source>description.social_instagram_app_id</source>
+                <target>Auðkenni Instagram-appsins sem sést undir „API setup with Instagram login“ í Meta-appinu, með endurbeiningarslóð vefsins /social/instagram/callback. Aðeins fyrir aðgang án Facebook-síðu.</target>
+            </trans-unit>
+            <trans-unit id="y1sdAol">
+                <source>description.social_instagram_app_secret</source>
+                <target>Instagram-leynilykillinn af sama skjá.</target>
+            </trans-unit>
+            <trans-unit id="8nRvkBE">
+                <source>description.social_instagram_token_expires_at</source>
+                <target>Fyllt út við tengingu: dagsetningin þegar endurtengja þarf Instagram ef næturendurnýjunin hefur ekki keyrt.</target>
+            </trans-unit>
+            <trans-unit id="pdfpkOP">
+                <source>description.social_instagram_user_id</source>
+                <target>Fyllt út við tengingu: auðkenni tengda Instagram-aðgangsins.</target>
+            </trans-unit>
+            <trans-unit id="3LzvpF6">
+                <source>description.social_instagram_username</source>
+                <target>Fyllt út við tengingu: nafn tengda Instagram-aðgangsins.</target>
+            </trans-unit>
+            <trans-unit id="BANWhG0">
+                <source>description.social_linkedin_access_token</source>
+                <target>Fyllt út við tengingu í LinkedIn-flísinni undir „Tengingar“. Gildir í 60 daga: endurnýjast sjálfkrafa á síðu en á prófíl þarf að endurtengja áður en hann rennur út.</target>
+            </trans-unit>
+            <trans-unit id="XIOiN6Y">
+                <source>description.social_linkedin_client_id</source>
+                <target>Client ID appsins sem er búið til á linkedin.com/developers: með „Share on LinkedIn“ og „Sign In with LinkedIn using OpenID Connect“ fyrir prófíl, með „Community Management API“ eingöngu fyrir síðu.</target>
+            </trans-unit>
+            <trans-unit id="2nDJLVA">
+                <source>description.social_linkedin_client_secret</source>
+                <target>Primary Client Secret appsins, á flipanum Auth.</target>
+            </trans-unit>
+            <trans-unit id="hNZKcg8">
+                <source>description.social_linkedin_member_id</source>
+                <target>Fyllt út við tengingu: tengdi félaginn, en færslurnar fara út á prófíl hans þegar engin síða er tengd.</target>
+            </trans-unit>
+            <trans-unit id="gcgVIxi">
+                <source>description.social_linkedin_organization_id</source>
+                <target>Fyllt út með „Tengja síðu“: síðan sem færslurnar birtast á, valin við tengingu þegar aðgangurinn stýrir mörgum. Ef reiturinn er tómur birtast þær á prófíl félagans.</target>
+            </trans-unit>
+            <trans-unit id="eGCpWt7">
+                <source>description.social_linkedin_organization_name</source>
+                <target>Fyllt út við tengingu: nafn síðunnar sem sést á LinkedIn-flísinni undir „Tengingar“.</target>
+            </trans-unit>
+            <trans-unit id="QeAxBQh">
+                <source>description.social_linkedin_refresh_token</source>
+                <target>Fyllt út við tengingu síðu: LinkedIn-app prófíls fær engan slíkan. Gildir í eitt ár.</target>
+            </trans-unit>
+            <trans-unit id="SFW30on">
+                <source>description.social_linkedin_refresh_token_expires_at</source>
+                <target>Fyllt út við tengingu: dagsetningin þegar endurtengja þarf LinkedIn.</target>
+            </trans-unit>
+            <trans-unit id="36ObS3d">
+                <source>description.social_linkedin_token_expires_at</source>
+                <target>Fyllt út við tengingu: dagsetningin þegar LinkedIn hættir að taka við tókanum.</target>
+            </trans-unit>
+            <trans-unit id="kjb5dLd">
+                <source>description.social_media_retention_days</source>
+                <target>Myndum og myndböndum sem var hlaðið upp fyrir færslu sem er farin út á öllum samfélagsmiðlum sínum er eytt eftir þennan fjölda daga, en færslan sjálf er geymd. Samfélagsmiðlarnir halda sínu eigin afriti. 0: öllu er haldið.</target>
+            </trans-unit>
+            <trans-unit id="vdijy68">
+                <source>description.social_meta_app_id</source>
+                <target>App búið til á developers.facebook.com, í þróunarham: það þarf hvorki yfirferð né staðfestingu á meðan þú ert eini notandi þess.</target>
+            </trans-unit>
+            <trans-unit id="yUDu_eU">
+                <source>description.social_meta_app_secret</source>
+                <target>Settings &gt; Basic í appinu, á developers.facebook.com.</target>
+            </trans-unit>
+            <trans-unit id="L9TwCh5">
+                <source>description.social_meta_instagram_id</source>
+                <target>Fyllt út með „Tengja“ í flísinni „Facebook og Instagram“ undir „Tengingar“: Instagram-atvinnuaðgangurinn sem er tengdur síðunni.</target>
+            </trans-unit>
+            <trans-unit id="JO8h3d6">
+                <source>description.social_meta_instagram_username</source>
+                <target>Fyllt út með „Tengja“ í flísinni „Facebook og Instagram“: nafn Instagram-aðgangsins sem er tengdur síðunni, sýnt undir „Tengingar“.</target>
+            </trans-unit>
+            <trans-unit id="u6Xslj2">
+                <source>description.social_meta_page_id</source>
+                <target>Fyllt út með „Tengja“ í flísinni „Facebook og Instagram“ undir „Tengingar“: síðan sem færslurnar birtast á. Valin við tengingu þegar aðgangurinn stýrir mörgum síðum.</target>
+            </trans-unit>
+            <trans-unit id="4scQM3r">
+                <source>description.social_meta_page_name</source>
+                <target>Fyllt út með „Tengja“ í flísinni „Facebook og Instagram“: nafn síðunnar, sýnt undir „Tengingar“.</target>
+            </trans-unit>
+            <trans-unit id="_0D94rb">
+                <source>description.social_meta_page_token</source>
+                <target>Fyllt út með „Tengja“ í flísinni „Facebook og Instagram“ undir „Tengingar“. Hann rennur ekki út nema skipt sé um lykilorð eða appið sé fjarlægt.</target>
+            </trans-unit>
+            <trans-unit id="Eg.B5hh">
+                <source>description.social_pinterest_access_token</source>
+                <target>Fyllt út við tengingu í Pinterest-flísinni undir „Tengingar“, endurnýjað á hverri nóttu af c975l:social:pinterest:refresh. Gildir í 30 daga.</target>
+            </trans-unit>
+            <trans-unit id="7fvIquZ">
+                <source>description.social_pinterest_board_id</source>
+                <target>Fyllt út með „Velja Pinterest-töflu“: auðkenni töflunnar sem vefurinn setur pinna á.</target>
+            </trans-unit>
+            <trans-unit id="PRj9tx_">
+                <source>description.social_pinterest_board_name</source>
+                <target>Fyllt út ásamt töflunni: nafn hennar, sýnt undir „Tengingar“.</target>
+            </trans-unit>
+            <trans-unit id="0_ccaPt">
+                <source>description.social_pinterest_client_id</source>
+                <target>App ID appsins sem er búið til á developers.pinterest.com með fyrirtækjaaðgangi, með endurbeiningarslóð vefsins /social/pinterest/callback.</target>
+            </trans-unit>
+            <trans-unit id="qo_o3nU">
+                <source>description.social_pinterest_client_secret</source>
+                <target>App secret key sama Pinterest-apps.</target>
+            </trans-unit>
+            <trans-unit id="sdzXBsQ">
+                <source>description.social_pinterest_refresh_token</source>
+                <target>Fyllt út við tengingu, skipt út við hverja endurnýjun. Gildir í 60 daga.</target>
+            </trans-unit>
+            <trans-unit id="1hfQEQj">
+                <source>description.social_pinterest_refresh_token_expires_at</source>
+                <target>Fyllt út við tengingu: dagsetningin þegar endurtengja þarf Pinterest ef næturendurnýjunin hefur ekki keyrt.</target>
+            </trans-unit>
+            <trans-unit id="JF0EDkE">
+                <source>description.social_pinterest_sandbox</source>
+                <target>Hakaðu við þetta á meðan Pinterest-appið hefur aðeins prufuaðgang (Trial): pinnarnir fara í sandbox-umhverfi Pinterest, aðeins sýnilegir þér, á töflu sem heitir „Sandbox“ og er búin til þegar tafla er valin. Endurtengdu Pinterest eftir hverja breytingu: tóki úr sandbox-umhverfinu gildir ekki í raunumhverfi, og öfugt. Taktu hakið af þegar Standard-aðgangur hefur verið veittur, endurtengdu síðan og veldu töfluna aftur.</target>
+            </trans-unit>
+            <trans-unit id="IuQbtES">
+                <source>description.social_pinterest_token_expires_at</source>
+                <target>Fyllt út við tengingu: dagsetningin þegar Pinterest hættir að taka við aðgangstókanum.</target>
+            </trans-unit>
+            <trans-unit id="0Wm6h8_">
+                <source>description.social_pinterest_username</source>
+                <target>Fyllt út við tengingu: nafn tengda Pinterest-aðgangsins.</target>
+            </trans-unit>
+            <trans-unit id="KPbdz0r">
+                <source>description.social_publish_template</source>
+                <target>Sniðmát textans sem er birtur. Breytur: {title}, {url} og breytur efnisins ({category}, {description}...). Breyta án gildis er fjarlægð.</target>
+            </trans-unit>
+            <trans-unit id="CNtk6sR">
+                <source>description.social_series_ending_days</source>
+                <target>Fjöldi daga fyrir síðustu færslu í færsluröð þegar tölvupóstur er sendur til „email-to“ svo að hægt sé að framlengja hana. 0: ekkert er sent.</target>
+            </trans-unit>
+            <trans-unit id="PV535Z9">
+                <source>description.social_tiktok_access_token</source>
+                <target>Fyllt út við tengingu í TikTok-flísinni undir „Tengingar“, endurnýjað á hverri nóttu af c975l:social:tiktok:refresh. Gildir í 2 klst.</target>
+            </trans-unit>
+            <trans-unit id="GI90rUs">
+                <source>description.social_tiktok_client_key</source>
+                <target>Client key appsins sem er búið til á developers.tiktok.com (Login Kit og Content Posting API), með endurbeiningarslóð vefsins /social/tiktok/callback. Lykillinn úr sandbox-umhverfinu á meðan TikTok hefur ekki yfirfarið appið.</target>
+            </trans-unit>
+            <trans-unit id="KSZU0on">
+                <source>description.social_tiktok_client_secret</source>
+                <target>Client secret sama TikTok-apps.</target>
+            </trans-unit>
+            <trans-unit id="nu.tkms">
+                <source>description.social_tiktok_display_name</source>
+                <target>Fyllt út við tengingu: nafn tengda TikTok-aðgangsins, sýnt undir „Tengingar“.</target>
+            </trans-unit>
+            <trans-unit id="IPvqSFH">
+                <source>description.social_tiktok_open_id</source>
+                <target>Fyllt út við tengingu: auðkennið sem TikTok gefur tengda aðganginum fyrir þetta app.</target>
+            </trans-unit>
+            <trans-unit id="ygs8BW8">
+                <source>description.social_tiktok_refresh_token</source>
+                <target>Fyllt út við tengingu, skipt út við hverja endurnýjun. Gildir í 180 daga.</target>
+            </trans-unit>
+            <trans-unit id="C0FKBx.">
+                <source>description.social_tiktok_refresh_token_expires_at</source>
+                <target>Fyllt út við tengingu: dagsetningin þegar endurtengja þarf TikTok ef næturendurnýjunin hefur ekki keyrt.</target>
+            </trans-unit>
+            <trans-unit id="Q8eJDTF">
+                <source>description.social_tiktok_token_expires_at</source>
+                <target>Fyllt út við tengingu: dagsetningin þegar TikTok hættir að taka við aðgangstókanum.</target>
+            </trans-unit>
+            <trans-unit id="..3_lm_">
+                <source>description.social_youtube_channel_id</source>
+                <target>Fyllt út við tengingu: rásin sem myndböndin birtast á.</target>
+            </trans-unit>
+            <trans-unit id="8rXof4B">
+                <source>description.social_youtube_channel_title</source>
+                <target>Fyllt út við tengingu: nafnið sem sést á YouTube-flísinni.</target>
+            </trans-unit>
+            <trans-unit id="ZmDlFm6">
+                <source>description.social_youtube_made_for_kids</source>
+                <target>Ef hakað er við þetta er hvert myndband sem er sent á YouTube skráð sem „ætlað börnum“, eins og YouTube krefst af barnarás. YouTube lokar þá fyrir athugasemdir og tilkynningar. Hægt er að svara öðruvísi fyrir hverja færslu á skjá hennar.</target>
+            </trans-unit>
+            <trans-unit id=".bHuPqM">
+                <source>description.social_youtube_oauth_refresh_token</source>
+                <target>Fyllt út með „Tengja“ á YouTube-flísinni undir „Tengingar“.</target>
+            </trans-unit>
+            <trans-unit id="cqh6P23">
+                <source>label.social_ai_guidelines</source>
+                <target>Tónn færslnanna (gervigreind)</target>
+            </trans-unit>
+            <trans-unit id="EXIzXnl">
+                <source>label.social_bluesky_handle</source>
+                <target>Bluesky-notandanafn</target>
+            </trans-unit>
+            <trans-unit id="MQtLh67">
+                <source>label.social_bluesky_label</source>
+                <target>Bluesky-merking</target>
+            </trans-unit>
+            <trans-unit id="lyX1njK">
+                <source>label.social_bluesky_oauth_key</source>
+                <target>Lykill Bluesky-biðlarans</target>
+            </trans-unit>
+            <trans-unit id="2MtcXuy">
+                <source>label.social_bluesky_oauth_session</source>
+                <target>Bluesky-seta</target>
+            </trans-unit>
+            <trans-unit id="cQjSQul">
+                <source>label.social_calendar_hour_end</source>
+                <target>Dagatal: síðasti tími dags</target>
+            </trans-unit>
+            <trans-unit id="ijmz2OX">
+                <source>label.social_calendar_hour_start</source>
+                <target>Dagatal: fyrsti tími dags</target>
+            </trans-unit>
+            <trans-unit id="zo6BSQn">
+                <source>label.social_calendar_ics_token</source>
+                <target>Dagatal: lykill iCal-áskriftar</target>
+            </trans-unit>
+            <trans-unit id="mvJRLvP">
+                <source>label.social_calendar_shared_feeds</source>
+                <target>Dagatal: samnýttir vefir</target>
+            </trans-unit>
+            <trans-unit id="sV2pRlV">
+                <source>label.social_comments_alert_days</source>
+                <target>Nýjar athugasemdir: fylgjast með (dagar)</target>
+            </trans-unit>
+            <trans-unit id="Dfr17Uy">
+                <source>label.social_enable_share_buttons</source>
+                <target>Virkja deilihnappana</target>
+            </trans-unit>
+            <trans-unit id="9BLGp.J">
+                <source>label.social_google_business_account_id</source>
+                <target>Google Business Profile-aðgangur</target>
+            </trans-unit>
+            <trans-unit id="yO2l7Ek">
+                <source>label.social_google_business_location_id</source>
+                <target>Google-fyrirtækjaprófíll</target>
+            </trans-unit>
+            <trans-unit id="g3YkJT5">
+                <source>label.social_google_listing_url</source>
+                <target>Tengill á Google-fyrirtækjaprófílinn</target>
+            </trans-unit>
+            <trans-unit id="hZffD1Y">
+                <source>label.social_google_oauth_client_id</source>
+                <target>Auðkenni Google OAuth-biðlara (umsagnir)</target>
+            </trans-unit>
+            <trans-unit id="iJJMfbS">
+                <source>label.social_google_oauth_client_secret</source>
+                <target>Leynilykill Google OAuth-biðlara (umsagnir)</target>
+            </trans-unit>
+            <trans-unit id="sWcVVas">
+                <source>label.social_google_oauth_refresh_token</source>
+                <target>Endurnýjunartóki Google (umsagnir)</target>
+            </trans-unit>
+            <trans-unit id="NHvPdOc">
+                <source>label.social_image_format</source>
+                <target>Myndsnið</target>
+            </trans-unit>
+            <trans-unit id="9WLZmkD">
+                <source>label.social_instagram_access_token</source>
+                <target>Aðgangstóki Instagram</target>
+            </trans-unit>
+            <trans-unit id="nPZEN4z">
+                <source>label.social_instagram_app_id</source>
+                <target>Auðkenni Instagram-appsins</target>
+            </trans-unit>
+            <trans-unit id="76eSgtv">
+                <source>label.social_instagram_app_secret</source>
+                <target>Leynilykill Instagram-appsins</target>
+            </trans-unit>
+            <trans-unit id="yvfcO5e">
+                <source>label.social_instagram_token_expires_at</source>
+                <target>Gildislok Instagram-tókans</target>
+            </trans-unit>
+            <trans-unit id="sj.ahHT">
+                <source>label.social_instagram_user_id</source>
+                <target>Auðkenni Instagram-aðgangsins</target>
+            </trans-unit>
+            <trans-unit id="5A9eXZQ">
+                <source>label.social_instagram_username</source>
+                <target>Instagram-aðgangur</target>
+            </trans-unit>
+            <trans-unit id="MIY6APF">
+                <source>label.social_linkedin_access_token</source>
+                <target>LinkedIn-tóki</target>
+            </trans-unit>
+            <trans-unit id="NNCAytt">
+                <source>label.social_linkedin_client_id</source>
+                <target>Auðkenni LinkedIn-appsins</target>
+            </trans-unit>
+            <trans-unit id="zzm_PBk">
+                <source>label.social_linkedin_client_secret</source>
+                <target>Leynilykill LinkedIn-appsins</target>
+            </trans-unit>
+            <trans-unit id="W6z9srG">
+                <source>label.social_linkedin_member_id</source>
+                <target>LinkedIn-félagi</target>
+            </trans-unit>
+            <trans-unit id="6Jue2Sy">
+                <source>label.social_linkedin_organization_id</source>
+                <target>LinkedIn-síða</target>
+            </trans-unit>
+            <trans-unit id="cTdwkFS">
+                <source>label.social_linkedin_organization_name</source>
+                <target>Nafn LinkedIn-síðunnar</target>
+            </trans-unit>
+            <trans-unit id="b2hgyvv">
+                <source>label.social_linkedin_refresh_token</source>
+                <target>Endurnýjunartóki LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="TUJgLwv">
+                <source>label.social_linkedin_refresh_token_expires_at</source>
+                <target>Gildislok LinkedIn-tengingar</target>
+            </trans-unit>
+            <trans-unit id="VNIF16G">
+                <source>label.social_linkedin_token_expires_at</source>
+                <target>Gildislok LinkedIn-tókans</target>
+            </trans-unit>
+            <trans-unit id="Ijbvg0M">
+                <source>label.social_media_retention_days</source>
+                <target>Varðveislutími miðlunarskráa í færslum (dagar)</target>
+            </trans-unit>
+            <trans-unit id="5EmIqzw">
+                <source>label.social_meta_app_id</source>
+                <target>Auðkenni Meta-appsins</target>
+            </trans-unit>
+            <trans-unit id="tU2YyQe">
+                <source>label.social_meta_app_secret</source>
+                <target>Leynilykill Meta-appsins</target>
+            </trans-unit>
+            <trans-unit id="88Fds2N">
+                <source>label.social_meta_instagram_id</source>
+                <target>Instagram-aðgangur</target>
+            </trans-unit>
+            <trans-unit id="W31l07z">
+                <source>label.social_meta_instagram_username</source>
+                <target>Nafn Instagram-aðgangsins</target>
+            </trans-unit>
+            <trans-unit id="mfEfNnJ">
+                <source>label.social_meta_page_id</source>
+                <target>Facebook-síða</target>
+            </trans-unit>
+            <trans-unit id="nImbsSp">
+                <source>label.social_meta_page_name</source>
+                <target>Nafn Facebook-síðunnar</target>
+            </trans-unit>
+            <trans-unit id="q7doyNI">
+                <source>label.social_meta_page_token</source>
+                <target>Tóki Facebook-síðunnar</target>
+            </trans-unit>
+            <trans-unit id="RruQ2jU">
+                <source>label.social_pinterest_access_token</source>
+                <target>Aðgangstóki Pinterest</target>
+            </trans-unit>
+            <trans-unit id="9ctlrw9">
+                <source>label.social_pinterest_board_id</source>
+                <target>Pinterest-tafla</target>
+            </trans-unit>
+            <trans-unit id="JvWgqMq">
+                <source>label.social_pinterest_board_name</source>
+                <target>Nafn Pinterest-töflunnar</target>
+            </trans-unit>
+            <trans-unit id="gfMTpV2">
+                <source>label.social_pinterest_client_id</source>
+                <target>Auðkenni Pinterest-appsins</target>
+            </trans-unit>
+            <trans-unit id="q.6Gr0O">
+                <source>label.social_pinterest_client_secret</source>
+                <target>Leynilykill Pinterest-appsins</target>
+            </trans-unit>
+            <trans-unit id="is9XTiL">
+                <source>label.social_pinterest_refresh_token</source>
+                <target>Endurnýjunartóki Pinterest</target>
+            </trans-unit>
+            <trans-unit id="Oe0aDiG">
+                <source>label.social_pinterest_refresh_token_expires_at</source>
+                <target>Gildislok Pinterest-tengingar</target>
+            </trans-unit>
+            <trans-unit id="ev_6FUG">
+                <source>label.social_pinterest_sandbox</source>
+                <target>Pinterest í sandbox-umhverfi</target>
+            </trans-unit>
+            <trans-unit id="mEuSNqN">
+                <source>label.social_pinterest_token_expires_at</source>
+                <target>Gildislok Pinterest-tókans</target>
+            </trans-unit>
+            <trans-unit id="9ym1oNy">
+                <source>label.social_pinterest_username</source>
+                <target>Pinterest-aðgangur</target>
+            </trans-unit>
+            <trans-unit id="XYTOV4b">
+                <source>label.social_publish_template</source>
+                <target>Texti færslnanna</target>
+            </trans-unit>
+            <trans-unit id="icVmnRG">
+                <source>label.social_series_ending_days</source>
+                <target>Lok færsluraðar: láta vita (dögum áður)</target>
+            </trans-unit>
+            <trans-unit id="fTG7nuq">
+                <source>label.social_tiktok_access_token</source>
+                <target>Aðgangstóki TikTok</target>
+            </trans-unit>
+            <trans-unit id="opsLofJ">
+                <source>label.social_tiktok_client_key</source>
+                <target>Lykill TikTok-appsins (Client key)</target>
+            </trans-unit>
+            <trans-unit id="VL51E21">
+                <source>label.social_tiktok_client_secret</source>
+                <target>Leynilykill TikTok-appsins</target>
+            </trans-unit>
+            <trans-unit id="IO60Y9P">
+                <source>label.social_tiktok_display_name</source>
+                <target>TikTok-aðgangur</target>
+            </trans-unit>
+            <trans-unit id="o.v6aUf">
+                <source>label.social_tiktok_open_id</source>
+                <target>Auðkenni TikTok-aðgangsins</target>
+            </trans-unit>
+            <trans-unit id="GUBlYxo">
+                <source>label.social_tiktok_refresh_token</source>
+                <target>Endurnýjunartóki TikTok</target>
+            </trans-unit>
+            <trans-unit id="u35vYB5">
+                <source>label.social_tiktok_refresh_token_expires_at</source>
+                <target>Gildislok TikTok-tengingar</target>
+            </trans-unit>
+            <trans-unit id="Ee7LYIn">
+                <source>label.social_tiktok_token_expires_at</source>
+                <target>Gildislok TikTok-tókans</target>
+            </trans-unit>
+            <trans-unit id="xz.l018">
+                <source>label.social_youtube_channel_id</source>
+                <target>Auðkenni YouTube-rásarinnar</target>
+            </trans-unit>
+            <trans-unit id="9oAMtMh">
+                <source>label.social_youtube_channel_title</source>
+                <target>Nafn YouTube-rásarinnar</target>
+            </trans-unit>
+            <trans-unit id="hQ4tTEu">
+                <source>label.social_youtube_made_for_kids</source>
+                <target>YouTube-myndbönd ætluð börnum</target>
+            </trans-unit>
+            <trans-unit id="RLCbNst">
+                <source>label.social_youtube_oauth_refresh_token</source>
+                <target>YouTube-tóki</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

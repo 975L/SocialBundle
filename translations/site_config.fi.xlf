@@ -20,7 +20,7 @@
             </trans-unit>
             <trans-unit id="4Q5pl6G">
                 <source>description.social_bluesky_oauth_session</source>
-                <target>Täytetään toiminnolla ”Yhdistä Bluesky”, ei koskaan käsin. Tyhjentäminen katkaisee yhteyden tiliin.</target>
+                <target>Täytetään toiminnolla ”Yhdistä” ruudussa ”Bluesky” kohdassa ”Yhteydet”, ei koskaan käsin. Tyhjentäminen katkaisee yhteyden tiliin.</target>
             </trans-unit>
             <trans-unit id="r0wZwja">
                 <source>description.social_calendar_hour_end</source>
@@ -148,23 +148,23 @@
             </trans-unit>
             <trans-unit id="L9TwCh5">
                 <source>description.social_meta_instagram_id</source>
-                <target>Täytetään toiminnolla ”Yhdistä Meta”: sivuun liitetty Instagramin yritystili.</target>
+                <target>Täytetään toiminnolla ”Yhdistä” ruudussa ”Facebook ja Instagram” kohdassa ”Yhteydet”: sivuun liitetty Instagramin yritystili.</target>
             </trans-unit>
             <trans-unit id="JO8h3d6">
                 <source>description.social_meta_instagram_username</source>
-                <target>Täytetään toiminnolla ”Yhdistä Meta”: sivuun liitetyn Instagram-tilin nimi, joka näkyy kohdassa ”Yhteydet”.</target>
+                <target>Täytetään toiminnolla ”Yhdistä” ruudussa ”Facebook ja Instagram”: sivuun liitetyn Instagram-tilin nimi, joka näkyy kohdassa ”Yhteydet”.</target>
             </trans-unit>
             <trans-unit id="u6Xslj2">
                 <source>description.social_meta_page_id</source>
-                <target>Täytetään toiminnolla ”Yhdistä Meta”: sivu, jolle julkaisut lähtevät. Valitaan yhdistettäessä, kun tili hallinnoi useita sivuja.</target>
+                <target>Täytetään toiminnolla ”Yhdistä” ruudussa ”Facebook ja Instagram” kohdassa ”Yhteydet”: sivu, jolle julkaisut lähtevät. Valitaan yhdistettäessä, kun tili hallinnoi useita sivuja.</target>
             </trans-unit>
             <trans-unit id="4scQM3r">
                 <source>description.social_meta_page_name</source>
-                <target>Täytetään toiminnolla ”Yhdistä Meta”: sivun nimi, joka näkyy kohdassa ”Yhteydet”.</target>
+                <target>Täytetään toiminnolla ”Yhdistä” ruudussa ”Facebook ja Instagram”: sivun nimi, joka näkyy kohdassa ”Yhteydet”.</target>
             </trans-unit>
             <trans-unit id="_0D94rb">
                 <source>description.social_meta_page_token</source>
-                <target>Täytetään toiminnolla ”Yhdistä Meta”. Se ei vanhene, ellei salasanaa vaihdeta tai sovellusta poisteta.</target>
+                <target>Täytetään toiminnolla ”Yhdistä” ruudussa ”Facebook ja Instagram” kohdassa ”Yhteydet”. Se ei vanhene, ellei salasanaa vaihdeta tai sovellusta poisteta.</target>
             </trans-unit>
             <trans-unit id="Eg.B5hh">
                 <source>description.social_pinterest_access_token</source>

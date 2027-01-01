@@ -1,0 +1,2815 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="is" datatype="plaintext" original="social.fr.xlf">
+        <body>
+            <trans-unit id="H7R6pn9">
+                <source>block.google_reviews</source>
+                <target>Google-umsagnir</target>
+            </trans-unit>
+            <trans-unit id="Zc6TsoF">
+                <source>block.google_reviews_description</source>
+                <target>Hringekja með umsögnum sem eru fluttar inn af Google-fyrirtækjaprófílnum, með meðaleinkunn</target>
+            </trans-unit>
+            <trans-unit id="7SpI0nW">
+                <source>block.share_buttons_display</source>
+                <target>Deilihnappar</target>
+            </trans-unit>
+            <trans-unit id="5psnf9R">
+                <source>block.share_buttons_display_description</source>
+                <target>Setur inn deilihnappana af stjórnborðinu</target>
+            </trans-unit>
+            <trans-unit id="frNa1k9">
+                <source>block.social_links</source>
+                <target>Samfélagsmiðlar</target>
+            </trans-unit>
+            <trans-unit id="LV_GO1c">
+                <source>block.social_links_description</source>
+                <target>Tákn samfélagsmiðla, hvert með tengli á vefslóð að eigin vali</target>
+            </trans-unit>
+            <trans-unit id="Xdf5gBw">
+                <source>block.social_links_display</source>
+                <target>Samfélagsmiðlar</target>
+            </trans-unit>
+            <trans-unit id="v3cHlpZ">
+                <source>block.social_links_display_description</source>
+                <target>Setur inn samfélagsmiðlana af stjórnborðinu, tenglarnir eru ekki endurskilgreindir</target>
+            </trans-unit>
+            <trans-unit id="hc2yGuH">
+                <source>description.guided_project_social_bluesky_connect</source>
+                <target>Tengja vefinn við Bluesky-aðganginn þinn, án þess að búa til app eða slá inn lykilorð. Gert einu sinni og svo aftur ef aðgangurinn er afturkallaður eða flísin bendir á úreltar heimildir.</target>
+            </trans-unit>
+            <trans-unit id="DmlLCtb">
+                <source>description.guided_project_social_calendar</source>
+                <target>Sjá hverja færslu á sínum degi og tíma og færa hana með því að draga og sleppa.</target>
+            </trans-unit>
+            <trans-unit id="iWPxVLo">
+                <source>description.guided_project_social_comments_alert</source>
+                <target>Fá tölvupóst þegar færslurnar þínar fá nýjar athugasemdir, þar sem samfélagsmiðlarnir senda engan.</target>
+            </trans-unit>
+            <trans-unit id="Z4mtym8">
+                <source>description.guided_project_social_google_connect</source>
+                <target>Hluti vefstofunnar: aðgangurinn hjá Google, lyklarnir tveir og samþykkið. Gert einu sinni og svo aftur þegar tókinn er afturkallaður.</target>
+            </trans-unit>
+            <trans-unit id="VNxe2Mo">
+                <source>description.guided_project_social_google_reviews</source>
+                <target>Lesa það sem Google hefur skilað, svara því, fela umsögn og setja umsagnablokkina á síðu.</target>
+            </trans-unit>
+            <trans-unit id="yD3qstr">
+                <source>description.guided_project_social_instagram_connect</source>
+                <target>Hluti vefstofunnar, fyrir aðgang sem Meta neitar að tengja við síðu: Instagram-stilling Meta-appsins, lyklarnir tveir og samþykkið. Gert einu sinni: aðgangurinn endurnýjast síðan á hverri nóttu.</target>
+            </trans-unit>
+            <trans-unit id="1Qxr9lg">
+                <source>description.guided_project_social_linkedin_connect</source>
+                <target>Hluti vefstofunnar: LinkedIn-appið, lyklarnir tveir og samþykkið. Gert einu sinni: á síðu endurnýjast aðgangurinn síðan sjálfkrafa í eitt ár; á prófíl þarf að endurtengja á 60 daga fresti.</target>
+            </trans-unit>
+            <trans-unit id="FrDtWdT">
+                <source>description.guided_project_social_links</source>
+                <target>Einn listi fyrir allan vefinn, birtur alls staðar þar sem blokkin „Samfélagsmiðlar“ er sett</target>
+            </trans-unit>
+            <trans-unit id="WjNRnbT">
+                <source>description.guided_project_social_meta_connect</source>
+                <target>Hluti vefstofunnar: Meta-appið, lyklarnir tveir og samþykkið. Gert einu sinni og svo aftur ef aðgangurinn er afturkallaður.</target>
+            </trans-unit>
+            <trans-unit id="Vd8mLw7">
+                <source>description.guided_project_social_pinterest_connect</source>
+                <target>Hluti vefstofunnar: Pinterest-appið, lyklarnir tveir, samþykkið og taflan. Gert einu sinni: aðgangurinn endurnýjast síðan sjálfkrafa á hverri nóttu.</target>
+            </trans-unit>
+            <trans-unit id="osYKEjU">
+                <source>description.guided_project_social_posts</source>
+                <target>Færslurnar þínar fyrir samfélagsmiðlana: búa til færsluröð eða undirbúa eina færslu, lesa yfir texta hennar og miðlunarskrár og samþykkja hana síðan eða senda.</target>
+            </trans-unit>
+            <trans-unit id="eIR76HP">
+                <source>description.guided_project_social_series</source>
+                <target>Mörg drög í einu, með jafnri tíðni: velja tíðnina, hvaðan textarnir og myndefnið koma, og búa síðan til drögin sem þarf að lesa yfir.</target>
+            </trans-unit>
+            <trans-unit id="GjyFwm5">
+                <source>description.guided_project_social_share_buttons</source>
+                <target>Velja samfélagsmiðlana sem gestum þínum bjóðast, röð þeirra og útlit</target>
+            </trans-unit>
+            <trans-unit id="vXJnSyN">
+                <source>description.guided_project_social_slots</source>
+                <target>Setja birtingartíma vefsins á viku ásamt leiðbeiningum, tengja færsluraðirnar við þá, skrá stóra viðburði ársins og færa drögin til þegar birtingartími breytist.</target>
+            </trans-unit>
+            <trans-unit id="ot1_rRx">
+                <source>description.guided_project_social_tiktok_connect</source>
+                <target>Hluti vefstofunnar: TikTok-appið, lyklarnir tveir og samþykkið. Gert einu sinni: aðgangurinn endurnýjast síðan sjálfkrafa á hverri nóttu.</target>
+            </trans-unit>
+            <trans-unit id="IsHF91L">
+                <source>description.guided_project_social_youtube_connect</source>
+                <target>Hluti vefstofunnar: Google OAuth-biðlarinn opnaður fyrir YouTube og síðan samþykki rásarinnar. Gert einu sinni.</target>
+            </trans-unit>
+            <trans-unit id="0CvXFm7">
+                <source>description.guided_step_social_bluesky_connect</source>
+                <target>Smelltu á „Tengja“ (eða „Endurtengja“) í flísinni „Bluesky“ og heimilaðu síðan aðganginn á Bluesky. Vefurinn vistar setuna sjálfur.</target>
+            </trans-unit>
+            <trans-unit id="opsSET4">
+                <source>description.guided_step_social_bluesky_handle</source>
+                <target>Valfrjálst, í kerfisstillingunum: leitaðu að „social-bluesky-handle“ og settu þar notandanafn aðgangsins, t.d. exemple.bsky.social, svo að næsta tenging stingi strax upp á því. Ef reiturinn er tómur er aðgangurinn valinn á síðu Bluesky.</target>
+            </trans-unit>
+            <trans-unit id="pX_uYzK">
+                <source>description.guided_step_social_bluesky_outdated</source>
+                <target>Ef flísin „Bluesky“ bendir á úreltar heimildir (tölvupóstur minnir líka á það) eða ef vefurinn á að endurbirta færslur, en um þá heimild er aðeins beðið við nýja tengingu, skaltu endurtaka tengiskrefið með „Endurtengja“.</target>
+            </trans-unit>
+            <trans-unit id="L8sqUEj">
+                <source>description.guided_step_social_calendar_drafts</source>
+                <target>„Drög til samþykktar“ sýnir allar væntanlegar færslur til og með 5. næsta mánaðar, úr öllum færsluröðum, dag fyrir dag: lestu þær yfir og samþykktu síðan þær sem þú velur eða allar í einu.</target>
+            </trans-unit>
+            <trans-unit id="6i891bK">
+                <source>description.guided_step_social_calendar_feed</source>
+                <target>Opnaðu „Gerast áskrifandi í dagatali“ og búðu til leynilegu slóðina: þegar hún er límd í Outlook, Evolution eða Google Calendar sjást áætlaðar færslur þar. Ef hún er endurnýjuð hættir sú gamla að virka. Birta margir vefir á sömu aðgöngum? Límdu slóðir þeirra í „Dagatal: samnýttir vefir“ á einum þeirra: dagatal hans og streymi sýna þá allt.</target>
+            </trans-unit>
+            <trans-unit id="y3lKM_7">
+                <source>description.guided_step_social_calendar_move</source>
+                <target>Dragðu færslu á tíma fram undan í vikunni eða deginum, eða á dag fram undan í mánuðinum þar sem hún heldur tíma sínum: hún er þá áætluð þar og samþykkt hennar breytist ekki.</target>
+            </trans-unit>
+            <trans-unit id="H0wxayG">
+                <source>description.guided_step_social_calendar_networks</source>
+                <target>Í spjaldinu er hakað við tengdu samfélagsmiðlana sem færslan fer á: hakaðu við þá eða taktu hakið af og smelltu síðan á „Vista samfélagsmiðla“; miðill sem hakað er við fær sinn texta. Þegar færslan hefur farið út einhvers staðar breytast samfélagsmiðlar hennar ekki lengur.</target>
+            </trans-unit>
+            <trans-unit id="QikFj7G">
+                <source>description.guided_step_social_calendar_new</source>
+                <target>„Ný færsla“ opnar færslu til að skrifa, áætlaða á næsta stundarfjórðungi. Tvísmellur á tíma fram undan í vikunni eða deginum, eða á dag í mánuðinum, opnar hana beint á þeim tíma.</target>
+            </trans-unit>
+            <trans-unit id="17dUjo3">
+                <source>description.guided_step_social_calendar_open</source>
+                <target>Vika færslnanna: þær sem eru farnar út og allar væntanlegar á sínum degi og tíma, rauðar þar til þær eru samþykktar og grænar eftir það. „Dagur“ sýnir einn dag, „Mánuður“ allan mánuðinn; smelltu á dagsetningu dags til að opna hann. Tímarnir sem sjást eru stilltir í kerfisstillingunum.</target>
+            </trans-unit>
+            <trans-unit id="UA0SeWu">
+                <source>description.guided_step_social_calendar_panel</source>
+                <target>Smelltu á færslu: í spjaldi hennar er hægt að breyta degi og tíma, samþykkja hana eða breyta henni aftur í drög, samþykkja alla færsluröðina í einu eða opna hana til að lesa færslurnar hlið við hlið, fara í fyrri eða næstu færslu með örvunum, endurraða skránum eða fjarlægja þær, taka eina frá fyrir einn samfélagsmiðil, stækka þær eða spila myndböndin með einum smelli, bæta við skrám af vefnum eða með því að sleppa þeim þar, skipta um efni, senda færsluna strax aftur á samfélagsmiðil sem hafnaði henni, afrita hana á næsta dag eða eyða henni.</target>
+            </trans-unit>
+            <trans-unit id="DKossy4">
+                <source>description.guided_step_social_calendar_texts</source>
+                <target>Spjaldið sýnir texta hvers samfélagsmiðils: leiðréttu hann á staðnum og smelltu síðan á „Vista textana“; texti sem er þegar birtur er aðeins til lestrar. „Allur skjárinn“ opnar færsluna í heild, til að breyta sameiginlega textanum eða umorða hann.</target>
+            </trans-unit>
+            <trans-unit id="uqOW6UK">
+                <source>description.guided_step_social_comments_days</source>
+                <target>Leitaðu að „social-comments-alert-days“ í kerfisstillingunum og skráðu þar fjölda daga sem fylgst er með færslu. Með 0 er ekki fylgst með neinu.</target>
+            </trans-unit>
+            <trans-unit id="LxI8f0T">
+                <source>description.guided_step_social_comments_email</source>
+                <target>Á þriggja klukkustunda fresti les vefurinn athugasemdirnar á Bluesky, Instagram og YouTube og sendir einn tölvupóst til „email-to“ þar sem vitnað er í hverja nýja athugasemd með slóð hennar, til að svara henni eða eyða, og slóð færslunnar. LinkedIn og Facebook láta þegar vita sjálf.</target>
+            </trans-unit>
+            <trans-unit id="hLyq6N2">
+                <source>description.guided_step_social_connections_open</source>
+                <target>Skjárinn „Tengingar“ í valmyndinni „Samfélagsmiðlar“ í hliðarstikunni: hver samfélagsmiðill á þar flís með stöðu sinni, aðgöngunum sem hann nær til (opnast á samfélagsmiðlinum með einum smelli) og hnappinum „Tengja“.</target>
+            </trans-unit>
+            <trans-unit id="Q2.88W1">
+                <source>description.guided_step_social_google_connect</source>
+                <target>Smelltu á „Tengja“ í flísinni „Google-fyrirtækjaprófíll“ og heimilaðu síðan aðganginn með Google-aðganginum sem á prófílinn. Vefurinn vistar sjálfur tókann, aðganginn og prófílinn.</target>
+            </trans-unit>
+            <trans-unit id="XzEU5fT">
+                <source>description.guided_step_social_google_credentials</source>
+                <target>Leitaðu að „social-google-oauth-client-id“ og „social-google-oauth-client-secret“ í listanum og límdu þar gildin tvö úr Google Cloud-stjórnborðinu. Leynilykillinn sést aðeins með hnappinum „Sýna viðkvæm gögn“. Tókinn, aðgangurinn og prófíllinn fyllast sjálfkrafa út í næsta skrefi.</target>
+            </trans-unit>
+            <trans-unit id="RJQ_vuA">
+                <source>description.guided_step_social_google_display</source>
+                <target>Bættu blokkinni „Google-umsagnir“ við síðuna sem þú vilt: hringekja með birtum umsögnum, meðaleinkunn þeirra og tengli á Google-fyrirtækjaprófílinn. Ef engin umsögn er til birtist hún ekki. Hnappurinn „fela“ í stiku hennar tekur hana af síðunni.</target>
+            </trans-unit>
+            <trans-unit id="a8hhPTh">
+                <source>description.guided_step_social_google_hide</source>
+                <target>Rofinn „Birt“ í línunni felur umsögnina á vefnum eða sýnir hana aftur með einum smelli. Falin umsögn helst falin: næturinnflutningurinn birtir hana ekki aftur. Blokkin tekur fram að umsagnirnar koma frá Google og vísar á allar hinar.</target>
+            </trans-unit>
+            <trans-unit id="ae2tGGD">
+                <source>description.guided_step_social_google_posts</source>
+                <target>Google-fyrirtækjaprófíllinn bætist við samfélagsmiðla færslu en aldrei er hakað við hann sjálfkrafa: hakaðu við hann í færslum sem skipta máli (nýjung, tilboð, viðburður), um það bil einni á viku. Textinn fer út án tengils en hnappurinn „Nánar“ leiðir á síðuna.</target>
+            </trans-unit>
+            <trans-unit id="6xgYazB">
+                <source>description.guided_step_social_google_prerequisites</source>
+                <target>Þessi fyrsti hluti fer fram hjá Google og tekur 7 til 10 virka daga: aðgangur að Business Profile API og síðan birting OAuth-appsins. Leiðbeiningarnar „Birta Google-umsagnir fyrirtækisins þíns“ gefa tenglana og rétta röð. Komdu aftur hingað þegar aðgangur hefur verið veittur.</target>
+            </trans-unit>
+            <trans-unit id="cFM7OuY">
+                <source>description.guided_step_social_google_reply</source>
+                <target>Örvarhnappurinn opnar opinbera svarið sem fer á Google um leið og það er vistað. Texti og einkunn umsagnarinnar tilheyra höfundi hennar: hvorki er hægt að breyta þeim né eyða. Óviðeigandi umsögn er tilkynnt til Google.</target>
+            </trans-unit>
+            <trans-unit id="pu1hp1o">
+                <source>description.guided_step_social_google_reviews</source>
+                <target>Allar umsagnir vefsins, sama hvaðan þær koma. Umsagnir frá Google berast sjálfkrafa á hverri nóttu: listinn er tómur þar til fyrsta samstillingin hefur keyrt.</target>
+            </trans-unit>
+            <trans-unit id="r_RYin.">
+                <source>description.guided_step_social_google_sync</source>
+                <target>Umsagnirnar berast sjálfkrafa á hverri nóttu þar sem pakkinn tímasetur verkið „c975l:social:reviews:sync“ sjálfur. Eftir er einn valfrjáls lykill, „social-google-listing-url“: opinber slóð fyrirtækjaprófílsins sem fer í skipulögð gögn vefsins.</target>
+            </trans-unit>
+            <trans-unit id="QOWDZgK">
+                <source>description.guided_step_social_instagram_connect</source>
+                <target>Smelltu á „Tengja“ í flísinni „Instagram án síðu“, auðkenndu þig með aðganginum sem birtir og heimilaðu aðganginn. Vefurinn vistar sjálfur tókann og aðganginn og birtir þar eftirleiðis.</target>
+            </trans-unit>
+            <trans-unit id="2ldAs97">
+                <source>description.guided_step_social_instagram_credentials</source>
+                <target>Leitaðu að „social-instagram-app-id“ og „social-instagram-app-secret“ í listanum og límdu þar auðkenni og leynilykil Instagram-appsins. Leynilykillinn sést aðeins með hnappinum „Sýna viðkvæm gögn“. Flísin „Instagram án síðu“ birtist ekki undir „Tengingar“ fyrr en báðir lyklarnir hafa verið skráðir. Tókinn og aðgangurinn fyllast út í næsta skrefi.</target>
+            </trans-unit>
+            <trans-unit id="sP4YKFK">
+                <source>description.guided_step_social_instagram_prerequisites</source>
+                <target>Þessi hluti fer fram á developers.facebook.com, í Meta-appinu, undir „API setup with Instagram login“: bættu við heimildunum instagram_business_basic, instagram_business_content_publish og instagram_business_manage_comments, skráðu slóð vefsins og á eftir henni „/social/instagram/callback“ sem endurbeiningarslóð, bjóddu síðan aðganginum sem Instagram-prófara og samþykktu boðið í stillingunum „Apps and websites“ á Instagram. Komdu aftur hingað með auðkenni og leynilykil Instagram-appsins.</target>
+            </trans-unit>
+            <trans-unit id="2BLT8wV">
+                <source>description.guided_step_social_linkedin_connect</source>
+                <target>Smelltu á „Tengja prófíl“ í flísinni „LinkedIn“, eða á „Tengja síðu“ með appi fyrir síðu, og heimilaðu síðan aðganginn með viðkomandi LinkedIn-aðgangi. Vefurinn vistar sjálfur tókann, félagann og síðuna ef við á; hún er valin á næsta skjá þegar aðgangurinn stýrir mörgum síðum.</target>
+            </trans-unit>
+            <trans-unit id="w.Eq8PT">
+                <source>description.guided_step_social_linkedin_credentials</source>
+                <target>Leitaðu að „social-linkedin-client-id“ og „social-linkedin-client-secret“ í listanum og límdu þar gildi appsins tvö. Leynilykillinn sést aðeins með hnappinum „Sýna viðkvæm gögn“. Tókinn og aðgangurinn fyllast sjálfkrafa út í næsta skrefi.</target>
+            </trans-unit>
+            <trans-unit id="h8ze_vb">
+                <source>description.guided_step_social_linkedin_prerequisites</source>
+                <target>Þessi hluti fer fram á linkedin.com/developers: búðu til app sem er tengt LinkedIn-síðu sem þú stýrir, bættu við það „Share on LinkedIn“ og „Sign In with LinkedIn using OpenID Connect“ og skráðu þar slóð vefsins og á eftir henni „/social/linkedin/callback“ sem endurbeiningarslóð. Til að birta á síðu frekar en prófíl skaltu búa til sérstakt app með „Community Management API“ eingöngu, sem LinkedIn veitir eftir að hafa farið yfir umsóknina. Komdu aftur hingað með auðkenni og leynilykil appsins.</target>
+            </trans-unit>
+            <trans-unit id="vgXH0gX">
+                <source>description.guided_step_social_links_display_label</source>
+                <target>Ef hakið er tekið af lesa skjálesarar nafnið áfram: það hverfur af skjánum en aldrei úr aðgengi vefsins.</target>
+            </trans-unit>
+            <trans-unit id="TOBz.H3">
+                <source>description.guided_step_social_links_edit</source>
+                <target>Búðu listann til ef hann er ekki til enn, opnaðu hann annars: hann er aðeins einn fyrir allan vefinn.</target>
+            </trans-unit>
+            <trans-unit id="ajiJRR8">
+                <source>description.guided_step_social_links_entries</source>
+                <target>Ein lína fyrir hvern samfélagsmiðil: táknið, slóð síðunnar þinnar þar og heiti ef þú vilt breyta heiti miðilsins. Dragðu línu á handfanginu til að breyta birtingarröðinni.</target>
+            </trans-unit>
+            <trans-unit id="CbQbxws">
+                <source>description.guided_step_social_links_icon_style</source>
+                <target>Aðeins tákn, merki í litum samfélagsmiðilsins, hringur sem fyllist þegar bent er á hann eða aðeins texti án tákns. Forskoðunin beint fyrir neðan sýnir útkomuna.</target>
+            </trans-unit>
+            <trans-unit id="XKnrijD">
+                <source>description.guided_step_social_links_intro</source>
+                <target>Valfrjálst: lína fyrir ofan táknin sem hvetur gesti til að fylgja þér. Ef reiturinn er tómur birtist ekkert.</target>
+            </trans-unit>
+            <trans-unit id="IiZiN6F">
+                <source>description.guided_step_social_links_open</source>
+                <target>Samfélagsmiðlarnir þínir eru ekki síðuefni: þeir eru skráðir einu sinni hér og vefurinn notar þá alls staðar.</target>
+            </trans-unit>
+            <trans-unit id="qTr5m1O">
+                <source>description.guided_step_social_links_place</source>
+                <target>Bættu blokkinni „Samfélagsmiðlar“ við síðu eða síðufótinn: hún birtir þennan lista hvar sem hún er.</target>
+            </trans-unit>
+            <trans-unit id="a4QkcYj">
+                <source>description.guided_step_social_meta_connect</source>
+                <target>Smelltu á „Tengja“ í flísinni „Facebook og Instagram“ og heimilaðu síðan aðganginn með Facebook-aðganginum sem stýrir síðunni; hakaðu við síðuna og Instagram-aðgang hennar undir „Edit access“. Ef aðgangurinn stýrir mörgum síðum spyr vefurinn síðan hverja þeirra á að velja. Hann vistar sjálfur síðuna, tóka hennar og Instagram-aðganginn, sem sjást síðan með nafni á flísinni.</target>
+            </trans-unit>
+            <trans-unit id="0xEpiaR">
+                <source>description.guided_step_social_meta_credentials</source>
+                <target>Leitaðu að „social-meta-app-id“ og „social-meta-app-secret“ í listanum og límdu þar gildi appsins tvö. Leynilykillinn sést aðeins með hnappinum „Sýna viðkvæm gögn“. Tókinn og Instagram-aðgangurinn fyllast sjálfkrafa út í næsta skrefi.</target>
+            </trans-unit>
+            <trans-unit id="JCFGCmV">
+                <source>description.guided_step_social_meta_prerequisites</source>
+                <target>Þessi hluti fer fram á developers.facebook.com: búðu til app, bættu við það Facebook-innskráningu með slóð vefsins og á eftir henni „/social/meta/callback“ sem endurbeiningarslóð og hafðu það áfram í þróunarham. Síðan verður að vera tengd Instagram-atvinnuaðganginum. Komdu aftur hingað með auðkenni og leynilykil appsins.</target>
+            </trans-unit>
+            <trans-unit id="r5uBYQS">
+                <source>description.guided_step_social_pinterest_board</source>
+                <target>Á skjánum sem opnast eftir heimildina skaltu smella á „Velja þessa töflu“ undir töflunni sem pinnarnir eiga að fara á. Ef aðeins ein opinber tafla er til er hún valin sjálfkrafa. Ef engin opinber tafla er til þarf fyrst að búa hana til á Pinterest. Til að skipta síðar leiðir hnappurinn „Velja Pinterest-töflu“ á flísinni aftur hingað.</target>
+            </trans-unit>
+            <trans-unit id="OBOzS8E">
+                <source>description.guided_step_social_pinterest_connect</source>
+                <target>Smelltu á „Tengja“ í flísinni „Pinterest“ og heimilaðu síðan aðganginn með fyrirtækjaaðganginum sem birtir pinnana. Vefurinn vistar sjálfur tókana og aðganginn og velur síðan töfluna ef hún er aðeins ein.</target>
+            </trans-unit>
+            <trans-unit id="R_0tjWV">
+                <source>description.guided_step_social_pinterest_credentials</source>
+                <target>Leitaðu að „social-pinterest-client-id“ og „social-pinterest-client-secret“ í listanum og límdu þar App ID og App secret key. Leynilykillinn sést aðeins með hnappinum „Sýna viðkvæm gögn“. Tókarnir, aðgangurinn og taflan fyllast sjálfkrafa út í næstu skrefum.</target>
+            </trans-unit>
+            <trans-unit id="08tI43H">
+                <source>description.guided_step_social_pinterest_prerequisites</source>
+                <target>Þessi hluti fer fram á developers.pinterest.com, með Pinterest-fyrirtækjaaðgangi: búðu til app og skráðu þar slóð vefsins og á eftir henni „/social/pinterest/callback“ sem endurbeiningarslóð. Með prufuaðgangi fara aðeins pinnar aðgangsins sem á appið í gegn og hann einn sér þá; síðan er sótt um Standard-aðgang með sýningarmyndbandi. Komdu aftur hingað með App ID og App secret key.</target>
+            </trans-unit>
+            <trans-unit id="2_2asy8">
+                <source>description.guided_step_social_posts_approve</source>
+                <target>Þegar þú ert aftur í dagatalinu skaltu opna færsluna á ný: „Samþykkja“ í spjaldi hennar festir hana á áætlaðan tíma; hún fer þá út sjálfkrafa í stað þess að vera send strax. „Drög til samþykktar“ samþykkir margar saman. Þú færð áminningu um drög í tölvupósti á hverjum morgni, frá tveimur dögum fyrir birtingu og þar til þau eru samþykkt.</target>
+            </trans-unit>
+            <trans-unit id="cJ_J6x4">
+                <source>description.guided_step_social_posts_change_content</source>
+                <target>Í færslu sem var undirbúin út frá vefnum tekur „Skipta um efni“ aðra mynd: dregna aftur úr sama myndasafni eða valda úr þeim sem eru enn lausar. Textarnir eru skrifaðir upp á nýtt fyrir hana.</target>
+            </trans-unit>
+            <trans-unit id="hq1t6co">
+                <source>description.guided_step_social_posts_edit</source>
+                <target>Smelltu á færslu og síðan á „Allur skjárinn“ í spjaldi hennar: einn texti fyrir hvern samfélagsmiðil, hver þeirra í þeirri hámarkslengd sem miðillinn leyfir, undir myndunum eða myndbandinu sem fylgja.</target>
+            </trans-unit>
+            <trans-unit id="xXIWC.O">
+                <source>description.guided_step_social_posts_open</source>
+                <target>Hver færsla á sinn stað í dagatalinu, á sínum degi og tíma. Drögin, í rauðu, bíða yfirlestrar þíns og síðan samþykkis.</target>
+            </trans-unit>
+            <trans-unit id="hc6ecvb">
+                <source>description.guided_step_social_posts_prepare</source>
+                <target>„Út frá vefslóð“ undirbýr drög út frá hvaða síðu sem er, á þessum vef eða öðrum, með Open Graph-merkjum hennar og á þeim degi sem þú velur.</target>
+            </trans-unit>
+            <trans-unit id="SvQRq5R">
+                <source>description.guided_step_social_posts_publish</source>
+                <target>„Birta“ í spjaldi færslunnar sendir hana strax á alla samfélagsmiðla sem hafa ekki fengið hana. Samfélagsmiðill sem hafnar henni heldur villuboðum sínum og „Birta“ reynir hann aftur.</target>
+            </trans-unit>
+            <trans-unit id="QWFdKJe">
+                <source>description.guided_step_social_posts_series</source>
+                <target>Undirbýr mörg drög í einu, á hverjum degi, í hverri viku eða í hverjum mánuði: sami texti, textar sem gervigreind skrifar eftir leiðbeiningum eða næsta efni vefsins. Þau eru síðan lesin yfir og samþykkt, eitt af öðru eða saman.</target>
+            </trans-unit>
+            <trans-unit id="6zlzogz">
+                <source>description.guided_step_social_posts_youtube_options</source>
+                <target>YouTube spyr um hvert myndband hvort það sé ætlað börnum. Á skjá færslu sem fer á YouTube fylgir hlutinn „YouTube-valkostir“ stillingu vefsins nema svarað sé hér: þannig getur barnarás ávarpað foreldra í einu myndbandi. Myndband sem er ætlað börnum er áfram skráð „ætlað börnum“.</target>
+            </trans-unit>
+            <trans-unit id="OFmbv9e">
+                <source>description.guided_step_social_series_approve_picked</source>
+                <target>Í upphafi er hakað við öll drögin: taktu hakið af þeim sem eiga að vera drög áfram og „Samþykkja valið“ samþykkir síðan hin saman, hvert á sínum tíma. „Velja allt“ hakar við öll eða tekur hakið af öllum.</target>
+            </trans-unit>
+            <trans-unit id="hdT6lTG">
+                <source>description.guided_step_social_series_delete</source>
+                <target>„Eyða færsluröðinni“, efst á síðu hennar, hættir við færslur sem eru ekki farnar út og heldur þeim sem eru farnar út, utan færsluraðar, að lokinni staðfestingu.</target>
+            </trans-unit>
+            <trans-unit id="T.dB46C">
+                <source>description.guided_step_social_series_ended</source>
+                <target>Færsluröð sem er lokið hverfur af lista þeirra sem eru í gangi: „Loknar færsluraðir“, samanbrotið á síðu færsluraðar, geymir hana með lokadagsetningu, til að lesa hana aftur, framlengja hana eða eyða henni.</target>
+            </trans-unit>
+            <trans-unit id="Sr07Dp3">
+                <source>description.guided_step_social_series_frequency</source>
+                <target>Drög á N daga fresti (1 á hverjum degi, 2 annan hvern dag, 7 í hverri viku), ákveðna vikudaga eða í hverjum mánuði, frá þeim tíma sem þú velur.</target>
+            </trans-unit>
+            <trans-unit id="lAe7DDv">
+                <source>description.guided_step_social_series_generate</source>
+                <target>Drögin eru búin til og dagatalið opnast á þeim fyrstu: lestu þau yfir og samþykktu þau síðan eitt af öðru eða öll í einu með „Samþykkja færsluröðina“ í spjaldi einhvers þeirra.</target>
+            </trans-unit>
+            <trans-unit id="3sBXLnS">
+                <source>description.guided_step_social_series_mode</source>
+                <target>Sami texti fyrir allar, textar sem gervigreind skrifar eftir leiðbeiningum eða næsta efni vefsins, hvert með sinn eigin texta.</target>
+            </trans-unit>
+            <trans-unit id="9.bO7zc">
+                <source>description.guided_step_social_series_open</source>
+                <target>Færsluraðaskjárinn sem „Búa til færsluröð“ opnar líka úr dagatalinu: hve mörg drög, frá hvaða tíma og á hvaða samfélagsmiðlum.</target>
+            </trans-unit>
+            <trans-unit id="bP6r1Lp">
+                <source>description.guided_step_social_series_open_panel</source>
+                <target>Smelltu á mynd eða titil færslu: spjald dagatalsins opnast á síðu færsluraðarinnar, örvarnar fara í fyrri eða næstu færslu og „Samþykkja“ opnar strax næstu drög til yfirlestrar. Það sem er breytt þar sést strax á spjaldi færslunnar.</target>
+            </trans-unit>
+            <trans-unit id="YQtvut9">
+                <source>description.guided_step_social_series_prolong</source>
+                <target>Tölvupóstur lætur vita þegar færsluröðin er að klárast. „Framlengja færsluröðina“, efst á síðu hennar („Skoða færsluröðina“ í spjaldi einhverrar færslu hennar) eða á skjá færslu, býr til jafnmargar í framhaldinu með sömu tíðni – frá deginum í dag ef færsluröðinni lauk fyrir nokkru, aldrei aftur í tímann.</target>
+            </trans-unit>
+            <trans-unit id="1LrVmDy">
+                <source>description.guided_step_social_series_review</source>
+                <target>„Færsluraðir“ efst í dagatalinu, eða „Skoða færsluröðina“ í spjaldi einhverrar færslu hennar, sýnir allar væntanlegar færslur hennar hlið við hlið: samþykktu þær eina af annarri, hakaðu við samfélagsmiðil á merki hans eða taktu hakið af, spilaðu myndband með einum smelli. Færsla án myndar er merkt sem slík. Síurnar skilja þær sem bíða samþykkis frá þeim samþykktu.</target>
+            </trans-unit>
+            <trans-unit id="i3T88kV">
+                <source>description.guided_step_social_share_buttons_anchor</source>
+                <target>Valfrjálst: stutt auðkenni („deila“) svo að valmyndarfærsla geti vísað beint á borðann. Án akkeris er áfram hægt að fletta niður að honum á síðunni.</target>
+            </trans-unit>
+            <trans-unit id="qRGp6fm">
+                <source>description.guided_step_social_share_buttons_check</source>
+                <target>Opnaðu hvaða birta síðu sem er: hnapparnir eru þar með útlitinu sem þú varst að velja. Þegar bent er á borðann birtist hnappur sem leiðir þig beint aftur hingað.</target>
+            </trans-unit>
+            <trans-unit id="XoOi0Jd">
+                <source>description.guided_step_social_share_buttons_display_intro</source>
+                <target>Hvatningarlínan um að deila síðunni, fyrir ofan hnappana: textinn er frá vefnum, aðeins birting hans er stillt hér.</target>
+            </trans-unit>
+            <trans-unit id="dcxhtln">
+                <source>description.guided_step_social_share_buttons_edit</source>
+                <target>Búðu hnappana til ef þeir eru ekki til enn, opnaðu þá annars: aðeins er eitt sett fyrir allan vefinn.</target>
+            </trans-unit>
+            <trans-unit id="k0_UuQi">
+                <source>description.guided_step_social_share_buttons_fill</source>
+                <target>Forskoðunin beint fyrir neðan uppfærist við hverja breytingu, jafnvel áður en vistað er.</target>
+            </trans-unit>
+            <trans-unit id="XwJ3XNI">
+                <source>description.guided_step_social_share_buttons_networks</source>
+                <target>Hakaðu við þá sem þú vilt og dragðu þá til: röðin í listanum er röðin sem birtist.</target>
+            </trans-unit>
+            <trans-unit id="LxtX23p">
+                <source>description.guided_step_social_share_buttons_open</source>
+                <target>Deilihnapparnir birtast á síðunum þínum: hér er stillt hverjir þeirra sjást og hvernig þeir líta út. Ef viðvörun segir að þeir séu óvirkir skaltu virkja þá fyrst.</target>
+            </trans-unit>
+            <trans-unit id="bRoisnG">
+                <source>description.guided_step_social_share_buttons_shape</source>
+                <target>Breiður hnappur, ferningur eða hringlaga: þetta er plássið sem hnapparnir taka neðst á síðunum þínum.</target>
+            </trans-unit>
+            <trans-unit id="w9By57C">
+                <source>description.guided_step_social_slots_highlights</source>
+                <target>Opnaðu „Stórir viðburðir“ og smelltu síðan á „Bæta við stórum viðburði“. Stór viðburður er dagsetning sem skiptir máli, einu sinni eða á hverju ári, ásamt því sem á að birta: áætlun næstu daga bendir á hann á meðan engin færsla er til fyrir hann.</target>
+            </trans-unit>
+            <trans-unit id="H2E3UgN">
+                <source>description.guided_step_social_slots_instructions</source>
+                <target>Leiðbeiningarnar segja hvað fer út á birtingartímanum, hvaðan efnið kemur og hvernig það er gert: þær eru lesnar aftur áður en mánuðurinn er skipulagður.</target>
+            </trans-unit>
+            <trans-unit id="Yaw_48M">
+                <source>description.guided_step_social_slots_new</source>
+                <target>Smelltu á „Nýr birtingartími“ og gefðu honum síðan nafn, tíðni (í hverri viku, aðra hverja viku, einu sinni í mánuði eftir röð eða á föstum mánaðardegi) og tíma á heilum stundarfjórðungi.</target>
+            </trans-unit>
+            <trans-unit id="sJEZ3fW">
+                <source>description.guided_step_social_slots_open</source>
+                <target>Hver birtingartími er undir sínum degi, á sínum tíma; birtingartími sem lendir á sömu mínútu og annar er merktur með rauðu.</target>
+            </trans-unit>
+            <trans-unit id="lzMAB3p">
+                <source>description.guided_step_social_slots_relay</source>
+                <target>Þegar birtingartími hefur verið færður setur „Færa drögin á birtingartímana“ væntanleg drög færsluraðarinnar aftur á birtingartíma hennar; samþykkt færsla hreyfist ekki.</target>
+            </trans-unit>
+            <trans-unit id="uUlopHU">
+                <source>description.guided_step_social_slots_series</source>
+                <target>Færsluröð sem er tengd birtingartímum sínum er framlengd á þá. Fyrir innflutta skrá skaltu frekar gefa birtingartímanum lykil: skráin tilgreinir hann þá með dagsetningunni einni.</target>
+            </trans-unit>
+            <trans-unit id="UmUOu7_">
+                <source>description.guided_step_social_tiktok_connect</source>
+                <target>Smelltu á „Tengja“ í flísinni „TikTok“ og heimilaðu síðan aðganginn með aðganginum sem birtir. Vefurinn vistar sjálfur tókana og nafn aðgangsins.</target>
+            </trans-unit>
+            <trans-unit id="X4u3z5G">
+                <source>description.guided_step_social_tiktok_credentials</source>
+                <target>Leitaðu að „social-tiktok-client-key“ og „social-tiktok-client-secret“ í listanum og límdu þar Client key og Client secret, úr sandbox-umhverfinu á meðan appið hefur ekki verið yfirfarið. Leynilykillinn sést aðeins með hnappinum „Sýna viðkvæm gögn“. Tókarnir og aðgangurinn fyllast sjálfkrafa út í næsta skrefi.</target>
+            </trans-unit>
+            <trans-unit id="0Gnq4vD">
+                <source>description.guided_step_social_tiktok_options</source>
+                <target>TikTok biður um valkosti fyrir hverja færslu: á skjá færslu sem fer á TikTok sýnir hlutinn „TikTok-valkostir“ aðganginn, hverjir geta séð myndbandið, leyfð samskipti, upplýsingar um auglýsingaefni og samþykkið. Ekki er hægt að samþykkja færsluna án þeirra. Myndbandið verður að koma frá léni sem er staðfest í appinu.</target>
+            </trans-unit>
+            <trans-unit id="253geAg">
+                <source>description.guided_step_social_tiktok_prerequisites</source>
+                <target>Þessi hluti fer fram á developers.tiktok.com: búðu til app með Login Kit og Content Posting API (með beinni birtingu virkri), skráðu þar slóð vefsins og á eftir henni „/social/tiktok/callback“ sem endurbeiningarslóð og staðfestu lén vefsins, en þangað sækir TikTok myndböndin. Þar til TikTok hefur yfirfarið appið fer allt fram í sandbox-umhverfi þess: aðganginum sem birtir er bætt þar við sem prófunarnotanda, hann stilltur sem lokaður og myndbönd hans haldast lokuð. Komdu aftur hingað með lykilinn og leynilykilinn.</target>
+            </trans-unit>
+            <trans-unit id="2LBFP3E">
+                <source>description.guided_step_social_youtube_connect</source>
+                <target>Smelltu á „Tengja“ í flísinni „YouTube“, veldu aðganginn sem á rásina (vörumerkisrás er valin í lista Google) og heimilaðu síðan aðganginn. Flísin sýnir svo nafn rásarinnar: athugaðu að hún sé sú rétta.</target>
+            </trans-unit>
+            <trans-unit id="WMePrm1">
+                <source>description.guided_step_social_youtube_credentials</source>
+                <target>Ef það er ekki þegar gert fyrir Google-fyrirtækjaprófílinn skaltu líma gildi biðlarans tvö í „social-google-oauth-client-id“ og „social-google-oauth-client-secret“. Hakaðu við „social-youtube-made-for-kids“ fyrir barnarás. Tókinn og rásin fyllast sjálfkrafa út í næsta skrefi.</target>
+            </trans-unit>
+            <trans-unit id="7jaXTbn">
+                <source>description.guided_step_social_youtube_prerequisites</source>
+                <target>Þessi hluti fer fram á console.cloud.google.com, í verkefni Google OAuth-biðlarans (sama og fyrir Google-fyrirtækjaprófílinn, eða nýju): virkjaðu „YouTube Data API v3“, bættu heimildunum youtube.upload, youtube.readonly og youtube.force-ssl við samþykkisskjáinn og stilltu hann á „In production“, skráðu síðan í OAuth-biðlaranum slóð vefsins og á eftir henni „/social/youtube/callback“.</target>
+            </trans-unit>
+            <trans-unit id="yuPeBS_">
+                <source>description.social_drafts_due</source>
+                <target>Drög fara ekki út: samþykktu þau áður en tíminn rennur upp. Þau fyrstu: „%title%“, %time%.</target>
+            </trans-unit>
+            <trans-unit id="SPQyqak">
+                <source>email.social_bluesky_reminder_body</source>
+                <target>Bluesky krefst nú heimilda sem tenging vefsins hefur ekki fengið (t.d. til að senda myndbönd): færslum sem þurfa þær er hafnað þar. Smelltu á „Endurtengja“ í Bluesky-flísinni undir „Tengingar“ og veittu nýja samþykkið:</target>
+            </trans-unit>
+            <trans-unit id="StIQtBJ">
+                <source>email.social_bluesky_reminder_subject</source>
+                <target>Endurtengdu Bluesky</target>
+            </trans-unit>
+            <trans-unit id="08Si0qd">
+                <source>email.social_comments_body</source>
+                <target>Nýjar athugasemdir bíða svars. Slóð athugasemdar opnar hana svo að þú getir svarað henni eða eytt henni, hnappurinn opnar færsluna:</target>
+            </trans-unit>
+            <trans-unit id="eJCBQmL">
+                <source>email.social_comments_quote</source>
+                <target>„%text%“</target>
+            </trans-unit>
+            <trans-unit id="9p8rLGp">
+                <source>email.social_comments_subject</source>
+                <target>Nýjar athugasemdir við færslurnar þínar: %count%</target>
+            </trans-unit>
+            <trans-unit id="D.UQAAl">
+                <source>email.social_comments_unread</source>
+                <target>Textinn var ekki lesinn: endurtengdu þennan samfélagsmiðil undir „Tengingar“ til að hann birtist hér:</target>
+            </trans-unit>
+            <trans-unit id="h2bpfmG">
+                <source>email.social_drafts_reminder_body</source>
+                <target>Þessar færslur eru áætlaðar næstu tvo daga en bíða enn samþykkis þíns á tilgreindum samfélagsmiðlum: drög fara aldrei út. Tengillinn við hverja þeirra opnar spjald hennar í dagatalinu:</target>
+            </trans-unit>
+            <trans-unit id="V15sv54">
+                <source>email.social_drafts_reminder_subject</source>
+                <target>Drög að færslum sem þarf að samþykkja á næstu tveimur dögum: %count%</target>
+            </trans-unit>
+            <trans-unit id="jdGTNCS">
+                <source>email.social_instagram_refresh_failed_body</source>
+                <target>Instagram neitaði að endurnýja aðgang vefsins (%error%). Ekkert fer þar út eftir að tókinn rennur út, fyrr en aðgangurinn hefur verið tengdur aftur undir „Tengingar“:</target>
+            </trans-unit>
+            <trans-unit id="2Eb1h7d">
+                <source>email.social_instagram_refresh_failed_subject</source>
+                <target>Endurtengdu Instagram</target>
+            </trans-unit>
+            <trans-unit id="fcDzyeM">
+                <source>email.social_linkedin_reminder_body</source>
+                <target>Aðgangur vefsins að LinkedIn rennur út %date%. Eftir þann dag fer ekkert þar út. Í LinkedIn-flísinni undir „Tengingar“ skaltu smella á „Tengja prófíl“ eða „Tengja síðu“, eftir því á hvorum staðnum vefurinn birtir:</target>
+            </trans-unit>
+            <trans-unit id="D5AHhy9">
+                <source>email.social_linkedin_reminder_subject</source>
+                <target>Endurtengdu LinkedIn fyrir %date%</target>
+            </trans-unit>
+            <trans-unit id="qmfkMYq">
+                <source>email.social_pinterest_refresh_failed_body</source>
+                <target>Pinterest neitaði að endurnýja aðgang vefsins (%error%). Ekkert fer á töfluna fyrr en aðgangurinn hefur verið tengdur aftur undir „Tengingar“:</target>
+            </trans-unit>
+            <trans-unit id="Z4dMkeM">
+                <source>email.social_pinterest_refresh_failed_subject</source>
+                <target>Endurtengdu Pinterest</target>
+            </trans-unit>
+            <trans-unit id="Zcn3ppA">
+                <source>email.social_post_comment_failed</source>
+                <target>færslan var birt en fyrstu athugasemdinni var hafnað (%error%): aðeins athugasemdin verður send aftur</target>
+            </trans-unit>
+            <trans-unit id="nVJ6Jbx">
+                <source>email.social_post_failed_body</source>
+                <target>Samfélagsmiðill hafnaði þessum færslum þegar birta átti þær. Opnaðu tengilinn til að sjá ástæðuna og senda færsluna aftur eða leiðrétta hana fyrst:</target>
+            </trans-unit>
+            <trans-unit id="fKPJ625">
+                <source>email.social_post_failed_subject</source>
+                <target>Færslur sem samfélagsmiðill hafnaði: %count%</target>
+            </trans-unit>
+            <trans-unit id="cEP13_X">
+                <source>email.social_post_reshare_failed</source>
+                <target>færslan var birt en endurdeilingu á prófílnum þínum var hafnað (%error%): aðeins endurdeilingin verður send aftur</target>
+            </trans-unit>
+            <trans-unit id="VNA_ep4">
+                <source>email.social_post_story_failed</source>
+                <target>færslan var birt en sögunni var hafnað (%error%): aðeins sagan verður send aftur</target>
+            </trans-unit>
+            <trans-unit id="fFRxt4W">
+                <source>email.social_series_ending_body</source>
+                <target>Komið er að síðustu færslu í þessum færsluröðum. Tengillinn við hverja þeirra opnar síðu hennar, þar sem „Framlengja færsluröðina“ heldur áfram með sömu stillingum:</target>
+            </trans-unit>
+            <trans-unit id="cV8_CqX">
+                <source>email.social_series_ending_import</source>
+                <target>innflutt drög: undirbúðu þau næstu</target>
+            </trans-unit>
+            <trans-unit id="KWHHNzs">
+                <source>email.social_series_ending_subject</source>
+                <target>Færsluraðir sem lýkur bráðum: %count%</target>
+            </trans-unit>
+            <trans-unit id="Coi_ugY">
+                <source>email.social_tiktok_refresh_failed_body</source>
+                <target>TikTok neitaði að endurnýja aðgang vefsins (%error%). Ekkert birtist á TikTok fyrr en aðgangurinn hefur verið tengdur aftur undir „Tengingar“:</target>
+            </trans-unit>
+            <trans-unit id="9z3Zlp2">
+                <source>email.social_tiktok_refresh_failed_subject</source>
+                <target>Endurtengdu TikTok</target>
+            </trans-unit>
+            <trans-unit id="0h0NDdA">
+                <source>flash.bluesky_connected</source>
+                <target>Bluesky-aðgangurinn er tengdur.</target>
+            </trans-unit>
+            <trans-unit id="10Bz8lS">
+                <source>flash.bluesky_refused</source>
+                <target>Tenging við Bluesky rofnaði: byrjaðu aftur á stjórnborðinu.</target>
+            </trans-unit>
+            <trans-unit id="JaWFl_W">
+                <source>flash.bluesky_unreachable</source>
+                <target>Ekki náðist samband við netþjóna Bluesky. Reyndu aftur síðar.</target>
+            </trans-unit>
+            <trans-unit id="4_w_WZC">
+                <source>flash.bluesky_wrong_host</source>
+                <target>Aðeins er hægt að tengja Bluesky frá %url%, slóðinni sem Bluesky þekkir vefinn á.</target>
+            </trans-unit>
+            <trans-unit id="AUZjEja">
+                <source>flash.instagram_connected</source>
+                <target>Instagram er tengt. Aðgangur: %name%.</target>
+            </trans-unit>
+            <trans-unit id="8TQgf3S">
+                <source>flash.instagram_not_configured</source>
+                <target>Skráðu fyrst auðkenni og leynilykil Instagram-appsins í kerfisstillingarnar.</target>
+            </trans-unit>
+            <trans-unit id="Pcga9Dd">
+                <source>flash.instagram_refused</source>
+                <target>Tengingu við Instagram var hafnað eða hún rofnaði.</target>
+            </trans-unit>
+            <trans-unit id="ZAt717E">
+                <source>flash.linkedin_connected</source>
+                <target>LinkedIn-prófíll tengdur: %name%. Gildir til %date%.</target>
+            </trans-unit>
+            <trans-unit id="JwEE9Ar">
+                <source>flash.linkedin_no_page</source>
+                <target>LinkedIn-aðgangurinn %name% stýrir engri síðu: engu var breytt.</target>
+            </trans-unit>
+            <trans-unit id="r5XMty8">
+                <source>flash.linkedin_not_configured</source>
+                <target>Skráðu fyrst auðkenni og leynilykil LinkedIn-appsins í kerfisstillingarnar.</target>
+            </trans-unit>
+            <trans-unit id="O5Ratfy">
+                <source>flash.linkedin_page_connected</source>
+                <target>LinkedIn-síða tengd: %name%. Gildir til %date%.</target>
+            </trans-unit>
+            <trans-unit id="8bBT9e3">
+                <source>flash.linkedin_page_invalid</source>
+                <target>Ekki tókst að vista þetta val. Endurhladdu síðuna og veldu aftur.</target>
+            </trans-unit>
+            <trans-unit id="kYVRLNI">
+                <source>flash.linkedin_refused</source>
+                <target>Tengingu við LinkedIn var hafnað eða hún rofnaði.</target>
+            </trans-unit>
+            <trans-unit id="yx.oG_O">
+                <source>flash.linkedin_wrong_app</source>
+                <target>LinkedIn-appið í kerfisstillingunum leyfir ekki þessa gerð tengingar: notaðu hinn hnappinn eða appið sem er ætlað fyrir hana.</target>
+            </trans-unit>
+            <trans-unit id="iOFL8AK">
+                <source>flash.meta_connected</source>
+                <target>Facebook-síða og Instagram-aðgangur tengd.</target>
+            </trans-unit>
+            <trans-unit id="YHOn7V4">
+                <source>flash.meta_connected_without_instagram</source>
+                <target>Facebook-síðan er tengd. Enginn Instagram-atvinnuaðgangur er tengdur þessari síðu.</target>
+            </trans-unit>
+            <trans-unit id="im1osly">
+                <source>flash.meta_not_configured</source>
+                <target>Skráðu fyrst auðkenni og leynilykil Meta-appsins í kerfisstillingarnar.</target>
+            </trans-unit>
+            <trans-unit id="VUEJdjL">
+                <source>flash.meta_page_invalid</source>
+                <target>Ekki tókst að vista þetta val. Endurhladdu síðuna og veldu aftur.</target>
+            </trans-unit>
+            <trans-unit id="XAjNZmW">
+                <source>flash.meta_refused</source>
+                <target>Tengingu við Meta var hafnað eða hún rofnaði.</target>
+            </trans-unit>
+            <trans-unit id="UFJQCAs">
+                <source>flash.pinterest_board_invalid</source>
+                <target>Ekki tókst að velja þessa töflu. Endurhladdu síðuna og reyndu aftur.</target>
+            </trans-unit>
+            <trans-unit id="MMzQZm4">
+                <source>flash.pinterest_board_picked</source>
+                <target>Pinnarnir fara á töfluna „%name%“.</target>
+            </trans-unit>
+            <trans-unit id="jiRwSLU">
+                <source>flash.pinterest_connected</source>
+                <target>Pinterest er tengt. Aðgangur: %name%.</target>
+            </trans-unit>
+            <trans-unit id="R3wxs8E">
+                <source>flash.pinterest_no_board</source>
+                <target>Þessi Pinterest-aðgangur á enga opinbera töflu: búðu til töflu á Pinterest og veldu hana síðan hér.</target>
+            </trans-unit>
+            <trans-unit id="aKOIwUl">
+                <source>flash.pinterest_not_configured</source>
+                <target>Skráðu fyrst auðkenni og leynilykil Pinterest-appsins í kerfisstillingarnar.</target>
+            </trans-unit>
+            <trans-unit id="SEFk2aH">
+                <source>flash.pinterest_refused</source>
+                <target>Tengingu við Pinterest var hafnað eða hún rofnaði.</target>
+            </trans-unit>
+            <trans-unit id="sgZ4.jB">
+                <source>flash.social_calendar_feed_created</source>
+                <target>Ný áskriftarslóð er tilbúin: sú gamla virkar ekki lengur.</target>
+            </trans-unit>
+            <trans-unit id="iZFVnLR">
+                <source>flash.social_content_changed</source>
+                <target>Færslan er nú tengd öðru efni og fyrra efnið er laust á ný.</target>
+            </trans-unit>
+            <trans-unit id="XKmpGCm">
+                <source>flash.social_content_unchanged</source>
+                <target>Ekkert annað efni er laust: færslan heldur sínu efni.</target>
+            </trans-unit>
+            <trans-unit id="j31Wjl1">
+                <source>flash.social_highlight_deleted</source>
+                <target>Stórum viðburði eytt.</target>
+            </trans-unit>
+            <trans-unit id="dGPaQBa">
+                <source>flash.social_highlight_saved</source>
+                <target>Stór viðburður vistaður.</target>
+            </trans-unit>
+            <trans-unit id="IAy1Rxc">
+                <source>flash.social_media_picked</source>
+                <target>Fjöldi skráa sem bætt var við: %count%.</target>
+            </trans-unit>
+            <trans-unit id="87Pcbcr">
+                <source>flash.social_post_draft</source>
+                <target>Færslan fyrir %network% er tilbúin og bíður yfirlestrar.</target>
+            </trans-unit>
+            <trans-unit id="k5cHJcN">
+                <source>flash.social_post_failed</source>
+                <target>%network% hafnaði færslunni: %error%</target>
+            </trans-unit>
+            <trans-unit id="oa5njhM">
+                <source>flash.social_post_gone_out</source>
+                <target>Þessi færsla er þegar farin út: hún geymist til vitnis um það sem var sent.</target>
+            </trans-unit>
+            <trans-unit id="14WGC.k">
+                <source>flash.social_post_nothing</source>
+                <target>Ekkert til að undirbúa: enginn samfélagsmiðill er uppsettur eða ekkert efni er eftir til að birta.</target>
+            </trans-unit>
+            <trans-unit id="WiyMFq7">
+                <source>flash.social_post_published</source>
+                <target>Birt á %network%.</target>
+            </trans-unit>
+            <trans-unit id="CfxlZSK">
+                <source>flash.social_post_publishing</source>
+                <target>Verið er að senda þessa færslu: bíddu þar til því er lokið.</target>
+            </trans-unit>
+            <trans-unit id="1ZZu95h">
+                <source>flash.social_series_delete_sending</source>
+                <target>Verið er að senda færslu úr færsluröðinni: reyndu aftur eftir augnablik.</target>
+            </trans-unit>
+            <trans-unit id="rf6o3Oc">
+                <source>flash.social_series_deleted</source>
+                <target>Færsluröðinni „%title%“ var eytt. Færslur sem hætt var við: %cancelled%. Færslur sem haldið var: %kept%.</target>
+            </trans-unit>
+            <trans-unit id="BmODYyf">
+                <source>flash.social_series_generated</source>
+                <target>Ný drög til yfirlestrar og samþykktar: %count%.</target>
+            </trans-unit>
+            <trans-unit id="wGkF9zA">
+                <source>flash.social_series_none</source>
+                <target>Engin færsluröð er í gangi: búðu til eina með „Búa til færsluröð“.</target>
+            </trans-unit>
+            <trans-unit id="sHVtxBx">
+                <source>flash.social_series_skipped</source>
+                <target>Birtingartímum sleppt þar sem önnur færsla er þegar á þeim: %moments%.</target>
+            </trans-unit>
+            <trans-unit id="zXemgpG">
+                <source>flash.social_slot_deleted</source>
+                <target>Birtingartíma eytt.</target>
+            </trans-unit>
+            <trans-unit id="Dwd77pE">
+                <source>flash.social_slot_relayed</source>
+                <target>Drög færð á birtingartíma færsluraðarinnar: %count%.</target>
+            </trans-unit>
+            <trans-unit id="RH00bQq">
+                <source>flash.social_slot_saved</source>
+                <target>Birtingartími vistaður.</target>
+            </trans-unit>
+            <trans-unit id="K4CZlG4">
+                <source>flash.tiktok_connected</source>
+                <target>TikTok er tengt. Aðgangur: %name%.</target>
+            </trans-unit>
+            <trans-unit id="D4sXXDX">
+                <source>flash.tiktok_not_configured</source>
+                <target>Skráðu fyrst lykil og leynilykil TikTok-appsins í kerfisstillingarnar.</target>
+            </trans-unit>
+            <trans-unit id="a4J.l97">
+                <source>flash.tiktok_refused</source>
+                <target>Tengingu við TikTok var hafnað eða hún rofnaði.</target>
+            </trans-unit>
+            <trans-unit id="cjgig6f">
+                <source>flash.youtube_connected</source>
+                <target>YouTube-rásin „%name%“ er tengd.</target>
+            </trans-unit>
+            <trans-unit id="zdX6Mym">
+                <source>flash.youtube_not_configured</source>
+                <target>Skráðu fyrst auðkenni og leynilykil Google OAuth-biðlarans í kerfisstillingarnar.</target>
+            </trans-unit>
+            <trans-unit id="CQahOw1">
+                <source>flash.youtube_refused</source>
+                <target>Tengingu við YouTube var hafnað eða hún rofnaði.</target>
+            </trans-unit>
+            <trans-unit id="r8RnTTk">
+                <source>help.social_calendar_drop</source>
+                <target>Þær bætast aftan við skrárnar í færslunni. JPEG, PNG, WebP, GIF, MP4 eða MOV.</target>
+            </trans-unit>
+            <trans-unit id="MtGVTQR">
+                <source>help.social_calendar_feed</source>
+                <target>Afritaðu þessa slóð í dagatalið þitt: í Evolution, Nýtt og síðan dagatal „Á vefnum“; í Google Calendar, Önnur dagatöl og síðan „Frá vefslóð“ (sést síðan á Android); í Outlook, „Bæta dagatali við“ og síðan „Gerast áskrifandi af vefnum“. Aðeins til lestrar; dagatalið uppfærir sig á eigin hraða. Haltu slóðinni leyndri: ef hún er endurnýjuð hættir sú gamla að virka. Til að fá eitt dagatal fyrir marga vefi skaltu líma slóð hvers þeirra í „Dagatal: samnýttir vefir“ á vefnum sem safnar þeim saman.</target>
+            </trans-unit>
+            <trans-unit id="hs5kZPn">
+                <source>help.social_calendar_feed_none</source>
+                <target>Búðu til leynilega slóð til að sjá færslurnar í dagatalinu þínu, aðeins til lestrar.</target>
+            </trans-unit>
+            <trans-unit id="8ZHKXrI">
+                <source>help.social_calendar_medias</source>
+                <target>Dragðu skrá yfir aðra til að breyta röðinni.</target>
+            </trans-unit>
+            <trans-unit id="ab2SmZ5">
+                <source>help.social_calendar_plan</source>
+                <target>Veldu dagsetningu og tíma (á heilum stundarfjórðungi) og smelltu síðan á „Breyta tímasetningu“.</target>
+            </trans-unit>
+            <trans-unit id="g2.GYCB">
+                <source>help.social_highlight_instructions</source>
+                <target>Hvað á að birta þennan dag, á hvaða samfélagsmiðlum og út frá hvaða efni.</target>
+            </trans-unit>
+            <trans-unit id="DK6lXje">
+                <source>help.social_media_network</source>
+                <target>Skráin er aðeins fyrir þennan samfélagsmiðil og kemur þar í stað skránna sem fara á alla miðla; aðrir samfélagsmiðlar fá hana ekki.</target>
+            </trans-unit>
+            <trans-unit id="TRKXywk">
+                <source>help.social_media_reference</source>
+                <target>Skrá af vefnum (úr miðlasafni eða myndasafni): henni er breytt þar sem hún er geymd og henni er aldrei eytt með færslunni.</target>
+            </trans-unit>
+            <trans-unit id="pIwpMTT">
+                <source>help.social_post_comment</source>
+                <target>Birtist strax á eftir færslunni, í þínu nafni. Ef reiturinn er fylltur út fer færslan án tenglaspjalds: skrifaðu tengilinn hér á eftir stuttri setningu.</target>
+            </trans-unit>
+            <trans-unit id="eLp064i">
+                <source>help.social_post_locale</source>
+                <target>Tungumálið sem færslan er skrifuð á. Bluesky flokkar hana undir því tungumáli; ef reiturinn er tómur gildir tungumál vefsins.</target>
+            </trans-unit>
+            <trans-unit id="MzBnBYd">
+                <source>help.social_post_medias</source>
+                <target>Í þeirri röð sem þær birtast. Ljósmynd er vistuð sem JPEG, eina sniðið sem allir samfélagsmiðlar taka við. „Bæta við af vefnum“ sækir mynd eða myndband úr miðlasafninu, eða úr myndasafninu ef vefurinn er með slíkt. Færsla sem er undirbúin út frá efni og er hvorki með mynd né myndband fer út með mynd efnisins. Reglur hvers samfélagsmiðils sem hakað er við eru athugaðar við vistun og ekki er hægt að samþykkja færsluna á meðan einhver þeirra tekur ekki við skránum. Skrá sem er aðeins fyrir einn samfélagsmiðil kemur þar í stað hinna: ein mynd á einum stað, myndaröð á öðrum.</target>
+            </trans-unit>
+            <trans-unit id="6dpEFVs">
+                <source>help.social_post_planned_at</source>
+                <target>Dagsetning og tími þegar færslan fer út eftir samþykkt, á heilum stundarfjórðungi.</target>
+            </trans-unit>
+            <trans-unit id="SXWNZZj">
+                <source>help.social_post_reshare</source>
+                <target>Færslan birtist á síðunni og er síðan endurdeilt á prófílnum þínum með þessum texta fyrir ofan. Ef reiturinn er tómur er henni ekki endurdeilt.</target>
+            </trans-unit>
+            <trans-unit id="PoY.WA0">
+                <source>help.social_post_send_on</source>
+                <target>Taktu hakið af samfélagsmiðli til að birta færsluna ekki þar; hakaðu við samfélagsmiðil til að fá texta fyrir hann, sem birtist næst þegar færslan er opnuð. Grár samfélagsmiðill er ekki tengdur: sjá „Tengingar“.</target>
+            </trans-unit>
+            <trans-unit id="UvEM6_l">
+                <source>help.social_post_story</source>
+                <target>Strax á eftir færslunni fer hún líka út sem saga sem sést í 24 klst., án tengils á færsluna því API-ið leyfir hann ekki: með myndbandinu ef það er til (lóðrétt, 60 s að hámarki), annars fyrstu myndinni eða mynd efnisins, í 9:16 (1080 × 1920) á bakgrunni vefsins, með titlinum og nafni vefsins í letri þemans. Sjálfgefin mynd vefsins fer ekki út sem saga og mynd sem fyllir þegar skjáinn ber þessa texta í borða.</target>
+            </trans-unit>
+            <trans-unit id="BPzQBuz">
+                <source>help.social_post_text</source>
+                <target>Texti færslunnar, umorðaður eða þýddur með Donovan. Hver samfélagsmiðill fær afrit sem er stytt í rétta lengd og hægt er að breyta fyrir hvern miðil fyrir sig; ef þessum texta er breytt eru öll afritin skrifuð upp á nýtt.</target>
+            </trans-unit>
+            <trans-unit id="6EH5xQL">
+                <source>help.social_series_interval</source>
+                <target>Í dögum, fyrir „Á N daga fresti“: 1 á hverjum degi, 2 annan hvern dag, 7 í hverri viku.</target>
+            </trans-unit>
+            <trans-unit id="OixUWN1">
+                <source>help.social_series_media</source>
+                <target>Valfrjálst: fylgir hverri færslu sem er skrifuð hér, vistað einu sinni, í stað mynda úr efninu sem hakað er við.</target>
+            </trans-unit>
+            <trans-unit id="a1xocww">
+                <source>help.social_series_sources</source>
+                <target>Með efni vefsins er allt efni tekið til skiptis ef ekki er hakað við neitt. Með texta eða gervigreind fær hver færsla mynd af handahófi úr því sem hakað er við; myndin er frátekin fram að birtingu og henni má breyta á skjá færslunnar. Efni sem er bundið við dagsetningu fer aðeins út þann dag og degi án efnis er sleppt. Efni án myndar er líka sleppt, nema færsluröðin leggi til eigin skrá.</target>
+            </trans-unit>
+            <trans-unit id="J69dshv">
+                <source>help.social_series_story</source>
+                <target>Hver færsla í færsluröðinni, og í framlengingum hennar, fer líka út sem saga á Facebook og Instagram: myndbandið, annars myndin.</target>
+            </trans-unit>
+            <trans-unit id="4h1xjIz">
+                <source>help.social_series_text</source>
+                <target>Texti hverrar færslu eða, með gervigreind, það sem þær fjalla um: gervigreindin skrifar mismunandi útgáfu fyrir hverja þeirra, í þeirri lengd sem knappasti samfélagsmiðillinn sem hakað er við leyfir. Óþarft fyrir efni vefsins.</target>
+            </trans-unit>
+            <trans-unit id="ID5.WEL">
+                <source>help.social_slot_instructions</source>
+                <target>Hvað fer út á þessum birtingartíma, hvaðan efnið kemur og hvernig það er gert.</target>
+            </trans-unit>
+            <trans-unit id="pg.lFOS">
+                <source>help.social_slot_key</source>
+                <target>Nafnið sem innflutt skrá gefur upp ("slot"), með lágstöfum, tölustöfum og bandstrikum.</target>
+            </trans-unit>
+            <trans-unit id="4akQ51G">
+                <source>help.social_slot_month_day</source>
+                <target>Fyrir „Einu sinni í mánuði, á föstum mánaðardegi“: síðasti dagur mánaðarins ef mánuðurinn er styttri.</target>
+            </trans-unit>
+            <trans-unit id="Vo194QS">
+                <source>help.social_slot_rank</source>
+                <target>Fyrir „Einu sinni í mánuði, eftir röð“: 1., 2., 3., 4. eða síðasti valinn vikudagur mánaðarins.</target>
+            </trans-unit>
+            <trans-unit id="gkhKT6j">
+                <source>help.social_slot_series</source>
+                <target>Færsluröðin er framlengd á birtingartíma sína frekar en á sama tíma og síðasta færsla hennar.</target>
+            </trans-unit>
+            <trans-unit id="DJg9Zl7">
+                <source>help.social_slot_starts_on</source>
+                <target>Fyrir „Aðra hverja viku“: dagur í fyrstu vikunni sem birtingartíminn á við.</target>
+            </trans-unit>
+            <trans-unit id="cp157Z.">
+                <source>help.social_slot_weekday</source>
+                <target>Ekki notað fyrir fastan mánaðardag.</target>
+            </trans-unit>
+            <trans-unit id="I8AKzzK">
+                <source>help.social_tiktok_account</source>
+                <target>Birt á TikTok-aðganginum %name%.</target>
+            </trans-unit>
+            <trans-unit id="A798mEK">
+                <source>help.social_tiktok_brand_content</source>
+                <target>Þú auglýsir annað vörumerki eða þriðja aðila. Myndbandið verður merkt „Paid partnership“ (greitt samstarf) og getur ekki verið lokað: það er stillt á „Allir“ ef þörf krefur.</target>
+            </trans-unit>
+            <trans-unit id="Chxpur_">
+                <source>help.social_tiktok_brand_organic</source>
+                <target>Þú auglýsir þig eða þitt eigið fyrirtæki. Myndbandið verður merkt „Promotional content“ (kynningarefni).</target>
+            </trans-unit>
+            <trans-unit id="aPHYhn1">
+                <source>help.social_tiktok_commercial</source>
+                <target>Tilgreindu hvort myndbandið auglýsir þig, þriðja aðila eða hvort tveggja.</target>
+            </trans-unit>
+            <trans-unit id="Z23.ypc">
+                <source>help.social_tiktok_interaction_disabled</source>
+                <target>Óvirkt í stillingum TikTok-aðgangsins.</target>
+            </trans-unit>
+            <trans-unit id="Em2VFga">
+                <source>help.social_tiktok_processing</source>
+                <target>Eftir sendingu vinnur TikTok úr myndbandinu í nokkrar mínútur: það sést ef til vill ekki strax á prófílnum.</target>
+            </trans-unit>
+            <trans-unit id="eqiNMyu">
+                <source>help.social_youtube_kids</source>
+                <target>„Nei“ fyrir myndband sem talar til foreldra (app, bækur, á bak við tjöldin): það heldur athugasemdum og tilkynningum. Myndband sem er ætlað börnum verður að vera áfram á „Já“, YouTube krefst þess.</target>
+            </trans-unit>
+            <trans-unit id="PmT6SQr">
+                <source>label.anchor</source>
+                <target>Akkeri</target>
+            </trans-unit>
+            <trans-unit id="ufovuez">
+                <source>label.anchor_help</source>
+                <target>Stutt auðkenni til að tengja valmyndarfærslu við þennan borða (t.d. „deila“). Án akkeris er ekki hægt að vísa á hann úr valmynd.</target>
+            </trans-unit>
+            <trans-unit id="tKFuD86">
+                <source>label.category_navigation</source>
+                <target>Leiðsögn</target>
+            </trans-unit>
+            <trans-unit id="h7bW5vi">
+                <source>label.connection_connect</source>
+                <target>Tengja</target>
+            </trans-unit>
+            <trans-unit id="gzBt7O4">
+                <source>label.connection_connect_page</source>
+                <target>Tengja síðu</target>
+            </trans-unit>
+            <trans-unit id="DBPgQhx">
+                <source>label.connection_connect_profile</source>
+                <target>Tengja prófíl</target>
+            </trans-unit>
+            <trans-unit id="aIBoIFC">
+                <source>label.connection_connected</source>
+                <target>Tengt</target>
+            </trans-unit>
+            <trans-unit id="vlvWStb">
+                <source>label.connection_expires</source>
+                <target>Gildir til %date%.</target>
+            </trans-unit>
+            <trans-unit id="eYUcNRk">
+                <source>label.connection_instagram_missing</source>
+                <target>Enginn Instagram-atvinnuaðgangur er tengdur Facebook-síðunni: færslurnar birtast aðeins á Facebook.</target>
+            </trans-unit>
+            <trans-unit id="UxBN9pJ">
+                <source>label.connection_not_configured</source>
+                <target>App sem þarf að setja upp</target>
+            </trans-unit>
+            <trans-unit id="ovlfB2H">
+                <source>label.connection_not_connected</source>
+                <target>Ekki tengt</target>
+            </trans-unit>
+            <trans-unit id="JOD96Pj">
+                <source>label.connection_pinterest_board_missing</source>
+                <target>Engin tafla valin: ekkert birtist á Pinterest fyrr en tafla er valin.</target>
+            </trans-unit>
+            <trans-unit id="B8XG1pX">
+                <source>label.connection_reconnect</source>
+                <target>Endurtengja</target>
+            </trans-unit>
+            <trans-unit id="bc8ME_G">
+                <source>label.connection_scope_outdated</source>
+                <target>Tengingin er eldri en núverandi heimildir (þar á meðal fyrir myndbönd): endurtengdu til að allt fari þar út.</target>
+            </trans-unit>
+            <trans-unit id="JQ_3soN">
+                <source>label.connection_wrong_host</source>
+                <target>Bluesky þekkir vefinn aðeins á slóðinni: tengdu frá %url%.</target>
+            </trans-unit>
+            <trans-unit id="QVohPpC">
+                <source>label.copy_link</source>
+                <target>Afrita tengil</target>
+            </trans-unit>
+            <trans-unit id="cnGpTz.">
+                <source>label.display_label</source>
+                <target>Birta heiti</target>
+            </trans-unit>
+            <trans-unit id="rw_F3pR">
+                <source>label.display_share_intro</source>
+                <target>Birta hvatningartexta</target>
+            </trans-unit>
+            <trans-unit id="K89VtQk">
+                <source>label.display_share_intro_help</source>
+                <target>Lína sem birtist fyrir ofan hnappana – sjá forskoðunina hér fyrir neðan.</target>
+            </trans-unit>
+            <trans-unit id="ShygsJr">
+                <source>label.fill</source>
+                <target>Fylling</target>
+            </trans-unit>
+            <trans-unit id="5qL7rY1">
+                <source>label.fill_help</source>
+                <target>„Gegnsætt“ hefur engan eigin lit: það sést aðeins á borða sem er litaður með --social-share-background</target>
+            </trans-unit>
+            <trans-unit id="aCKBcFm">
+                <source>label.fill_minimal</source>
+                <target>Einfalt</target>
+            </trans-unit>
+            <trans-unit id="qgzorvj">
+                <source>label.fill_outline</source>
+                <target>Útlína</target>
+            </trans-unit>
+            <trans-unit id="jF.QrcU">
+                <source>label.fill_solid</source>
+                <target>Litur vörumerkis</target>
+            </trans-unit>
+            <trans-unit id="p42povi">
+                <source>label.fill_transparent</source>
+                <target>Gegnsætt</target>
+            </trans-unit>
+            <trans-unit id="2Lwfwsw">
+                <source>label.gallery_showcase_google_reviews</source>
+                <target>Google-umsagnir</target>
+            </trans-unit>
+            <trans-unit id="EtUmQgH">
+                <source>label.gallery_showcase_google_reviews_description</source>
+                <target>Umsagnirnar af Google-fyrirtækjaprófílnum í hringekju, með meðaleinkunn og uppruna.</target>
+            </trans-unit>
+            <trans-unit id="hZcDv5c">
+                <source>label.gallery_showcase_google_reviews_sample_1</source>
+                <target>Hlýlegar móttökur og vönduð vinna, ég mæli hiklaust með þeim.</target>
+            </trans-unit>
+            <trans-unit id="4rcDWYJ">
+                <source>label.gallery_showcase_google_reviews_sample_2</source>
+                <target>Fljótleg þjónusta, skýr verð og útkoman er fullkomin.</target>
+            </trans-unit>
+            <trans-unit id="BZjPMO7">
+                <source>label.gallery_showcase_google_reviews_sample_3</source>
+                <target>Mjög góð þjónusta, svolítil bið eftir tíma.</target>
+            </trans-unit>
+            <trans-unit id="iWUyO.e">
+                <source>label.gallery_showcase_google_reviews_sample_4</source>
+                <target>Alltaf góð ráð, við komum aftur án þess að hika.</target>
+            </trans-unit>
+            <trans-unit id="QI77jSF">
+                <source>label.gallery_showcase_share_buttons</source>
+                <target>Deilihnappar</target>
+            </trans-unit>
+            <trans-unit id="1oW5S0c">
+                <source>label.gallery_showcase_share_buttons_description</source>
+                <target>Stílar í boði fyrir deilihnappana.</target>
+            </trans-unit>
+            <trans-unit id="nhQVvug">
+                <source>label.gallery_showcase_social_links</source>
+                <target>Samfélagsmiðlar</target>
+            </trans-unit>
+            <trans-unit id="nECqDP1">
+                <source>label.gallery_showcase_social_links_description</source>
+                <target>Stílar í boði fyrir tengla á samfélagsmiðla.</target>
+            </trans-unit>
+            <trans-unit id="uPwqG0b">
+                <source>label.google_reviews_average</source>
+                <target>Meðaleinkunn: %average% af 5, byggð á %count% umsögn|Meðaleinkunn: %average% af 5, byggð á %count% umsögnum</target>
+            </trans-unit>
+            <trans-unit id="RfNflLq">
+                <source>label.google_reviews_count</source>
+                <target>%count% umsögn|%count% umsagnir</target>
+            </trans-unit>
+            <trans-unit id="sFFqrHJ">
+                <source>label.google_reviews_duration</source>
+                <target>Sekúndur á milli flettinga</target>
+            </trans-unit>
+            <trans-unit id=".Q7GrOI">
+                <source>label.google_reviews_duration_help</source>
+                <target>0 til að fletta handvirkt með örvunum.</target>
+            </trans-unit>
+            <trans-unit id="IhVUFIX">
+                <source>label.google_reviews_limit</source>
+                <target>Fjöldi umsagna</target>
+            </trans-unit>
+            <trans-unit id=".Qlrbbe">
+                <source>label.google_reviews_limit_help</source>
+                <target>Nýjustu fyrst. Ef reiturinn er tómur sjást allar birtar umsagnir.</target>
+            </trans-unit>
+            <trans-unit id="qSa3Ka2">
+                <source>label.google_reviews_see_all</source>
+                <target>Sjá allar umsagnir á Google</target>
+            </trans-unit>
+            <trans-unit id="1zdyp5b">
+                <source>label.google_reviews_slider</source>
+                <target>Google-umsagnir</target>
+            </trans-unit>
+            <trans-unit id="REMQqyu">
+                <source>label.google_reviews_source</source>
+                <target>Umsagnir af Google-fyrirtækjaprófílnum okkar.</target>
+            </trans-unit>
+            <trans-unit id="wgImOkz">
+                <source>label.google_reviews_title</source>
+                <target>Titill</target>
+            </trans-unit>
+            <trans-unit id="tf7xOaW">
+                <source>label.guided_project_social_bluesky_connect</source>
+                <target>Tengja Bluesky-aðganginn</target>
+            </trans-unit>
+            <trans-unit id="4Y81vK8">
+                <source>label.guided_project_social_calendar</source>
+                <target>Skipuleggja færslurnar í dagatalinu</target>
+            </trans-unit>
+            <trans-unit id="lSKhzC_">
+                <source>label.guided_project_social_comments_alert</source>
+                <target>Fá að vita af athugasemdum</target>
+            </trans-unit>
+            <trans-unit id="viNLaDg">
+                <source>label.guided_project_social_google_connect</source>
+                <target>Tengja Google-fyrirtækjaprófílinn</target>
+            </trans-unit>
+            <trans-unit id="9gMwOTb">
+                <source>label.guided_project_social_google_reviews</source>
+                <target>Skoða og birta Google-umsagnirnar</target>
+            </trans-unit>
+            <trans-unit id="VIajr34">
+                <source>label.guided_project_social_instagram_connect</source>
+                <target>Tengja Instagram án síðu</target>
+            </trans-unit>
+            <trans-unit id="M.lArB1">
+                <source>label.guided_project_social_linkedin_connect</source>
+                <target>Tengja LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="__S_HiT">
+                <source>label.guided_project_social_links</source>
+                <target>Setja upp tengla á samfélagsmiðlana þína</target>
+            </trans-unit>
+            <trans-unit id="vmn9fNr">
+                <source>label.guided_project_social_meta_connect</source>
+                <target>Tengja Facebook-síðuna og Instagram</target>
+            </trans-unit>
+            <trans-unit id="gd7_sA.">
+                <source>label.guided_project_social_pinterest_connect</source>
+                <target>Tengja Pinterest</target>
+            </trans-unit>
+            <trans-unit id="Wh.sgxE">
+                <source>label.guided_project_social_posts</source>
+                <target>Lesa yfir og birta á samfélagsmiðlunum þínum</target>
+            </trans-unit>
+            <trans-unit id="xnZAeX8">
+                <source>label.guided_project_social_series</source>
+                <target>Búa til færsluröð</target>
+            </trans-unit>
+            <trans-unit id="QAWYjtj">
+                <source>label.guided_project_social_share_buttons</source>
+                <target>Stilla deilihnappana</target>
+            </trans-unit>
+            <trans-unit id="FWLJ19H">
+                <source>label.guided_project_social_slots</source>
+                <target>Halda utan um samskiptaáætlunina</target>
+            </trans-unit>
+            <trans-unit id="K_sxbNO">
+                <source>label.guided_project_social_tiktok_connect</source>
+                <target>Tengja TikTok</target>
+            </trans-unit>
+            <trans-unit id="iENBvgq">
+                <source>label.guided_project_social_youtube_connect</source>
+                <target>Tengja YouTube-rásina</target>
+            </trans-unit>
+            <trans-unit id="FCqhtF4">
+                <source>label.guided_step_social_bluesky_connect</source>
+                <target>Hefja tenginguna</target>
+            </trans-unit>
+            <trans-unit id="WAKi3s4">
+                <source>label.guided_step_social_bluesky_handle</source>
+                <target>Tilgreina aðganginn</target>
+            </trans-unit>
+            <trans-unit id="AU4DMuj">
+                <source>label.guided_step_social_bluesky_outdated</source>
+                <target>Endurtengja ef þörf krefur</target>
+            </trans-unit>
+            <trans-unit id="lfXvHb6">
+                <source>label.guided_step_social_calendar_drafts</source>
+                <target>Samþykkja allt í einu</target>
+            </trans-unit>
+            <trans-unit id="TL21sYA">
+                <source>label.guided_step_social_calendar_feed</source>
+                <target>Gerast áskrifandi í dagatali</target>
+            </trans-unit>
+            <trans-unit id="CF6D8_T">
+                <source>label.guided_step_social_calendar_move</source>
+                <target>Færa færslu</target>
+            </trans-unit>
+            <trans-unit id="vTQDiCm">
+                <source>label.guided_step_social_calendar_networks</source>
+                <target>Velja samfélagsmiðla</target>
+            </trans-unit>
+            <trans-unit id="k.rSJli">
+                <source>label.guided_step_social_calendar_new</source>
+                <target>Skrifa færslu</target>
+            </trans-unit>
+            <trans-unit id="a8cneSW">
+                <source>label.guided_step_social_calendar_open</source>
+                <target>Opna dagatalið</target>
+            </trans-unit>
+            <trans-unit id="9fHDZ.c">
+                <source>label.guided_step_social_calendar_panel</source>
+                <target>Opna færslu</target>
+            </trans-unit>
+            <trans-unit id="7.d72qh">
+                <source>label.guided_step_social_calendar_texts</source>
+                <target>Leiðrétta textana</target>
+            </trans-unit>
+            <trans-unit id="cDFiImd">
+                <source>label.guided_step_social_comments_days</source>
+                <target>Stilla hve lengi er fylgst með</target>
+            </trans-unit>
+            <trans-unit id="VxEP_J1">
+                <source>label.guided_step_social_comments_email</source>
+                <target>Lesa tölvupóstinn</target>
+            </trans-unit>
+            <trans-unit id="tVdTpfQ">
+                <source>label.guided_step_social_connections_open</source>
+                <target>Opna tengingarnar</target>
+            </trans-unit>
+            <trans-unit id="WWlxIlv">
+                <source>label.guided_step_social_google_connect</source>
+                <target>Hefja tenginguna</target>
+            </trans-unit>
+            <trans-unit id="mAuOzTf">
+                <source>label.guided_step_social_google_credentials</source>
+                <target>Skrá OAuth-lyklana tvo</target>
+            </trans-unit>
+            <trans-unit id="jO4qa1.">
+                <source>label.guided_step_social_google_display</source>
+                <target>Birta umsagnirnar á síðu</target>
+            </trans-unit>
+            <trans-unit id="zE1MrrB">
+                <source>label.guided_step_social_google_hide</source>
+                <target>Fela umsögn</target>
+            </trans-unit>
+            <trans-unit id="drgfQ6H">
+                <source>label.guided_step_social_google_posts</source>
+                <target>Birta á fyrirtækjaprófílnum, færslu fyrir færslu</target>
+            </trans-unit>
+            <trans-unit id="ilGA6aD">
+                <source>label.guided_step_social_google_prerequisites</source>
+                <target>Undirbúa aðganginn hjá Google</target>
+            </trans-unit>
+            <trans-unit id="cZJLDf8">
+                <source>label.guided_step_social_google_reply</source>
+                <target>Svara umsögn</target>
+            </trans-unit>
+            <trans-unit id="SupTUqT">
+                <source>label.guided_step_social_google_reviews</source>
+                <target>Skoða innfluttu umsagnirnar</target>
+            </trans-unit>
+            <trans-unit id="oqWYK8u">
+                <source>label.guided_step_social_google_sync</source>
+                <target>Láta samstillinguna sjá um afganginn</target>
+            </trans-unit>
+            <trans-unit id="m2ayELo">
+                <source>label.guided_step_social_instagram_connect</source>
+                <target>Heimila aðganginn</target>
+            </trans-unit>
+            <trans-unit id=".CR3q_I">
+                <source>label.guided_step_social_instagram_credentials</source>
+                <target>Slá inn lyklana tvo</target>
+            </trans-unit>
+            <trans-unit id="Ja1bSVB">
+                <source>label.guided_step_social_instagram_prerequisites</source>
+                <target>Stilla Instagram í Meta-appinu</target>
+            </trans-unit>
+            <trans-unit id="Qr2OOFV">
+                <source>label.guided_step_social_linkedin_connect</source>
+                <target>Hefja tenginguna</target>
+            </trans-unit>
+            <trans-unit id="vKAjE7P">
+                <source>label.guided_step_social_linkedin_credentials</source>
+                <target>Skrá báða lykla appsins</target>
+            </trans-unit>
+            <trans-unit id="n1.S19b">
+                <source>label.guided_step_social_linkedin_prerequisites</source>
+                <target>Búa til LinkedIn-appið</target>
+            </trans-unit>
+            <trans-unit id="xNJPblz">
+                <source>label.guided_step_social_links_display_label</source>
+                <target>Sýna eða fela nafn samfélagsmiðilsins</target>
+            </trans-unit>
+            <trans-unit id="PjuQ1t4">
+                <source>label.guided_step_social_links_edit</source>
+                <target>Opna listann</target>
+            </trans-unit>
+            <trans-unit id="bVVoZ2.">
+                <source>label.guided_step_social_links_entries</source>
+                <target>Bæta við samfélagsmiðli</target>
+            </trans-unit>
+            <trans-unit id="3ATLUxM">
+                <source>label.guided_step_social_links_icon_style</source>
+                <target>Velja stíl tákna</target>
+            </trans-unit>
+            <trans-unit id="Hvrgr.T">
+                <source>label.guided_step_social_links_intro</source>
+                <target>Bæta við inngangssetningu</target>
+            </trans-unit>
+            <trans-unit id="X38SgbN">
+                <source>label.guided_step_social_links_open</source>
+                <target>Opna tengla á samfélagsmiðla</target>
+            </trans-unit>
+            <trans-unit id="pHgHpAK">
+                <source>label.guided_step_social_links_place</source>
+                <target>Setja tenglana á vefinn</target>
+            </trans-unit>
+            <trans-unit id="VwEvHxL">
+                <source>label.guided_step_social_links_save</source>
+                <target>Vista</target>
+            </trans-unit>
+            <trans-unit id="hkmOdgD">
+                <source>label.guided_step_social_meta_connect</source>
+                <target>Hefja tenginguna</target>
+            </trans-unit>
+            <trans-unit id="Ahhq3XF">
+                <source>label.guided_step_social_meta_credentials</source>
+                <target>Skrá báða lykla appsins</target>
+            </trans-unit>
+            <trans-unit id="BzznW61">
+                <source>label.guided_step_social_meta_prerequisites</source>
+                <target>Búa til Meta-appið</target>
+            </trans-unit>
+            <trans-unit id="3zgWo9F">
+                <source>label.guided_step_social_pinterest_board</source>
+                <target>Velja töfluna</target>
+            </trans-unit>
+            <trans-unit id="Jgkpl7L">
+                <source>label.guided_step_social_pinterest_connect</source>
+                <target>Hefja tenginguna</target>
+            </trans-unit>
+            <trans-unit id="Em24tUV">
+                <source>label.guided_step_social_pinterest_credentials</source>
+                <target>Skrá báða lykla appsins</target>
+            </trans-unit>
+            <trans-unit id="VXe0gNo">
+                <source>label.guided_step_social_pinterest_prerequisites</source>
+                <target>Búa til Pinterest-appið</target>
+            </trans-unit>
+            <trans-unit id="bIP872E">
+                <source>label.guided_step_social_posts_approve</source>
+                <target>Samþykkja</target>
+            </trans-unit>
+            <trans-unit id="XkyAGQR">
+                <source>label.guided_step_social_posts_change_content</source>
+                <target>Skipta um efni</target>
+            </trans-unit>
+            <trans-unit id="cC4fId_">
+                <source>label.guided_step_social_posts_comment</source>
+                <target>Bæta við fyrstu athugasemd</target>
+            </trans-unit>
+            <trans-unit id="9zRMIWa">
+                <source>label.guided_step_social_posts_edit</source>
+                <target>Lesa yfir textana</target>
+            </trans-unit>
+            <trans-unit id="fvKKV3M">
+                <source>label.guided_step_social_posts_medias</source>
+                <target>Bæta við myndum eða myndbandi</target>
+            </trans-unit>
+            <trans-unit id="P_m5tZm">
+                <source>label.guided_step_social_posts_networks</source>
+                <target>Velja samfélagsmiðla</target>
+            </trans-unit>
+            <trans-unit id="WTphy6s">
+                <source>label.guided_step_social_posts_open</source>
+                <target>Opna dagatalið</target>
+            </trans-unit>
+            <trans-unit id="P0gG9kM">
+                <source>label.guided_step_social_posts_planned_at</source>
+                <target>Velja dagsetningu</target>
+            </trans-unit>
+            <trans-unit id="2IN5mPN">
+                <source>label.guided_step_social_posts_prepare</source>
+                <target>Undirbúa út frá vefslóð</target>
+            </trans-unit>
+            <trans-unit id="SPmUXau">
+                <source>label.guided_step_social_posts_publish</source>
+                <target>Birta</target>
+            </trans-unit>
+            <trans-unit id="P5REh5X">
+                <source>label.guided_step_social_posts_reshare</source>
+                <target>Endurdeila á prófílnum þínum</target>
+            </trans-unit>
+            <trans-unit id="M9j6s0Y">
+                <source>label.guided_step_social_posts_save</source>
+                <target>Vista</target>
+            </trans-unit>
+            <trans-unit id="IhPZtGG">
+                <source>label.guided_step_social_posts_series</source>
+                <target>Búa til færsluröð</target>
+            </trans-unit>
+            <trans-unit id="8rAjvT7">
+                <source>label.guided_step_social_posts_story</source>
+                <target>Birta líka sem sögu</target>
+            </trans-unit>
+            <trans-unit id="JFghIOt">
+                <source>label.guided_step_social_posts_youtube_options</source>
+                <target>Tilgreina hvort YouTube-myndbandið er ætlað börnum</target>
+            </trans-unit>
+            <trans-unit id="OSuwsuF">
+                <source>label.guided_step_social_series_approve_picked</source>
+                <target>Samþykkja valið</target>
+            </trans-unit>
+            <trans-unit id="zOe8TYJ">
+                <source>label.guided_step_social_series_delete</source>
+                <target>Eyða færsluröðinni</target>
+            </trans-unit>
+            <trans-unit id="KrkNKln">
+                <source>label.guided_step_social_series_ended</source>
+                <target>Finna lokna færsluröð</target>
+            </trans-unit>
+            <trans-unit id="auA9NI7">
+                <source>label.guided_step_social_series_frequency</source>
+                <target>Velja tíðnina</target>
+            </trans-unit>
+            <trans-unit id="2T0pkTO">
+                <source>label.guided_step_social_series_generate</source>
+                <target>Búa til drögin</target>
+            </trans-unit>
+            <trans-unit id="7D1JXLf">
+                <source>label.guided_step_social_series_media</source>
+                <target>Bæta við mynd eða myndbandi</target>
+            </trans-unit>
+            <trans-unit id="_PTnfm9">
+                <source>label.guided_step_social_series_mode</source>
+                <target>Velja textana</target>
+            </trans-unit>
+            <trans-unit id="MrMnSQv">
+                <source>label.guided_step_social_series_open</source>
+                <target>Opna gerð færsluraðar</target>
+            </trans-unit>
+            <trans-unit id="K1iVkKH">
+                <source>label.guided_step_social_series_open_panel</source>
+                <target>Opna færslu í færsluröðinni</target>
+            </trans-unit>
+            <trans-unit id="T2cR_XR">
+                <source>label.guided_step_social_series_prolong</source>
+                <target>Framlengja færsluröðina</target>
+            </trans-unit>
+            <trans-unit id="hccR_22">
+                <source>label.guided_step_social_series_review</source>
+                <target>Lesa yfir færsluröðina</target>
+            </trans-unit>
+            <trans-unit id="G5A1L8U">
+                <source>label.guided_step_social_series_text</source>
+                <target>Skrifa textann</target>
+            </trans-unit>
+            <trans-unit id="GHatm_S">
+                <source>label.guided_step_social_share_buttons_anchor</source>
+                <target>Gefa borðanum nafn</target>
+            </trans-unit>
+            <trans-unit id="eSKLNGw">
+                <source>label.guided_step_social_share_buttons_check</source>
+                <target>Athuga á síðu</target>
+            </trans-unit>
+            <trans-unit id="Vk569UO">
+                <source>label.guided_step_social_share_buttons_display_intro</source>
+                <target>Sýna eða fela hvatningarlínuna</target>
+            </trans-unit>
+            <trans-unit id="mMv1zf_">
+                <source>label.guided_step_social_share_buttons_edit</source>
+                <target>Opna stillingarnar</target>
+            </trans-unit>
+            <trans-unit id="pTxyhi3">
+                <source>label.guided_step_social_share_buttons_fill</source>
+                <target>Velja fyllinguna</target>
+            </trans-unit>
+            <trans-unit id="88vw93b">
+                <source>label.guided_step_social_share_buttons_networks</source>
+                <target>Velja samfélagsmiðla</target>
+            </trans-unit>
+            <trans-unit id="WKTLxCm">
+                <source>label.guided_step_social_share_buttons_open</source>
+                <target>Opna deilistillingarnar</target>
+            </trans-unit>
+            <trans-unit id="YIUIIz9">
+                <source>label.guided_step_social_share_buttons_save</source>
+                <target>Vista</target>
+            </trans-unit>
+            <trans-unit id="YskjhFu">
+                <source>label.guided_step_social_share_buttons_shape</source>
+                <target>Velja lögunina</target>
+            </trans-unit>
+            <trans-unit id="xWe8GeB">
+                <source>label.guided_step_social_slots_highlights</source>
+                <target>Bæta við stórum viðburði</target>
+            </trans-unit>
+            <trans-unit id="EFL00Z1">
+                <source>label.guided_step_social_slots_instructions</source>
+                <target>Skrifa leiðbeiningarnar</target>
+            </trans-unit>
+            <trans-unit id="gQpCmqi">
+                <source>label.guided_step_social_slots_new</source>
+                <target>Bæta við birtingartíma</target>
+            </trans-unit>
+            <trans-unit id="hf7HiQU">
+                <source>label.guided_step_social_slots_open</source>
+                <target>Opna samskiptaáætlunina</target>
+            </trans-unit>
+            <trans-unit id="FgWbhhH">
+                <source>label.guided_step_social_slots_relay</source>
+                <target>Færa drögin á birtingartímana</target>
+            </trans-unit>
+            <trans-unit id="A1NoepV">
+                <source>label.guided_step_social_slots_series</source>
+                <target>Tengja færsluröð</target>
+            </trans-unit>
+            <trans-unit id="a5R1HzE">
+                <source>label.guided_step_social_tiktok_connect</source>
+                <target>Hefja tenginguna</target>
+            </trans-unit>
+            <trans-unit id="2jIg5Ds">
+                <source>label.guided_step_social_tiktok_credentials</source>
+                <target>Skrá báða lykla appsins</target>
+            </trans-unit>
+            <trans-unit id="h_KwCrF">
+                <source>label.guided_step_social_tiktok_options</source>
+                <target>Velja TikTok-valkosti fyrir hverja færslu</target>
+            </trans-unit>
+            <trans-unit id="v9cLa_x">
+                <source>label.guided_step_social_tiktok_prerequisites</source>
+                <target>Búa til TikTok-appið</target>
+            </trans-unit>
+            <trans-unit id="DYt2MRn">
+                <source>label.guided_step_social_youtube_connect</source>
+                <target>Hefja tenginguna</target>
+            </trans-unit>
+            <trans-unit id="ZjuJYl5">
+                <source>label.guided_step_social_youtube_credentials</source>
+                <target>Skrá biðlarann og barnastillinguna</target>
+            </trans-unit>
+            <trans-unit id=".diy02V">
+                <source>label.guided_step_social_youtube_prerequisites</source>
+                <target>Opna Google-biðlarann fyrir YouTube</target>
+            </trans-unit>
+            <trans-unit id="lqEFtzf">
+                <source>label.icon</source>
+                <target>Tákn</target>
+            </trans-unit>
+            <trans-unit id="6oOiQbB">
+                <source>label.icon_style</source>
+                <target>Stíll tákna</target>
+            </trans-unit>
+            <trans-unit id="JYZqOsl">
+                <source>label.icon_style_colored</source>
+                <target>Í lit</target>
+            </trans-unit>
+            <trans-unit id="M_AiKSK">
+                <source>label.icon_style_minimal</source>
+                <target>Einfalt (hlutlaust tákn)</target>
+            </trans-unit>
+            <trans-unit id="eu0IPxW">
+                <source>label.icon_style_outline</source>
+                <target>Útlína</target>
+            </trans-unit>
+            <trans-unit id="eTKzqbN">
+                <source>label.icon_style_text</source>
+                <target>Aðeins texti</target>
+            </trans-unit>
+            <trans-unit id="KowqnWD">
+                <source>label.info_bluesky_connect</source>
+                <target>Tengir vefinn við Bluesky-aðganginn þinn: þú heimilar aðganginn á Bluesky, án þess að búa til app eða slá inn lykilorð. Þetta er gert einu sinni og svo aftur ef aðgangurinn er afturkallaður.</target>
+            </trans-unit>
+            <trans-unit id="stDBjT.">
+                <source>label.info_google_connect</source>
+                <target>Leyfir vefnum að lesa umsagnirnar á Google-fyrirtækjaprófílnum þínum, svara þeim og birta þar færslurnar sem þú hakar við prófílinn í.</target>
+            </trans-unit>
+            <trans-unit id="8MsrPrS">
+                <source>label.info_google_not_configured</source>
+                <target>Skráðu fyrst auðkenni og leynilykil Google OAuth-biðlarans í kerfisstillingarnar („social-google-oauth-client-id“ og „social-google-oauth-client-secret“).</target>
+            </trans-unit>
+            <trans-unit id="jhpef3t">
+                <source>label.info_instagram_connect</source>
+                <target>Tengir vefinn við Instagram-atvinnuaðgang án Facebook-síðu, fyrir aðgang sem Meta neitar að tengja við síðu. Eftir tengingu kemur hann í stað aðgangsins sem er tengdur síðunni. Tókinn endurnýjast á hverri nóttu.</target>
+            </trans-unit>
+            <trans-unit id="0cTMFAS">
+                <source>label.info_linkedin_connect</source>
+                <target>Tengir vefinn við persónulega LinkedIn-prófílinn þinn eða við síðu sem þú stýrir með sérstöku appi. Á síðu endurnýjast aðgangurinn sjálfkrafa í eitt ár; á prófíl gildir hann í 60 daga: endurtengdu áður en hann rennur út.</target>
+            </trans-unit>
+            <trans-unit id="95gY_Ya">
+                <source>label.info_linkedin_not_configured</source>
+                <target>Skráðu fyrst auðkenni og leynilykil LinkedIn-appsins í kerfisstillingarnar („social-linkedin-client-id“ og „social-linkedin-client-secret“).</target>
+            </trans-unit>
+            <trans-unit id="QtqwtAv">
+                <source>label.info_meta_connect</source>
+                <target>Tengir vefinn við Facebook-síðuna þína og Instagram-atvinnuaðganginn sem tilheyrir henni: þetta er gert einu sinni og svo aftur ef aðgangurinn er afturkallaður. Ef nafni Instagram-aðgangsins er breytt skaltu endurtengja til að uppfæra tengilinn.</target>
+            </trans-unit>
+            <trans-unit id="to_3wK2">
+                <source>label.info_meta_not_configured</source>
+                <target>Skráðu fyrst auðkenni og leynilykil Meta-appsins í kerfisstillingarnar („social-meta-app-id“ og „social-meta-app-secret“).</target>
+            </trans-unit>
+            <trans-unit id="C_Ulqfe">
+                <source>label.info_no_connected_network</source>
+                <target>Enginn samfélagsmiðill er tengdur enn: ekkert verður birt fyrr en einhver þeirra er tengdur.</target>
+            </trans-unit>
+            <trans-unit id="QGfKhEv">
+                <source>label.info_pinterest_connect</source>
+                <target>Tengir vefinn við Pinterest-fyrirtækjaaðgang: hver færsla verður að pinna með mynd eða myndbandi og tengli, á töflunni sem er valin. Tókarnir endurnýjast sjálfkrafa á hverri nóttu.</target>
+            </trans-unit>
+            <trans-unit id="tu1qmPl">
+                <source>label.info_pinterest_not_configured</source>
+                <target>Skráðu fyrst auðkenni og leynilykil Pinterest-appsins í kerfisstillingarnar („social-pinterest-client-id“ og „social-pinterest-client-secret“).</target>
+            </trans-unit>
+            <trans-unit id="lZ1hyGi">
+                <source>label.info_share_buttons_disabled</source>
+                <target>Slökkt er á deilihnöppunum á öllum vefnum: engin síða sýnir þá, svo að þessar stillingar hafa engin áhrif eins og er.</target>
+            </trans-unit>
+            <trans-unit id="AuLTjz5">
+                <source>label.info_share_buttons_settings</source>
+                <target>Sjálfgefnir samfélagsmiðlar og stíll deilihnappanna – ein stilling fyrir allan vefinn sem hægt er að breyta á hverri síðu með blokkinni "share_buttons_display". Breyttu virkum samfélagsmiðlum, röð þeirra og útliti.</target>
+            </trans-unit>
+            <trans-unit id="k1q7HYe">
+                <source>label.info_social_calendar</source>
+                <target>Dagatal færslnanna: það sem er farið út og hver væntanleg færsla á sínum degi og tíma. Smelltu á færslu til að opna hana, samþykkja hana eða birta hana strax; með hnöppunum efst má búa til færslu, undirbúa hana út frá vefslóð, búa til færsluröð og opna færsluraðirnar eða drögin sem bíða samþykkis.</target>
+            </trans-unit>
+            <trans-unit id="G03WcyU">
+                <source>label.info_social_connections</source>
+                <target>Samfélagsmiðlarnir sem vefurinn tengist. Þegar þeir hafa verið tengdir fá þeir færslurnar sem eru undirbúnar í „Dagatal“, án þess að virkja þurfi neitt annað. Google veitir aðgang að umsögnunum á fyrirtækjaprófílnum þínum.</target>
+            </trans-unit>
+            <trans-unit id="CJ1xpE7">
+                <source>label.info_social_content_change</source>
+                <target>„%title%“: dragðu annað efni af handahófi úr sama flokki eða veldu það úr efni sem er hvorki frátekið né birt. Fyrra efnið losnar.</target>
+            </trans-unit>
+            <trans-unit id="Rj7wVTQ">
+                <source>label.info_social_drafts_review</source>
+                <target>Allar væntanlegar færslur til og með völdum degi, úr öllum færsluröðum, dag fyrir dag: hver þeirra er lesin yfir, hakað við samfélagsmiðlana og hún síðan samþykkt ein sér, með valinu eða ásamt öllum hinum.</target>
+            </trans-unit>
+            <trans-unit id="UuyJ_zq">
+                <source>label.info_social_highlights</source>
+                <target>Dagsetningarnar sem skipta vefinn máli, einu sinni eða á hverju ári: áætlun næstu daga bendir á þær sem eru án færslu.</target>
+            </trans-unit>
+            <trans-unit id="lvU0n1T">
+                <source>label.info_social_linkedin_page</source>
+                <target>Þessi LinkedIn-aðgangur stýrir mörgum síðum: veldu þá sem vefurinn birtir á.</target>
+            </trans-unit>
+            <trans-unit id="RKLGNte">
+                <source>label.info_social_links</source>
+                <target>Tenglar á samfélagsmiðla sem birtast í síðufætinum – eitt tenglasafn fyrir allan vefinn. Breyttu listanum til að bæta við samfélagsmiðli, fjarlægja hann eða breyta röðinni.</target>
+            </trans-unit>
+            <trans-unit id="LYuSraW">
+                <source>label.info_social_media_pick</source>
+                <target>Hakaðu við myndir eða myndbönd á vefnum til að bæta þeim við „%title%“, aftan við skrárnar sem fyrir eru. Ljósmynd er afrituð sem JPEG fyrir færsluna en myndband er áfram það sem er á vefnum. Vistaðu færsluna fyrst: óvistaðar breytingar fylgja ekki með.</target>
+            </trans-unit>
+            <trans-unit id="eZ5rH.c">
+                <source>label.info_social_meta_page</source>
+                <target>Þessi Facebook-aðgangur stýrir mörgum síðum: veldu þá sem vefurinn birtir á. Instagram-aðgangurinn er sá sem Meta tengir við síðuna; til að skipta um hann skaltu breyta þeirri tengingu í Meta Business Suite og endurtengja síðan.</target>
+            </trans-unit>
+            <trans-unit id="O2FzWfg">
+                <source>label.info_social_pinterest_board</source>
+                <target>Aðgangurinn %name% á margar opinberar töflur: veldu þá sem vefurinn setur pinna á.</target>
+            </trans-unit>
+            <trans-unit id="td4VA3T">
+                <source>label.info_social_post_prepare_url</source>
+                <target>Slóð síðu, á þessum vef eða öðrum: titill hennar, samantekt og deilimynd verða að færslu sem þú lest yfir áður en hún er birt.</target>
+            </trans-unit>
+            <trans-unit id="68T_uBv">
+                <source>label.info_social_series</source>
+                <target>Undirbýr heila röð af drögum í einu, með jöfnu millibili. Þau birtast í rauðu í dagatalinu: lestu þau yfir, leiðréttu þau og samþykktu þau síðan eitt af öðru eða öll saman á síðu færsluraðarinnar. Þegar færsluröðin er farin út skaltu búa til nýja.</target>
+            </trans-unit>
+            <trans-unit id="eC05Jip">
+                <source>label.info_social_series_delete</source>
+                <target>„%title%“. Ósendar færslur sem verður eytt: %cancelled%. Sendar færslur sem haldast utan færsluraðar: %kept%. Ekki er hægt að afturkalla eyðinguna.</target>
+            </trans-unit>
+            <trans-unit id="UQgKT5o">
+                <source>label.info_social_series_prolong</source>
+                <target>„%title%“. Drög sem bætast við með sömu stillingum: %count%. Þau koma á eftir síðustu færslunni (%date%).</target>
+            </trans-unit>
+            <trans-unit id="6QJC8SM">
+                <source>label.info_social_series_review</source>
+                <target>Væntanlegar færslur í færsluröð hlið við hlið: hver þeirra er lesin yfir, hakað við samfélagsmiðlana og hún síðan samþykkt ein sér eða með hinum.</target>
+            </trans-unit>
+            <trans-unit id="TwS1CzI">
+                <source>label.info_social_slots</source>
+                <target>Birtingartímar vikunnar. Smelltu á birtingartíma til að opna hann.</target>
+            </trans-unit>
+            <trans-unit id="WjZtbyj">
+                <source>label.info_tiktok_connect</source>
+                <target>Tengir vefinn við TikTok-aðgang: myndband hverrar færslu er birt þar með textanum sem myndatexta og með þeim valkostum sem TikTok biður um á skjá færslunnar. Tókarnir endurnýjast sjálfkrafa á hverri nóttu.</target>
+            </trans-unit>
+            <trans-unit id="Q9cY5V4">
+                <source>label.info_tiktok_not_configured</source>
+                <target>Skráðu fyrst lykil og leynilykil TikTok-appsins í kerfisstillingarnar („social-tiktok-client-key“ og „social-tiktok-client-secret“).</target>
+            </trans-unit>
+            <trans-unit id="E9Dv0_T">
+                <source>label.info_youtube_connect</source>
+                <target>Tengir vefinn við YouTube-rás: færsla með myndbandi er send þangað, sem Short ef myndbandið er lóðrétt og styttra en þrjár mínútur.</target>
+            </trans-unit>
+            <trans-unit id="04m7CjR">
+                <source>label.info_youtube_not_configured</source>
+                <target>Skráðu fyrst auðkenni og leynilykil Google OAuth-biðlarans í kerfisstillingarnar („social-google-oauth-client-id“ og „social-google-oauth-client-secret“), sama biðlara og fyrir Google-fyrirtækjaprófílinn.</target>
+            </trans-unit>
+            <trans-unit id="YtqDGiK">
+                <source>label.intro</source>
+                <target>Inngangstexti</target>
+            </trans-unit>
+            <trans-unit id="4f9lXsG">
+                <source>label.intro_help</source>
+                <target>Birtist fyrir miðju ofan við táknin. Ef reiturinn er tómur birtist ekkert.</target>
+            </trans-unit>
+            <trans-unit id="y.9x3G.">
+                <source>label.label</source>
+                <target>Heiti</target>
+            </trans-unit>
+            <trans-unit id="FBmE4L8">
+                <source>label.link_copied</source>
+                <target>Tengill afritaður</target>
+            </trans-unit>
+            <trans-unit id="qW0z.EV">
+                <source>label.network</source>
+                <target>Samfélagsmiðill</target>
+            </trans-unit>
+            <trans-unit id="duvrD74">
+                <source>label.network_bluesky</source>
+                <target>Bluesky</target>
+            </trans-unit>
+            <trans-unit id="D77Jgwt">
+                <source>label.network_google</source>
+                <target>Google-fyrirtækjaprófíll</target>
+            </trans-unit>
+            <trans-unit id="CUspUFH">
+                <source>label.network_instagram</source>
+                <target>Instagram án síðu</target>
+            </trans-unit>
+            <trans-unit id="aMSshQf">
+                <source>label.network_linkedin</source>
+                <target>LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="BgAx0DX">
+                <source>label.network_meta</source>
+                <target>Facebook og Instagram</target>
+            </trans-unit>
+            <trans-unit id="MnnG0dN">
+                <source>label.network_not_connected</source>
+                <target>%network% (ekki tengt)</target>
+            </trans-unit>
+            <trans-unit id="o71OlA1">
+                <source>label.network_off</source>
+                <target>ekki tengt</target>
+            </trans-unit>
+            <trans-unit id="tvLY2Yw">
+                <source>label.network_pinterest</source>
+                <target>Pinterest</target>
+            </trans-unit>
+            <trans-unit id="SBF0gXI">
+                <source>label.network_tiktok</source>
+                <target>TikTok</target>
+            </trans-unit>
+            <trans-unit id="ROhCU6T">
+                <source>label.network_youtube</source>
+                <target>YouTube</target>
+            </trans-unit>
+            <trans-unit id="NFkKnJC">
+                <source>label.networks</source>
+                <target>Samfélagsmiðlar</target>
+            </trans-unit>
+            <trans-unit id="Fa3jTj1">
+                <source>label.preview</source>
+                <target>Forskoðun</target>
+            </trans-unit>
+            <trans-unit id="TRS_z2w">
+                <source>label.shape</source>
+                <target>Lögun</target>
+            </trans-unit>
+            <trans-unit id="SUMjBUS">
+                <source>label.shape_circle</source>
+                <target>Hringur</target>
+            </trans-unit>
+            <trans-unit id="29fwXaP">
+                <source>label.shape_ellipse</source>
+                <target>Sporaskja</target>
+            </trans-unit>
+            <trans-unit id="OKH2tFU">
+                <source>label.shape_rounded</source>
+                <target>Ávalt</target>
+            </trans-unit>
+            <trans-unit id="5MAcXvo">
+                <source>label.shape_square</source>
+                <target>Ferningur</target>
+            </trans-unit>
+            <trans-unit id=".NVRNIf">
+                <source>label.shape_wide</source>
+                <target>Breitt</target>
+            </trans-unit>
+            <trans-unit id="evThGHm">
+                <source>label.share_buttons_enable</source>
+                <target>Virkja þá</target>
+            </trans-unit>
+            <trans-unit id="QGQ5OoP">
+                <source>label.share_buttons_settings</source>
+                <target>Deilihnappar</target>
+            </trans-unit>
+            <trans-unit id="HxmLC3v">
+                <source>label.share_intro</source>
+                <target>Líkaði þér þessi síða? Deildu henni!</target>
+            </trans-unit>
+            <trans-unit id="YKoIXTJ">
+                <source>label.share_on</source>
+                <target>Deila á %network%</target>
+            </trans-unit>
+            <trans-unit id="ihLkvSa">
+                <source>label.social</source>
+                <target>Samfélagsmiðlar</target>
+            </trans-unit>
+            <trans-unit id="sEl8agd">
+                <source>label.social_calendar</source>
+                <target>Dagatal</target>
+            </trans-unit>
+            <trans-unit id="s2WL6hD">
+                <source>label.social_calendar_approve_series</source>
+                <target>Samþykkja færsluröðina (%count%)</target>
+            </trans-unit>
+            <trans-unit id="bSspzgN">
+                <source>label.social_calendar_close</source>
+                <target>Loka</target>
+            </trans-unit>
+            <trans-unit id="7W.yGmo">
+                <source>label.social_calendar_day</source>
+                <target>Dagur</target>
+            </trans-unit>
+            <trans-unit id="sUdZ_OX">
+                <source>label.social_calendar_delete</source>
+                <target>Eyða</target>
+            </trans-unit>
+            <trans-unit id="hYDcRDD">
+                <source>label.social_calendar_delete_confirm</source>
+                <target>Viltu eyða þessari færslu? Hún fer þá ekki út.</target>
+            </trans-unit>
+            <trans-unit id="Cc91PTx">
+                <source>label.social_calendar_dialog_cancel</source>
+                <target>Hætta við</target>
+            </trans-unit>
+            <trans-unit id="N.h9cl0">
+                <source>label.social_calendar_dialog_close</source>
+                <target>Í lagi</target>
+            </trans-unit>
+            <trans-unit id="k7nV2Ju">
+                <source>label.social_calendar_dialog_confirm</source>
+                <target>Staðfesta</target>
+            </trans-unit>
+            <trans-unit id="l0Dqa_D">
+                <source>label.social_calendar_drag_hint</source>
+                <target>Tvísmelltu á tíma fram undan, eða á dag í mánaðaryfirlitinu, til að skrifa færslu þar; dragðu færslu á annan tíma eða annan dag til að færa hana, samþykkt hennar breytist ekki.</target>
+            </trans-unit>
+            <trans-unit id="6NlEPFx">
+                <source>label.social_calendar_drop</source>
+                <target>Slepptu myndum eða myndböndum hér eða smelltu til að velja þau</target>
+            </trans-unit>
+            <trans-unit id="Pf81mFx">
+                <source>label.social_calendar_duplicate</source>
+                <target>Tvöfalda</target>
+            </trans-unit>
+            <trans-unit id="6zf3y2m">
+                <source>label.social_calendar_edit_texts</source>
+                <target>Allur skjárinn</target>
+            </trans-unit>
+            <trans-unit id="mGq6bLy">
+                <source>label.social_calendar_feed</source>
+                <target>Gerast áskrifandi í dagatali (Outlook, Evolution, Google Calendar)</target>
+            </trans-unit>
+            <trans-unit id="xkmGyUz">
+                <source>label.social_calendar_feed_create</source>
+                <target>Búa til slóðina</target>
+            </trans-unit>
+            <trans-unit id="hK45uK1">
+                <source>label.social_calendar_feed_renew</source>
+                <target>Endurnýja slóðina</target>
+            </trans-unit>
+            <trans-unit id="9jS6kqH">
+                <source>label.social_calendar_has_video</source>
+                <target>Myndband fylgir</target>
+            </trans-unit>
+            <trans-unit id="GP4H_YZ">
+                <source>label.social_calendar_media_play</source>
+                <target>Spila myndbandið</target>
+            </trans-unit>
+            <trans-unit id="ok5Kn2u">
+                <source>label.social_calendar_media_remove</source>
+                <target>Fjarlægja þessa skrá</target>
+            </trans-unit>
+            <trans-unit id="8DF.bv2">
+                <source>label.social_calendar_media_remove_confirm</source>
+                <target>Viltu fjarlægja þessa skrá úr færslunni?</target>
+            </trans-unit>
+            <trans-unit id="I.gKrUL">
+                <source>label.social_calendar_media_zoom</source>
+                <target>Stækka</target>
+            </trans-unit>
+            <trans-unit id="quz2fN2">
+                <source>label.social_calendar_month</source>
+                <target>Mánuður</target>
+            </trans-unit>
+            <trans-unit id="o6LGnzr">
+                <source>label.social_calendar_move_failed</source>
+                <target>Ekki tókst að vista færsluna á nýjum tíma. Síðan verður endurhlaðin.</target>
+            </trans-unit>
+            <trans-unit id="kH3__25">
+                <source>label.social_calendar_new</source>
+                <target>Ný færsla</target>
+            </trans-unit>
+            <trans-unit id="NUU5AmN">
+                <source>label.social_calendar_next</source>
+                <target>Áfram</target>
+            </trans-unit>
+            <trans-unit id="7xBlqmM">
+                <source>label.social_calendar_open_failed</source>
+                <target>Ekki tókst að opna þessa færslu: henni hefur ef til vill verið eytt í millitíðinni.</target>
+            </trans-unit>
+            <trans-unit id="cr3425p">
+                <source>label.social_calendar_options_pending</source>
+                <target>Velja %network%-valkosti á skjá færslunnar</target>
+            </trans-unit>
+            <trans-unit id="m2MIvc9">
+                <source>label.social_calendar_panel_next</source>
+                <target>Næsta færsla í færsluröðinni</target>
+            </trans-unit>
+            <trans-unit id="tHvvxwV">
+                <source>label.social_calendar_panel_previous</source>
+                <target>Fyrri færsla í færsluröðinni</target>
+            </trans-unit>
+            <trans-unit id="oZ_OaKV">
+                <source>label.social_calendar_plan</source>
+                <target>Breyta tímasetningu</target>
+            </trans-unit>
+            <trans-unit id="mVWRLZ8">
+                <source>label.social_calendar_plan_at</source>
+                <target>Birting áætluð</target>
+            </trans-unit>
+            <trans-unit id="x_A7kw0">
+                <source>label.social_calendar_previous</source>
+                <target>Til baka</target>
+            </trans-unit>
+            <trans-unit id="S_ODLRf">
+                <source>label.social_calendar_retry</source>
+                <target>Birta aftur á %network%</target>
+            </trans-unit>
+            <trans-unit id="ceizl1c">
+                <source>label.social_calendar_retry_comment</source>
+                <target>Senda athugasemdina aftur á %network%</target>
+            </trans-unit>
+            <trans-unit id="rQdsc_U">
+                <source>label.social_calendar_retry_failed</source>
+                <target>Ekki tókst að senda færsluna aftur.</target>
+            </trans-unit>
+            <trans-unit id="3xEccVy">
+                <source>label.social_calendar_retry_nothing</source>
+                <target>Ekkert til að senda aftur á þennan samfélagsmiðil: endurhladdu síðuna.</target>
+            </trans-unit>
+            <trans-unit id="IlTsjzj">
+                <source>label.social_calendar_retry_reshare</source>
+                <target>Senda endurdeilinguna aftur á %network%</target>
+            </trans-unit>
+            <trans-unit id="rVjecu_">
+                <source>label.social_calendar_retry_story</source>
+                <target>Senda söguna aftur á %network%</target>
+            </trans-unit>
+            <trans-unit id="Tbz6Hmi">
+                <source>label.social_calendar_save_networks</source>
+                <target>Vista samfélagsmiðla</target>
+            </trans-unit>
+            <trans-unit id="D8RSkan">
+                <source>label.social_calendar_save_texts</source>
+                <target>Vista textana</target>
+            </trans-unit>
+            <trans-unit id="Oh3g0mi">
+                <source>label.social_calendar_series_view</source>
+                <target>Skoða færsluröðina</target>
+            </trans-unit>
+            <trans-unit id="fjAINU5">
+                <source>label.social_calendar_shared_failed</source>
+                <target>Samnýtt dagatöl sem ekki tókst að lesa: %count%</target>
+            </trans-unit>
+            <trans-unit id="Gtmv2ay">
+                <source>label.social_calendar_shared_invalid</source>
+                <target>Ólæsilegt streymi: %site%</target>
+            </trans-unit>
+            <trans-unit id="Yhxhwl0">
+                <source>label.social_calendar_shared_malformed</source>
+                <target>Færslan „%site%“ er ekki með gilda streymisslóð</target>
+            </trans-unit>
+            <trans-unit id="hr3egGJ">
+                <source>label.social_calendar_shared_refused</source>
+                <target>Dagatal vefsins %site%: slóð hafnað, límdu hana aftur inn af vefnum sjálfum</target>
+            </trans-unit>
+            <trans-unit id="1SxQDNO">
+                <source>label.social_calendar_shared_unreachable</source>
+                <target>Næst ekki í dagatal vefsins %site%</target>
+            </trans-unit>
+            <trans-unit id="q59uuo1">
+                <source>label.social_calendar_state_approved</source>
+                <target>Samþykkt</target>
+            </trans-unit>
+            <trans-unit id="XoPg4k5">
+                <source>label.social_calendar_state_draft</source>
+                <target>Bíður samþykkis</target>
+            </trans-unit>
+            <trans-unit id="T6Xt2Wg">
+                <source>label.social_calendar_state_failed</source>
+                <target>Mistókst</target>
+            </trans-unit>
+            <trans-unit id="gifHQBY">
+                <source>label.social_calendar_state_failed_on</source>
+                <target>Mistókst: %networks%</target>
+            </trans-unit>
+            <trans-unit id="1FWwu6R">
+                <source>label.social_calendar_state_published</source>
+                <target>Birt</target>
+            </trans-unit>
+            <trans-unit id="yJ1wHuh">
+                <source>label.social_calendar_text_empty</source>
+                <target>textinn má ekki vera tómur.</target>
+            </trans-unit>
+            <trans-unit id=".wi1q9a">
+                <source>label.social_calendar_text_refused</source>
+                <target>%network%: %reason%</target>
+            </trans-unit>
+            <trans-unit id="Ai8R5VZ">
+                <source>label.social_calendar_texts_failed</source>
+                <target>Textarnir voru ekki vistaðir.</target>
+            </trans-unit>
+            <trans-unit id="PBdq0dl">
+                <source>label.social_calendar_texts_saved</source>
+                <target>Textar vistaðir.</target>
+            </trans-unit>
+            <trans-unit id="zGk8.GX">
+                <source>label.social_calendar_today</source>
+                <target>Í dag</target>
+            </trans-unit>
+            <trans-unit id="6sKyWv4">
+                <source>label.social_calendar_upload_refused</source>
+                <target>%name%: þessi skrá er hvorki leyfð mynd né leyft myndband, eða hún skilaði sér ekki í heilu lagi. Engu var bætt við.</target>
+            </trans-unit>
+            <trans-unit id="X6hDpRL">
+                <source>label.social_calendar_uploading</source>
+                <target>Hleður upp…</target>
+            </trans-unit>
+            <trans-unit id="9cqH5Ke">
+                <source>label.social_calendar_week</source>
+                <target>Vika</target>
+            </trans-unit>
+            <trans-unit id="J4QK2iR">
+                <source>label.social_connections</source>
+                <target>Tengingar</target>
+            </trans-unit>
+            <trans-unit id="FPjmrw6">
+                <source>label.social_content_all_scopes</source>
+                <target>Allir flokkar</target>
+            </trans-unit>
+            <trans-unit id="hFURYrF">
+                <source>label.social_content_change</source>
+                <target>Skipta um efni</target>
+            </trans-unit>
+            <trans-unit id="2RhuuI2">
+                <source>label.social_content_choose</source>
+                <target>Nota þessa</target>
+            </trans-unit>
+            <trans-unit id="uLb8Dsy">
+                <source>label.social_content_none</source>
+                <target>Ekkert laust efni hér.</target>
+            </trans-unit>
+            <trans-unit id=".AP7YxM">
+                <source>label.social_content_redraw</source>
+                <target>Draga aðra</target>
+            </trans-unit>
+            <trans-unit id="CPMj.aO">
+                <source>label.social_drafts_due</source>
+                <target>Færslur þar sem samfélagsmiðill er enn á drögum næstu 24 klst.: %count%</target>
+            </trans-unit>
+            <trans-unit id="yjMBwsH">
+                <source>label.social_drafts_review</source>
+                <target>Drög til samþykktar</target>
+            </trans-unit>
+            <trans-unit id="0fwXRbF">
+                <source>label.social_drafts_review_approve_all</source>
+                <target>Samþykkja allt (%count%)</target>
+            </trans-unit>
+            <trans-unit id="FJUYCpZ">
+                <source>label.social_drafts_review_approve_all_confirm</source>
+                <target>Viltu samþykkja öll drög tímabilsins, hver á sínum tíma? Fjöldi: %count%</target>
+            </trans-unit>
+            <trans-unit id="DM20_Gv">
+                <source>label.social_drafts_review_empty</source>
+                <target>Engin væntanleg færsla á þessu tímabili.</target>
+            </trans-unit>
+            <trans-unit id="U0MrjEY">
+                <source>label.social_drafts_review_menu</source>
+                <target>Drög til samþykktar</target>
+            </trans-unit>
+            <trans-unit id="4x1kfEJ">
+                <source>label.social_drafts_review_period</source>
+                <target>Tímabilið %from% – %until%. Bíða samþykkis: %to_approve%. Samþykkt: %approved%</target>
+            </trans-unit>
+            <trans-unit id="XGCvNAR">
+                <source>label.social_drafts_review_until</source>
+                <target>Til og með</target>
+            </trans-unit>
+            <trans-unit id="FVl8DfW">
+                <source>label.social_drafts_review_until_submit</source>
+                <target>Sýna</target>
+            </trans-unit>
+            <trans-unit id="Uh22XWf">
+                <source>label.social_highlight_day</source>
+                <target>Dagur</target>
+            </trans-unit>
+            <trans-unit id="M0PKvaS">
+                <source>label.social_highlight_edit</source>
+                <target>Breyta stórum viðburði</target>
+            </trans-unit>
+            <trans-unit id="BFfb7um">
+                <source>label.social_highlight_instructions</source>
+                <target>Fyrirmæli</target>
+            </trans-unit>
+            <trans-unit id="eLPze79">
+                <source>label.social_highlight_new</source>
+                <target>Bæta við stórum viðburði</target>
+            </trans-unit>
+            <trans-unit id="YrmUdSx">
+                <source>label.social_highlight_title</source>
+                <target>Titill</target>
+            </trans-unit>
+            <trans-unit id="MgRvbn5">
+                <source>label.social_highlight_yearly</source>
+                <target>Á hverju ári</target>
+            </trans-unit>
+            <trans-unit id="wuRGyoM">
+                <source>label.social_highlights</source>
+                <target>Stórir viðburðir</target>
+            </trans-unit>
+            <trans-unit id="Mo2pr83">
+                <source>label.social_highlights_none</source>
+                <target>Enginn stór viðburður enn.</target>
+            </trans-unit>
+            <trans-unit id="hqYGPbp">
+                <source>label.social_linkedin_page</source>
+                <target>Velja LinkedIn-síðuna</target>
+            </trans-unit>
+            <trans-unit id="XCvVrcB">
+                <source>label.social_linkedin_page_current</source>
+                <target>Núverandi síða</target>
+            </trans-unit>
+            <trans-unit id="MBLODuu">
+                <source>label.social_linkedin_page_pick</source>
+                <target>Velja þessa síðu</target>
+            </trans-unit>
+            <trans-unit id="Eyn1gXP">
+                <source>label.social_links</source>
+                <target>Samfélagsmiðlar</target>
+            </trans-unit>
+            <trans-unit id="WW4VPUW">
+                <source>label.social_links_none</source>
+                <target>Enginn tengill enn</target>
+            </trans-unit>
+            <trans-unit id="w1pJ779">
+                <source>label.social_media_alt</source>
+                <target>Lýsing (varatexti)</target>
+            </trans-unit>
+            <trans-unit id="Z_lnag3">
+                <source>label.social_media_file</source>
+                <target>Skrá</target>
+            </trans-unit>
+            <trans-unit id="CbaMOYf">
+                <source>label.social_media_image_too_big</source>
+                <target>mynd er stærri en %max% MB</target>
+            </trans-unit>
+            <trans-unit id="bJsgnXw">
+                <source>label.social_media_network</source>
+                <target>Samfélagsmiðill</target>
+            </trans-unit>
+            <trans-unit id="DDIce8Y">
+                <source>label.social_media_network_all</source>
+                <target>Allir samfélagsmiðlar</target>
+            </trans-unit>
+            <trans-unit id="LLCgoW3">
+                <source>label.social_media_network_unticked</source>
+                <target>ekki lengur hakað við</target>
+            </trans-unit>
+            <trans-unit id="f6SQAxN">
+                <source>label.social_media_no_mix</source>
+                <target>myndir og myndband geta ekki verið saman í færslu</target>
+            </trans-unit>
+            <trans-unit id="yL9PkO5">
+                <source>label.social_media_no_video</source>
+                <target>ekkert myndband</target>
+            </trans-unit>
+            <trans-unit id="jAaAgEa">
+                <source>label.social_media_one_video</source>
+                <target>aðeins eitt myndband í hverri færslu</target>
+            </trans-unit>
+            <trans-unit id="dEEIWOF">
+                <source>label.social_media_pick</source>
+                <target>Bæta við af vefnum</target>
+            </trans-unit>
+            <trans-unit id="feTTKlo">
+                <source>label.social_media_pick_none</source>
+                <target>Engin miðlunarskrá.</target>
+            </trans-unit>
+            <trans-unit id="t3sCURf">
+                <source>label.social_media_pick_search</source>
+                <target>Leita eftir titli</target>
+            </trans-unit>
+            <trans-unit id="4iYsdqL">
+                <source>label.social_media_pick_submit</source>
+                <target>Bæta við færsluna</target>
+            </trans-unit>
+            <trans-unit id="wtfHnvu">
+                <source>label.social_media_position</source>
+                <target>Röð</target>
+            </trans-unit>
+            <trans-unit id="R0yQQrM">
+                <source>label.social_media_required</source>
+                <target>mynd eða myndband er nauðsynlegt</target>
+            </trans-unit>
+            <trans-unit id="QH5X4ep">
+                <source>label.social_media_too_many</source>
+                <target>%max% myndir að hámarki</target>
+            </trans-unit>
+            <trans-unit id="RuMGVAu">
+                <source>label.social_media_video_required</source>
+                <target>Þessi samfélagsmiðill tekur aðeins við myndböndum: bættu myndbandi við færsluna.</target>
+            </trans-unit>
+            <trans-unit id="kXejKxZ">
+                <source>label.social_media_video_too_big</source>
+                <target>myndbandið er stærra en %max% MB</target>
+            </trans-unit>
+            <trans-unit id="U70TJeB">
+                <source>label.social_media_video_too_long</source>
+                <target>myndbandið er lengra en %max% mín.</target>
+            </trans-unit>
+            <trans-unit id="aFKhq.k">
+                <source>label.social_media_video_too_short</source>
+                <target>myndbandið er styttra en %min% s</target>
+            </trans-unit>
+            <trans-unit id="Ehl11pZ">
+                <source>label.social_media_video_type</source>
+                <target>aðeins tekið við myndböndum á sniði %types%</target>
+            </trans-unit>
+            <trans-unit id="kbi4aVg">
+                <source>label.social_meta_page</source>
+                <target>Velja síðuna</target>
+            </trans-unit>
+            <trans-unit id="ywnN0CZ">
+                <source>label.social_meta_page_current</source>
+                <target>Núverandi síða</target>
+            </trans-unit>
+            <trans-unit id="Q9Z8sF0">
+                <source>label.social_meta_page_instagram_linked</source>
+                <target>Tengdur Instagram-atvinnuaðgangur</target>
+            </trans-unit>
+            <trans-unit id="O.QWmc1">
+                <source>label.social_meta_page_pick</source>
+                <target>Velja þessa síðu</target>
+            </trans-unit>
+            <trans-unit id="L3B3.jU">
+                <source>label.social_pinterest_board</source>
+                <target>Velja Pinterest-töflu</target>
+            </trans-unit>
+            <trans-unit id="Ic7_UrU">
+                <source>label.social_pinterest_board_current</source>
+                <target>Núverandi tafla</target>
+            </trans-unit>
+            <trans-unit id="iLpaHNv">
+                <source>label.social_pinterest_board_pick</source>
+                <target>Velja þessa töflu</target>
+            </trans-unit>
+            <trans-unit id="z6GkQvQ">
+                <source>label.social_plan_tone</source>
+                <target>Tónn</target>
+            </trans-unit>
+            <trans-unit id="yn8Otuj">
+                <source>label.social_plan_tone_none</source>
+                <target>Enginn tónn skilgreindur: hann er stilltur í kerfisstillingum vefsins (social-ai-guidelines).</target>
+            </trans-unit>
+            <trans-unit id="tiqhi.Y">
+                <source>label.social_post</source>
+                <target>Færsla</target>
+            </trans-unit>
+            <trans-unit id="cCYS3xz">
+                <source>label.social_post_approve</source>
+                <target>Samþykkja</target>
+            </trans-unit>
+            <trans-unit id="1K_xpba">
+                <source>label.social_post_comment</source>
+                <target>Fyrsta athugasemd</target>
+            </trans-unit>
+            <trans-unit id="BDnUgUx">
+                <source>label.social_post_created_at</source>
+                <target>Undirbúið</target>
+            </trans-unit>
+            <trans-unit id="SKEd7Fa">
+                <source>label.social_post_failed_help</source>
+                <target>Samfélagsmiðillinn hafnaði færslunni: %error%</target>
+            </trans-unit>
+            <trans-unit id="2vvsd7Y">
+                <source>label.social_post_locale</source>
+                <target>Tungumál</target>
+            </trans-unit>
+            <trans-unit id="3pF3BRH">
+                <source>label.social_post_medias</source>
+                <target>Myndir og myndbönd</target>
+            </trans-unit>
+            <trans-unit id="kXR9uwq">
+                <source>label.social_post_minute_held</source>
+                <target>Færslan „%title%“ er þegar á þessum tíma: tvær færslur fara aldrei út á sömu mínútu.</target>
+            </trans-unit>
+            <trans-unit id="6O9YNYV">
+                <source>label.social_post_networks</source>
+                <target>Samfélagsmiðlar</target>
+            </trans-unit>
+            <trans-unit id=".4ENbZd">
+                <source>label.social_post_planned_at</source>
+                <target>Áætlað</target>
+            </trans-unit>
+            <trans-unit id="1wEVf6X">
+                <source>label.social_post_prepare</source>
+                <target>Undirbúa</target>
+            </trans-unit>
+            <trans-unit id="Ajfb2GE">
+                <source>label.social_post_prepare_url</source>
+                <target>Út frá vefslóð</target>
+            </trans-unit>
+            <trans-unit id="0b4w2zz">
+                <source>label.social_post_publish</source>
+                <target>Birta</target>
+            </trans-unit>
+            <trans-unit id="dW0chIk">
+                <source>label.social_post_repost_help</source>
+                <target>Endurbirtir færslu aðgangsins %account% sem ber tengil þessarar færslu: þessi texti er aldrei sendur.</target>
+            </trans-unit>
+            <trans-unit id="pvdNhMC">
+                <source>label.social_post_reshare</source>
+                <target>Endurdeila á prófílnum mínum</target>
+            </trans-unit>
+            <trans-unit id="k5F77xT">
+                <source>label.social_post_retry</source>
+                <target>Senda færsluna aftur</target>
+            </trans-unit>
+            <trans-unit id="kOWAu6X">
+                <source>label.social_post_retry_edit</source>
+                <target>Opna til að leiðrétta</target>
+            </trans-unit>
+            <trans-unit id="Xl5hMfH">
+                <source>label.social_post_retry_none</source>
+                <target>Enginn samfélagsmiðill hafnaði henni: ekkert til að senda aftur.</target>
+            </trans-unit>
+            <trans-unit id="mOYoCdT">
+                <source>label.social_post_retry_submit</source>
+                <target>Senda aftur núna</target>
+            </trans-unit>
+            <trans-unit id="bFuD5Vi">
+                <source>label.social_post_send_on</source>
+                <target>Birta á</target>
+            </trans-unit>
+            <trans-unit id="3sXk__W">
+                <source>label.social_post_status_approved</source>
+                <target>Samþykkt</target>
+            </trans-unit>
+            <trans-unit id="NEMzvnD">
+                <source>label.social_post_status_draft</source>
+                <target>Drög</target>
+            </trans-unit>
+            <trans-unit id="tucv7yH">
+                <source>label.social_post_status_failed</source>
+                <target>Mistókst</target>
+            </trans-unit>
+            <trans-unit id="1TUVASP">
+                <source>label.social_post_status_published</source>
+                <target>Birt</target>
+            </trans-unit>
+            <trans-unit id="LOFdBAg">
+                <source>label.social_post_story</source>
+                <target>Líka sem saga</target>
+            </trans-unit>
+            <trans-unit id="dlGt4a2">
+                <source>label.social_post_text</source>
+                <target>Texti</target>
+            </trans-unit>
+            <trans-unit id="HcZTdf9">
+                <source>label.social_post_text_help</source>
+                <target>%max% stafir að hámarki.</target>
+            </trans-unit>
+            <trans-unit id="bn7.hzs">
+                <source>label.social_post_title</source>
+                <target>Efni</target>
+            </trans-unit>
+            <trans-unit id="3.CrzT8">
+                <source>label.social_post_unapprove</source>
+                <target>Breyta aftur í drög</target>
+            </trans-unit>
+            <trans-unit id="L40zOCk">
+                <source>label.social_post_url</source>
+                <target>Heimilisfang</target>
+            </trans-unit>
+            <trans-unit id="ie73Hib">
+                <source>label.social_posts</source>
+                <target>Færslur</target>
+            </trans-unit>
+            <trans-unit id="BOri2_L">
+                <source>label.social_sample_review_answered_author</source>
+                <target>Nadia Berthomieu</target>
+            </trans-unit>
+            <trans-unit id="lnVv1gI">
+                <source>label.social_sample_review_answered_comment</source>
+                <target>Við rákumst á þau fyrir tilviljun á leið fram hjá og erum mjög ánægð með að hafa stoppað. Þau gáfu sér tíma til að útskýra allt fyrir okkur án þess að þrýsta á okkur að kaupa.</target>
+            </trans-unit>
+            <trans-unit id="Bbw1Ga1">
+                <source>label.social_sample_review_answered_reply</source>
+                <target>Takk Nadia, við hlökkum til að sjá þig aftur. Líttu við hvenær sem er, líka án þess að kaupa neitt.</target>
+            </trans-unit>
+            <trans-unit id="gAkADpU">
+                <source>label.social_sample_review_waiting_author</source>
+                <target>Thierry Combaz</target>
+            </trans-unit>
+            <trans-unit id="LlZoHrF">
+                <source>label.social_sample_review_waiting_comment</source>
+                <target>Vinnan er vönduð, ekkert út á hana að setja. Aftur á móti er erfitt að fá bílastæði fyrir framan á laugardögum.</target>
+            </trans-unit>
+            <trans-unit id="xyJjbQD">
+                <source>label.social_series_all_sources</source>
+                <target>Efni vefsins</target>
+            </trans-unit>
+            <trans-unit id="_olmR8R">
+                <source>label.social_series_count</source>
+                <target>Fjöldi færslna</target>
+            </trans-unit>
+            <trans-unit id="P.6OKDc">
+                <source>label.social_series_delete</source>
+                <target>Eyða færsluröðinni</target>
+            </trans-unit>
+            <trans-unit id="NMEQBct">
+                <source>label.social_series_frequency</source>
+                <target>Tíðni</target>
+            </trans-unit>
+            <trans-unit id="oCTC_nE">
+                <source>label.social_series_frequency_days</source>
+                <target>Á N daga fresti</target>
+            </trans-unit>
+            <trans-unit id="rNFxPxN">
+                <source>label.social_series_frequency_month</source>
+                <target>Í hverjum mánuði</target>
+            </trans-unit>
+            <trans-unit id="OA845Cz">
+                <source>label.social_series_frequency_weekdays</source>
+                <target>Ákveðna vikudaga</target>
+            </trans-unit>
+            <trans-unit id="LZyHW4t">
+                <source>label.social_series_generate</source>
+                <target>Búa til færsluröð</target>
+            </trans-unit>
+            <trans-unit id="D1GuluD">
+                <source>label.social_series_interval</source>
+                <target>Bil í dögum</target>
+            </trans-unit>
+            <trans-unit id="7rBrUdC">
+                <source>label.social_series_media</source>
+                <target>Mynd eða myndband</target>
+            </trans-unit>
+            <trans-unit id="Iq_6JNH">
+                <source>label.social_series_mode</source>
+                <target>Textar</target>
+            </trans-unit>
+            <trans-unit id="W_3Bcge">
+                <source>label.social_series_mode_ai</source>
+                <target>Skrifaðir af gervigreind eftir leiðbeiningum</target>
+            </trans-unit>
+            <trans-unit id="HFEEXZa">
+                <source>label.social_series_mode_source</source>
+                <target>Næsta efni vefsins (myndasafn, síður…)</target>
+            </trans-unit>
+            <trans-unit id="Sm7UvXD">
+                <source>label.social_series_mode_text</source>
+                <target>Sami texti fyrir allar</target>
+            </trans-unit>
+            <trans-unit id="UI867RG">
+                <source>label.social_series_prolong</source>
+                <target>Framlengja færsluröðina</target>
+            </trans-unit>
+            <trans-unit id="hCTzTyg">
+                <source>label.social_series_review_all</source>
+                <target>Allar (%count%)</target>
+            </trans-unit>
+            <trans-unit id="T.CHxdk">
+                <source>label.social_series_review_approve_picked</source>
+                <target>Samþykkja valið</target>
+            </trans-unit>
+            <trans-unit id="faaOpFd">
+                <source>label.social_series_review_approved</source>
+                <target>Samþykktar (%count%)</target>
+            </trans-unit>
+            <trans-unit id="KlrVFwi">
+                <source>label.social_series_review_approved_button</source>
+                <target>Samþykkt</target>
+            </trans-unit>
+            <trans-unit id="YJGoSRF">
+                <source>label.social_series_review_empty</source>
+                <target>Engin væntanleg færsla í þessari færsluröð.</target>
+            </trans-unit>
+            <trans-unit id="tJaYuhR">
+                <source>label.social_series_review_ended</source>
+                <target>Loknar færsluraðir (%count%)</target>
+            </trans-unit>
+            <trans-unit id="d35TKuO">
+                <source>label.social_series_review_ended_at</source>
+                <target>lauk %date%</target>
+            </trans-unit>
+            <trans-unit id="kVjSgHZ">
+                <source>label.social_series_review_last</source>
+                <target>Síðasta færsla: %date%</target>
+            </trans-unit>
+            <trans-unit id="B075NnB">
+                <source>label.social_series_review_menu</source>
+                <target>Færsluraðir</target>
+            </trans-unit>
+            <trans-unit id="Uhp7wZ6">
+                <source>label.social_series_review_no_image</source>
+                <target>Án myndar</target>
+            </trans-unit>
+            <trans-unit id="5ej7CCE">
+                <source>label.social_series_review_others</source>
+                <target>Færsluraðir í gangi</target>
+            </trans-unit>
+            <trans-unit id="mNaPyds">
+                <source>label.social_series_review_pick</source>
+                <target>Velja „%title%“</target>
+            </trans-unit>
+            <trans-unit id="vQDK.B_">
+                <source>label.social_series_review_pick_all</source>
+                <target>Velja allt</target>
+            </trans-unit>
+            <trans-unit id="Rfyxs7q">
+                <source>label.social_series_review_repost</source>
+                <target>Endurbirting frá %account%</target>
+            </trans-unit>
+            <trans-unit id="ZZMxgeB">
+                <source>label.social_series_review_skipped</source>
+                <target>Færslur sem voru ekki lengur væntanleg drög og var því ekki breytt: %count%.</target>
+            </trans-unit>
+            <trans-unit id="jgSzGJ0">
+                <source>label.social_series_review_text</source>
+                <target>Texti færsluraðarinnar, notaður í hverri færslu</target>
+            </trans-unit>
+            <trans-unit id="c6beyQV">
+                <source>label.social_series_review_to_approve</source>
+                <target>Bíða samþykkis (%count%)</target>
+            </trans-unit>
+            <trans-unit id="qCi9qFI">
+                <source>label.social_series_sources</source>
+                <target>Efni</target>
+            </trans-unit>
+            <trans-unit id="IfcRk0.">
+                <source>label.social_series_start</source>
+                <target>Fyrsta færsla</target>
+            </trans-unit>
+            <trans-unit id="qsVRukQ">
+                <source>label.social_series_story</source>
+                <target>Líka sem saga</target>
+            </trans-unit>
+            <trans-unit id="UKWcsrC">
+                <source>label.social_series_submit</source>
+                <target>Búa til drögin</target>
+            </trans-unit>
+            <trans-unit id="i7_9dBk">
+                <source>label.social_series_text</source>
+                <target>Texti eða leiðbeiningar</target>
+            </trans-unit>
+            <trans-unit id="tZ0rqIs">
+                <source>label.social_series_text_required</source>
+                <target>Skrifaðu textann eða leiðbeiningarnar.</target>
+            </trans-unit>
+            <trans-unit id="q8ovzU6">
+                <source>label.social_series_weekday_1</source>
+                <target>mánudagur</target>
+            </trans-unit>
+            <trans-unit id="SWNLeBx">
+                <source>label.social_series_weekday_2</source>
+                <target>þriðjudagur</target>
+            </trans-unit>
+            <trans-unit id="bt1UcVO">
+                <source>label.social_series_weekday_3</source>
+                <target>miðvikudagur</target>
+            </trans-unit>
+            <trans-unit id=".htUwlJ">
+                <source>label.social_series_weekday_4</source>
+                <target>fimmtudagur</target>
+            </trans-unit>
+            <trans-unit id="mSnumel">
+                <source>label.social_series_weekday_5</source>
+                <target>föstudagur</target>
+            </trans-unit>
+            <trans-unit id="eoBgU68">
+                <source>label.social_series_weekday_6</source>
+                <target>laugardagur</target>
+            </trans-unit>
+            <trans-unit id="OCRQTTx">
+                <source>label.social_series_weekday_7</source>
+                <target>sunnudagur</target>
+            </trans-unit>
+            <trans-unit id="ax51BiJ">
+                <source>label.social_series_weekdays</source>
+                <target>Dagar</target>
+            </trans-unit>
+            <trans-unit id="6prrGwu">
+                <source>label.social_series_weekdays_required</source>
+                <target>Hakaðu við að minnsta kosti einn vikudag.</target>
+            </trans-unit>
+            <trans-unit id="vTSiaj4">
+                <source>label.social_slot_clash</source>
+                <target>Á sömu mínútu og: %slots%</target>
+            </trans-unit>
+            <trans-unit id="tIiuu1x">
+                <source>label.social_slot_edit</source>
+                <target>Breyta birtingartíma</target>
+            </trans-unit>
+            <trans-unit id="EM5JfCR">
+                <source>label.social_slot_instructions</source>
+                <target>Fyrirmæli</target>
+            </trans-unit>
+            <trans-unit id="EgHh_wY">
+                <source>label.social_slot_key</source>
+                <target>Lykill fyrir innflutning</target>
+            </trans-unit>
+            <trans-unit id="0sfUu_U">
+                <source>label.social_slot_label</source>
+                <target>Nafn birtingartíma</target>
+            </trans-unit>
+            <trans-unit id="c1ew3Vg">
+                <source>label.social_slot_missing</source>
+                <target>Tíðnin sem er valin krefst þess að þessi reitur sé fylltur út.</target>
+            </trans-unit>
+            <trans-unit id="DbfLLYb">
+                <source>label.social_slot_month_day</source>
+                <target>Mánaðardagur</target>
+            </trans-unit>
+            <trans-unit id="zeuWXNa">
+                <source>label.social_slot_month_day_short</source>
+                <target>mánaðardagur: %day%</target>
+            </trans-unit>
+            <trans-unit id="K3LNbJD">
+                <source>label.social_slot_new</source>
+                <target>Nýr birtingartími</target>
+            </trans-unit>
+            <trans-unit id="FDeiXkb">
+                <source>label.social_slot_pace</source>
+                <target>Tíðni</target>
+            </trans-unit>
+            <trans-unit id="gtCl62r">
+                <source>label.social_slot_pace_fortnight</source>
+                <target>Aðra hverja viku</target>
+            </trans-unit>
+            <trans-unit id="dDaQZPV">
+                <source>label.social_slot_pace_month_day</source>
+                <target>Einu sinni í mánuði, á föstum mánaðardegi</target>
+            </trans-unit>
+            <trans-unit id="gZUmcel">
+                <source>label.social_slot_pace_month_rank</source>
+                <target>Einu sinni í mánuði, eftir röð</target>
+            </trans-unit>
+            <trans-unit id="RaGID0E">
+                <source>label.social_slot_pace_week</source>
+                <target>Í hverri viku</target>
+            </trans-unit>
+            <trans-unit id="cJ8I9kO">
+                <source>label.social_slot_rank</source>
+                <target>Röð í mánuðinum</target>
+            </trans-unit>
+            <trans-unit id="WOG4hXo">
+                <source>label.social_slot_rank_1</source>
+                <target>1.</target>
+            </trans-unit>
+            <trans-unit id="D5algYP">
+                <source>label.social_slot_rank_2</source>
+                <target>2.</target>
+            </trans-unit>
+            <trans-unit id="D5aUYmt">
+                <source>label.social_slot_rank_3</source>
+                <target>3.</target>
+            </trans-unit>
+            <trans-unit id="Q7NTxkM">
+                <source>label.social_slot_rank_4</source>
+                <target>4.</target>
+            </trans-unit>
+            <trans-unit id="5x5ZV7K">
+                <source>label.social_slot_rank_last</source>
+                <target>Síðasti</target>
+            </trans-unit>
+            <trans-unit id="Ezf3G30">
+                <source>label.social_slot_series</source>
+                <target>Færsluröð framlengd á þennan birtingartíma</target>
+            </trans-unit>
+            <trans-unit id="OnesdLu">
+                <source>label.social_slot_starts_on</source>
+                <target>Fyrsta vika</target>
+            </trans-unit>
+            <trans-unit id="ufaZLKK">
+                <source>label.social_slot_time</source>
+                <target>Tími</target>
+            </trans-unit>
+            <trans-unit id="AKl_Ij9">
+                <source>label.social_slot_weekday</source>
+                <target>Dagur</target>
+            </trans-unit>
+            <trans-unit id="y57XJtU">
+                <source>label.social_slots</source>
+                <target>Samskiptaáætlun</target>
+            </trans-unit>
+            <trans-unit id="GD6uz0h">
+                <source>label.social_slots_none</source>
+                <target>Enginn birtingartími enn: bættu þeim fyrsta við með eyðublaðinu.</target>
+            </trans-unit>
+            <trans-unit id="auiEfOB">
+                <source>label.social_slots_off</source>
+                <target>Drög utan birtingartíma: %count%</target>
+            </trans-unit>
+            <trans-unit id="zJXlNFv">
+                <source>label.social_slots_on</source>
+                <target>Drög á birtingartímum sínum</target>
+            </trans-unit>
+            <trans-unit id="caT4.08">
+                <source>label.social_slots_relay</source>
+                <target>Færa drögin á birtingartímana</target>
+            </trans-unit>
+            <trans-unit id="eO1TOZd">
+                <source>label.social_slots_series</source>
+                <target>Færsluraðir framlengdar á birtingartímana</target>
+            </trans-unit>
+            <trans-unit id="OHJ769G">
+                <source>label.social_tiktok_brand_content</source>
+                <target>Efni fyrir vörumerki</target>
+            </trans-unit>
+            <trans-unit id="PZCutA0">
+                <source>label.social_tiktok_brand_organic</source>
+                <target>Þitt vörumerki</target>
+            </trans-unit>
+            <trans-unit id="u4DoElc">
+                <source>label.social_tiktok_branded_private</source>
+                <target>Efni fyrir vörumerki getur ekki verið lokað á TikTok.</target>
+            </trans-unit>
+            <trans-unit id="Pk9awg.">
+                <source>label.social_tiktok_cannot_post</source>
+                <target>TikTok leyfir ekki birtingu á þessum aðgangi eins og er: %error%</target>
+            </trans-unit>
+            <trans-unit id="TQSdAwx">
+                <source>label.social_tiktok_comment</source>
+                <target>Leyfa athugasemdir</target>
+            </trans-unit>
+            <trans-unit id="RXOUwnj">
+                <source>label.social_tiktok_commercial</source>
+                <target>Upplýsa um auglýsingaefni</target>
+            </trans-unit>
+            <trans-unit id="8bqQfDZ">
+                <source>label.social_tiktok_commercial_required</source>
+                <target>Hakaðu við „Þitt vörumerki“, „Efni fyrir vörumerki“ eða hvort tveggja, eða taktu hakið af upplýsingum um auglýsingaefni.</target>
+            </trans-unit>
+            <trans-unit id="2PtEV.F">
+                <source>label.social_tiktok_consent</source>
+                <target>Með birtingu samþykki ég &lt;a href="%music%" target="_blank" rel="noopener noreferrer"&gt;Music Usage Confirmation&lt;/a&gt; frá TikTok, og &lt;a href="%branded%" target="_blank" rel="noopener noreferrer"&gt;Branded Content Policy&lt;/a&gt; fyrir efni fyrir vörumerki.</target>
+            </trans-unit>
+            <trans-unit id="ymVqNgY">
+                <source>label.social_tiktok_consent_required</source>
+                <target>Hakaðu við TikTok-samþykkið.</target>
+            </trans-unit>
+            <trans-unit id="ErsI2fh">
+                <source>label.social_tiktok_duet</source>
+                <target>Leyfa Duet</target>
+            </trans-unit>
+            <trans-unit id="BHTiLZZ">
+                <source>label.social_tiktok_options</source>
+                <target>TikTok-valkostir</target>
+            </trans-unit>
+            <trans-unit id="Bni75m3">
+                <source>label.social_tiktok_privacy</source>
+                <target>Hverjir geta séð þetta myndband</target>
+            </trans-unit>
+            <trans-unit id="WmyP1L3">
+                <source>label.social_tiktok_privacy_follower_of_creator</source>
+                <target>Fylgjendur</target>
+            </trans-unit>
+            <trans-unit id="xNEDPdU">
+                <source>label.social_tiktok_privacy_mutual_follow_friends</source>
+                <target>Vinir</target>
+            </trans-unit>
+            <trans-unit id="6tBajV6">
+                <source>label.social_tiktok_privacy_pick</source>
+                <target>Velja…</target>
+            </trans-unit>
+            <trans-unit id="JwGpP59">
+                <source>label.social_tiktok_privacy_public_to_everyone</source>
+                <target>Allir</target>
+            </trans-unit>
+            <trans-unit id="SEvvsxi">
+                <source>label.social_tiktok_privacy_required</source>
+                <target>Veldu hverjir geta séð myndbandið á TikTok.</target>
+            </trans-unit>
+            <trans-unit id="lqqTDCI">
+                <source>label.social_tiktok_privacy_self_only</source>
+                <target>Aðeins ég</target>
+            </trans-unit>
+            <trans-unit id="Uyi0lAE">
+                <source>label.social_tiktok_privacy_unavailable</source>
+                <target>TikTok-aðgangurinn býður ekki lengur upp á þessa persónuverndarstillingu: veldu aðra.</target>
+            </trans-unit>
+            <trans-unit id="IeKT3He">
+                <source>label.social_tiktok_stitch</source>
+                <target>Leyfa Stitch</target>
+            </trans-unit>
+            <trans-unit id="8gwiHSV">
+                <source>label.social_tiktok_video_too_long</source>
+                <target>Þessi TikTok-aðgangur tekur við myndböndum sem eru %max% sekúndur að hámarki.</target>
+            </trans-unit>
+            <trans-unit id="jSl6lvB">
+                <source>label.social_youtube_kids</source>
+                <target>Myndband ætlað börnum</target>
+            </trans-unit>
+            <trans-unit id="nxxT0SP">
+                <source>label.social_youtube_kids_default_no</source>
+                <target>Stilling vefsins: nei</target>
+            </trans-unit>
+            <trans-unit id="EGasBmz">
+                <source>label.social_youtube_kids_default_yes</source>
+                <target>Stilling vefsins: já</target>
+            </trans-unit>
+            <trans-unit id="yfl7BhB">
+                <source>label.social_youtube_kids_no</source>
+                <target>Nei, það er ætlað fullorðnum</target>
+            </trans-unit>
+            <trans-unit id="Q71O6VX">
+                <source>label.social_youtube_kids_yes</source>
+                <target>Já, það er ætlað börnum</target>
+            </trans-unit>
+            <trans-unit id="YcB96RE">
+                <source>label.social_youtube_options</source>
+                <target>YouTube-valkostir</target>
+            </trans-unit>
+            <trans-unit id="XWMpUxP">
+                <source>label.style</source>
+                <target>Stíll</target>
+            </trans-unit>
+            <trans-unit id="kOYnrgC">
+                <source>label.style_preview</source>
+                <target>Forskoðun</target>
+            </trans-unit>
+            <trans-unit id="mcQ1Bzu">
+                <source>label.url</source>
+                <target>Vefslóð</target>
+            </trans-unit>
+            <trans-unit id="rau13w0">
+                <source>review.google_authorization_refused</source>
+                <target>Google-heimildinni var hafnað.</target>
+            </trans-unit>
+            <trans-unit id="R5rv6GX">
+                <source>review.google_connected</source>
+                <target>Vefurinn er tengdur við Google: umsagnirnar verða fluttar inn við næstu samstillingu.</target>
+            </trans-unit>
+            <trans-unit id="TQ449uD">
+                <source>review.google_not_configured</source>
+                <target>Skráðu fyrst auðkenni og leynilykil Google OAuth-biðlarans.</target>
+            </trans-unit>
+            <trans-unit id="Vbjyj2g">
+                <source>review.google_state_mismatch</source>
+                <target>Tenging við Google rofnaði: byrjaðu aftur á stjórnborðinu.</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

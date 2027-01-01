@@ -1,0 +1,527 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="bg" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="ynVdtEb">
+                <source>description.social_ai_guidelines</source>
+                <target>Какво трябва да знае ИИ на сайта, за да пише публикациите ви: аудитория, тон, емоджита, думи, които да избягва. Използва се ключът за преформулиране; без ключ публикациите се пишат по текстовия шаблон по-горе.</target>
+            </trans-unit>
+            <trans-unit id="kmlwOk1">
+                <source>description.social_bluesky_handle</source>
+                <target>Идентификатор на акаунта, в който да се публикува, например exemple.bsky.social.</target>
+            </trans-unit>
+            <trans-unit id="cjp8vim">
+                <source>description.social_bluesky_label</source>
+                <target>Етикет, който носи всяка публикация в Bluesky, за да я замъгляват приложенията за хората, които не желаят такова съдържание: none (без етикет), sexual (намекващо), nudity (голота), porn (порнографско) или graphic-media (насилие или шокиращи сцени). Правилата на Bluesky го изискват за съдържание за възрастни.</target>
+            </trans-unit>
+            <trans-unit id="LYr0t5Y">
+                <source>description.social_bluesky_oauth_key</source>
+                <target>Генерира се от сайта при първото свързване. Ако го смените, трябва да свържете Bluesky отново.</target>
+            </trans-unit>
+            <trans-unit id="4Q5pl6G">
+                <source>description.social_bluesky_oauth_session</source>
+                <target>Попълва се чрез „Свързване“ в плочката „Bluesky“ в „Свързани акаунти“, никога на ръка. Изчистването на полето прекъсва връзката с акаунта.</target>
+            </trans-unit>
+            <trans-unit id="r0wZwja">
+                <source>description.social_calendar_hour_end</source>
+                <target>Часът в долния край на седмичния изглед (по подразбиране 23). Публикация извън тези часове се показва в края на мрежата.</target>
+            </trans-unit>
+            <trans-unit id="lp2codY">
+                <source>description.social_calendar_hour_start</source>
+                <target>Часът в горния край на седмичния изглед (по подразбиране 6).</target>
+            </trans-unit>
+            <trans-unit id="qEOm5mf">
+                <source>description.social_calendar_ics_token</source>
+                <target>Тайната част от адреса на iCal емисията с публикациите, създадена или подновена от календара. Празно: няма емисия.</target>
+            </trans-unit>
+            <trans-unit id="MS1ymuK">
+                <source>description.social_calendar_shared_feeds</source>
+                <target>Другите сайтове, които публикуват в същите акаунти, в JSON формат: {"Име": "адрес на неговата iCal емисия"}. Публикациите им се показват в сиво в календара и се добавят към емисията на този сайт.</target>
+            </trans-unit>
+            <trans-unit id="7bNFF92">
+                <source>description.social_comments_alert_days</source>
+                <target>Брой дни, през които коментарите на публикация се следят на всеки три часа в Bluesky, Instagram и YouTube: имейл до „email-to“ съобщава за новите. При 0 не се следи нищо.</target>
+            </trans-unit>
+            <trans-unit id="qi3JaGX">
+                <source>description.social_enable_share_buttons</source>
+                <target>Показва автоматично бутоните за споделяне на всяка страница (настройките са в „Бутони за споделяне“).</target>
+            </trans-unit>
+            <trans-unit id="TELuAM2">
+                <source>description.social_google_business_account_id</source>
+                <target>Акаунт в Google Business Profile, който притежава бизнес профила; избира се след свързването.</target>
+            </trans-unit>
+            <trans-unit id="E7lJkTq">
+                <source>description.social_google_business_location_id</source>
+                <target>Бизнес профил, чиито отзиви се импортират; избира се след свързването.</target>
+            </trans-unit>
+            <trans-unit id="R3dEfsB">
+                <source>description.social_google_listing_url</source>
+                <target>Публичен адрес на бизнес профила, например https://www.google.com/maps?cid=...: публикуван като sameAs в блока с данните за контакт, той свързва сайта и профила като един и същ бизнес и се показва последен сред линковете към социалните мрежи.</target>
+            </trans-unit>
+            <trans-unit id="3Uz1NWR">
+                <source>description.social_google_oauth_client_id</source>
+                <target>Идентификатор на OAuth клиента, създаден в конзолата Google Cloud.</target>
+            </trans-unit>
+            <trans-unit id="pgmScSU">
+                <source>description.social_google_oauth_client_secret</source>
+                <target>Таен ключ на OAuth клиента, отговарящ на идентификатора по-горе.</target>
+            </trans-unit>
+            <trans-unit id="5Phnt3P">
+                <source>description.social_google_oauth_refresh_token</source>
+                <target>Токен, получен при свързването с Google; ако го замените, импортирането на отзивите спира.</target>
+            </trans-unit>
+            <trans-unit id="00x9orl">
+                <source>description.social_image_format</source>
+                <target>framed: изображението остава както е, с рамка само за мрежата, която я изисква (Instagram). square: един и същ квадрат 1080 x 1080 във всички мрежи, с изображението в центъра върху фоновия цвят на сайта.</target>
+            </trans-unit>
+            <trans-unit id="70DFApE">
+                <source>description.social_instagram_access_token</source>
+                <target>Попълва се при свързването от плочката „Instagram без страница“ в „Свързани акаунти“ и се подновява всяка нощ от c975l:social:instagram:refresh. Валиден е 60 дни. След като се попълни, публикациите отиват в този акаунт, а не в свързания със страницата.</target>
+            </trans-unit>
+            <trans-unit id="bjTI92W">
+                <source>description.social_instagram_app_id</source>
+                <target>Идентификатор на приложението за Instagram, показан под „API setup with Instagram login“ в приложението в Meta, с URI адреса за пренасочване /social/instagram/callback на сайта. Само за акаунт без страница във Facebook.</target>
+            </trans-unit>
+            <trans-unit id="y1sdAol">
+                <source>description.social_instagram_app_secret</source>
+                <target>Таен ключ за Instagram от същия екран.</target>
+            </trans-unit>
+            <trans-unit id="8nRvkBE">
+                <source>description.social_instagram_token_expires_at</source>
+                <target>Попълва се при свързването: датата, след която Instagram трябва да се свърже отново, ако нощното подновяване не е изпълнено.</target>
+            </trans-unit>
+            <trans-unit id="pdfpkOP">
+                <source>description.social_instagram_user_id</source>
+                <target>Попълва се при свързването: идентификаторът на свързания акаунт в Instagram.</target>
+            </trans-unit>
+            <trans-unit id="3LzvpF6">
+                <source>description.social_instagram_username</source>
+                <target>Попълва се при свързването: името на свързания акаунт в Instagram.</target>
+            </trans-unit>
+            <trans-unit id="BANWhG0">
+                <source>description.social_linkedin_access_token</source>
+                <target>Попълва се при свързването от плочката LinkedIn в „Свързани акаунти“. Валиден е 60 дни: за страница се подновява автоматично, а за профил свързването трябва да се повтори, преди да изтече.</target>
+            </trans-unit>
+            <trans-unit id="XIOiN6Y">
+                <source>description.social_linkedin_client_id</source>
+                <target>Client ID на приложението, създадено в linkedin.com/developers: с продуктите „Share on LinkedIn“ и „Sign In with LinkedIn using OpenID Connect“ за профил, само с „Community Management API“ за страница.</target>
+            </trans-unit>
+            <trans-unit id="2nDJLVA">
+                <source>description.social_linkedin_client_secret</source>
+                <target>Primary Client Secret на приложението, раздел Auth.</target>
+            </trans-unit>
+            <trans-unit id="hNZKcg8">
+                <source>description.social_linkedin_member_id</source>
+                <target>Попълва се при свързването: свързаният член, в чийто профил излизат публикациите, когато няма свързана страница.</target>
+            </trans-unit>
+            <trans-unit id="gcgVIxi">
+                <source>description.social_linkedin_organization_id</source>
+                <target>Попълва се чрез „Свързване на страница“: страницата, на която излизат публикациите, избрана при свързването, когато акаунтът управлява няколко. Ако е празно, те излизат в профила на члена.</target>
+            </trans-unit>
+            <trans-unit id="eGCpWt7">
+                <source>description.social_linkedin_organization_name</source>
+                <target>Попълва се при свързването: името на страницата, показвано в плочката LinkedIn в „Свързани акаунти“.</target>
+            </trans-unit>
+            <trans-unit id="QeAxBQh">
+                <source>description.social_linkedin_refresh_token</source>
+                <target>Попълва се при свързването на страница: приложението в LinkedIn за профил не получава такъв токен. Валиден е една година.</target>
+            </trans-unit>
+            <trans-unit id="SFW30on">
+                <source>description.social_linkedin_refresh_token_expires_at</source>
+                <target>Попълва се при свързването: датата, след която LinkedIn трябва да се свърже отново.</target>
+            </trans-unit>
+            <trans-unit id="36ObS3d">
+                <source>description.social_linkedin_token_expires_at</source>
+                <target>Попълва се при свързването: датата, след която LinkedIn отказва токена.</target>
+            </trans-unit>
+            <trans-unit id="kjb5dLd">
+                <source>description.social_media_retention_days</source>
+                <target>Снимките и видеоклиповете, качени за публикация, която е излязла във всичките си мрежи, се изтриват след този брой дни, а публикацията остава като следа. Мрежите пазят собственото си копие. При 0 се пази всичко.</target>
+            </trans-unit>
+            <trans-unit id="vdijy68">
+                <source>description.social_meta_app_id</source>
+                <target>Приложение, създадено в developers.facebook.com, в режим на разработка: не му трябва нито преглед, нито потвърждаване, докато го използвате само вие.</target>
+            </trans-unit>
+            <trans-unit id="yUDu_eU">
+                <source>description.social_meta_app_secret</source>
+                <target>Настройки &gt; Основни на приложението в developers.facebook.com.</target>
+            </trans-unit>
+            <trans-unit id="L9TwCh5">
+                <source>description.social_meta_instagram_id</source>
+                <target>Попълва се чрез „Свързване“ в плочката „Facebook и Instagram“ в „Свързани акаунти“: професионалният акаунт в Instagram, свързан със страницата.</target>
+            </trans-unit>
+            <trans-unit id="JO8h3d6">
+                <source>description.social_meta_instagram_username</source>
+                <target>Попълва се чрез „Свързване“ в плочката „Facebook и Instagram“: името на акаунта в Instagram, свързан със страницата, показвано в „Свързани акаунти“.</target>
+            </trans-unit>
+            <trans-unit id="u6Xslj2">
+                <source>description.social_meta_page_id</source>
+                <target>Попълва се чрез „Свързване“ в плочката „Facebook и Instagram“ в „Свързани акаунти“: страницата, на която излизат публикациите. Избира се при свързването, когато акаунтът управлява няколко страници.</target>
+            </trans-unit>
+            <trans-unit id="4scQM3r">
+                <source>description.social_meta_page_name</source>
+                <target>Попълва се чрез „Свързване“ в плочката „Facebook и Instagram“: името на страницата, показвано в „Свързани акаунти“.</target>
+            </trans-unit>
+            <trans-unit id="_0D94rb">
+                <source>description.social_meta_page_token</source>
+                <target>Попълва се чрез „Свързване“ в плочката „Facebook и Instagram“ в „Свързани акаунти“. Не изтича, освен при смяна на паролата или премахване на приложението.</target>
+            </trans-unit>
+            <trans-unit id="Eg.B5hh">
+                <source>description.social_pinterest_access_token</source>
+                <target>Попълва се при свързването от плочката Pinterest в „Свързани акаунти“ и се подновява всяка нощ от c975l:social:pinterest:refresh. Валиден е 30 дни.</target>
+            </trans-unit>
+            <trans-unit id="7fvIquZ">
+                <source>description.social_pinterest_board_id</source>
+                <target>Попълва се чрез „Избор на табло в Pinterest“: идентификаторът на таблото, в което сайтът добавя пинове.</target>
+            </trans-unit>
+            <trans-unit id="PRj9tx_">
+                <source>description.social_pinterest_board_name</source>
+                <target>Попълва се заедно с таблото: името му, показвано в „Свързани акаунти“.</target>
+            </trans-unit>
+            <trans-unit id="0_ccaPt">
+                <source>description.social_pinterest_client_id</source>
+                <target>App ID на приложението, създадено в developers.pinterest.com от бизнес акаунт, с адреса за обратно извикване /social/pinterest/callback на сайта.</target>
+            </trans-unit>
+            <trans-unit id="qo_o3nU">
+                <source>description.social_pinterest_client_secret</source>
+                <target>App secret key на същото приложение в Pinterest.</target>
+            </trans-unit>
+            <trans-unit id="sdzXBsQ">
+                <source>description.social_pinterest_refresh_token</source>
+                <target>Попълва се при свързването и се заменя при всяко подновяване. Валиден е 60 дни.</target>
+            </trans-unit>
+            <trans-unit id="1hfQEQj">
+                <source>description.social_pinterest_refresh_token_expires_at</source>
+                <target>Попълва се при свързването: датата, след която Pinterest трябва да се свърже отново, ако нощното подновяване не е изпълнено.</target>
+            </trans-unit>
+            <trans-unit id="JF0EDkE">
+                <source>description.social_pinterest_sandbox</source>
+                <target>Поставете отметка, докато приложението в Pinterest има само пробен достъп (Trial): пиновете отиват в тестовата среда (sandbox) на Pinterest и ги виждате само вие, в табло „Sandbox“, създадено при избора на табло. Свързвайте Pinterest отново след всяка промяна: токен от тестовата среда не важи в реалната и обратно. Махнете отметката, след като получите достъп Standard, след което свържете отново и пак изберете таблото.</target>
+            </trans-unit>
+            <trans-unit id="IuQbtES">
+                <source>description.social_pinterest_token_expires_at</source>
+                <target>Попълва се при свързването: датата, след която Pinterest отказва токена за достъп.</target>
+            </trans-unit>
+            <trans-unit id="0Wm6h8_">
+                <source>description.social_pinterest_username</source>
+                <target>Попълва се при свързването: името на свързания акаунт в Pinterest.</target>
+            </trans-unit>
+            <trans-unit id="KPbdz0r">
+                <source>description.social_publish_template</source>
+                <target>Шаблон на публикувания текст. Променливи: {title}, {url} и тези на съдържанието ({category}, {description}...). Променлива без стойност се премахва.</target>
+            </trans-unit>
+            <trans-unit id="CNtk6sR">
+                <source>description.social_series_ending_days</source>
+                <target>Брой дни преди последната публикация от серия, когато се изпраща имейл до „email-to“, за да я удължите. При 0 не се изпраща нищо.</target>
+            </trans-unit>
+            <trans-unit id="PV535Z9">
+                <source>description.social_tiktok_access_token</source>
+                <target>Попълва се при свързването от плочката TikTok в „Свързани акаунти“ и се подновява всяка нощ от c975l:social:tiktok:refresh. Валиден е 2 часа.</target>
+            </trans-unit>
+            <trans-unit id="GI90rUs">
+                <source>description.social_tiktok_client_key</source>
+                <target>Client key на приложението, създадено в developers.tiktok.com (Login Kit и Content Posting API), с адреса за обратно извикване /social/tiktok/callback на сайта. Използвайте този от тестовата среда (sandbox), докато TikTok не провери приложението.</target>
+            </trans-unit>
+            <trans-unit id="KSZU0on">
+                <source>description.social_tiktok_client_secret</source>
+                <target>Client secret на същото приложение в TikTok.</target>
+            </trans-unit>
+            <trans-unit id="nu.tkms">
+                <source>description.social_tiktok_display_name</source>
+                <target>Попълва се при свързването: името на свързания акаунт в TikTok, показвано в „Свързани акаунти“.</target>
+            </trans-unit>
+            <trans-unit id="IPvqSFH">
+                <source>description.social_tiktok_open_id</source>
+                <target>Попълва се при свързването: идентификаторът, който TikTok дава на свързания акаунт за това приложение.</target>
+            </trans-unit>
+            <trans-unit id="ygs8BW8">
+                <source>description.social_tiktok_refresh_token</source>
+                <target>Попълва се при свързването и се заменя при всяко подновяване. Валиден е 180 дни.</target>
+            </trans-unit>
+            <trans-unit id="C0FKBx.">
+                <source>description.social_tiktok_refresh_token_expires_at</source>
+                <target>Попълва се при свързването: датата, след която TikTok трябва да се свърже отново, ако нощното подновяване не е изпълнено.</target>
+            </trans-unit>
+            <trans-unit id="Q8eJDTF">
+                <source>description.social_tiktok_token_expires_at</source>
+                <target>Попълва се при свързването: датата, след която TikTok отказва токена за достъп.</target>
+            </trans-unit>
+            <trans-unit id="..3_lm_">
+                <source>description.social_youtube_channel_id</source>
+                <target>Попълва се при свързването: каналът, в който излизат видеоклиповете.</target>
+            </trans-unit>
+            <trans-unit id="8rXof4B">
+                <source>description.social_youtube_channel_title</source>
+                <target>Попълва се при свързването: името, показвано в плочката YouTube.</target>
+            </trans-unit>
+            <trans-unit id="ZmDlFm6">
+                <source>description.social_youtube_made_for_kids</source>
+                <target>С отметка всеки видеоклип, изпратен в YouTube, се обявява за „създаден за деца“, както YouTube изисква от детските канали. Тогава YouTube изключва коментарите и известията за него. За всяка публикация може да се посочи друго на нейния екран.</target>
+            </trans-unit>
+            <trans-unit id=".bHuPqM">
+                <source>description.social_youtube_oauth_refresh_token</source>
+                <target>Попълва се чрез „Свързване“ в плочката YouTube в „Свързани акаунти“.</target>
+            </trans-unit>
+            <trans-unit id="cqh6P23">
+                <source>label.social_ai_guidelines</source>
+                <target>Тон на публикациите (ИИ)</target>
+            </trans-unit>
+            <trans-unit id="EXIzXnl">
+                <source>label.social_bluesky_handle</source>
+                <target>Идентификатор в Bluesky</target>
+            </trans-unit>
+            <trans-unit id="MQtLh67">
+                <source>label.social_bluesky_label</source>
+                <target>Етикет в Bluesky</target>
+            </trans-unit>
+            <trans-unit id="lyX1njK">
+                <source>label.social_bluesky_oauth_key</source>
+                <target>Ключ на клиента за Bluesky</target>
+            </trans-unit>
+            <trans-unit id="2MtcXuy">
+                <source>label.social_bluesky_oauth_session</source>
+                <target>Сесия в Bluesky</target>
+            </trans-unit>
+            <trans-unit id="cQjSQul">
+                <source>label.social_calendar_hour_end</source>
+                <target>Календар: последен час</target>
+            </trans-unit>
+            <trans-unit id="ijmz2OX">
+                <source>label.social_calendar_hour_start</source>
+                <target>Календар: първи час</target>
+            </trans-unit>
+            <trans-unit id="zo6BSQn">
+                <source>label.social_calendar_ics_token</source>
+                <target>Календар: ключ за iCal абонамента</target>
+            </trans-unit>
+            <trans-unit id="mvJRLvP">
+                <source>label.social_calendar_shared_feeds</source>
+                <target>Календар: споделени сайтове</target>
+            </trans-unit>
+            <trans-unit id="sV2pRlV">
+                <source>label.social_comments_alert_days</source>
+                <target>Нови коментари: следене (дни)</target>
+            </trans-unit>
+            <trans-unit id="Dfr17Uy">
+                <source>label.social_enable_share_buttons</source>
+                <target>Включване на бутоните за споделяне</target>
+            </trans-unit>
+            <trans-unit id="9BLGp.J">
+                <source>label.social_google_business_account_id</source>
+                <target>Акаунт в Google Business Profile</target>
+            </trans-unit>
+            <trans-unit id="yO2l7Ek">
+                <source>label.social_google_business_location_id</source>
+                <target>Бизнес профил в Google</target>
+            </trans-unit>
+            <trans-unit id="g3YkJT5">
+                <source>label.social_google_listing_url</source>
+                <target>Линк към бизнес профила в Google</target>
+            </trans-unit>
+            <trans-unit id="hZffD1Y">
+                <source>label.social_google_oauth_client_id</source>
+                <target>Идентификатор на OAuth клиента на Google (отзиви)</target>
+            </trans-unit>
+            <trans-unit id="iJJMfbS">
+                <source>label.social_google_oauth_client_secret</source>
+                <target>Таен ключ на OAuth клиента на Google (отзиви)</target>
+            </trans-unit>
+            <trans-unit id="sWcVVas">
+                <source>label.social_google_oauth_refresh_token</source>
+                <target>Токен за подновяване на Google (отзиви)</target>
+            </trans-unit>
+            <trans-unit id="NHvPdOc">
+                <source>label.social_image_format</source>
+                <target>Формат на изображението</target>
+            </trans-unit>
+            <trans-unit id="9WLZmkD">
+                <source>label.social_instagram_access_token</source>
+                <target>Токен за достъп до Instagram</target>
+            </trans-unit>
+            <trans-unit id="nPZEN4z">
+                <source>label.social_instagram_app_id</source>
+                <target>Идентификатор на приложението за Instagram</target>
+            </trans-unit>
+            <trans-unit id="76eSgtv">
+                <source>label.social_instagram_app_secret</source>
+                <target>Таен ключ на приложението за Instagram</target>
+            </trans-unit>
+            <trans-unit id="yvfcO5e">
+                <source>label.social_instagram_token_expires_at</source>
+                <target>Изтичане на токена за Instagram</target>
+            </trans-unit>
+            <trans-unit id="sj.ahHT">
+                <source>label.social_instagram_user_id</source>
+                <target>Идентификатор на акаунта в Instagram</target>
+            </trans-unit>
+            <trans-unit id="5A9eXZQ">
+                <source>label.social_instagram_username</source>
+                <target>Акаунт в Instagram</target>
+            </trans-unit>
+            <trans-unit id="MIY6APF">
+                <source>label.social_linkedin_access_token</source>
+                <target>Токен за LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="NNCAytt">
+                <source>label.social_linkedin_client_id</source>
+                <target>Идентификатор на приложението в LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="zzm_PBk">
+                <source>label.social_linkedin_client_secret</source>
+                <target>Таен ключ на приложението в LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="W6z9srG">
+                <source>label.social_linkedin_member_id</source>
+                <target>Член в LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="6Jue2Sy">
+                <source>label.social_linkedin_organization_id</source>
+                <target>Страница в LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="cTdwkFS">
+                <source>label.social_linkedin_organization_name</source>
+                <target>Име на страницата в LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="b2hgyvv">
+                <source>label.social_linkedin_refresh_token</source>
+                <target>Токен за подновяване на LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="TUJgLwv">
+                <source>label.social_linkedin_refresh_token_expires_at</source>
+                <target>Изтичане на връзката с LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="VNIF16G">
+                <source>label.social_linkedin_token_expires_at</source>
+                <target>Изтичане на токена за LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="Ijbvg0M">
+                <source>label.social_media_retention_days</source>
+                <target>Срок на съхранение на медийните файлове от публикациите (дни)</target>
+            </trans-unit>
+            <trans-unit id="5EmIqzw">
+                <source>label.social_meta_app_id</source>
+                <target>Идентификатор на приложението в Meta</target>
+            </trans-unit>
+            <trans-unit id="tU2YyQe">
+                <source>label.social_meta_app_secret</source>
+                <target>Таен ключ на приложението в Meta</target>
+            </trans-unit>
+            <trans-unit id="88Fds2N">
+                <source>label.social_meta_instagram_id</source>
+                <target>Акаунт в Instagram</target>
+            </trans-unit>
+            <trans-unit id="W31l07z">
+                <source>label.social_meta_instagram_username</source>
+                <target>Име на акаунта в Instagram</target>
+            </trans-unit>
+            <trans-unit id="mfEfNnJ">
+                <source>label.social_meta_page_id</source>
+                <target>Страница във Facebook</target>
+            </trans-unit>
+            <trans-unit id="nImbsSp">
+                <source>label.social_meta_page_name</source>
+                <target>Име на страницата във Facebook</target>
+            </trans-unit>
+            <trans-unit id="q7doyNI">
+                <source>label.social_meta_page_token</source>
+                <target>Токен за страницата във Facebook</target>
+            </trans-unit>
+            <trans-unit id="RruQ2jU">
+                <source>label.social_pinterest_access_token</source>
+                <target>Токен за достъп до Pinterest</target>
+            </trans-unit>
+            <trans-unit id="9ctlrw9">
+                <source>label.social_pinterest_board_id</source>
+                <target>Табло в Pinterest</target>
+            </trans-unit>
+            <trans-unit id="JvWgqMq">
+                <source>label.social_pinterest_board_name</source>
+                <target>Име на таблото в Pinterest</target>
+            </trans-unit>
+            <trans-unit id="gfMTpV2">
+                <source>label.social_pinterest_client_id</source>
+                <target>Client ID на приложението в Pinterest</target>
+            </trans-unit>
+            <trans-unit id="q.6Gr0O">
+                <source>label.social_pinterest_client_secret</source>
+                <target>Таен ключ на приложението в Pinterest</target>
+            </trans-unit>
+            <trans-unit id="is9XTiL">
+                <source>label.social_pinterest_refresh_token</source>
+                <target>Токен за подновяване на Pinterest</target>
+            </trans-unit>
+            <trans-unit id="Oe0aDiG">
+                <source>label.social_pinterest_refresh_token_expires_at</source>
+                <target>Изтичане на връзката с Pinterest</target>
+            </trans-unit>
+            <trans-unit id="ev_6FUG">
+                <source>label.social_pinterest_sandbox</source>
+                <target>Pinterest в тестова среда (sandbox)</target>
+            </trans-unit>
+            <trans-unit id="mEuSNqN">
+                <source>label.social_pinterest_token_expires_at</source>
+                <target>Изтичане на токена за Pinterest</target>
+            </trans-unit>
+            <trans-unit id="9ym1oNy">
+                <source>label.social_pinterest_username</source>
+                <target>Акаунт в Pinterest</target>
+            </trans-unit>
+            <trans-unit id="XYTOV4b">
+                <source>label.social_publish_template</source>
+                <target>Текст на публикациите</target>
+            </trans-unit>
+            <trans-unit id="icVmnRG">
+                <source>label.social_series_ending_days</source>
+                <target>Край на серия: предупреждение (дни преди това)</target>
+            </trans-unit>
+            <trans-unit id="fTG7nuq">
+                <source>label.social_tiktok_access_token</source>
+                <target>Токен за достъп до TikTok</target>
+            </trans-unit>
+            <trans-unit id="opsLofJ">
+                <source>label.social_tiktok_client_key</source>
+                <target>Client key на приложението в TikTok</target>
+            </trans-unit>
+            <trans-unit id="VL51E21">
+                <source>label.social_tiktok_client_secret</source>
+                <target>Таен ключ на приложението в TikTok</target>
+            </trans-unit>
+            <trans-unit id="IO60Y9P">
+                <source>label.social_tiktok_display_name</source>
+                <target>Акаунт в TikTok</target>
+            </trans-unit>
+            <trans-unit id="o.v6aUf">
+                <source>label.social_tiktok_open_id</source>
+                <target>Идентификатор на акаунта в TikTok</target>
+            </trans-unit>
+            <trans-unit id="GUBlYxo">
+                <source>label.social_tiktok_refresh_token</source>
+                <target>Токен за подновяване на TikTok</target>
+            </trans-unit>
+            <trans-unit id="u35vYB5">
+                <source>label.social_tiktok_refresh_token_expires_at</source>
+                <target>Изтичане на връзката с TikTok</target>
+            </trans-unit>
+            <trans-unit id="Ee7LYIn">
+                <source>label.social_tiktok_token_expires_at</source>
+                <target>Изтичане на токена за TikTok</target>
+            </trans-unit>
+            <trans-unit id="xz.l018">
+                <source>label.social_youtube_channel_id</source>
+                <target>Идентификатор на канала в YouTube</target>
+            </trans-unit>
+            <trans-unit id="9oAMtMh">
+                <source>label.social_youtube_channel_title</source>
+                <target>Име на канала в YouTube</target>
+            </trans-unit>
+            <trans-unit id="hQ4tTEu">
+                <source>label.social_youtube_made_for_kids</source>
+                <target>Видеоклипове в YouTube, създадени за деца</target>
+            </trans-unit>
+            <trans-unit id="RLCbNst">
+                <source>label.social_youtube_oauth_refresh_token</source>
+                <target>Токен за YouTube</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

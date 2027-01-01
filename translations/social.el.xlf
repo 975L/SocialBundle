@@ -1,0 +1,2815 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="el" datatype="plaintext" original="social.fr.xlf">
+        <body>
+            <trans-unit id="H7R6pn9">
+                <source>block.google_reviews</source>
+                <target>Κριτικές Google</target>
+            </trans-unit>
+            <trans-unit id="Zc6TsoF">
+                <source>block.google_reviews_description</source>
+                <target>Καρουζέλ με τις κριτικές που εισάγονται από το προφίλ επιχείρησης στο Google, με τη μέση βαθμολογία τους</target>
+            </trans-unit>
+            <trans-unit id="7SpI0nW">
+                <source>block.share_buttons_display</source>
+                <target>Κουμπιά κοινοποίησης</target>
+            </trans-unit>
+            <trans-unit id="5psnf9R">
+                <source>block.share_buttons_display_description</source>
+                <target>Εισάγει τα κουμπιά κοινοποίησης του πίνακα ελέγχου</target>
+            </trans-unit>
+            <trans-unit id="frNa1k9">
+                <source>block.social_links</source>
+                <target>Κοινωνικά δίκτυα</target>
+            </trans-unit>
+            <trans-unit id="LV_GO1c">
+                <source>block.social_links_description</source>
+                <target>Εικονίδια κοινωνικών δικτύων, το καθένα προς το URL της επιλογής σας</target>
+            </trans-unit>
+            <trans-unit id="Xdf5gBw">
+                <source>block.social_links_display</source>
+                <target>Κοινωνικά δίκτυα</target>
+            </trans-unit>
+            <trans-unit id="v3cHlpZ">
+                <source>block.social_links_display_description</source>
+                <target>Εισάγει τα κοινωνικά δίκτυα του πίνακα ελέγχου, χωρίς εκ νέου ορισμό των συνδέσμων</target>
+            </trans-unit>
+            <trans-unit id="hc2yGuH">
+                <source>description.guided_project_social_bluesky_connect</source>
+                <target>Συνδέστε τον ιστότοπο με τον λογαριασμό σας στο Bluesky, χωρίς να δημιουργήσετε εφαρμογή ή να πληκτρολογήσετε κωδικό πρόσβασης. Γίνεται μία φορά, και ξανά αν ανακληθεί η πρόσβαση ή αν το πλακίδιο επισημάνει παλιές άδειες.</target>
+            </trans-unit>
+            <trans-unit id="DmlLCtb">
+                <source>description.guided_project_social_calendar</source>
+                <target>Δείτε κάθε ανάρτηση στην ημερομηνία και την ώρα της και μετακινήστε τη με μεταφορά και απόθεση.</target>
+            </trans-unit>
+            <trans-unit id="iWPxVLo">
+                <source>description.guided_project_social_comments_alert</source>
+                <target>Λάβετε email όταν οι αναρτήσεις σας έχουν νέα σχόλια, εκεί όπου τα δίκτυα δεν στέλνουν.</target>
+            </trans-unit>
+            <trans-unit id="Z4mtym8">
+                <source>description.guided_project_social_google_connect</source>
+                <target>Το μέρος του πρακτορείου: η πρόσβαση στην Google, τα δύο κλειδιά και η συγκατάθεση. Γίνεται μία φορά, και ξανά αν ανακληθεί το διακριτικό.</target>
+            </trans-unit>
+            <trans-unit id="VNxe2Mo">
+                <source>description.guided_project_social_google_reviews</source>
+                <target>Διαβάστε όσα έφερε το Google, απαντήστε, αποκρύψτε μια κριτική και τοποθετήστε το μπλοκ των κριτικών σε μια σελίδα.</target>
+            </trans-unit>
+            <trans-unit id="yD3qstr">
+                <source>description.guided_project_social_instagram_connect</source>
+                <target>Το μέρος του πρακτορείου, για λογαριασμό που το Meta αρνείται να συνδέσει με Σελίδα: η ρύθμιση Instagram της εφαρμογής Meta, τα δύο κλειδιά της και η συγκατάθεση. Γίνεται μία φορά: στη συνέχεια η πρόσβαση ανανεώνεται κάθε νύχτα.</target>
+            </trans-unit>
+            <trans-unit id="1Qxr9lg">
+                <source>description.guided_project_social_linkedin_connect</source>
+                <target>Το μέρος του πρακτορείου: η εφαρμογή LinkedIn, τα δύο κλειδιά της και η συγκατάθεση. Γίνεται μία φορά: σε Σελίδα, η πρόσβαση ανανεώνεται στη συνέχεια αυτόματα για έναν χρόνο, ενώ σε προφίλ χρειάζεται νέα σύνδεση κάθε 60 ημέρες.</target>
+            </trans-unit>
+            <trans-unit id="FrDtWdT">
+                <source>description.guided_project_social_links</source>
+                <target>Μία και μόνη λίστα για όλο τον ιστότοπο, που εμφανίζεται όπου υπάρχει το μπλοκ «Κοινωνικά δίκτυα»</target>
+            </trans-unit>
+            <trans-unit id="WjNRnbT">
+                <source>description.guided_project_social_meta_connect</source>
+                <target>Το μέρος του πρακτορείου: η εφαρμογή Meta, τα δύο κλειδιά της και η συγκατάθεση. Γίνεται μία φορά, και ξανά αν ανακληθεί η πρόσβαση.</target>
+            </trans-unit>
+            <trans-unit id="Vd8mLw7">
+                <source>description.guided_project_social_pinterest_connect</source>
+                <target>Το μέρος του πρακτορείου: η εφαρμογή Pinterest, τα δύο κλειδιά της, η συγκατάθεση και ο πίνακας. Γίνεται μία φορά: στη συνέχεια η πρόσβαση ανανεώνεται αυτόματα κάθε νύχτα.</target>
+            </trans-unit>
+            <trans-unit id="osYKEjU">
+                <source>description.guided_project_social_posts</source>
+                <target>Οι αναρτήσεις σας για τα δίκτυα: δημιουργήστε μια σειρά ή ετοιμάστε μία, ελέγξτε τα κείμενα και τα πολυμέσα της και έπειτα εγκρίνετε ή στείλτε την.</target>
+            </trans-unit>
+            <trans-unit id="eIR76HP">
+                <source>description.guided_project_social_series</source>
+                <target>Πολλά πρόχειρα μαζί, με σταθερό ρυθμό: επιλέξτε τον ρυθμό, από πού προέρχονται τα κείμενα και το πολυμέσο, και δημιουργήστε τα πρόχειρα προς έλεγχο.</target>
+            </trans-unit>
+            <trans-unit id="GjyFwm5">
+                <source>description.guided_project_social_share_buttons</source>
+                <target>Επιλέξτε τα δίκτυα που προτείνονται στους επισκέπτες σας, τη σειρά και την εμφάνισή τους</target>
+            </trans-unit>
+            <trans-unit id="vXJnSyN">
+                <source>description.guided_project_social_slots</source>
+                <target>Τοποθετήστε τις χρονοθυρίδες του ιστοτόπου σε μια εβδομάδα με τις οδηγίες τους, συνδέστε με αυτές τις σειρές, σημειώστε τις σημαντικές ημερομηνίες του έτους και ευθυγραμμίστε τα πρόχειρα όταν μετακινείται μια χρονοθυρίδα.</target>
+            </trans-unit>
+            <trans-unit id="ot1_rRx">
+                <source>description.guided_project_social_tiktok_connect</source>
+                <target>Το μέρος του πρακτορείου: η εφαρμογή TikTok, τα δύο κλειδιά της και η συγκατάθεση. Γίνεται μία φορά: στη συνέχεια η πρόσβαση ανανεώνεται αυτόματα κάθε νύχτα.</target>
+            </trans-unit>
+            <trans-unit id="IsHF91L">
+                <source>description.guided_project_social_youtube_connect</source>
+                <target>Το μέρος του πρακτορείου: ο πελάτης OAuth της Google με πρόσβαση στο YouTube και έπειτα η συγκατάθεση του καναλιού. Γίνεται μία φορά.</target>
+            </trans-unit>
+            <trans-unit id="0CvXFm7">
+                <source>description.guided_step_social_bluesky_connect</source>
+                <target>Κάντε κλικ στο «Σύνδεση» (ή στο «Επανασύνδεση») στο πλακίδιο «Bluesky» και εγκρίνετε την πρόσβαση στο Bluesky. Ο ιστότοπος αποθηκεύει μόνος του τη συνεδρία.</target>
+            </trans-unit>
+            <trans-unit id="opsSET4">
+                <source>description.guided_step_social_bluesky_handle</source>
+                <target>Προαιρετικά, στη διαμόρφωση: αναζητήστε «social-bluesky-handle» και βάλτε το αναγνωριστικό του λογαριασμού, για παράδειγμα exemple.bsky.social, ώστε η επόμενη σύνδεση να το προτείνει αμέσως. Αν μείνει κενό, ο λογαριασμός επιλέγεται στη σελίδα του Bluesky.</target>
+            </trans-unit>
+            <trans-unit id="pX_uYzK">
+                <source>description.guided_step_social_bluesky_outdated</source>
+                <target>Αν το πλακίδιο «Bluesky» επισημαίνει παλιές άδειες (το υπενθυμίζει και ένα email) ή αν ο ιστότοπος πρέπει να αναδημοσιεύει αναρτήσεις, άδεια που ζητείται μόνο σε νέα σύνδεση, επαναλάβετε το βήμα σύνδεσης με το «Επανασύνδεση».</target>
+            </trans-unit>
+            <trans-unit id="L8sqUEj">
+                <source>description.guided_step_social_calendar_drafts</source>
+                <target>Το «Πρόχειρα προς έγκριση» εμφανίζει όλες τις αναρτήσεις που έρχονται έως τις 5 του επόμενου μήνα, από όλες τις σειρές, ημέρα προς ημέρα: διαβάστε τις και εγκρίνετε τις επιλεγμένες ή όλες μαζί.</target>
+            </trans-unit>
+            <trans-unit id="6i891bK">
+                <source>description.guided_step_social_calendar_feed</source>
+                <target>Αναπτύξτε το «Εγγραφή από εφαρμογή ημερολογίου» και δημιουργήστε τη μυστική διεύθυνση: αν την επικολλήσετε στο Outlook, στο Evolution ή στο Ημερολόγιο Google, εμφανίζει εκεί τις προγραμματισμένες αναρτήσεις. Η ανανέωσή της καταργεί την παλιά. Πολλοί ιστότοποι κάνουν αναρτήσεις στους ίδιους λογαριασμούς; Επικολλήστε τις διευθύνσεις τους στο «Ημερολόγιο: κοινόχρηστοι ιστότοποι» ενός μόνο από αυτούς: το ημερολόγιο και η ροή του δείχνουν τότε τα πάντα.</target>
+            </trans-unit>
+            <trans-unit id="y3lKM_7">
+                <source>description.guided_step_social_calendar_move</source>
+                <target>Σύρετε μια ανάρτηση σε μια μελλοντική ώρα της εβδομάδας ή της ημέρας, ή σε μια μελλοντική ημέρα του μήνα, όπου διατηρεί την ώρα της: προγραμματίζεται εκεί, και η έγκρισή της δεν αλλάζει.</target>
+            </trans-unit>
+            <trans-unit id="H0wxayG">
+                <source>description.guided_step_social_calendar_networks</source>
+                <target>Ο πίνακας της ανάρτησης δείχνει επιλεγμένα τα συνδεδεμένα δίκτυα στα οποία θα σταλεί: επιλέξτε ή αποεπιλέξτε δίκτυα και πατήστε «Αποθήκευση δικτύων». Κάθε επιλεγμένο δίκτυο λαμβάνει το κείμενό του. Μόλις σταλεί κάπου, τα δίκτυά της μένουν όπως είναι.</target>
+            </trans-unit>
+            <trans-unit id="QikFj7G">
+                <source>description.guided_step_social_calendar_new</source>
+                <target>Το «Νέα ανάρτηση» ανοίγει μια ανάρτηση προς συγγραφή, προγραμματισμένη για το επόμενο τέταρτο της ώρας. Με διπλό κλικ σε μια μελλοντική ώρα της εβδομάδας ή της ημέρας, ή σε μια ημέρα του μήνα, ανοίγει απευθείας για εκείνη τη στιγμή.</target>
+            </trans-unit>
+            <trans-unit id="17dUjo3">
+                <source>description.guided_step_social_calendar_open</source>
+                <target>Η εβδομάδα των αναρτήσεων: όσες έχουν σταλεί και όλες όσες έρχονται, στην ημερομηνία και την ώρα τους, με κόκκινο όσες περιμένουν έγκριση και με πράσινο όσες έχουν εγκριθεί. Το «Ημέρα» δείχνει μία μόνο ημέρα και το «Μήνας» ολόκληρο τον μήνα. Κάντε κλικ στην ημερομηνία μιας ημέρας για να την ανοίξετε. Οι ώρες που εμφανίζονται ορίζονται στη διαμόρφωση.</target>
+            </trans-unit>
+            <trans-unit id="UA0SeWu">
+                <source>description.guided_step_social_calendar_panel</source>
+                <target>Κάντε κλικ σε μια ανάρτηση: από τον πίνακά της αλλάζετε την ημερομηνία και την ώρα της, την εγκρίνετε ή την επαναφέρετε σε πρόχειρο, εγκρίνετε μαζί όλη τη σειρά της ή την ανοίγετε για να διαβάσετε τις αναρτήσεις της δίπλα δίπλα, περνάτε στην προηγούμενη ή στην επόμενη ανάρτησή της με τα βέλη, αλλάζετε σειρά στα πολυμέσα της ή τα αφαιρείτε, κρατάτε κάποιο για ένα μόνο δίκτυο, τα μεγεθύνετε ή αναπαράγετε τα βίντεό της με ένα κλικ, προσθέτετε άλλα από τον ιστότοπο ή αποθέτοντας αρχεία, αλλάζετε το περιεχόμενό της, τη στέλνετε ξανά αμέσως σε ένα δίκτυο που την απέρριψε, δημιουργείτε αντίγραφό της για την επόμενη ημέρα ή τη διαγράφετε.</target>
+            </trans-unit>
+            <trans-unit id="DKossy4">
+                <source>description.guided_step_social_calendar_texts</source>
+                <target>Ο πίνακας δείχνει το κείμενο κάθε δικτύου: διορθώστε το επιτόπου και πατήστε «Αποθήκευση κειμένων». Ένα κείμενο που έχει ήδη αναρτηθεί μένει μόνο για ανάγνωση. Το «Πλήρης οθόνη» ανοίγει ολόκληρη την ανάρτηση, για το κοινό κείμενο ή την αναδιατύπωσή του.</target>
+            </trans-unit>
+            <trans-unit id="uqOW6UK">
+                <source>description.guided_step_social_comments_days</source>
+                <target>Στη διαμόρφωση, αναζητήστε «social-comments-alert-days» και ορίστε για πόσες ημέρες παρακολουθείται μια ανάρτηση. Με 0 δεν παρακολουθείται τίποτα.</target>
+            </trans-unit>
+            <trans-unit id="LxI8f0T">
+                <source>description.guided_step_social_comments_email</source>
+                <target>Κάθε τρεις ώρες, ο ιστότοπος διαβάζει τα σχόλια στο Bluesky, στο Instagram και στο YouTube και στέλνει στο «email-to» ένα μόνο email, που παραθέτει κάθε νέο σχόλιο με τη διεύθυνσή του, για να απαντήσετε ή να το διαγράψετε, και τη διεύθυνση της ανάρτησής του. Το LinkedIn και το Facebook ειδοποιούν ήδη από μόνα τους.</target>
+            </trans-unit>
+            <trans-unit id="hLyq6N2">
+                <source>description.guided_step_social_connections_open</source>
+                <target>Η οθόνη «Συνδέσεις», στο μενού «Κοινωνικά δίκτυα» της πλευρικής στήλης: κάθε δίκτυο έχει εκεί το πλακίδιό του, με την κατάστασή του, τους λογαριασμούς στους οποίους φτάνει (ανοίγουν στο δίκτυο με ένα κλικ) και το κουμπί του «Σύνδεση».</target>
+            </trans-unit>
+            <trans-unit id="Q2.88W1">
+                <source>description.guided_step_social_google_connect</source>
+                <target>Κάντε κλικ στο «Σύνδεση» στο πλακίδιο «Προφίλ επιχείρησης στο Google» και εγκρίνετε την πρόσβαση με τον λογαριασμό Google στον οποίο ανήκει το προφίλ. Ο ιστότοπος αποθηκεύει μόνος του το διακριτικό, τον λογαριασμό και το προφίλ.</target>
+            </trans-unit>
+            <trans-unit id="XzEU5fT">
+                <source>description.guided_step_social_google_credentials</source>
+                <target>Αναζητήστε «social-google-oauth-client-id» και «social-google-oauth-client-secret» στη λίστα και επικολλήστε τις δύο τιμές από την κονσόλα του Google Cloud. Το μυστικό εμφανίζεται μόνο με το κουμπί «Εμφάνιση ευαίσθητων δεδομένων». Το διακριτικό, ο λογαριασμός και το προφίλ συμπληρώνονται μόνα τους στο επόμενο βήμα.</target>
+            </trans-unit>
+            <trans-unit id="RJQ_vuA">
+                <source>description.guided_step_social_google_display</source>
+                <target>Στη σελίδα που θέλετε, προσθέστε το μπλοκ «Κριτικές Google»: ένα καρουζέλ με τις κριτικές που εμφανίζονται, τη μέση βαθμολογία τους και τον σύνδεσμο προς το προφίλ στο Google. Αν δεν υπάρχουν κριτικές, δεν εμφανίζεται. Το κουμπί «Απόκρυψη» της γραμμής του το αφαιρεί από τη σελίδα.</target>
+            </trans-unit>
+            <trans-unit id="a8hhPTh">
+                <source>description.guided_step_social_google_hide</source>
+                <target>Ο διακόπτης «Εμφανίζεται» της γραμμής αποκρύπτει την κριτική στον ιστότοπο ή την εμφανίζει ξανά με ένα κλικ. Μια κρυφή κριτική μένει κρυφή: η νυχτερινή εισαγωγή δεν τη δημοσιεύει ξανά. Το μπλοκ αναφέρει ότι οι κριτικές προέρχονται από το Google και παραπέμπει σε όλες τις υπόλοιπες.</target>
+            </trans-unit>
+            <trans-unit id="ae2tGGD">
+                <source>description.guided_step_social_google_posts</source>
+                <target>Το προφίλ στο Google προστίθεται στα δίκτυα μιας ανάρτησης, χωρίς ποτέ να επιλέγεται αυτόματα: επιλέξτε το στις αναρτήσεις που έχουν σημασία (ένα νέο, μια προσφορά, μια εκδήλωση), περίπου μία την εβδομάδα. Το κείμενο στέλνεται χωρίς σύνδεσμο, με ένα κουμπί «Μάθετε περισσότερα» που οδηγεί στη σελίδα.</target>
+            </trans-unit>
+            <trans-unit id="6xgYazB">
+                <source>description.guided_step_social_google_prerequisites</source>
+                <target>Αυτό το πρώτο μέρος γίνεται στην Google και διαρκεί 7 έως 10 εργάσιμες ημέρες: πρόσβαση στο Business Profile API και έπειτα δημοσίευση της εφαρμογής OAuth. Η διαδικασία βοήθειας «Εμφάνιση των κριτικών Google της επιχείρησής σας» δίνει τους συνδέσμους και την ακριβή σειρά. Επιστρέψτε εδώ μόλις δοθεί η πρόσβαση.</target>
+            </trans-unit>
+            <trans-unit id="cFM7OuY">
+                <source>description.guided_step_social_google_reply</source>
+                <target>Το κουμπί με το βέλος ανοίγει τη δημόσια απάντηση, που στέλνεται στο Google μόλις αποθηκευτεί. Το κείμενο και η βαθμολογία της κριτικής ανήκουν στον συντάκτη της: δεν μπορούν ούτε να τροποποιηθούν ούτε να διαγραφούν. Μια καταχρηστική κριτική αναφέρεται στην Google.</target>
+            </trans-unit>
+            <trans-unit id="pu1hp1o">
+                <source>description.guided_step_social_google_reviews</source>
+                <target>Όλες οι κριτικές του ιστοτόπου, από οποιαδήποτε πλατφόρμα. Οι κριτικές του Google έρχονται μόνες τους κάθε νύχτα: η λίστα μένει κενή μέχρι να εκτελεστεί ο πρώτος συγχρονισμός.</target>
+            </trans-unit>
+            <trans-unit id="r_RYin.">
+                <source>description.guided_step_social_google_sync</source>
+                <target>Οι κριτικές έρχονται μόνες τους κάθε νύχτα, καθώς η εργασία «c975l:social:reviews:sync» προγραμματίζεται από το bundle. Απομένει ένα προαιρετικό κλειδί, το «social-google-listing-url»: η δημόσια διεύθυνση του προφίλ, που περιλαμβάνεται στα δομημένα δεδομένα του ιστοτόπου.</target>
+            </trans-unit>
+            <trans-unit id="QOWDZgK">
+                <source>description.guided_step_social_instagram_connect</source>
+                <target>Κάντε κλικ στο «Σύνδεση» στο πλακίδιο «Instagram χωρίς Σελίδα», συνδεθείτε με τον λογαριασμό που κάνει τις αναρτήσεις και εγκρίνετε την πρόσβαση. Ο ιστότοπος αποθηκεύει μόνος του το διακριτικό και τον λογαριασμό, και στο εξής αναρτά εκεί.</target>
+            </trans-unit>
+            <trans-unit id="2ldAs97">
+                <source>description.guided_step_social_instagram_credentials</source>
+                <target>Αναζητήστε «social-instagram-app-id» και «social-instagram-app-secret» στη λίστα και επικολλήστε το αναγνωριστικό και το μυστικό κλειδί της εφαρμογής Instagram. Το μυστικό κλειδί εμφανίζεται μόνο με το κουμπί «Εμφάνιση ευαίσθητων δεδομένων». Το πλακίδιο «Instagram χωρίς Σελίδα» εμφανίζεται στις «Συνδέσεις» μόνο όταν συμπληρωθούν τα δύο κλειδιά. Το διακριτικό και ο λογαριασμός θα συμπληρωθούν στο επόμενο βήμα.</target>
+            </trans-unit>
+            <trans-unit id="sP4YKFK">
+                <source>description.guided_step_social_instagram_prerequisites</source>
+                <target>Αυτό το μέρος γίνεται στο developers.facebook.com, στην εφαρμογή Meta, στο «API setup with Instagram login»: προσθέστε τις άδειες instagram_business_basic, instagram_business_content_publish και instagram_business_manage_comments, δηλώστε ως URI ανακατεύθυνσης τη διεύθυνση του ιστοτόπου ακολουθούμενη από «/social/instagram/callback», προσκαλέστε τον λογαριασμό ως δοκιμαστή Instagram και αποδεχτείτε την πρόσκληση στις ρυθμίσεις «Εφαρμογές και ιστότοποι» του Instagram. Επιστρέψτε εδώ με το αναγνωριστικό και το μυστικό κλειδί της εφαρμογής Instagram.</target>
+            </trans-unit>
+            <trans-unit id="2BLT8wV">
+                <source>description.guided_step_social_linkedin_connect</source>
+                <target>Κάντε κλικ στο «Σύνδεση προφίλ» στο πλακίδιο «LinkedIn», ή στο «Σύνδεση Σελίδας» με εφαρμογή Σελίδας, και εγκρίνετε την πρόσβαση με τον αντίστοιχο λογαριασμό LinkedIn. Ο ιστότοπος αποθηκεύει μόνος του το διακριτικό, το μέλος και, αν χρειάζεται, τη Σελίδα, που επιλέγεται στην επόμενη οθόνη όταν ο λογαριασμός διαχειρίζεται πολλές.</target>
+            </trans-unit>
+            <trans-unit id="w.Eq8PT">
+                <source>description.guided_step_social_linkedin_credentials</source>
+                <target>Αναζητήστε «social-linkedin-client-id» και «social-linkedin-client-secret» στη λίστα και επικολλήστε τις δύο τιμές της εφαρμογής. Το μυστικό εμφανίζεται μόνο με το κουμπί «Εμφάνιση ευαίσθητων δεδομένων». Το διακριτικό και ο λογαριασμός συμπληρώνονται μόνα τους στο επόμενο βήμα.</target>
+            </trans-unit>
+            <trans-unit id="h8ze_vb">
+                <source>description.guided_step_social_linkedin_prerequisites</source>
+                <target>Αυτό το μέρος γίνεται στο linkedin.com/developers: δημιουργήστε μια εφαρμογή συνδεδεμένη με μια Σελίδα LinkedIn που διαχειρίζεστε, προσθέστε της τα προϊόντα «Share on LinkedIn» και «Sign In with LinkedIn using OpenID Connect» και δηλώστε ως διεύθυνση ανακατεύθυνσης τη διεύθυνση του ιστοτόπου ακολουθούμενη από «/social/linkedin/callback». Για αναρτήσεις σε Σελίδα και όχι σε προφίλ, δημιουργήστε ξεχωριστή εφαρμογή με μόνο το προϊόν «Community Management API», το οποίο παρέχει το LinkedIn αφού εξετάσει το αίτημα. Επιστρέψτε εδώ με το αναγνωριστικό και το μυστικό κλειδί της εφαρμογής.</target>
+            </trans-unit>
+            <trans-unit id="vgXH0gX">
+                <source>description.guided_step_social_links_display_label</source>
+                <target>Αν αποεπιλεγεί, το όνομα εξακολουθεί να διαβάζεται από τους αναγνώστες οθόνης: χάνεται από την οθόνη, ποτέ από την προσβασιμότητα.</target>
+            </trans-unit>
+            <trans-unit id="TOBz.H3">
+                <source>description.guided_step_social_links_edit</source>
+                <target>Δημιουργήστε τη λίστα αν δεν υπάρχει ακόμη, διαφορετικά ανοίξτε την: υπάρχει μόνο μία για όλο τον ιστότοπο.</target>
+            </trans-unit>
+            <trans-unit id="ajiJRR8">
+                <source>description.guided_step_social_links_entries</source>
+                <target>Μία γραμμή ανά δίκτυο: το εικονίδιό του, η διεύθυνση της σελίδας σας εκεί και μια ετικέτα, αν θέλετε να αντικαταστήσετε εκείνη του δικτύου. Σύρετε μια γραμμή από τη λαβή της για να αλλάξετε τη σειρά εμφάνισης.</target>
+            </trans-unit>
+            <trans-unit id="CbQbxws">
+                <source>description.guided_step_social_links_icon_style</source>
+                <target>Μόνο εικονίδιο, έγχρωμο σήμα στα χρώματα του δικτύου, δακτύλιος που γεμίζει όταν περνά ο δείκτης, ή μόνο κείμενο χωρίς εικονίδιο. Η προεπισκόπηση ακριβώς από κάτω δείχνει το αποτέλεσμα.</target>
+            </trans-unit>
+            <trans-unit id="XKnrijD">
+                <source>description.guided_step_social_links_intro</source>
+                <target>Προαιρετικά: μια γραμμή πάνω από τα εικονίδια, που προσκαλεί τους επισκέπτες να σας ακολουθήσουν. Αν μείνει κενή, δεν εμφανίζεται τίποτα.</target>
+            </trans-unit>
+            <trans-unit id="IiZiN6F">
+                <source>description.guided_step_social_links_open</source>
+                <target>Τα δίκτυά σας δεν είναι περιεχόμενο σελίδας: τα καταχωρίζετε μία φορά εδώ και ο ιστότοπος τα χρησιμοποιεί παντού.</target>
+            </trans-unit>
+            <trans-unit id="qTr5m1O">
+                <source>description.guided_step_social_links_place</source>
+                <target>Προσθέστε το μπλοκ «Κοινωνικά δίκτυα» σε μια σελίδα ή στο υποσέλιδο: εμφανίζει αυτή τη λίστα, όπου και αν βρίσκεται.</target>
+            </trans-unit>
+            <trans-unit id="a4QkcYj">
+                <source>description.guided_step_social_meta_connect</source>
+                <target>Κάντε κλικ στο «Σύνδεση» στο πλακίδιο «Facebook και Instagram» και εγκρίνετε την πρόσβαση με τον λογαριασμό Facebook που διαχειρίζεται τη Σελίδα, επιλέγοντας τη Σελίδα και τον λογαριασμό της στο Instagram στο «Επεξεργασία πρόσβασης». Αν ο λογαριασμός διαχειρίζεται πολλές Σελίδες, ο ιστότοπος ρωτά στη συνέχεια ποια να επιλεγεί. Αποθηκεύει μόνος του τη Σελίδα, το διακριτικό της και τον λογαριασμό Instagram, που εμφανίζονται έπειτα στο πλακίδιο με το όνομά τους.</target>
+            </trans-unit>
+            <trans-unit id="0xEpiaR">
+                <source>description.guided_step_social_meta_credentials</source>
+                <target>Αναζητήστε «social-meta-app-id» και «social-meta-app-secret» στη λίστα και επικολλήστε τις δύο τιμές της εφαρμογής. Το μυστικό εμφανίζεται μόνο με το κουμπί «Εμφάνιση ευαίσθητων δεδομένων». Το διακριτικό και ο λογαριασμός Instagram συμπληρώνονται μόνα τους στο επόμενο βήμα.</target>
+            </trans-unit>
+            <trans-unit id="JCFGCmV">
+                <source>description.guided_step_social_meta_prerequisites</source>
+                <target>Αυτό το μέρος γίνεται στο developers.facebook.com: δημιουργήστε μια εφαρμογή, προσθέστε τη σύνδεση μέσω Facebook με διεύθυνση ανακατεύθυνσης τη διεύθυνση του ιστοτόπου ακολουθούμενη από «/social/meta/callback», και αφήστε τη σε λειτουργία ανάπτυξης. Η Σελίδα πρέπει να είναι συνδεδεμένη με τον επαγγελματικό λογαριασμό Instagram. Επιστρέψτε εδώ με το αναγνωριστικό και το μυστικό κλειδί της εφαρμογής.</target>
+            </trans-unit>
+            <trans-unit id="r5uBYQS">
+                <source>description.guided_step_social_pinterest_board</source>
+                <target>Στην οθόνη που ανοίγει μετά την έγκριση πρόσβασης, κάντε κλικ στο «Επιλογή αυτού του πίνακα» κάτω από τον πίνακα όπου θα πηγαίνουν τα pin. Αν υπάρχει μόνο ένας δημόσιος πίνακας, επιλέγεται αυτόματα. Αν δεν υπάρχει δημόσιος πίνακας, δημιουργήστε πρώτα έναν στο Pinterest. Για να τον αλλάξετε αργότερα, το κουμπί «Επιλογή πίνακα Pinterest» του πλακιδίου σάς φέρνει ξανά εδώ.</target>
+            </trans-unit>
+            <trans-unit id="OBOzS8E">
+                <source>description.guided_step_social_pinterest_connect</source>
+                <target>Κάντε κλικ στο «Σύνδεση» στο πλακίδιο «Pinterest» και εγκρίνετε την πρόσβαση με τον επαγγελματικό λογαριασμό που αναρτά τα pin. Ο ιστότοπος αποθηκεύει μόνος του τα διακριτικά και τον λογαριασμό, και έπειτα χρησιμοποιεί τον πίνακα, αν υπάρχει μόνο ένας.</target>
+            </trans-unit>
+            <trans-unit id="R_0tjWV">
+                <source>description.guided_step_social_pinterest_credentials</source>
+                <target>Αναζητήστε «social-pinterest-client-id» και «social-pinterest-client-secret» στη λίστα και επικολλήστε το App ID και το App secret key. Το μυστικό εμφανίζεται μόνο με το κουμπί «Εμφάνιση ευαίσθητων δεδομένων». Τα διακριτικά, ο λογαριασμός και ο πίνακας συμπληρώνονται μόνα τους στα επόμενα βήματα.</target>
+            </trans-unit>
+            <trans-unit id="08tI43H">
+                <source>description.guided_step_social_pinterest_prerequisites</source>
+                <target>Αυτό το μέρος γίνεται στο developers.pinterest.com, με επαγγελματικό λογαριασμό Pinterest: δημιουργήστε μια εφαρμογή και δηλώστε ως διεύθυνση ανακατεύθυνσης τη διεύθυνση του ιστοτόπου ακολουθούμενη από «/social/pinterest/callback». Με τη δοκιμαστική πρόσβαση περνούν μόνο τα pin του λογαριασμού στον οποίο ανήκει η εφαρμογή, ορατά μόνο σε αυτόν. Η πρόσβαση Standard ζητείται στη συνέχεια με ένα βίντεο επίδειξης. Επιστρέψτε εδώ με το App ID και το App secret key.</target>
+            </trans-unit>
+            <trans-unit id="2_2asy8">
+                <source>description.guided_step_social_posts_approve</source>
+                <target>Πίσω στο ημερολόγιο, ανοίξτε ξανά την ανάρτηση: με το «Έγκριση», στον πίνακά της, προγραμματίζεται για την ορισμένη ημερομηνία και θα σταλεί από μόνη της, αντί να σταλεί αμέσως. Από το «Πρόχειρα προς έγκριση» εγκρίνετε πολλές μαζί. Για κάθε πρόχειρο λαμβάνετε υπενθύμιση με email κάθε πρωί, από δύο ημέρες πριν και μέχρι την έγκρισή του.</target>
+            </trans-unit>
+            <trans-unit id="cJ_J6x4">
+                <source>description.guided_step_social_posts_change_content</source>
+                <target>Για μια ανάρτηση που ετοιμάστηκε από τον ιστότοπο, το «Αλλαγή περιεχομένου» παίρνει άλλη φωτογραφία: τυχαία από την ίδια γκαλερί ή με επιλογή ανάμεσα σε όσες είναι ακόμη διαθέσιμες. Τα κείμενά της γράφονται ξανά για αυτήν.</target>
+            </trans-unit>
+            <trans-unit id="hq1t6co">
+                <source>description.guided_step_social_posts_edit</source>
+                <target>Κάντε κλικ σε μια ανάρτηση και έπειτα στο «Πλήρης οθόνη» στον πίνακά της: ένα κείμενο ανά δίκτυο, το καθένα έως το μήκος που δέχεται το δίκτυο, κάτω από τις φωτογραφίες ή το βίντεο που θα το συνοδεύουν.</target>
+            </trans-unit>
+            <trans-unit id="xXIWC.O">
+                <source>description.guided_step_social_posts_open</source>
+                <target>Κάθε ανάρτηση έχει τη θέση της στο ημερολόγιο, στην ημερομηνία και την ώρα της. Τα πρόχειρα, με κόκκινο, περιμένουν τον έλεγχο και έπειτα την έγκρισή σας.</target>
+            </trans-unit>
+            <trans-unit id="hc6ecvb">
+                <source>description.guided_step_social_posts_prepare</source>
+                <target>Το «Από διεύθυνση URL» ετοιμάζει ένα πρόχειρο για οποιαδήποτε σελίδα, αυτού του ιστοτόπου ή άλλου, με βάση τις ετικέτες Open Graph της, για την ημερομηνία που επιλέγετε.</target>
+            </trans-unit>
+            <trans-unit id="SvQRq5R">
+                <source>description.guided_step_social_posts_publish</source>
+                <target>Το «Δημοσίευση», στον πίνακα της ανάρτησης, τη στέλνει αμέσως σε κάθε δίκτυο που δεν την έχει λάβει ακόμη. Ένα δίκτυο που την απορρίπτει κρατά το μήνυμα σφάλματος, και το «Δημοσίευση» δοκιμάζει ξανά.</target>
+            </trans-unit>
+            <trans-unit id="QWFdKJe">
+                <source>description.guided_step_social_posts_series</source>
+                <target>Ετοιμάζει πολλά πρόχειρα μαζί, κάθε ημέρα, εβδομάδα ή μήνα: το ίδιο κείμενο, κείμενα που γράφει η τεχνητή νοημοσύνη με βάση μια οδηγία, ή τα επόμενα περιεχόμενα του ιστοτόπου. Έπειτα ελέγχονται και εγκρίνονται, ένα ένα ή όλα μαζί.</target>
+            </trans-unit>
+            <trans-unit id="6zlzogz">
+                <source>description.guided_step_social_posts_youtube_options</source>
+                <target>Το YouTube ρωτά για κάθε βίντεο αν προορίζεται για παιδιά. Στην οθόνη μιας ανάρτησης που στέλνεται στο YouTube, το μπλοκ «Επιλογές YouTube» ακολουθεί τη ρύθμιση του ιστοτόπου, εκτός αν δοθεί εδώ άλλη απάντηση: έτσι, ένα παιδικό κανάλι μπορεί να απευθυνθεί στους γονείς σε ένα βίντεο. Ένα βίντεο που απευθύνεται σε παιδιά παραμένει «προορίζεται για παιδιά».</target>
+            </trans-unit>
+            <trans-unit id="OFmbv9e">
+                <source>description.guided_step_social_series_approve_picked</source>
+                <target>Όλα τα πρόχειρα είναι αρχικά επιλεγμένα: αποεπιλέξτε όσα θέλετε να μείνουν πρόχειρα, και το «Έγκριση επιλεγμένων» εγκρίνει τα υπόλοιπα μαζί, το καθένα για τη δική του στιγμή. Το «Επιλογή όλων» τα επιλέγει ή τα αποεπιλέγει όλα.</target>
+            </trans-unit>
+            <trans-unit id="hdT6lTG">
+                <source>description.guided_step_social_series_delete</source>
+                <target>Το «Διαγραφή σειράς», στο επάνω μέρος της σελίδας της, ακυρώνει τις αναρτήσεις που δεν έχουν σταλεί ακόμη και κρατά όσες έχουν σταλεί, εκτός σειράς, μετά από επιβεβαίωση.</target>
+            </trans-unit>
+            <trans-unit id="T.dB46C">
+                <source>description.guided_step_social_series_ended</source>
+                <target>Μια σειρά που τελείωσε φεύγει από τη λίστα των σειρών σε εξέλιξη: το «Ολοκληρωμένες σειρές», συμπτυγμένο στη σελίδα μιας σειράς, την κρατά με την ημερομηνία λήξης της, για να τη διαβάσετε ξανά, να την παρατείνετε ή να τη διαγράψετε.</target>
+            </trans-unit>
+            <trans-unit id="Sr07Dp3">
+                <source>description.guided_step_social_series_frequency</source>
+                <target>Ένα πρόχειρο κάθε N ημέρες (1 κάθε ημέρα, 2 κάθε δεύτερη ημέρα, 7 κάθε εβδομάδα), ορισμένες ημέρες της εβδομάδας ή κάθε μήνα, από τη στιγμή που επιλέγετε.</target>
+            </trans-unit>
+            <trans-unit id="lAe7DDv">
+                <source>description.guided_step_social_series_generate</source>
+                <target>Τα πρόχειρα δημιουργούνται και το ημερολόγιο ανοίγει στο πρώτο: διαβάστε τα και εγκρίνετέ τα ένα ένα, ή όλα μαζί με το «Έγκριση σειράς» στον πίνακα οποιουδήποτε από αυτά.</target>
+            </trans-unit>
+            <trans-unit id="3sBXLnS">
+                <source>description.guided_step_social_series_mode</source>
+                <target>Το ίδιο κείμενο για όλες, κείμενα που γράφει η τεχνητή νοημοσύνη με βάση μια οδηγία, ή τα επόμενα περιεχόμενα του ιστοτόπου, το καθένα με το δικό του κείμενο.</target>
+            </trans-unit>
+            <trans-unit id="9.bO7zc">
+                <source>description.guided_step_social_series_open</source>
+                <target>Η οθόνη της σειράς, που ανοίγει και από το ημερολόγιο με το «Δημιουργία σειράς»: πόσα πρόχειρα, από πότε, σε ποια δίκτυα.</target>
+            </trans-unit>
+            <trans-unit id="bP6r1Lp">
+                <source>description.guided_step_social_series_open_panel</source>
+                <target>Κάντε κλικ στην εικόνα ή στον τίτλο μιας ανάρτησης: ο πίνακας του ημερολογίου ανοίγει στη σελίδα της σειράς, τα βέλη του οδηγούν στην προηγούμενη ή στην επόμενη ανάρτηση, και το «Έγκριση» ανοίγει αμέσως το επόμενο πρόχειρο προς έλεγχο. Ό,τι αλλάζει εκεί φαίνεται αμέσως στην κάρτα της ανάρτησης.</target>
+            </trans-unit>
+            <trans-unit id="YQtvut9">
+                <source>description.guided_step_social_series_prolong</source>
+                <target>Ένα email σάς ειδοποιεί όταν η σειρά πλησιάζει στο τέλος της. Το «Παράταση σειράς», στο επάνω μέρος της σελίδας της («Προβολή σειράς» στον πίνακα μιας από τις αναρτήσεις της) ή στην οθόνη μιας ανάρτησης, δημιουργεί άλλες τόσες στη συνέχεια, με τον ίδιο ρυθμό. Για μια σειρά που έχει τελειώσει εδώ και καιρό, ξεκινά από σήμερα, ποτέ στο παρελθόν.</target>
+            </trans-unit>
+            <trans-unit id="1LrVmDy">
+                <source>description.guided_step_social_series_review</source>
+                <target>Το «Σειρές», στο επάνω μέρος του ημερολογίου, ή το «Προβολή σειράς», στον πίνακα μιας από τις αναρτήσεις της, δείχνει δίπλα δίπλα όλες τις αναρτήσεις της που έρχονται: εγκρίνετέ τες μία μία, επιλέξτε ή αποεπιλέξτε ένα δίκτυο στο σήμα του, αναπαράγετε ένα βίντεο με ένα κλικ. Μια ανάρτηση χωρίς εικόνα το επισημαίνει. Τα φίλτρα χωρίζουν όσες περιμένουν έγκριση από όσες έχουν εγκριθεί.</target>
+            </trans-unit>
+            <trans-unit id="i3T88kV">
+                <source>description.guided_step_social_share_buttons_anchor</source>
+                <target>Προαιρετικά: ένα σύντομο αναγνωριστικό («koinopoiisi»), ώστε ένα στοιχείο μενού να οδηγεί απευθείας στη λωρίδα. Χωρίς άγκυρα, φτάνει κανείς σε αυτήν με κύλιση της σελίδας.</target>
+            </trans-unit>
+            <trans-unit id="qRGp6fm">
+                <source>description.guided_step_social_share_buttons_check</source>
+                <target>Ανοίξτε οποιαδήποτε δημοσιευμένη σελίδα: τα κουμπιά βρίσκονται εκεί, με την εμφάνιση που μόλις τους δώσατε. Όταν ο δείκτης περνά πάνω από τη λωρίδα, ένα κουμπί σάς φέρνει απευθείας εδώ.</target>
+            </trans-unit>
+            <trans-unit id="XoOi0Jd">
+                <source>description.guided_step_social_share_buttons_display_intro</source>
+                <target>Η γραμμή «κοινοποιήστε αυτή τη σελίδα» πάνω από τα κουμπιά: το κείμενό της είναι εκείνο του ιστοτόπου, εδώ ρυθμίζεται μόνο η εμφάνισή της.</target>
+            </trans-unit>
+            <trans-unit id="dcxhtln">
+                <source>description.guided_step_social_share_buttons_edit</source>
+                <target>Δημιουργήστε τα αν δεν υπάρχουν ακόμη, διαφορετικά ανοίξτε τα: υπάρχει μόνο ένα σύνολο για όλο τον ιστότοπο.</target>
+            </trans-unit>
+            <trans-unit id="k0_UuQi">
+                <source>description.guided_step_social_share_buttons_fill</source>
+                <target>Η προεπισκόπηση ακριβώς από κάτω ενημερώνεται σε κάθε αλλαγή, πριν ακόμη από την αποθήκευση.</target>
+            </trans-unit>
+            <trans-unit id="XwJ3XNI">
+                <source>description.guided_step_social_share_buttons_networks</source>
+                <target>Επιλέξτε όσα θέλετε και σύρετέ τα: η σειρά της λίστας είναι η σειρά εμφάνισης.</target>
+            </trans-unit>
+            <trans-unit id="LxtX23p">
+                <source>description.guided_step_social_share_buttons_open</source>
+                <target>Τα κουμπιά κοινοποίησης εμφανίζονται στις σελίδες σας: εδώ ρυθμίζετε ποια θα είναι και πώς θα φαίνονται. Αν μια προειδοποίηση αναφέρει ότι είναι απενεργοποιημένα, ενεργοποιήστε τα πρώτα ξανά.</target>
+            </trans-unit>
+            <trans-unit id="bRoisnG">
+                <source>description.guided_step_social_share_buttons_shape</source>
+                <target>Φαρδύ, τετράγωνο ή στρογγυλό κουμπί: είναι ο χώρος που πιάνουν τα κουμπιά κάτω από τις σελίδες σας.</target>
+            </trans-unit>
+            <trans-unit id="w9By57C">
+                <source>description.guided_step_social_slots_highlights</source>
+                <target>Αναπτύξτε το «Σημαντικές ημερομηνίες» και κάντε κλικ στο «Προσθήκη σημαντικής ημερομηνίας». Είναι μια ημερομηνία που μετράει, μία φορά ή κάθε χρόνο, μαζί με το τι πρέπει να αναρτηθεί: το πλάνο των επόμενων ημερών την επισημαίνει όσο δεν έχει ανάρτηση.</target>
+            </trans-unit>
+            <trans-unit id="H2E3UgN">
+                <source>description.guided_step_social_slots_instructions</source>
+                <target>Η οδηγία λέει τι αναρτάται στη χρονοθυρίδα, από πού προέρχεται το περιεχόμενο και πώς φτιάχνεται: αυτήν ξαναδιαβάζετε πριν προγραμματίσετε τον μήνα.</target>
+            </trans-unit>
+            <trans-unit id="Yaw_48M">
+                <source>description.guided_step_social_slots_new</source>
+                <target>Κάντε κλικ στο «Νέα χρονοθυρίδα» και δώστε της όνομα, συχνότητα (κάθε εβδομάδα, κάθε δεύτερη εβδομάδα, μία φορά τον μήνα κατά σειρά ή σε σταθερή ημερομηνία) και ώρα, ανά τέταρτο.</target>
+            </trans-unit>
+            <trans-unit id="sJEZ3fW">
+                <source>description.guided_step_social_slots_open</source>
+                <target>Κάθε χρονοθυρίδα βρίσκεται κάτω από την ημέρα της, στην ώρα της. Αν συμπίπτει στο ίδιο λεπτό με άλλη, επισημαίνεται με κόκκινο.</target>
+            </trans-unit>
+            <trans-unit id="lzMAB3p">
+                <source>description.guided_step_social_slots_relay</source>
+                <target>Αφού μετακινήσετε μια χρονοθυρίδα, το «Ευθυγράμμιση προχείρων» επαναφέρει τα επόμενα πρόχειρα της σειράς στις χρονοθυρίδες της. Μια εγκεκριμένη ανάρτηση δεν μετακινείται.</target>
+            </trans-unit>
+            <trans-unit id="uUlopHU">
+                <source>description.guided_step_social_slots_series</source>
+                <target>Μια σειρά συνδεδεμένη με τις χρονοθυρίδες της παρατείνεται πάνω σε αυτές. Για ένα αρχείο που εισάγεται, δώστε καλύτερα ένα κλειδί στη χρονοθυρίδα: το αρχείο την αναφέρει με αυτό, μαζί με την ημερομηνία μόνο.</target>
+            </trans-unit>
+            <trans-unit id="UmUOu7_">
+                <source>description.guided_step_social_tiktok_connect</source>
+                <target>Κάντε κλικ στο «Σύνδεση» στο πλακίδιο «TikTok» και εγκρίνετε την πρόσβαση με τον λογαριασμό που κάνει τις αναρτήσεις. Ο ιστότοπος αποθηκεύει μόνος του τα διακριτικά και το όνομα του λογαριασμού.</target>
+            </trans-unit>
+            <trans-unit id="X4u3z5G">
+                <source>description.guided_step_social_tiktok_credentials</source>
+                <target>Αναζητήστε «social-tiktok-client-key» και «social-tiktok-client-secret» στη λίστα και επικολλήστε το Client key και το Client secret, εκείνα του sandbox όσο η εφαρμογή δεν έχει ελεγχθεί. Το μυστικό εμφανίζεται μόνο με το κουμπί «Εμφάνιση ευαίσθητων δεδομένων». Τα διακριτικά και ο λογαριασμός συμπληρώνονται μόνα τους στο επόμενο βήμα.</target>
+            </trans-unit>
+            <trans-unit id="0Gnq4vD">
+                <source>description.guided_step_social_tiktok_options</source>
+                <target>Το TikTok ζητά τις επιλογές του για κάθε ανάρτηση χωριστά: στην οθόνη μιας ανάρτησης που στέλνεται στο TikTok, το μπλοκ «Επιλογές TikTok» δείχνει τον λογαριασμό, ποιος μπορεί να δει το βίντεο, τις επιτρεπόμενες αλληλεπιδράσεις, τη γνωστοποίηση εμπορικού περιεχομένου και τη συγκατάθεση. Χωρίς αυτά, η ανάρτηση δεν εγκρίνεται. Το βίντεο πρέπει να παρέχεται από τομέα επαληθευμένο στην εφαρμογή.</target>
+            </trans-unit>
+            <trans-unit id="253geAg">
+                <source>description.guided_step_social_tiktok_prerequisites</source>
+                <target>Αυτό το μέρος γίνεται στο developers.tiktok.com: δημιουργήστε μια εφαρμογή με τα προϊόντα Login Kit και Content Posting API (με ενεργή την απευθείας δημοσίευση), δηλώστε ως διεύθυνση ανακατεύθυνσης τη διεύθυνση του ιστοτόπου ακολουθούμενη από «/social/tiktok/callback» και επαληθεύστε τον τομέα του ιστοτόπου, από όπου το TikTok παίρνει τα βίντεο. Όσο το TikTok δεν έχει ελέγξει την εφαρμογή, όλα γίνονται στο sandbox της: ο λογαριασμός που κάνει τις αναρτήσεις προστίθεται εκεί ως δοκιμαστικός χρήστης, ορίζεται ως ιδιωτικός, και τα βίντεό του μένουν ιδιωτικά. Επιστρέψτε εδώ με το κλειδί και το μυστικό.</target>
+            </trans-unit>
+            <trans-unit id="2LBFP3E">
+                <source>description.guided_step_social_youtube_connect</source>
+                <target>Κάντε κλικ στο «Σύνδεση» στο πλακίδιο «YouTube», επιλέξτε τον λογαριασμό στον οποίο ανήκει το κανάλι (ένα κανάλι επωνυμίας επιλέγεται στη λίστα της Google) και εγκρίνετε την πρόσβαση. Το πλακίδιο εμφανίζει έπειτα το όνομα του καναλιού: ελέγξτε ότι είναι το σωστό.</target>
+            </trans-unit>
+            <trans-unit id="WMePrm1">
+                <source>description.guided_step_social_youtube_credentials</source>
+                <target>Αν δεν έχει ήδη γίνει για το προφίλ στο Google, επικολλήστε τις δύο τιμές του πελάτη στα «social-google-oauth-client-id» και «social-google-oauth-client-secret». Επιλέξτε το «social-youtube-made-for-kids» για ένα παιδικό κανάλι. Το διακριτικό και το κανάλι συμπληρώνονται μόνα τους στο επόμενο βήμα.</target>
+            </trans-unit>
+            <trans-unit id="7jaXTbn">
+                <source>description.guided_step_social_youtube_prerequisites</source>
+                <target>Αυτό το μέρος γίνεται στο console.cloud.google.com, στο έργο του πελάτη OAuth της Google (εκείνο του προφίλ στο Google ή ένα νέο): ενεργοποιήστε το «YouTube Data API v3», προσθέστε τα scopes youtube.upload, youtube.readonly και youtube.force-ssl στην οθόνη συγκατάθεσης και περάστε τη «Σε παραγωγή», και έπειτα δηλώστε στον πελάτη OAuth τη διεύθυνση του ιστοτόπου ακολουθούμενη από «/social/youtube/callback».</target>
+            </trans-unit>
+            <trans-unit id="yuPeBS_">
+                <source>description.social_drafts_due</source>
+                <target>Ένα πρόχειρο δεν στέλνεται: εγκρίνετέ το πριν από την ώρα του. Το πρώτο: «%title%», %time%.</target>
+            </trans-unit>
+            <trans-unit id="SPQyqak">
+                <source>email.social_bluesky_reminder_body</source>
+                <target>Το Bluesky ζητά πλέον άδειες που δεν έχει λάβει η σύνδεση του ιστοτόπου (για παράδειγμα, την αποστολή βίντεο): οι αναρτήσεις που τις χρειάζονται απορρίπτονται εκεί. Κάντε κλικ στο «Επανασύνδεση» στο πλακίδιο Bluesky στις «Συνδέσεις» και αποδεχτείτε τη νέα συγκατάθεση:</target>
+            </trans-unit>
+            <trans-unit id="StIQtBJ">
+                <source>email.social_bluesky_reminder_subject</source>
+                <target>Συνδέστε ξανά το Bluesky</target>
+            </trans-unit>
+            <trans-unit id="08Si0qd">
+                <source>email.social_comments_body</source>
+                <target>Νέα σχόλια περιμένουν απάντηση. Η διεύθυνση ενός σχολίου το ανοίγει, για να απαντήσετε ή να το διαγράψετε, και το κουμπί ανοίγει την ανάρτησή του:</target>
+            </trans-unit>
+            <trans-unit id="eJCBQmL">
+                <source>email.social_comments_quote</source>
+                <target>«%text%»</target>
+            </trans-unit>
+            <trans-unit id="9p8rLGp">
+                <source>email.social_comments_subject</source>
+                <target>Νέα σχόλια στις αναρτήσεις σας: %count%</target>
+            </trans-unit>
+            <trans-unit id="D.UQAAl">
+                <source>email.social_comments_unread</source>
+                <target>Το κείμενο δεν διαβάστηκε: συνδέστε ξανά αυτό το δίκτυο στις «Συνδέσεις», ώστε να παρατίθεται εδώ:</target>
+            </trans-unit>
+            <trans-unit id="h2bpfmG">
+                <source>email.social_drafts_reminder_body</source>
+                <target>Αυτές οι αναρτήσεις είναι προγραμματισμένες έως μεθαύριο, αλλά περιμένουν ακόμη την έγκρισή σας στα δίκτυα που αναφέρονται: ένα πρόχειρο δεν στέλνεται ποτέ. Ο σύνδεσμος της καθεμιάς ανοίγει τον πίνακά της στο ημερολόγιο:</target>
+            </trans-unit>
+            <trans-unit id="V15sv54">
+                <source>email.social_drafts_reminder_subject</source>
+                <target>Πρόχειρες αναρτήσεις προς έγκριση έως μεθαύριο: %count%</target>
+            </trans-unit>
+            <trans-unit id="jdGTNCS">
+                <source>email.social_instagram_refresh_failed_body</source>
+                <target>Το Instagram αρνήθηκε να ανανεώσει την πρόσβαση του ιστοτόπου (%error%). Μόλις λήξει το διακριτικό, τίποτα δεν θα στέλνεται πια εκεί, μέχρι να συνδεθεί ξανά ο λογαριασμός από τις «Συνδέσεις»:</target>
+            </trans-unit>
+            <trans-unit id="2Eb1h7d">
+                <source>email.social_instagram_refresh_failed_subject</source>
+                <target>Συνδέστε ξανά το Instagram</target>
+            </trans-unit>
+            <trans-unit id="fcDzyeM">
+                <source>email.social_linkedin_reminder_body</source>
+                <target>Η πρόσβαση του ιστοτόπου στο LinkedIn λήγει στις %date%. Μετά την ημερομηνία αυτή, τίποτα δεν στέλνεται πια εκεί. Στο πλακίδιο LinkedIn στις «Συνδέσεις», κάντε κλικ στο «Σύνδεση προφίλ» ή στο «Σύνδεση Σελίδας», ανάλογα με τον λογαριασμό στον οποίο κάνει αναρτήσεις ο ιστότοπος:</target>
+            </trans-unit>
+            <trans-unit id="D5AHhy9">
+                <source>email.social_linkedin_reminder_subject</source>
+                <target>Συνδέστε ξανά το LinkedIn πριν από τις %date%</target>
+            </trans-unit>
+            <trans-unit id="qmfkMYq">
+                <source>email.social_pinterest_refresh_failed_body</source>
+                <target>Το Pinterest αρνήθηκε να ανανεώσει την πρόσβαση του ιστοτόπου (%error%). Κανένα pin δεν αναρτάται μέχρι να συνδεθεί ξανά ο λογαριασμός από τις «Συνδέσεις»:</target>
+            </trans-unit>
+            <trans-unit id="Z4dMkeM">
+                <source>email.social_pinterest_refresh_failed_subject</source>
+                <target>Συνδέστε ξανά το Pinterest</target>
+            </trans-unit>
+            <trans-unit id="Zcn3ppA">
+                <source>email.social_post_comment_failed</source>
+                <target>η ανάρτηση στάλθηκε, αλλά το πρώτο της σχόλιο απορρίφθηκε (%error%): μόνο το σχόλιο θα σταλεί ξανά</target>
+            </trans-unit>
+            <trans-unit id="nVJ6Jbx">
+                <source>email.social_post_failed_body</source>
+                <target>Ένα δίκτυο απέρριψε αυτές τις αναρτήσεις την ώρα της αποστολής τους. Ανοίξτε τον σύνδεσμο για να δείτε την αιτία και να στείλετε ξανά την ανάρτηση, ή να τη διορθώσετε πρώτα:</target>
+            </trans-unit>
+            <trans-unit id="fKPJ625">
+                <source>email.social_post_failed_subject</source>
+                <target>Αναρτήσεις που απορρίφθηκαν από ένα δίκτυο: %count%</target>
+            </trans-unit>
+            <trans-unit id="cEP13_X">
+                <source>email.social_post_reshare_failed</source>
+                <target>η ανάρτηση στάλθηκε, αλλά η αναδημοσίευσή της στο προφίλ σας απορρίφθηκε (%error%): μόνο η αναδημοσίευση θα σταλεί ξανά</target>
+            </trans-unit>
+            <trans-unit id="VNA_ep4">
+                <source>email.social_post_story_failed</source>
+                <target>η ανάρτηση στάλθηκε, αλλά το story της απορρίφθηκε (%error%): μόνο το story θα σταλεί ξανά</target>
+            </trans-unit>
+            <trans-unit id="fFRxt4W">
+                <source>email.social_series_ending_body</source>
+                <target>Αυτές οι σειρές φτάνουν στην τελευταία τους ανάρτηση. Ο σύνδεσμος της καθεμιάς ανοίγει τη σελίδα της, όπου το «Παράταση σειράς» συνεχίζει με τις ίδιες ρυθμίσεις:</target>
+            </trans-unit>
+            <trans-unit id="cV8_CqX">
+                <source>email.social_series_ending_import</source>
+                <target>πρόχειρα από εισαγωγή: ετοιμάστε τα επόμενα</target>
+            </trans-unit>
+            <trans-unit id="KWHHNzs">
+                <source>email.social_series_ending_subject</source>
+                <target>Σειρές αναρτήσεων που τελειώνουν σύντομα: %count%</target>
+            </trans-unit>
+            <trans-unit id="Coi_ugY">
+                <source>email.social_tiktok_refresh_failed_body</source>
+                <target>Το TikTok αρνήθηκε να ανανεώσει την πρόσβαση του ιστοτόπου (%error%). Τίποτα δεν αναρτάται στο TikTok μέχρι να συνδεθεί ξανά ο λογαριασμός από τις «Συνδέσεις»:</target>
+            </trans-unit>
+            <trans-unit id="9z3Zlp2">
+                <source>email.social_tiktok_refresh_failed_subject</source>
+                <target>Συνδέστε ξανά το TikTok</target>
+            </trans-unit>
+            <trans-unit id="0h0NDdA">
+                <source>flash.bluesky_connected</source>
+                <target>Ο λογαριασμός Bluesky συνδέθηκε.</target>
+            </trans-unit>
+            <trans-unit id="10Bz8lS">
+                <source>flash.bluesky_refused</source>
+                <target>Η σύνδεση με το Bluesky διακόπηκε: ξεκινήστε τη ξανά από τον πίνακα ελέγχου.</target>
+            </trans-unit>
+            <trans-unit id="JaWFl_W">
+                <source>flash.bluesky_unreachable</source>
+                <target>Δεν ήταν δυνατή η επικοινωνία με τους διακομιστές του Bluesky: δοκιμάστε ξανά αργότερα.</target>
+            </trans-unit>
+            <trans-unit id="4_w_WZC">
+                <source>flash.bluesky_wrong_host</source>
+                <target>Το Bluesky μπορεί να συνδεθεί μόνο από το %url%, τη διεύθυνση με την οποία γνωρίζει τον ιστότοπο.</target>
+            </trans-unit>
+            <trans-unit id="AUZjEja">
+                <source>flash.instagram_connected</source>
+                <target>Το Instagram συνδέθηκε με τον λογαριασμό %name%.</target>
+            </trans-unit>
+            <trans-unit id="8TQgf3S">
+                <source>flash.instagram_not_configured</source>
+                <target>Συμπληρώστε πρώτα το αναγνωριστικό και το μυστικό κλειδί της εφαρμογής σας Instagram στη διαμόρφωση.</target>
+            </trans-unit>
+            <trans-unit id="Pcga9Dd">
+                <source>flash.instagram_refused</source>
+                <target>Η σύνδεση με το Instagram απορρίφθηκε ή διακόπηκε.</target>
+            </trans-unit>
+            <trans-unit id="ZAt717E">
+                <source>flash.linkedin_connected</source>
+                <target>Συνδέθηκε το προφίλ LinkedIn: %name%. Ισχύει έως τις %date%.</target>
+            </trans-unit>
+            <trans-unit id="JwEE9Ar">
+                <source>flash.linkedin_no_page</source>
+                <target>Ο λογαριασμός LinkedIn «%name%» δεν διαχειρίζεται καμία Σελίδα: δεν άλλαξε τίποτα.</target>
+            </trans-unit>
+            <trans-unit id="r5XMty8">
+                <source>flash.linkedin_not_configured</source>
+                <target>Συμπληρώστε πρώτα το αναγνωριστικό και το μυστικό της εφαρμογής σας LinkedIn στη διαμόρφωση.</target>
+            </trans-unit>
+            <trans-unit id="O5Ratfy">
+                <source>flash.linkedin_page_connected</source>
+                <target>Συνδέθηκε η Σελίδα LinkedIn: %name%. Ισχύει έως τις %date%.</target>
+            </trans-unit>
+            <trans-unit id="8bBT9e3">
+                <source>flash.linkedin_page_invalid</source>
+                <target>Δεν ήταν δυνατή η αποθήκευση αυτής της επιλογής: φορτώστε ξανά τη σελίδα και επιλέξτε πάλι.</target>
+            </trans-unit>
+            <trans-unit id="kYVRLNI">
+                <source>flash.linkedin_refused</source>
+                <target>Η σύνδεση με το LinkedIn απορρίφθηκε ή διακόπηκε.</target>
+            </trans-unit>
+            <trans-unit id="yx.oG_O">
+                <source>flash.linkedin_wrong_app</source>
+                <target>Η εφαρμογή LinkedIn που έχει οριστεί δεν επιτρέπει αυτόν τον τύπο σύνδεσης: χρησιμοποιήστε το άλλο κουμπί ή την εφαρμογή που προορίζεται για αυτό.</target>
+            </trans-unit>
+            <trans-unit id="iOFL8AK">
+                <source>flash.meta_connected</source>
+                <target>Η Σελίδα Facebook και ο λογαριασμός Instagram συνδέθηκαν.</target>
+            </trans-unit>
+            <trans-unit id="YHOn7V4">
+                <source>flash.meta_connected_without_instagram</source>
+                <target>Η Σελίδα Facebook συνδέθηκε. Κανένας επαγγελματικός λογαριασμός Instagram δεν είναι συνδεδεμένος με αυτή τη Σελίδα.</target>
+            </trans-unit>
+            <trans-unit id="im1osly">
+                <source>flash.meta_not_configured</source>
+                <target>Συμπληρώστε πρώτα το αναγνωριστικό και το μυστικό κλειδί της εφαρμογής σας Meta στη διαμόρφωση.</target>
+            </trans-unit>
+            <trans-unit id="VUEJdjL">
+                <source>flash.meta_page_invalid</source>
+                <target>Δεν ήταν δυνατή η αποθήκευση αυτής της επιλογής: φορτώστε ξανά τη σελίδα και επιλέξτε πάλι.</target>
+            </trans-unit>
+            <trans-unit id="XAjNZmW">
+                <source>flash.meta_refused</source>
+                <target>Η σύνδεση με το Meta απορρίφθηκε ή διακόπηκε.</target>
+            </trans-unit>
+            <trans-unit id="UFJQCAs">
+                <source>flash.pinterest_board_invalid</source>
+                <target>Δεν ήταν δυνατή η επιλογή αυτού του πίνακα: φορτώστε ξανά τη σελίδα και δοκιμάστε πάλι.</target>
+            </trans-unit>
+            <trans-unit id="MMzQZm4">
+                <source>flash.pinterest_board_picked</source>
+                <target>Τα pin θα πηγαίνουν στον πίνακα «%name%».</target>
+            </trans-unit>
+            <trans-unit id="jiRwSLU">
+                <source>flash.pinterest_connected</source>
+                <target>Το Pinterest συνδέθηκε με τον λογαριασμό %name%.</target>
+            </trans-unit>
+            <trans-unit id="R3wxs8E">
+                <source>flash.pinterest_no_board</source>
+                <target>Αυτός ο λογαριασμός Pinterest δεν έχει κανέναν δημόσιο πίνακα: δημιουργήστε έναν στο Pinterest και έπειτα επιλέξτε τον εδώ.</target>
+            </trans-unit>
+            <trans-unit id="aKOIwUl">
+                <source>flash.pinterest_not_configured</source>
+                <target>Συμπληρώστε πρώτα το αναγνωριστικό και το μυστικό της εφαρμογής σας Pinterest στη διαμόρφωση.</target>
+            </trans-unit>
+            <trans-unit id="SEFk2aH">
+                <source>flash.pinterest_refused</source>
+                <target>Η σύνδεση με το Pinterest απορρίφθηκε ή διακόπηκε.</target>
+            </trans-unit>
+            <trans-unit id="sgZ4.jB">
+                <source>flash.social_calendar_feed_created</source>
+                <target>Δημιουργήθηκε νέα διεύθυνση συνδρομής: η παλιά δεν λειτουργεί πια.</target>
+            </trans-unit>
+            <trans-unit id="iZFVnLR">
+                <source>flash.social_content_changed</source>
+                <target>Η ανάρτηση συνδέθηκε με άλλο περιεχόμενο και το παλιό είναι ξανά διαθέσιμο.</target>
+            </trans-unit>
+            <trans-unit id="XKmpGCm">
+                <source>flash.social_content_unchanged</source>
+                <target>Δεν υπάρχει άλλο διαθέσιμο περιεχόμενο: η ανάρτηση κρατά το δικό της.</target>
+            </trans-unit>
+            <trans-unit id="j31Wjl1">
+                <source>flash.social_highlight_deleted</source>
+                <target>Η σημαντική ημερομηνία διαγράφηκε.</target>
+            </trans-unit>
+            <trans-unit id="dGPaQBa">
+                <source>flash.social_highlight_saved</source>
+                <target>Η σημαντική ημερομηνία αποθηκεύτηκε.</target>
+            </trans-unit>
+            <trans-unit id="IAy1Rxc">
+                <source>flash.social_media_picked</source>
+                <target>Αρχεία πολυμέσων που προστέθηκαν: %count%.</target>
+            </trans-unit>
+            <trans-unit id="87Pcbcr">
+                <source>flash.social_post_draft</source>
+                <target>Ετοιμάστηκε για το %network% και περιμένει τον έλεγχό σας.</target>
+            </trans-unit>
+            <trans-unit id="k5cHJcN">
+                <source>flash.social_post_failed</source>
+                <target>Το %network% απέρριψε την ανάρτηση: %error%</target>
+            </trans-unit>
+            <trans-unit id="oa5njhM">
+                <source>flash.social_post_gone_out</source>
+                <target>Αυτή η ανάρτηση έχει ήδη σταλεί: παραμένει ως αποτύπωμα όσων στάλθηκαν.</target>
+            </trans-unit>
+            <trans-unit id="14WGC.k">
+                <source>flash.social_post_nothing</source>
+                <target>Δεν υπάρχει κάτι να ετοιμαστεί: δεν έχει ρυθμιστεί κανένα δίκτυο ή δεν απομένει περιεχόμενο για ανάρτηση.</target>
+            </trans-unit>
+            <trans-unit id="WiyMFq7">
+                <source>flash.social_post_published</source>
+                <target>Αναρτήθηκε στο %network%.</target>
+            </trans-unit>
+            <trans-unit id="CfxlZSK">
+                <source>flash.social_post_publishing</source>
+                <target>Η αποστολή αυτής της ανάρτησης είναι ήδη σε εξέλιξη: περιμένετε να ολοκληρωθεί.</target>
+            </trans-unit>
+            <trans-unit id="1ZZu95h">
+                <source>flash.social_series_delete_sending</source>
+                <target>Η αποστολή μιας ανάρτησης της σειράς είναι σε εξέλιξη: δοκιμάστε ξανά σε λίγο.</target>
+            </trans-unit>
+            <trans-unit id="rf6o3Oc">
+                <source>flash.social_series_deleted</source>
+                <target>Η σειρά «%title%» διαγράφηκε. Αναρτήσεις που ακυρώθηκαν: %cancelled%, που διατηρήθηκαν: %kept%.</target>
+            </trans-unit>
+            <trans-unit id="BmODYyf">
+                <source>flash.social_series_generated</source>
+                <target>Πρόχειρα που δημιουργήθηκαν: %count%. Διαβάστε τα και εγκρίνετέ τα.</target>
+            </trans-unit>
+            <trans-unit id="wGkF9zA">
+                <source>flash.social_series_none</source>
+                <target>Καμία σειρά σε εξέλιξη: δημιουργήστε μία με το «Δημιουργία σειράς».</target>
+            </trans-unit>
+            <trans-unit id="sHVtxBx">
+                <source>flash.social_series_skipped</source>
+                <target>Χρονοθυρίδες που παραλείφθηκαν, επειδή τις έχει ήδη άλλη ανάρτηση: %moments%.</target>
+            </trans-unit>
+            <trans-unit id="zXemgpG">
+                <source>flash.social_slot_deleted</source>
+                <target>Η χρονοθυρίδα διαγράφηκε.</target>
+            </trans-unit>
+            <trans-unit id="Dwd77pE">
+                <source>flash.social_slot_relayed</source>
+                <target>Πρόχειρα που ευθυγραμμίστηκαν με τις χρονοθυρίδες της σειράς: %count%.</target>
+            </trans-unit>
+            <trans-unit id="RH00bQq">
+                <source>flash.social_slot_saved</source>
+                <target>Η χρονοθυρίδα αποθηκεύτηκε.</target>
+            </trans-unit>
+            <trans-unit id="K4CZlG4">
+                <source>flash.tiktok_connected</source>
+                <target>Το TikTok συνδέθηκε με τον λογαριασμό %name%.</target>
+            </trans-unit>
+            <trans-unit id="D4sXXDX">
+                <source>flash.tiktok_not_configured</source>
+                <target>Συμπληρώστε πρώτα το κλειδί και το μυστικό της εφαρμογής σας TikTok στη διαμόρφωση.</target>
+            </trans-unit>
+            <trans-unit id="a4J.l97">
+                <source>flash.tiktok_refused</source>
+                <target>Η σύνδεση με το TikTok απορρίφθηκε ή διακόπηκε.</target>
+            </trans-unit>
+            <trans-unit id="cjgig6f">
+                <source>flash.youtube_connected</source>
+                <target>Το κανάλι YouTube «%name%» συνδέθηκε.</target>
+            </trans-unit>
+            <trans-unit id="zdX6Mym">
+                <source>flash.youtube_not_configured</source>
+                <target>Συμπληρώστε πρώτα το αναγνωριστικό και το μυστικό του πελάτη OAuth Google στη διαμόρφωση.</target>
+            </trans-unit>
+            <trans-unit id="CQahOw1">
+                <source>flash.youtube_refused</source>
+                <target>Η σύνδεση με το YouTube απορρίφθηκε ή διακόπηκε.</target>
+            </trans-unit>
+            <trans-unit id="r8RnTTk">
+                <source>help.social_calendar_drop</source>
+                <target>Προστίθενται μετά τα πολυμέσα της ανάρτησης. JPEG, PNG, WebP, GIF, MP4 ή MOV.</target>
+            </trans-unit>
+            <trans-unit id="MtGVTQR">
+                <source>help.social_calendar_feed</source>
+                <target>Αντιγράψτε αυτή τη διεύθυνση στην εφαρμογή ημερολογίου σας. Evolution: Νέο και έπειτα Ημερολόγιο «Στον ιστό». Ημερολόγιο Google: Άλλα ημερολόγια και έπειτα «Από διεύθυνση URL» (στη συνέχεια εμφανίζεται και στο Android). Outlook: Προσθήκη ημερολογίου και έπειτα «Εγγραφή από το web». Μόνο για ανάγνωση, ενημερώνεται από την εφαρμογή με τον δικό της ρυθμό. Κρατήστε τη μυστική: η ανανέωσή της καταργεί την παλιά. Για ένα κοινό ημερολόγιο πολλών ιστοτόπων, επικολλήστε τη διεύθυνση του καθενός στο «Ημερολόγιο: κοινόχρηστοι ιστότοποι» του ιστοτόπου που τους συγκεντρώνει.</target>
+            </trans-unit>
+            <trans-unit id="hs5kZPn">
+                <source>help.social_calendar_feed_none</source>
+                <target>Δημιουργήστε μια μυστική διεύθυνση για να βλέπετε τις αναρτήσεις στην εφαρμογή ημερολογίου σας, μόνο για ανάγνωση.</target>
+            </trans-unit>
+            <trans-unit id="8ZHKXrI">
+                <source>help.social_calendar_medias</source>
+                <target>Σύρετε ένα αρχείο πολυμέσων πάνω σε άλλο για να αλλάξετε τη σειρά τους.</target>
+            </trans-unit>
+            <trans-unit id="ab2SmZ5">
+                <source>help.social_calendar_plan</source>
+                <target>Επιλέξτε την ημερομηνία και την ώρα (ανά τέταρτο) και κάντε κλικ στο «Επαναπρογραμματισμός».</target>
+            </trans-unit>
+            <trans-unit id="g2.GYCB">
+                <source>help.social_highlight_instructions</source>
+                <target>Τι πρέπει να αναρτηθεί εκείνη την ημέρα, σε ποια δίκτυα και με βάση ποιο περιεχόμενο.</target>
+            </trans-unit>
+            <trans-unit id="DK6lXje">
+                <source>help.social_media_network</source>
+                <target>Όταν προορίζεται μόνο για αυτό το δίκτυο, αντικαθιστά εκεί τα πολυμέσα όλων των δικτύων. Τα άλλα δίκτυα δεν το λαμβάνουν.</target>
+            </trans-unit>
+            <trans-unit id="TRKXywk">
+                <source>help.social_media_reference</source>
+                <target>Αρχείο του ιστοτόπου (βιβλιοθήκη πολυμέσων, γκαλερί): τροποποιείται εκεί όπου φυλάσσεται και δεν διαγράφεται ποτέ μαζί με την ανάρτηση.</target>
+            </trans-unit>
+            <trans-unit id="pIwpMTT">
+                <source>help.social_post_comment</source>
+                <target>Αναρτάται αμέσως μετά την ανάρτηση, εξ ονόματός σας. Όταν είναι συμπληρωμένο, η ανάρτηση στέλνεται χωρίς την κάρτα συνδέσμου της: γράψτε τον σύνδεσμο εδώ, μετά από μια σύντομη φράση.</target>
+            </trans-unit>
+            <trans-unit id="eLp064i">
+                <source>help.social_post_locale</source>
+                <target>Η γλώσσα στην οποία είναι γραμμένη η ανάρτηση. Το Bluesky την κατατάσσει σε αυτή τη γλώσσα. Αν μείνει κενό, ισχύει η γλώσσα του ιστοτόπου.</target>
+            </trans-unit>
+            <trans-unit id="MzBnBYd">
+                <source>help.social_post_medias</source>
+                <target>Με τη σειρά με την οποία στέλνονται. Μια φωτογραφία αποθηκεύεται σε JPEG, τη μόνη μορφή που δέχονται όλα τα δίκτυα. Το «Προσθήκη από τον ιστότοπο» παίρνει μια φωτογραφία ή ένα βίντεο από τη βιβλιοθήκη πολυμέσων ή από την γκαλερί, όταν ο ιστότοπος διαθέτει. Χωρίς φωτογραφία ή βίντεο, μια ανάρτηση που ετοιμάστηκε από περιεχόμενο στέλνεται με την εικόνα αυτού του περιεχομένου. Οι κανόνες κάθε επιλεγμένου δικτύου ελέγχονται κατά την αποθήκευση, και η έγκριση δεν επιτρέπεται όσο ένα δίκτυο δεν δέχεται τα πολυμέσα. Ένα αρχείο που προορίζεται μόνο για ένα δίκτυο αντικαθιστά εκεί τα υπόλοιπα: μία μόνο εικόνα για το ένα, ένα καρουζέλ για το άλλο.</target>
+            </trans-unit>
+            <trans-unit id="6dpEFVs">
+                <source>help.social_post_planned_at</source>
+                <target>Η ημερομηνία και η ώρα αποστολής της ανάρτησης μόλις εγκριθεί, με ακρίβεια τετάρτου.</target>
+            </trans-unit>
+            <trans-unit id="SXWNZZj">
+                <source>help.social_post_reshare</source>
+                <target>Η ανάρτηση στέλνεται στη Σελίδα και έπειτα αναδημοσιεύεται στο προφίλ σας με αυτό το κείμενο από πάνω. Αν μείνει κενό, δεν αναδημοσιεύεται.</target>
+            </trans-unit>
+            <trans-unit id="PoY.WA0">
+                <source>help.social_post_send_on</source>
+                <target>Αποεπιλέξτε ένα δίκτυο για να μη σταλεί εκεί αυτή η ανάρτηση. Επιλέξτε ένα για να γραφτεί κείμενο για αυτό, που θα εμφανιστεί την επόμενη φορά που θα ανοίξετε την ανάρτηση. Ένα γκριζαρισμένο δίκτυο δεν είναι συνδεδεμένο: δείτε τις «Συνδέσεις».</target>
+            </trans-unit>
+            <trans-unit id="UvEM6_l">
+                <source>help.social_post_story</source>
+                <target>Αμέσως μετά την ανάρτηση, το περιεχόμενό της στέλνεται και ως story, ορατό για 24 ώρες, χωρίς σύνδεσμο προς την ανάρτηση, κάτι που δεν επιτρέπει το API: το βίντεό της, αν έχει (κατακόρυφο, έως 60 δευτ.), διαφορετικά η πρώτη της εικόνα ή εκείνη του περιεχομένου, σε 9:16 (1080 × 1920), στο φόντο του ιστοτόπου, με τον τίτλο της και το όνομα του ιστοτόπου στις γραμματοσειρές του θέματος. Η προεπιλεγμένη εικόνα του ιστοτόπου δεν στέλνεται ως story, και μια εικόνα που γεμίζει ήδη την οθόνη φέρει αυτά τα κείμενα σε μια λωρίδα.</target>
+            </trans-unit>
+            <trans-unit id="BPzQBuz">
+                <source>help.social_post_text</source>
+                <target>Το κείμενο της ανάρτησης, με αναδιατύπωση ή μετάφραση από τον Donovan. Κάθε δίκτυο λαμβάνει ένα αντίγραφο κομμένο στο δικό του μήκος, που τροποποιείται έπειτα ανά δίκτυο. Αν αλλάξετε αυτό το κείμενο, γράφονται όλα ξανά.</target>
+            </trans-unit>
+            <trans-unit id="6EH5xQL">
+                <source>help.social_series_interval</source>
+                <target>Σε ημέρες, για το «Κάθε N ημέρες»: 1 κάθε ημέρα, 2 κάθε δεύτερη ημέρα, 7 κάθε εβδομάδα.</target>
+            </trans-unit>
+            <trans-unit id="OixUWN1">
+                <source>help.social_series_media</source>
+                <target>Προαιρετικό: επισυνάπτεται σε κάθε ανάρτηση που γράφεται εδώ, αποθηκεύεται μία μόνο φορά και παίρνει τη θέση των φωτογραφιών των επιλεγμένων περιεχομένων.</target>
+            </trans-unit>
+            <trans-unit id="a1xocww">
+                <source>help.social_series_sources</source>
+                <target>Με τα περιεχόμενα του ιστοτόπου, αν δεν επιλέξετε κανένα, χρησιμοποιούνται όλα εκ περιτροπής. Με κείμενο ή με την τεχνητή νοημοσύνη, κάθε ανάρτηση παίρνει μια τυχαία φωτογραφία από τα επιλεγμένα, δεσμευμένη έως την αποστολή της, που μπορείτε να αλλάξετε στην οθόνη της ανάρτησης. Ένα περιεχόμενο συνδεδεμένο με ημερομηνία αναρτάται μόνο εκείνη την ημέρα, και μια ημέρα χωρίς περιεχόμενο παραλείπεται. Παραλείπεται επίσης ένα περιεχόμενο χωρίς εικόνα, εκτός αν η σειρά δίνει το δικό της αρχείο πολυμέσων.</target>
+            </trans-unit>
+            <trans-unit id="J69dshv">
+                <source>help.social_series_story</source>
+                <target>Κάθε ανάρτηση της σειράς, και των παρατάσεών της, στέλνεται και ως story στο Facebook και στο Instagram: το βίντεό της, διαφορετικά η εικόνα της.</target>
+            </trans-unit>
+            <trans-unit id="4h1xjIz">
+                <source>help.social_series_text</source>
+                <target>Το κείμενο κάθε ανάρτησης ή, με την τεχνητή νοημοσύνη, το θέμα τους: γράφει μια διαφορετική εκδοχή για την καθεμία, στο μήκος του πιο σύντομου επιλεγμένου δικτύου. Δεν χρειάζεται για τα περιεχόμενα του ιστοτόπου.</target>
+            </trans-unit>
+            <trans-unit id="ID5.WEL">
+                <source>help.social_slot_instructions</source>
+                <target>Τι αναρτάται σε αυτή τη χρονοθυρίδα, από πού προέρχεται το περιεχόμενο και πώς φτιάχνεται.</target>
+            </trans-unit>
+            <trans-unit id="pg.lFOS">
+                <source>help.social_slot_key</source>
+                <target>Το όνομα που δίνει ένα αρχείο κατά την εισαγωγή ("slot"), με πεζά γράμματα, ψηφία και παύλες.</target>
+            </trans-unit>
+            <trans-unit id="4akQ51G">
+                <source>help.social_slot_month_day</source>
+                <target>Για το «μία φορά τον μήνα, σε σταθερή ημερομηνία»: η τελευταία ημέρα του μήνα, όταν αυτός είναι πιο σύντομος.</target>
+            </trans-unit>
+            <trans-unit id="Vo194QS">
+                <source>help.social_slot_rank</source>
+                <target>Για το «μία φορά τον μήνα, κατά σειρά»: η 1η, 2η, 3η, 4η ή τελευταία επιλεγμένη ημέρα του μήνα.</target>
+            </trans-unit>
+            <trans-unit id="gkhKT6j">
+                <source>help.social_slot_series</source>
+                <target>Η σειρά παρατείνεται στις χρονοθυρίδες της και όχι στην ώρα της τελευταίας της ανάρτησης.</target>
+            </trans-unit>
+            <trans-unit id="DJg9Zl7">
+                <source>help.social_slot_starts_on</source>
+                <target>Για το «κάθε δεύτερη εβδομάδα»: μια ημέρα της πρώτης εβδομάδας στην οποία πέφτει η χρονοθυρίδα.</target>
+            </trans-unit>
+            <trans-unit id="cp157Z.">
+                <source>help.social_slot_weekday</source>
+                <target>Δεν χρησιμοποιείται για σταθερή ημερομηνία του μήνα.</target>
+            </trans-unit>
+            <trans-unit id="I8AKzzK">
+                <source>help.social_tiktok_account</source>
+                <target>Αναρτάται στον λογαριασμό TikTok %name%.</target>
+            </trans-unit>
+            <trans-unit id="A798mEK">
+                <source>help.social_tiktok_brand_content</source>
+                <target>Προωθείτε άλλη επωνυμία ή τρίτο. Το βίντεο θα φέρει την ένδειξη «Πληρωμένη συνεργασία» και δεν μπορεί να είναι ιδιωτικό: αν χρειαστεί, αλλάζει σε «Όλοι».</target>
+            </trans-unit>
+            <trans-unit id="Chxpur_">
+                <source>help.social_tiktok_brand_organic</source>
+                <target>Προωθείτε τον εαυτό σας ή τη δική σας επιχείρηση. Το βίντεο θα φέρει την ένδειξη «Διαφημιστικό περιεχόμενο».</target>
+            </trans-unit>
+            <trans-unit id="aPHYhn1">
+                <source>help.social_tiktok_commercial</source>
+                <target>Δηλώστε αν αυτό το βίντεο προωθεί εσάς, κάποιον τρίτο ή και τους δύο.</target>
+            </trans-unit>
+            <trans-unit id="Z23.ypc">
+                <source>help.social_tiktok_interaction_disabled</source>
+                <target>Απενεργοποιημένο στις ρυθμίσεις του λογαριασμού TikTok.</target>
+            </trans-unit>
+            <trans-unit id="Em2VFga">
+                <source>help.social_tiktok_processing</source>
+                <target>Μετά την αποστολή, το TikTok επεξεργάζεται το βίντεο για λίγα λεπτά: ίσως δεν εμφανιστεί αμέσως στο προφίλ.</target>
+            </trans-unit>
+            <trans-unit id="eqiNMyu">
+                <source>help.social_youtube_kids</source>
+                <target>«Όχι» για ένα βίντεο που απευθύνεται στους γονείς (εφαρμογή, βιβλία, παρασκήνια): διατηρεί σχόλια και ειδοποιήσεις. Ένα βίντεο που απευθύνεται σε παιδιά πρέπει να μείνει στο «Ναι», όπως απαιτεί το YouTube.</target>
+            </trans-unit>
+            <trans-unit id="PmT6SQr">
+                <source>label.anchor</source>
+                <target>Άγκυρα</target>
+            </trans-unit>
+            <trans-unit id="ufovuez">
+                <source>label.anchor_help</source>
+                <target>Σύντομο αναγνωριστικό για τη σύνδεση ενός στοιχείου μενού με αυτή τη λωρίδα (π.χ. «koinopoiisi»). Χωρίς άγκυρα, δεν είναι προσβάσιμη από μενού.</target>
+            </trans-unit>
+            <trans-unit id="tKFuD86">
+                <source>label.category_navigation</source>
+                <target>Πλοήγηση</target>
+            </trans-unit>
+            <trans-unit id="h7bW5vi">
+                <source>label.connection_connect</source>
+                <target>Σύνδεση</target>
+            </trans-unit>
+            <trans-unit id="gzBt7O4">
+                <source>label.connection_connect_page</source>
+                <target>Σύνδεση Σελίδας</target>
+            </trans-unit>
+            <trans-unit id="DBPgQhx">
+                <source>label.connection_connect_profile</source>
+                <target>Σύνδεση προφίλ</target>
+            </trans-unit>
+            <trans-unit id="aIBoIFC">
+                <source>label.connection_connected</source>
+                <target>Σε σύνδεση</target>
+            </trans-unit>
+            <trans-unit id="vlvWStb">
+                <source>label.connection_expires</source>
+                <target>Ισχύει έως τις %date%.</target>
+            </trans-unit>
+            <trans-unit id="eYUcNRk">
+                <source>label.connection_instagram_missing</source>
+                <target>Κανένας επαγγελματικός λογαριασμός Instagram δεν είναι συνδεδεμένος με τη Σελίδα Facebook: μόνο το Facebook θα λαμβάνει τις αναρτήσεις.</target>
+            </trans-unit>
+            <trans-unit id="UxBN9pJ">
+                <source>label.connection_not_configured</source>
+                <target>Εφαρμογή προς ρύθμιση</target>
+            </trans-unit>
+            <trans-unit id="ovlfB2H">
+                <source>label.connection_not_connected</source>
+                <target>Χωρίς σύνδεση</target>
+            </trans-unit>
+            <trans-unit id="JOD96Pj">
+                <source>label.connection_pinterest_board_missing</source>
+                <target>Δεν έχει επιλεγεί πίνακας: μέχρι τότε δεν αναρτάται κανένα pin.</target>
+            </trans-unit>
+            <trans-unit id="B8XG1pX">
+                <source>label.connection_reconnect</source>
+                <target>Επανασύνδεση</target>
+            </trans-unit>
+            <trans-unit id="bc8ME_G">
+                <source>label.connection_scope_outdated</source>
+                <target>Η σύνδεση είναι παλαιότερη από τις τρέχουσες άδειες (μαζί και των βίντεο): κάντε την ξανά, ώστε να στέλνονται όλα εκεί.</target>
+            </trans-unit>
+            <trans-unit id="JQ_3soN">
+                <source>label.connection_wrong_host</source>
+                <target>Το Bluesky γνωρίζει τον ιστότοπο μόνο από τη διεύθυνσή του: συνδέστε το από το %url%.</target>
+            </trans-unit>
+            <trans-unit id="QVohPpC">
+                <source>label.copy_link</source>
+                <target>Αντιγραφή συνδέσμου</target>
+            </trans-unit>
+            <trans-unit id="cnGpTz.">
+                <source>label.display_label</source>
+                <target>Εμφάνιση της ετικέτας</target>
+            </trans-unit>
+            <trans-unit id="rw_F3pR">
+                <source>label.display_share_intro</source>
+                <target>Εμφάνιση του κειμένου πρόσκλησης</target>
+            </trans-unit>
+            <trans-unit id="K89VtQk">
+                <source>label.display_share_intro_help</source>
+                <target>Γραμμή που εμφανίζεται πάνω από τα κουμπιά. Δείτε την προεπισκόπηση παρακάτω.</target>
+            </trans-unit>
+            <trans-unit id="ShygsJr">
+                <source>label.fill</source>
+                <target>Γέμισμα</target>
+            </trans-unit>
+            <trans-unit id="5qL7rY1">
+                <source>label.fill_help</source>
+                <target>Το «Διαφανές» δεν έχει δικό του χρώμα: φαίνεται μόνο πάνω σε λωρίδα που χρωματίζεται με το --social-share-background</target>
+            </trans-unit>
+            <trans-unit id="aCKBcFm">
+                <source>label.fill_minimal</source>
+                <target>Μινιμαλιστικό</target>
+            </trans-unit>
+            <trans-unit id="qgzorvj">
+                <source>label.fill_outline</source>
+                <target>Περίγραμμα</target>
+            </trans-unit>
+            <trans-unit id="jF.QrcU">
+                <source>label.fill_solid</source>
+                <target>Χρώμα της μάρκας</target>
+            </trans-unit>
+            <trans-unit id="p42povi">
+                <source>label.fill_transparent</source>
+                <target>Διαφανές</target>
+            </trans-unit>
+            <trans-unit id="2Lwfwsw">
+                <source>label.gallery_showcase_google_reviews</source>
+                <target>Κριτικές Google</target>
+            </trans-unit>
+            <trans-unit id="EtUmQgH">
+                <source>label.gallery_showcase_google_reviews_description</source>
+                <target>Οι κριτικές από το προφίλ επιχείρησης στο Google σε καρουζέλ, με τη μέση βαθμολογία και την προέλευσή τους.</target>
+            </trans-unit>
+            <trans-unit id="hZcDv5c">
+                <source>label.gallery_showcase_google_reviews_sample_1</source>
+                <target>Θερμή υποδοχή και προσεγμένη δουλειά, το συνιστώ ανεπιφύλακτα.</target>
+            </trans-unit>
+            <trans-unit id="4rcDWYJ">
+                <source>label.gallery_showcase_google_reviews_sample_2</source>
+                <target>Γρήγορη εξυπηρέτηση, ξεκάθαρες τιμές και τέλειο αποτέλεσμα.</target>
+            </trans-unit>
+            <trans-unit id="BZjPMO7">
+                <source>label.gallery_showcase_google_reviews_sample_3</source>
+                <target>Πολύ καλή εξυπηρέτηση, με λίγη αναμονή για το ραντεβού.</target>
+            </trans-unit>
+            <trans-unit id="iWUyO.e">
+                <source>label.gallery_showcase_google_reviews_sample_4</source>
+                <target>Πάντα καλές συμβουλές, επιστρέφουμε με κλειστά μάτια.</target>
+            </trans-unit>
+            <trans-unit id="QI77jSF">
+                <source>label.gallery_showcase_share_buttons</source>
+                <target>Κουμπιά κοινοποίησης</target>
+            </trans-unit>
+            <trans-unit id="1oW5S0c">
+                <source>label.gallery_showcase_share_buttons_description</source>
+                <target>Τα διαθέσιμα στιλ για τα κουμπιά κοινοποίησης.</target>
+            </trans-unit>
+            <trans-unit id="nhQVvug">
+                <source>label.gallery_showcase_social_links</source>
+                <target>Κοινωνικά δίκτυα</target>
+            </trans-unit>
+            <trans-unit id="nECqDP1">
+                <source>label.gallery_showcase_social_links_description</source>
+                <target>Τα διαθέσιμα στιλ για τους συνδέσμους προς τα κοινωνικά δίκτυα.</target>
+            </trans-unit>
+            <trans-unit id="uPwqG0b">
+                <source>label.google_reviews_average</source>
+                <target>Μέση βαθμολογία: %average% στα 5 (κριτικές: %count%)</target>
+            </trans-unit>
+            <trans-unit id="RfNflLq">
+                <source>label.google_reviews_count</source>
+                <target>Κριτικές: %count%</target>
+            </trans-unit>
+            <trans-unit id="sFFqrHJ">
+                <source>label.google_reviews_duration</source>
+                <target>Δευτερόλεπτα ανάμεσα σε δύο εναλλαγές</target>
+            </trans-unit>
+            <trans-unit id=".Q7GrOI">
+                <source>label.google_reviews_duration_help</source>
+                <target>0 για χειροκίνητη εναλλαγή, με τα βέλη.</target>
+            </trans-unit>
+            <trans-unit id="IhVUFIX">
+                <source>label.google_reviews_limit</source>
+                <target>Πλήθος κριτικών</target>
+            </trans-unit>
+            <trans-unit id=".Qlrbbe">
+                <source>label.google_reviews_limit_help</source>
+                <target>Πρώτα οι πιο πρόσφατες. Αν μείνει κενό, εμφανίζονται όλες οι ορατές κριτικές.</target>
+            </trans-unit>
+            <trans-unit id="qSa3Ka2">
+                <source>label.google_reviews_see_all</source>
+                <target>Όλες οι κριτικές στο Google</target>
+            </trans-unit>
+            <trans-unit id="1zdyp5b">
+                <source>label.google_reviews_slider</source>
+                <target>Κριτικές Google</target>
+            </trans-unit>
+            <trans-unit id="REMQqyu">
+                <source>label.google_reviews_source</source>
+                <target>Κριτικές από το προφίλ μας στο Google.</target>
+            </trans-unit>
+            <trans-unit id="wgImOkz">
+                <source>label.google_reviews_title</source>
+                <target>Τίτλος</target>
+            </trans-unit>
+            <trans-unit id="tf7xOaW">
+                <source>label.guided_project_social_bluesky_connect</source>
+                <target>Σύνδεση του λογαριασμού Bluesky</target>
+            </trans-unit>
+            <trans-unit id="4Y81vK8">
+                <source>label.guided_project_social_calendar</source>
+                <target>Προγραμματισμός των αναρτήσεών σας στο ημερολόγιο</target>
+            </trans-unit>
+            <trans-unit id="lSKhzC_">
+                <source>label.guided_project_social_comments_alert</source>
+                <target>Ειδοποίηση για τα σχόλια</target>
+            </trans-unit>
+            <trans-unit id="viNLaDg">
+                <source>label.guided_project_social_google_connect</source>
+                <target>Σύνδεση του προφίλ της επιχείρησης στο Google</target>
+            </trans-unit>
+            <trans-unit id="9gMwOTb">
+                <source>label.guided_project_social_google_reviews</source>
+                <target>Ανάγνωση και εμφάνιση των κριτικών Google</target>
+            </trans-unit>
+            <trans-unit id="VIajr34">
+                <source>label.guided_project_social_instagram_connect</source>
+                <target>Σύνδεση του Instagram χωρίς Σελίδα</target>
+            </trans-unit>
+            <trans-unit id="M.lArB1">
+                <source>label.guided_project_social_linkedin_connect</source>
+                <target>Σύνδεση του LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="__S_HiT">
+                <source>label.guided_project_social_links</source>
+                <target>Προσθήκη συνδέσμων προς τα δίκτυά σας</target>
+            </trans-unit>
+            <trans-unit id="vmn9fNr">
+                <source>label.guided_project_social_meta_connect</source>
+                <target>Σύνδεση της Σελίδας Facebook και του Instagram</target>
+            </trans-unit>
+            <trans-unit id="gd7_sA.">
+                <source>label.guided_project_social_pinterest_connect</source>
+                <target>Σύνδεση του Pinterest</target>
+            </trans-unit>
+            <trans-unit id="Wh.sgxE">
+                <source>label.guided_project_social_posts</source>
+                <target>Έλεγχος και ανάρτηση στα δίκτυά σας</target>
+            </trans-unit>
+            <trans-unit id="xnZAeX8">
+                <source>label.guided_project_social_series</source>
+                <target>Δημιουργία σειράς αναρτήσεων</target>
+            </trans-unit>
+            <trans-unit id="QAWYjtj">
+                <source>label.guided_project_social_share_buttons</source>
+                <target>Ρύθμιση των κουμπιών κοινοποίησης</target>
+            </trans-unit>
+            <trans-unit id="FWLJ19H">
+                <source>label.guided_project_social_slots</source>
+                <target>Τήρηση του πλάνου επικοινωνίας</target>
+            </trans-unit>
+            <trans-unit id="K_sxbNO">
+                <source>label.guided_project_social_tiktok_connect</source>
+                <target>Σύνδεση του TikTok</target>
+            </trans-unit>
+            <trans-unit id="iENBvgq">
+                <source>label.guided_project_social_youtube_connect</source>
+                <target>Σύνδεση του καναλιού YouTube</target>
+            </trans-unit>
+            <trans-unit id="FCqhtF4">
+                <source>label.guided_step_social_bluesky_connect</source>
+                <target>Ξεκινήστε τη σύνδεση</target>
+            </trans-unit>
+            <trans-unit id="WAKi3s4">
+                <source>label.guided_step_social_bluesky_handle</source>
+                <target>Δηλώστε τον λογαριασμό</target>
+            </trans-unit>
+            <trans-unit id="AU4DMuj">
+                <source>label.guided_step_social_bluesky_outdated</source>
+                <target>Κάντε επανασύνδεση αν χρειάζεται</target>
+            </trans-unit>
+            <trans-unit id="lfXvHb6">
+                <source>label.guided_step_social_calendar_drafts</source>
+                <target>Εγκρίνετέ τα όλα μαζί</target>
+            </trans-unit>
+            <trans-unit id="TL21sYA">
+                <source>label.guided_step_social_calendar_feed</source>
+                <target>Εγγραφή από εφαρμογή ημερολογίου</target>
+            </trans-unit>
+            <trans-unit id="CF6D8_T">
+                <source>label.guided_step_social_calendar_move</source>
+                <target>Μετακινήστε μια ανάρτηση</target>
+            </trans-unit>
+            <trans-unit id="vTQDiCm">
+                <source>label.guided_step_social_calendar_networks</source>
+                <target>Επιλέξτε τα δίκτυα</target>
+            </trans-unit>
+            <trans-unit id="k.rSJli">
+                <source>label.guided_step_social_calendar_new</source>
+                <target>Γράψτε μια ανάρτηση</target>
+            </trans-unit>
+            <trans-unit id="a8cneSW">
+                <source>label.guided_step_social_calendar_open</source>
+                <target>Ανοίξτε το ημερολόγιο</target>
+            </trans-unit>
+            <trans-unit id="9fHDZ.c">
+                <source>label.guided_step_social_calendar_panel</source>
+                <target>Ανοίξτε μια ανάρτηση</target>
+            </trans-unit>
+            <trans-unit id="7.d72qh">
+                <source>label.guided_step_social_calendar_texts</source>
+                <target>Διορθώστε τα κείμενα</target>
+            </trans-unit>
+            <trans-unit id="cDFiImd">
+                <source>label.guided_step_social_comments_days</source>
+                <target>Ρυθμίστε τη διάρκεια παρακολούθησης</target>
+            </trans-unit>
+            <trans-unit id="VxEP_J1">
+                <source>label.guided_step_social_comments_email</source>
+                <target>Διαβάστε το email</target>
+            </trans-unit>
+            <trans-unit id="tVdTpfQ">
+                <source>label.guided_step_social_connections_open</source>
+                <target>Ανοίξτε τις συνδέσεις</target>
+            </trans-unit>
+            <trans-unit id="WWlxIlv">
+                <source>label.guided_step_social_google_connect</source>
+                <target>Ξεκινήστε τη σύνδεση</target>
+            </trans-unit>
+            <trans-unit id="mAuOzTf">
+                <source>label.guided_step_social_google_credentials</source>
+                <target>Συμπληρώστε τα δύο κλειδιά OAuth</target>
+            </trans-unit>
+            <trans-unit id="jO4qa1.">
+                <source>label.guided_step_social_google_display</source>
+                <target>Εμφανίστε τις κριτικές σε μια σελίδα</target>
+            </trans-unit>
+            <trans-unit id="zE1MrrB">
+                <source>label.guided_step_social_google_hide</source>
+                <target>Αποκρύψτε μια κριτική</target>
+            </trans-unit>
+            <trans-unit id="drgfQ6H">
+                <source>label.guided_step_social_google_posts</source>
+                <target>Κάντε αναρτήσεις στο προφίλ, μία μία</target>
+            </trans-unit>
+            <trans-unit id="ilGA6aD">
+                <source>label.guided_step_social_google_prerequisites</source>
+                <target>Ετοιμάστε την πρόσβαση στην Google</target>
+            </trans-unit>
+            <trans-unit id="cZJLDf8">
+                <source>label.guided_step_social_google_reply</source>
+                <target>Απαντήστε σε μια κριτική</target>
+            </trans-unit>
+            <trans-unit id="SupTUqT">
+                <source>label.guided_step_social_google_reviews</source>
+                <target>Διαβάστε τις κριτικές που εισήχθησαν</target>
+            </trans-unit>
+            <trans-unit id="oqWYK8u">
+                <source>label.guided_step_social_google_sync</source>
+                <target>Αφήστε τον συγχρονισμό να κάνει τα υπόλοιπα</target>
+            </trans-unit>
+            <trans-unit id="m2ayELo">
+                <source>label.guided_step_social_instagram_connect</source>
+                <target>Εγκρίνετε την πρόσβαση του λογαριασμού</target>
+            </trans-unit>
+            <trans-unit id=".CR3q_I">
+                <source>label.guided_step_social_instagram_credentials</source>
+                <target>Πληκτρολογήστε τα δύο κλειδιά</target>
+            </trans-unit>
+            <trans-unit id="Ja1bSVB">
+                <source>label.guided_step_social_instagram_prerequisites</source>
+                <target>Ρυθμίστε το Instagram στην εφαρμογή Meta</target>
+            </trans-unit>
+            <trans-unit id="Qr2OOFV">
+                <source>label.guided_step_social_linkedin_connect</source>
+                <target>Ξεκινήστε τη σύνδεση</target>
+            </trans-unit>
+            <trans-unit id="vKAjE7P">
+                <source>label.guided_step_social_linkedin_credentials</source>
+                <target>Συμπληρώστε τα δύο κλειδιά της εφαρμογής</target>
+            </trans-unit>
+            <trans-unit id="n1.S19b">
+                <source>label.guided_step_social_linkedin_prerequisites</source>
+                <target>Δημιουργήστε την εφαρμογή LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="xNJPblz">
+                <source>label.guided_step_social_links_display_label</source>
+                <target>Εμφανίστε ή όχι το όνομα του δικτύου</target>
+            </trans-unit>
+            <trans-unit id="PjuQ1t4">
+                <source>label.guided_step_social_links_edit</source>
+                <target>Ανοίξτε τη λίστα</target>
+            </trans-unit>
+            <trans-unit id="bVVoZ2.">
+                <source>label.guided_step_social_links_entries</source>
+                <target>Προσθέστε ένα δίκτυο</target>
+            </trans-unit>
+            <trans-unit id="3ATLUxM">
+                <source>label.guided_step_social_links_icon_style</source>
+                <target>Επιλέξτε το στιλ των εικονιδίων</target>
+            </trans-unit>
+            <trans-unit id="Hvrgr.T">
+                <source>label.guided_step_social_links_intro</source>
+                <target>Προσθέστε μια εισαγωγική φράση</target>
+            </trans-unit>
+            <trans-unit id="X38SgbN">
+                <source>label.guided_step_social_links_open</source>
+                <target>Ανοίξτε τους συνδέσμους κοινωνικών δικτύων</target>
+            </trans-unit>
+            <trans-unit id="pHgHpAK">
+                <source>label.guided_step_social_links_place</source>
+                <target>Τοποθετήστε τους στον ιστότοπο</target>
+            </trans-unit>
+            <trans-unit id="VwEvHxL">
+                <source>label.guided_step_social_links_save</source>
+                <target>Αποθηκεύστε</target>
+            </trans-unit>
+            <trans-unit id="hkmOdgD">
+                <source>label.guided_step_social_meta_connect</source>
+                <target>Ξεκινήστε τη σύνδεση</target>
+            </trans-unit>
+            <trans-unit id="Ahhq3XF">
+                <source>label.guided_step_social_meta_credentials</source>
+                <target>Συμπληρώστε τα δύο κλειδιά της εφαρμογής</target>
+            </trans-unit>
+            <trans-unit id="BzznW61">
+                <source>label.guided_step_social_meta_prerequisites</source>
+                <target>Δημιουργήστε την εφαρμογή Meta</target>
+            </trans-unit>
+            <trans-unit id="3zgWo9F">
+                <source>label.guided_step_social_pinterest_board</source>
+                <target>Επιλέξτε τον πίνακα</target>
+            </trans-unit>
+            <trans-unit id="Jgkpl7L">
+                <source>label.guided_step_social_pinterest_connect</source>
+                <target>Ξεκινήστε τη σύνδεση</target>
+            </trans-unit>
+            <trans-unit id="Em24tUV">
+                <source>label.guided_step_social_pinterest_credentials</source>
+                <target>Συμπληρώστε τα δύο κλειδιά της εφαρμογής</target>
+            </trans-unit>
+            <trans-unit id="VXe0gNo">
+                <source>label.guided_step_social_pinterest_prerequisites</source>
+                <target>Δημιουργήστε την εφαρμογή Pinterest</target>
+            </trans-unit>
+            <trans-unit id="bIP872E">
+                <source>label.guided_step_social_posts_approve</source>
+                <target>Έγκριση</target>
+            </trans-unit>
+            <trans-unit id="XkyAGQR">
+                <source>label.guided_step_social_posts_change_content</source>
+                <target>Αλλαγή περιεχομένου</target>
+            </trans-unit>
+            <trans-unit id="cC4fId_">
+                <source>label.guided_step_social_posts_comment</source>
+                <target>Προσθέστε ένα πρώτο σχόλιο</target>
+            </trans-unit>
+            <trans-unit id="9zRMIWa">
+                <source>label.guided_step_social_posts_edit</source>
+                <target>Ελέγξτε τα κείμενα</target>
+            </trans-unit>
+            <trans-unit id="fvKKV3M">
+                <source>label.guided_step_social_posts_medias</source>
+                <target>Προσθέστε φωτογραφίες ή ένα βίντεο</target>
+            </trans-unit>
+            <trans-unit id="P_m5tZm">
+                <source>label.guided_step_social_posts_networks</source>
+                <target>Επιλέξτε τα δίκτυα</target>
+            </trans-unit>
+            <trans-unit id="WTphy6s">
+                <source>label.guided_step_social_posts_open</source>
+                <target>Ανοίξτε το ημερολόγιο</target>
+            </trans-unit>
+            <trans-unit id="P0gG9kM">
+                <source>label.guided_step_social_posts_planned_at</source>
+                <target>Επιλέξτε την ημερομηνία</target>
+            </trans-unit>
+            <trans-unit id="2IN5mPN">
+                <source>label.guided_step_social_posts_prepare</source>
+                <target>Ετοιμάστε μια ανάρτηση από διεύθυνση URL</target>
+            </trans-unit>
+            <trans-unit id="SPmUXau">
+                <source>label.guided_step_social_posts_publish</source>
+                <target>Δημοσίευση</target>
+            </trans-unit>
+            <trans-unit id="P5REh5X">
+                <source>label.guided_step_social_posts_reshare</source>
+                <target>Αναδημοσιεύστε στο προφίλ σας</target>
+            </trans-unit>
+            <trans-unit id="M9j6s0Y">
+                <source>label.guided_step_social_posts_save</source>
+                <target>Αποθηκεύστε</target>
+            </trans-unit>
+            <trans-unit id="IhPZtGG">
+                <source>label.guided_step_social_posts_series</source>
+                <target>Δημιουργία σειράς</target>
+            </trans-unit>
+            <trans-unit id="8rAjvT7">
+                <source>label.guided_step_social_posts_story</source>
+                <target>Κάντε ανάρτηση και ως story</target>
+            </trans-unit>
+            <trans-unit id="JFghIOt">
+                <source>label.guided_step_social_posts_youtube_options</source>
+                <target>Δηλώστε αν το βίντεο YouTube είναι για παιδιά</target>
+            </trans-unit>
+            <trans-unit id="OSuwsuF">
+                <source>label.guided_step_social_series_approve_picked</source>
+                <target>Έγκριση επιλεγμένων</target>
+            </trans-unit>
+            <trans-unit id="zOe8TYJ">
+                <source>label.guided_step_social_series_delete</source>
+                <target>Διαγραφή σειράς</target>
+            </trans-unit>
+            <trans-unit id="KrkNKln">
+                <source>label.guided_step_social_series_ended</source>
+                <target>Βρείτε μια ολοκληρωμένη σειρά</target>
+            </trans-unit>
+            <trans-unit id="auA9NI7">
+                <source>label.guided_step_social_series_frequency</source>
+                <target>Επιλέξτε τον ρυθμό</target>
+            </trans-unit>
+            <trans-unit id="2T0pkTO">
+                <source>label.guided_step_social_series_generate</source>
+                <target>Δημιουργήστε τα πρόχειρα</target>
+            </trans-unit>
+            <trans-unit id="7D1JXLf">
+                <source>label.guided_step_social_series_media</source>
+                <target>Προσθέστε μια φωτογραφία ή ένα βίντεο</target>
+            </trans-unit>
+            <trans-unit id="_PTnfm9">
+                <source>label.guided_step_social_series_mode</source>
+                <target>Επιλέξτε τα κείμενα</target>
+            </trans-unit>
+            <trans-unit id="MrMnSQv">
+                <source>label.guided_step_social_series_open</source>
+                <target>Ανοίξτε την οθόνη δημιουργίας</target>
+            </trans-unit>
+            <trans-unit id="K1iVkKH">
+                <source>label.guided_step_social_series_open_panel</source>
+                <target>Ανοίξτε μια ανάρτηση της σειράς</target>
+            </trans-unit>
+            <trans-unit id="T2cR_XR">
+                <source>label.guided_step_social_series_prolong</source>
+                <target>Παράταση σειράς</target>
+            </trans-unit>
+            <trans-unit id="hccR_22">
+                <source>label.guided_step_social_series_review</source>
+                <target>Διαβάστε τη σειρά</target>
+            </trans-unit>
+            <trans-unit id="G5A1L8U">
+                <source>label.guided_step_social_series_text</source>
+                <target>Γράψτε το κείμενο</target>
+            </trans-unit>
+            <trans-unit id="GHatm_S">
+                <source>label.guided_step_social_share_buttons_anchor</source>
+                <target>Δώστε όνομα στη λωρίδα</target>
+            </trans-unit>
+            <trans-unit id="eSKLNGw">
+                <source>label.guided_step_social_share_buttons_check</source>
+                <target>Ελέγξτε σε μια σελίδα</target>
+            </trans-unit>
+            <trans-unit id="Vk569UO">
+                <source>label.guided_step_social_share_buttons_display_intro</source>
+                <target>Εμφανίστε ή όχι τη φράση πρόσκλησης</target>
+            </trans-unit>
+            <trans-unit id="mMv1zf_">
+                <source>label.guided_step_social_share_buttons_edit</source>
+                <target>Ανοίξτε τις ρυθμίσεις</target>
+            </trans-unit>
+            <trans-unit id="pTxyhi3">
+                <source>label.guided_step_social_share_buttons_fill</source>
+                <target>Επιλέξτε το γέμισμα</target>
+            </trans-unit>
+            <trans-unit id="88vw93b">
+                <source>label.guided_step_social_share_buttons_networks</source>
+                <target>Επιλέξτε τα δίκτυα</target>
+            </trans-unit>
+            <trans-unit id="WKTLxCm">
+                <source>label.guided_step_social_share_buttons_open</source>
+                <target>Ανοίξτε τις ρυθμίσεις κοινοποίησης</target>
+            </trans-unit>
+            <trans-unit id="YIUIIz9">
+                <source>label.guided_step_social_share_buttons_save</source>
+                <target>Αποθηκεύστε</target>
+            </trans-unit>
+            <trans-unit id="YskjhFu">
+                <source>label.guided_step_social_share_buttons_shape</source>
+                <target>Επιλέξτε το σχήμα</target>
+            </trans-unit>
+            <trans-unit id="xWe8GeB">
+                <source>label.guided_step_social_slots_highlights</source>
+                <target>Προσθήκη σημαντικής ημερομηνίας</target>
+            </trans-unit>
+            <trans-unit id="EFL00Z1">
+                <source>label.guided_step_social_slots_instructions</source>
+                <target>Γράψτε την οδηγία</target>
+            </trans-unit>
+            <trans-unit id="gQpCmqi">
+                <source>label.guided_step_social_slots_new</source>
+                <target>Προσθέστε μια χρονοθυρίδα</target>
+            </trans-unit>
+            <trans-unit id="hf7HiQU">
+                <source>label.guided_step_social_slots_open</source>
+                <target>Ανοίξτε το πλάνο επικοινωνίας</target>
+            </trans-unit>
+            <trans-unit id="FgWbhhH">
+                <source>label.guided_step_social_slots_relay</source>
+                <target>Ευθυγράμμιση προχείρων</target>
+            </trans-unit>
+            <trans-unit id="A1NoepV">
+                <source>label.guided_step_social_slots_series</source>
+                <target>Συνδέστε μια σειρά</target>
+            </trans-unit>
+            <trans-unit id="a5R1HzE">
+                <source>label.guided_step_social_tiktok_connect</source>
+                <target>Ξεκινήστε τη σύνδεση</target>
+            </trans-unit>
+            <trans-unit id="2jIg5Ds">
+                <source>label.guided_step_social_tiktok_credentials</source>
+                <target>Συμπληρώστε τα δύο κλειδιά της εφαρμογής</target>
+            </trans-unit>
+            <trans-unit id="h_KwCrF">
+                <source>label.guided_step_social_tiktok_options</source>
+                <target>Ορίστε τις επιλογές TikTok κάθε ανάρτησης</target>
+            </trans-unit>
+            <trans-unit id="v9cLa_x">
+                <source>label.guided_step_social_tiktok_prerequisites</source>
+                <target>Δημιουργήστε την εφαρμογή TikTok</target>
+            </trans-unit>
+            <trans-unit id="DYt2MRn">
+                <source>label.guided_step_social_youtube_connect</source>
+                <target>Ξεκινήστε τη σύνδεση</target>
+            </trans-unit>
+            <trans-unit id="ZjuJYl5">
+                <source>label.guided_step_social_youtube_credentials</source>
+                <target>Συμπληρώστε τον πελάτη και τη ρύθμιση για παιδιά</target>
+            </trans-unit>
+            <trans-unit id=".diy02V">
+                <source>label.guided_step_social_youtube_prerequisites</source>
+                <target>Ανοίξτε τον πελάτη Google στο YouTube</target>
+            </trans-unit>
+            <trans-unit id="lqEFtzf">
+                <source>label.icon</source>
+                <target>Εικονίδιο</target>
+            </trans-unit>
+            <trans-unit id="6oOiQbB">
+                <source>label.icon_style</source>
+                <target>Στιλ των εικονιδίων</target>
+            </trans-unit>
+            <trans-unit id="JYZqOsl">
+                <source>label.icon_style_colored</source>
+                <target>Έγχρωμη έκδοση</target>
+            </trans-unit>
+            <trans-unit id="M_AiKSK">
+                <source>label.icon_style_minimal</source>
+                <target>Μινιμαλιστικό (ουδέτερο εικονίδιο)</target>
+            </trans-unit>
+            <trans-unit id="eu0IPxW">
+                <source>label.icon_style_outline</source>
+                <target>Περίγραμμα</target>
+            </trans-unit>
+            <trans-unit id="eTKzqbN">
+                <source>label.icon_style_text</source>
+                <target>Μόνο κείμενο</target>
+            </trans-unit>
+            <trans-unit id="KowqnWD">
+                <source>label.info_bluesky_connect</source>
+                <target>Συνδέει τον ιστότοπο με τον λογαριασμό σας στο Bluesky: εγκρίνετε την πρόσβαση στο Bluesky, χωρίς να δημιουργήσετε εφαρμογή ή να πληκτρολογήσετε κωδικό πρόσβασης. Γίνεται μία φορά, και ξανά αν ανακληθεί η πρόσβαση.</target>
+            </trans-unit>
+            <trans-unit id="stDBjT.">
+                <source>label.info_google_connect</source>
+                <target>Επιτρέπει στον ιστότοπο να διαβάζει τις κριτικές του προφίλ σας στο Google, να απαντά σε αυτές και να αναρτά εκεί όσες αναρτήσεις επιλέγετε για το προφίλ.</target>
+            </trans-unit>
+            <trans-unit id="8MsrPrS">
+                <source>label.info_google_not_configured</source>
+                <target>Συμπληρώστε πρώτα το αναγνωριστικό και το μυστικό του πελάτη OAuth Google στη διαμόρφωση («social-google-oauth-client-id» και «social-google-oauth-client-secret»).</target>
+            </trans-unit>
+            <trans-unit id="jhpef3t">
+                <source>label.info_instagram_connect</source>
+                <target>Συνδέει τον ιστότοπο με έναν επαγγελματικό λογαριασμό Instagram χωρίς Σελίδα Facebook, για λογαριασμό που το Meta αρνείται να συνδέσει με Σελίδα. Μόλις συνδεθεί, αντικαθιστά τον λογαριασμό που είναι συνδεδεμένος με τη Σελίδα. Το διακριτικό ανανεώνεται κάθε νύχτα.</target>
+            </trans-unit>
+            <trans-unit id="0cTMFAS">
+                <source>label.info_linkedin_connect</source>
+                <target>Συνδέει τον ιστότοπο με το προσωπικό σας προφίλ LinkedIn ή, μέσω ξεχωριστής εφαρμογής, με μια Σελίδα που διαχειρίζεστε. Σε Σελίδα, η πρόσβαση ανανεώνεται αυτόματα για έναν χρόνο. Σε προφίλ, διαρκεί 60 ημέρες: κάντε ξανά τη σύνδεση πριν λήξει.</target>
+            </trans-unit>
+            <trans-unit id="95gY_Ya">
+                <source>label.info_linkedin_not_configured</source>
+                <target>Συμπληρώστε πρώτα το αναγνωριστικό και το μυστικό της εφαρμογής LinkedIn στη διαμόρφωση («social-linkedin-client-id» και «social-linkedin-client-secret»).</target>
+            </trans-unit>
+            <trans-unit id="QtqwtAv">
+                <source>label.info_meta_connect</source>
+                <target>Συνδέει τον ιστότοπο με τη Σελίδα σας στο Facebook και με τον επαγγελματικό λογαριασμό Instagram που της αντιστοιχεί: γίνεται μία φορά, και ξανά αν ανακληθεί η πρόσβαση. Αν αλλάξει το όνομα του λογαριασμού Instagram, κάντε ξανά τη σύνδεση για να ενημερωθεί ο σύνδεσμος.</target>
+            </trans-unit>
+            <trans-unit id="to_3wK2">
+                <source>label.info_meta_not_configured</source>
+                <target>Συμπληρώστε πρώτα το αναγνωριστικό και το μυστικό της εφαρμογής Meta στη διαμόρφωση («social-meta-app-id» και «social-meta-app-secret»).</target>
+            </trans-unit>
+            <trans-unit id="C_Ulqfe">
+                <source>label.info_no_connected_network</source>
+                <target>Κανένα δίκτυο δεν είναι ακόμη συνδεδεμένο: μέχρι τότε δεν θα αναρτάται τίποτα.</target>
+            </trans-unit>
+            <trans-unit id="QGfKhEv">
+                <source>label.info_pinterest_connect</source>
+                <target>Συνδέει τον ιστότοπο με έναν επαγγελματικό λογαριασμό Pinterest: κάθε ανάρτηση γίνεται pin, με την εικόνα ή το βίντεό της και τον σύνδεσμό της, στον επιλεγμένο πίνακα. Τα διακριτικά ανανεώνονται αυτόματα κάθε νύχτα.</target>
+            </trans-unit>
+            <trans-unit id="tu1qmPl">
+                <source>label.info_pinterest_not_configured</source>
+                <target>Συμπληρώστε πρώτα το αναγνωριστικό και το μυστικό της εφαρμογής Pinterest στη διαμόρφωση («social-pinterest-client-id» και «social-pinterest-client-secret»).</target>
+            </trans-unit>
+            <trans-unit id="lZ1hyGi">
+                <source>label.info_share_buttons_disabled</source>
+                <target>Τα κουμπιά κοινοποίησης είναι απενεργοποιημένα για όλο τον ιστότοπο: δεν εμφανίζονται σε καμία σελίδα, άρα αυτές οι ρυθμίσεις δεν έχουν προς το παρόν αποτέλεσμα.</target>
+            </trans-unit>
+            <trans-unit id="AuLTjz5">
+                <source>label.info_share_buttons_settings</source>
+                <target>Προεπιλεγμένα δίκτυα και στιλ για τα κουμπιά κοινοποίησης: ένα μοναδικό σύνολο, που μπορεί να αντικατασταθεί ανά σελίδα με το μπλοκ "share_buttons_display". Τροποποιήστε τα ενεργά δίκτυα, τη σειρά τους και το στιλ εμφάνισης.</target>
+            </trans-unit>
+            <trans-unit id="k1q7HYe">
+                <source>label.info_social_calendar</source>
+                <target>Το ημερολόγιο των αναρτήσεων: όσες έχουν σταλεί και κάθε ανάρτηση που έρχεται, στην ημερομηνία και την ώρα της. Κάντε κλικ σε μια ανάρτηση για να την ανοίξετε, να την εγκρίνετε ή να τη δημοσιεύσετε αμέσως. Με τα κουμπιά στο επάνω μέρος δημιουργείτε μια ανάρτηση, την ετοιμάζετε από διεύθυνση URL, δημιουργείτε μια σειρά, ανοίγετε τις σειρές ή τα πρόχειρα προς έγκριση.</target>
+            </trans-unit>
+            <trans-unit id="G03WcyU">
+                <source>label.info_social_connections</source>
+                <target>Τα δίκτυα με τα οποία συνδέεται ο ιστότοπος. Μόλις συνδεθούν, λαμβάνουν τις αναρτήσεις που ετοιμάζονται στο «Ημερολόγιο», χωρίς να χρειάζεται άλλη ρύθμιση. Το Google δίνει πρόσβαση στις κριτικές του προφίλ της επιχείρησής σας.</target>
+            </trans-unit>
+            <trans-unit id="CJ1xpE7">
+                <source>label.info_social_content_change</source>
+                <target>«%title%»: τυχαία επιλογή άλλου περιεχομένου από την ίδια κατηγορία, ή δική σας επιλογή ανάμεσα σε όσα δεν είναι ούτε δεσμευμένα ούτε αναρτημένα. Το παλιό γίνεται ξανά διαθέσιμο.</target>
+            </trans-unit>
+            <trans-unit id="Rj7wVTQ">
+                <source>label.info_social_drafts_review</source>
+                <target>Όλες οι αναρτήσεις που έρχονται έως την ημέρα που επιλέξατε, από όλες τις σειρές, ημέρα προς ημέρα: διαβάζετε την καθεμία, επιλέγετε τα δίκτυά της και την εγκρίνετε μόνη της, με τις επιλεγμένες ή όλες μαζί.</target>
+            </trans-unit>
+            <trans-unit id="UuyJ_zq">
+                <source>label.info_social_highlights</source>
+                <target>Οι ημερομηνίες που μετρούν για τον ιστότοπο, μία φορά ή κάθε χρόνο: το πλάνο των επόμενων ημερών επισημαίνει όσες δεν έχουν ανάρτηση.</target>
+            </trans-unit>
+            <trans-unit id="lvU0n1T">
+                <source>label.info_social_linkedin_page</source>
+                <target>Αυτός ο λογαριασμός LinkedIn διαχειρίζεται πολλές Σελίδες: επιλέξτε εκείνη στην οποία κάνει αναρτήσεις ο ιστότοπος.</target>
+            </trans-unit>
+            <trans-unit id="RKLGNte">
+                <source>label.info_social_links</source>
+                <target>Σύνδεσμοι κοινωνικών δικτύων που εμφανίζονται στο υποσέλιδο: ένα μοναδικό σύνολο συνδέσμων για όλο τον ιστότοπο. Τροποποιήστε τη λίστα για να προσθέσετε ή να αφαιρέσετε ένα κοινωνικό δίκτυο, ή για να αλλάξετε τη σειρά.</target>
+            </trans-unit>
+            <trans-unit id="LYuSraW">
+                <source>label.info_social_media_pick</source>
+                <target>Επιλέξτε τις φωτογραφίες ή τα βίντεο του ιστοτόπου που θα προστεθούν στο «%title%», μετά τα πολυμέσα του. Μια φωτογραφία αντιγράφεται σε JPEG για την ανάρτηση, ενώ ένα βίντεο παραμένει εκείνο του ιστοτόπου. Αποθηκεύστε πρώτα την ανάρτηση: οι μη αποθηκευμένες αλλαγές της δεν μεταφέρονται.</target>
+            </trans-unit>
+            <trans-unit id="eZ5rH.c">
+                <source>label.info_social_meta_page</source>
+                <target>Αυτός ο λογαριασμός Facebook διαχειρίζεται πολλές Σελίδες: επιλέξτε εκείνη στην οποία κάνει αναρτήσεις ο ιστότοπος. Ο λογαριασμός Instagram είναι εκείνος που το Meta συνδέει με τη Σελίδα. Για να τον αλλάξετε, τροποποιήστε αυτή τη σύνδεση στο Meta Business Suite και κάντε ξανά τη σύνδεση εδώ.</target>
+            </trans-unit>
+            <trans-unit id="O2FzWfg">
+                <source>label.info_social_pinterest_board</source>
+                <target>Ο λογαριασμός %name% έχει πολλούς δημόσιους πίνακες: επιλέξτε εκείνον στον οποίο ο ιστότοπος αναρτά τα pin.</target>
+            </trans-unit>
+            <trans-unit id="td4VA3T">
+                <source>label.info_social_post_prepare_url</source>
+                <target>Η διεύθυνση μιας σελίδας, αυτού του ιστοτόπου ή άλλου: ο τίτλος, η περίληψη και η εικόνα κοινοποίησής της γίνονται ανάρτηση, που ελέγχετε πριν τη στείλετε.</target>
+            </trans-unit>
+            <trans-unit id="68T_uBv">
+                <source>label.info_social_series</source>
+                <target>Ετοιμάζει πολλά πρόχειρα μαζί, σε τακτά διαστήματα. Εμφανίζονται με κόκκινο στο ημερολόγιο: διαβάστε τα, διορθώστε τα και έπειτα εγκρίνετέ τα ένα ένα ή όλα μαζί από τη σελίδα της σειράς. Μόλις σταλεί όλη η σειρά, δημιουργήστε μια νέα.</target>
+            </trans-unit>
+            <trans-unit id="eC05Jip">
+                <source>label.info_social_series_delete</source>
+                <target>«%title%». Αναρτήσεις που δεν έχουν σταλεί ακόμη και διαγράφονται: %cancelled%. Αναρτήσεις που έχουν ήδη σταλεί και διατηρούνται εκτός σειράς: %kept%. Η διαγραφή είναι οριστική.</target>
+            </trans-unit>
+            <trans-unit id="UQgKT5o">
+                <source>label.info_social_series_prolong</source>
+                <target>«%title%». Πρόχειρα που προστίθενται: %count%, με τις ίδιες ρυθμίσεις, μετά την τελευταία ανάρτηση (%date%).</target>
+            </trans-unit>
+            <trans-unit id="6QJC8SM">
+                <source>label.info_social_series_review</source>
+                <target>Οι αναρτήσεις μιας σειράς που έρχονται, δίπλα δίπλα: διαβάζετε την καθεμία, επιλέγετε τα δίκτυά της και την εγκρίνετε μόνη της ή μαζί με τις υπόλοιπες.</target>
+            </trans-unit>
+            <trans-unit id="TwS1CzI">
+                <source>label.info_social_slots</source>
+                <target>Οι χρονοθυρίδες ανάρτησης της εβδομάδας. Κάντε κλικ σε μια χρονοθυρίδα για να την ανοίξετε.</target>
+            </trans-unit>
+            <trans-unit id="WjZtbyj">
+                <source>label.info_tiktok_connect</source>
+                <target>Συνδέει τον ιστότοπο με έναν λογαριασμό TikTok: το βίντεο κάθε ανάρτησης αναρτάται εκεί, με το κείμενό της ως λεζάντα και με τις επιλογές που ζητά το TikTok στην οθόνη της ανάρτησης. Τα διακριτικά ανανεώνονται αυτόματα κάθε νύχτα.</target>
+            </trans-unit>
+            <trans-unit id="Q9cY5V4">
+                <source>label.info_tiktok_not_configured</source>
+                <target>Συμπληρώστε πρώτα το κλειδί και το μυστικό της εφαρμογής TikTok στη διαμόρφωση («social-tiktok-client-key» και «social-tiktok-client-secret»).</target>
+            </trans-unit>
+            <trans-unit id="E9Dv0_T">
+                <source>label.info_youtube_connect</source>
+                <target>Συνδέει τον ιστότοπο με ένα κανάλι YouTube: μια ανάρτηση που περιέχει βίντεο στέλνεται εκεί, ως Short όταν το βίντεο είναι κατακόρυφο και διαρκεί λιγότερο από τρία λεπτά.</target>
+            </trans-unit>
+            <trans-unit id="04m7CjR">
+                <source>label.info_youtube_not_configured</source>
+                <target>Συμπληρώστε πρώτα το αναγνωριστικό και το μυστικό του πελάτη OAuth Google στη διαμόρφωση («social-google-oauth-client-id» και «social-google-oauth-client-secret»), τον ίδιο πελάτη με εκείνον του προφίλ στο Google.</target>
+            </trans-unit>
+            <trans-unit id="YtqDGiK">
+                <source>label.intro</source>
+                <target>Εισαγωγικό κείμενο</target>
+            </trans-unit>
+            <trans-unit id="4f9lXsG">
+                <source>label.intro_help</source>
+                <target>Εμφανίζεται στο κέντρο, πάνω από τα εικονίδια. Αν μείνει κενό, δεν εμφανίζεται τίποτα.</target>
+            </trans-unit>
+            <trans-unit id="y.9x3G.">
+                <source>label.label</source>
+                <target>Ετικέτα</target>
+            </trans-unit>
+            <trans-unit id="FBmE4L8">
+                <source>label.link_copied</source>
+                <target>Ο σύνδεσμος αντιγράφηκε</target>
+            </trans-unit>
+            <trans-unit id="qW0z.EV">
+                <source>label.network</source>
+                <target>Δίκτυο</target>
+            </trans-unit>
+            <trans-unit id="duvrD74">
+                <source>label.network_bluesky</source>
+                <target>Bluesky</target>
+            </trans-unit>
+            <trans-unit id="D77Jgwt">
+                <source>label.network_google</source>
+                <target>Προφίλ επιχείρησης στο Google</target>
+            </trans-unit>
+            <trans-unit id="CUspUFH">
+                <source>label.network_instagram</source>
+                <target>Instagram χωρίς Σελίδα</target>
+            </trans-unit>
+            <trans-unit id="aMSshQf">
+                <source>label.network_linkedin</source>
+                <target>LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="BgAx0DX">
+                <source>label.network_meta</source>
+                <target>Facebook και Instagram</target>
+            </trans-unit>
+            <trans-unit id="MnnG0dN">
+                <source>label.network_not_connected</source>
+                <target>%network% (χωρίς σύνδεση)</target>
+            </trans-unit>
+            <trans-unit id="o71OlA1">
+                <source>label.network_off</source>
+                <target>χωρίς σύνδεση</target>
+            </trans-unit>
+            <trans-unit id="tvLY2Yw">
+                <source>label.network_pinterest</source>
+                <target>Pinterest</target>
+            </trans-unit>
+            <trans-unit id="SBF0gXI">
+                <source>label.network_tiktok</source>
+                <target>TikTok</target>
+            </trans-unit>
+            <trans-unit id="ROhCU6T">
+                <source>label.network_youtube</source>
+                <target>YouTube</target>
+            </trans-unit>
+            <trans-unit id="NFkKnJC">
+                <source>label.networks</source>
+                <target>Δίκτυα</target>
+            </trans-unit>
+            <trans-unit id="Fa3jTj1">
+                <source>label.preview</source>
+                <target>Προεπισκόπηση</target>
+            </trans-unit>
+            <trans-unit id="TRS_z2w">
+                <source>label.shape</source>
+                <target>Σχήμα</target>
+            </trans-unit>
+            <trans-unit id="SUMjBUS">
+                <source>label.shape_circle</source>
+                <target>Κύκλος</target>
+            </trans-unit>
+            <trans-unit id="29fwXaP">
+                <source>label.shape_ellipse</source>
+                <target>Έλλειψη</target>
+            </trans-unit>
+            <trans-unit id="OKH2tFU">
+                <source>label.shape_rounded</source>
+                <target>Στρογγυλεμένο</target>
+            </trans-unit>
+            <trans-unit id="5MAcXvo">
+                <source>label.shape_square</source>
+                <target>Τετράγωνο</target>
+            </trans-unit>
+            <trans-unit id=".NVRNIf">
+                <source>label.shape_wide</source>
+                <target>Φαρδύ</target>
+            </trans-unit>
+            <trans-unit id="evThGHm">
+                <source>label.share_buttons_enable</source>
+                <target>Ενεργοποίηση</target>
+            </trans-unit>
+            <trans-unit id="QGQ5OoP">
+                <source>label.share_buttons_settings</source>
+                <target>Κουμπιά κοινοποίησης</target>
+            </trans-unit>
+            <trans-unit id="HxmLC3v">
+                <source>label.share_intro</source>
+                <target>Σας άρεσε αυτή η σελίδα; Κοινοποιήστε την!</target>
+            </trans-unit>
+            <trans-unit id="YKoIXTJ">
+                <source>label.share_on</source>
+                <target>Κοινοποίηση στο %network%</target>
+            </trans-unit>
+            <trans-unit id="ihLkvSa">
+                <source>label.social</source>
+                <target>Κοινωνικά δίκτυα</target>
+            </trans-unit>
+            <trans-unit id="sEl8agd">
+                <source>label.social_calendar</source>
+                <target>Ημερολόγιο</target>
+            </trans-unit>
+            <trans-unit id="s2WL6hD">
+                <source>label.social_calendar_approve_series</source>
+                <target>Έγκριση σειράς (%count%)</target>
+            </trans-unit>
+            <trans-unit id="bSspzgN">
+                <source>label.social_calendar_close</source>
+                <target>Κλείσιμο</target>
+            </trans-unit>
+            <trans-unit id="7W.yGmo">
+                <source>label.social_calendar_day</source>
+                <target>Ημέρα</target>
+            </trans-unit>
+            <trans-unit id="sUdZ_OX">
+                <source>label.social_calendar_delete</source>
+                <target>Διαγραφή</target>
+            </trans-unit>
+            <trans-unit id="hYDcRDD">
+                <source>label.social_calendar_delete_confirm</source>
+                <target>Διαγραφή αυτής της ανάρτησης; Δεν θα σταλεί.</target>
+            </trans-unit>
+            <trans-unit id="Cc91PTx">
+                <source>label.social_calendar_dialog_cancel</source>
+                <target>Ακύρωση</target>
+            </trans-unit>
+            <trans-unit id="N.h9cl0">
+                <source>label.social_calendar_dialog_close</source>
+                <target>OK</target>
+            </trans-unit>
+            <trans-unit id="k7nV2Ju">
+                <source>label.social_calendar_dialog_confirm</source>
+                <target>Επιβεβαίωση</target>
+            </trans-unit>
+            <trans-unit id="l0Dqa_D">
+                <source>label.social_calendar_drag_hint</source>
+                <target>Κάντε διπλό κλικ σε μια μελλοντική ώρα, ή σε μια ημέρα στην προβολή μήνα, για να γράψετε εκεί μια ανάρτηση. Σύρετε μια ανάρτηση σε άλλη ώρα ή σε άλλη ημέρα για να τη μετακινήσετε, χωρίς να αλλάξει η έγκρισή της.</target>
+            </trans-unit>
+            <trans-unit id="6NlEPFx">
+                <source>label.social_calendar_drop</source>
+                <target>Αποθέστε εδώ εικόνες ή βίντεο, ή κάντε κλικ για να τα επιλέξετε</target>
+            </trans-unit>
+            <trans-unit id="Pf81mFx">
+                <source>label.social_calendar_duplicate</source>
+                <target>Δημιουργία αντιγράφου</target>
+            </trans-unit>
+            <trans-unit id="6zf3y2m">
+                <source>label.social_calendar_edit_texts</source>
+                <target>Πλήρης οθόνη</target>
+            </trans-unit>
+            <trans-unit id="mGq6bLy">
+                <source>label.social_calendar_feed</source>
+                <target>Εγγραφή από εφαρμογή ημερολογίου (Outlook, Evolution, Ημερολόγιο Google)</target>
+            </trans-unit>
+            <trans-unit id="xkmGyUz">
+                <source>label.social_calendar_feed_create</source>
+                <target>Δημιουργία της διεύθυνσης</target>
+            </trans-unit>
+            <trans-unit id="hK45uK1">
+                <source>label.social_calendar_feed_renew</source>
+                <target>Ανανέωση της διεύθυνσης</target>
+            </trans-unit>
+            <trans-unit id="9jS6kqH">
+                <source>label.social_calendar_has_video</source>
+                <target>Συνοδεύεται από βίντεο</target>
+            </trans-unit>
+            <trans-unit id="GP4H_YZ">
+                <source>label.social_calendar_media_play</source>
+                <target>Αναπαραγωγή του βίντεο</target>
+            </trans-unit>
+            <trans-unit id="ok5Kn2u">
+                <source>label.social_calendar_media_remove</source>
+                <target>Αφαίρεση αυτού του αρχείου</target>
+            </trans-unit>
+            <trans-unit id="8DF.bv2">
+                <source>label.social_calendar_media_remove_confirm</source>
+                <target>Αφαίρεση αυτού του αρχείου από την ανάρτηση;</target>
+            </trans-unit>
+            <trans-unit id="I.gKrUL">
+                <source>label.social_calendar_media_zoom</source>
+                <target>Μεγέθυνση</target>
+            </trans-unit>
+            <trans-unit id="quz2fN2">
+                <source>label.social_calendar_month</source>
+                <target>Μήνας</target>
+            </trans-unit>
+            <trans-unit id="o6LGnzr">
+                <source>label.social_calendar_move_failed</source>
+                <target>Η μετακίνηση δεν αποθηκεύτηκε. Η σελίδα θα φορτωθεί ξανά.</target>
+            </trans-unit>
+            <trans-unit id="kH3__25">
+                <source>label.social_calendar_new</source>
+                <target>Νέα ανάρτηση</target>
+            </trans-unit>
+            <trans-unit id="NUU5AmN">
+                <source>label.social_calendar_next</source>
+                <target>Επόμενο</target>
+            </trans-unit>
+            <trans-unit id="7xBlqmM">
+                <source>label.social_calendar_open_failed</source>
+                <target>Δεν ήταν δυνατό το άνοιγμα αυτής της ανάρτησης: ίσως διαγράφηκε στο μεταξύ.</target>
+            </trans-unit>
+            <trans-unit id="cr3425p">
+                <source>label.social_calendar_options_pending</source>
+                <target>Ορίστε τις επιλογές %network% στην οθόνη της ανάρτησης</target>
+            </trans-unit>
+            <trans-unit id="m2MIvc9">
+                <source>label.social_calendar_panel_next</source>
+                <target>Επόμενη ανάρτηση της σειράς</target>
+            </trans-unit>
+            <trans-unit id="tHvvxwV">
+                <source>label.social_calendar_panel_previous</source>
+                <target>Προηγούμενη ανάρτηση της σειράς</target>
+            </trans-unit>
+            <trans-unit id="oZ_OaKV">
+                <source>label.social_calendar_plan</source>
+                <target>Επαναπρογραμματισμός</target>
+            </trans-unit>
+            <trans-unit id="mVWRLZ8">
+                <source>label.social_calendar_plan_at</source>
+                <target>Προγραμματισμένη για</target>
+            </trans-unit>
+            <trans-unit id="x_A7kw0">
+                <source>label.social_calendar_previous</source>
+                <target>Προηγούμενο</target>
+            </trans-unit>
+            <trans-unit id="S_ODLRf">
+                <source>label.social_calendar_retry</source>
+                <target>Νέα ανάρτηση στο %network%</target>
+            </trans-unit>
+            <trans-unit id="ceizl1c">
+                <source>label.social_calendar_retry_comment</source>
+                <target>Νέα αποστολή του σχολίου στο %network%</target>
+            </trans-unit>
+            <trans-unit id="rQdsc_U">
+                <source>label.social_calendar_retry_failed</source>
+                <target>Δεν ήταν δυνατή η νέα αποστολή της ανάρτησης.</target>
+            </trans-unit>
+            <trans-unit id="3xEccVy">
+                <source>label.social_calendar_retry_nothing</source>
+                <target>Δεν υπάρχει κάτι για νέα αποστολή σε αυτό το δίκτυο: φορτώστε ξανά τη σελίδα.</target>
+            </trans-unit>
+            <trans-unit id="IlTsjzj">
+                <source>label.social_calendar_retry_reshare</source>
+                <target>Νέα αποστολή της αναδημοσίευσης στο %network%</target>
+            </trans-unit>
+            <trans-unit id="rVjecu_">
+                <source>label.social_calendar_retry_story</source>
+                <target>Νέα αποστολή του story στο %network%</target>
+            </trans-unit>
+            <trans-unit id="Tbz6Hmi">
+                <source>label.social_calendar_save_networks</source>
+                <target>Αποθήκευση δικτύων</target>
+            </trans-unit>
+            <trans-unit id="D8RSkan">
+                <source>label.social_calendar_save_texts</source>
+                <target>Αποθήκευση κειμένων</target>
+            </trans-unit>
+            <trans-unit id="Oh3g0mi">
+                <source>label.social_calendar_series_view</source>
+                <target>Προβολή σειράς</target>
+            </trans-unit>
+            <trans-unit id="fjAINU5">
+                <source>label.social_calendar_shared_failed</source>
+                <target>Κοινόχρηστα ημερολόγια που δεν διαβάστηκαν: %count%</target>
+            </trans-unit>
+            <trans-unit id="Gtmv2ay">
+                <source>label.social_calendar_shared_invalid</source>
+                <target>Η ροή του ιστοτόπου %site% δεν διαβάζεται</target>
+            </trans-unit>
+            <trans-unit id="Yhxhwl0">
+                <source>label.social_calendar_shared_malformed</source>
+                <target>Η καταχώριση «%site%» δεν έχει έγκυρη διεύθυνση ροής</target>
+            </trans-unit>
+            <trans-unit id="hr3egGJ">
+                <source>label.social_calendar_shared_refused</source>
+                <target>Ημερολόγιο του ιστοτόπου %site%: η διεύθυνση απορρίφθηκε, επικολλήστε την ξανά από τον ιστότοπό του</target>
+            </trans-unit>
+            <trans-unit id="1SxQDNO">
+                <source>label.social_calendar_shared_unreachable</source>
+                <target>Δεν είναι δυνατή η επικοινωνία με το ημερολόγιο του ιστοτόπου %site%</target>
+            </trans-unit>
+            <trans-unit id="q59uuo1">
+                <source>label.social_calendar_state_approved</source>
+                <target>Εγκεκριμένη</target>
+            </trans-unit>
+            <trans-unit id="XoPg4k5">
+                <source>label.social_calendar_state_draft</source>
+                <target>Προς έγκριση</target>
+            </trans-unit>
+            <trans-unit id="T6Xt2Wg">
+                <source>label.social_calendar_state_failed</source>
+                <target>Απέτυχε</target>
+            </trans-unit>
+            <trans-unit id="gifHQBY">
+                <source>label.social_calendar_state_failed_on</source>
+                <target>Απέτυχε: %networks%</target>
+            </trans-unit>
+            <trans-unit id="1FWwu6R">
+                <source>label.social_calendar_state_published</source>
+                <target>Αναρτημένη</target>
+            </trans-unit>
+            <trans-unit id="yJ1wHuh">
+                <source>label.social_calendar_text_empty</source>
+                <target>το κείμενο δεν μπορεί να είναι κενό.</target>
+            </trans-unit>
+            <trans-unit id=".wi1q9a">
+                <source>label.social_calendar_text_refused</source>
+                <target>%network%: %reason%</target>
+            </trans-unit>
+            <trans-unit id="Ai8R5VZ">
+                <source>label.social_calendar_texts_failed</source>
+                <target>Τα κείμενα δεν αποθηκεύτηκαν.</target>
+            </trans-unit>
+            <trans-unit id="PBdq0dl">
+                <source>label.social_calendar_texts_saved</source>
+                <target>Τα κείμενα αποθηκεύτηκαν.</target>
+            </trans-unit>
+            <trans-unit id="zGk8.GX">
+                <source>label.social_calendar_today</source>
+                <target>Σήμερα</target>
+            </trans-unit>
+            <trans-unit id="6sKyWv4">
+                <source>label.social_calendar_upload_refused</source>
+                <target>%name%: αυτό το αρχείο δεν είναι αποδεκτή εικόνα ή αποδεκτό βίντεο, ή δεν έφτασε ολόκληρο. Δεν προστέθηκε τίποτα.</target>
+            </trans-unit>
+            <trans-unit id="X6hDpRL">
+                <source>label.social_calendar_uploading</source>
+                <target>Μεταφόρτωση σε εξέλιξη…</target>
+            </trans-unit>
+            <trans-unit id="9cqH5Ke">
+                <source>label.social_calendar_week</source>
+                <target>Εβδομάδα</target>
+            </trans-unit>
+            <trans-unit id="J4QK2iR">
+                <source>label.social_connections</source>
+                <target>Συνδέσεις</target>
+            </trans-unit>
+            <trans-unit id="FPjmrw6">
+                <source>label.social_content_all_scopes</source>
+                <target>Όλες οι κατηγορίες</target>
+            </trans-unit>
+            <trans-unit id="hFURYrF">
+                <source>label.social_content_change</source>
+                <target>Αλλαγή περιεχομένου</target>
+            </trans-unit>
+            <trans-unit id="2RhuuI2">
+                <source>label.social_content_choose</source>
+                <target>Επιλογή αυτής</target>
+            </trans-unit>
+            <trans-unit id="uLb8Dsy">
+                <source>label.social_content_none</source>
+                <target>Κανένα διαθέσιμο περιεχόμενο εδώ.</target>
+            </trans-unit>
+            <trans-unit id=".AP7YxM">
+                <source>label.social_content_redraw</source>
+                <target>Άλλη τυχαία επιλογή</target>
+            </trans-unit>
+            <trans-unit id="CPMj.aO">
+                <source>label.social_drafts_due</source>
+                <target>Αναρτήσεις μέσα στις επόμενες 24 ώρες με δίκτυο ακόμη σε πρόχειρο: %count%</target>
+            </trans-unit>
+            <trans-unit id="yjMBwsH">
+                <source>label.social_drafts_review</source>
+                <target>Πρόχειρα προς έγκριση</target>
+            </trans-unit>
+            <trans-unit id="0fwXRbF">
+                <source>label.social_drafts_review_approve_all</source>
+                <target>Έγκριση όλων (%count%)</target>
+            </trans-unit>
+            <trans-unit id="FJUYCpZ">
+                <source>label.social_drafts_review_approve_all_confirm</source>
+                <target>Έγκριση όλων των πρόχειρων της περιόδου (%count%), του καθενός για τη δική του στιγμή;</target>
+            </trans-unit>
+            <trans-unit id="DM20_Gv">
+                <source>label.social_drafts_review_empty</source>
+                <target>Καμία ανάρτηση δεν έρχεται σε αυτή την περίοδο.</target>
+            </trans-unit>
+            <trans-unit id="U0MrjEY">
+                <source>label.social_drafts_review_menu</source>
+                <target>Πρόχειρα προς έγκριση</target>
+            </trans-unit>
+            <trans-unit id="4x1kfEJ">
+                <source>label.social_drafts_review_period</source>
+                <target>Από %from% έως %until%. Προς έγκριση: %to_approve%, εγκεκριμένες: %approved%</target>
+            </trans-unit>
+            <trans-unit id="XGCvNAR">
+                <source>label.social_drafts_review_until</source>
+                <target>Έως</target>
+            </trans-unit>
+            <trans-unit id="FVl8DfW">
+                <source>label.social_drafts_review_until_submit</source>
+                <target>Εμφάνιση</target>
+            </trans-unit>
+            <trans-unit id="Uh22XWf">
+                <source>label.social_highlight_day</source>
+                <target>Ημέρα</target>
+            </trans-unit>
+            <trans-unit id="M0PKvaS">
+                <source>label.social_highlight_edit</source>
+                <target>Τροποποίηση της σημαντικής ημερομηνίας</target>
+            </trans-unit>
+            <trans-unit id="BFfb7um">
+                <source>label.social_highlight_instructions</source>
+                <target>Οδηγία</target>
+            </trans-unit>
+            <trans-unit id="eLPze79">
+                <source>label.social_highlight_new</source>
+                <target>Προσθήκη σημαντικής ημερομηνίας</target>
+            </trans-unit>
+            <trans-unit id="YrmUdSx">
+                <source>label.social_highlight_title</source>
+                <target>Τίτλος</target>
+            </trans-unit>
+            <trans-unit id="MgRvbn5">
+                <source>label.social_highlight_yearly</source>
+                <target>Κάθε χρόνο</target>
+            </trans-unit>
+            <trans-unit id="wuRGyoM">
+                <source>label.social_highlights</source>
+                <target>Σημαντικές ημερομηνίες</target>
+            </trans-unit>
+            <trans-unit id="Mo2pr83">
+                <source>label.social_highlights_none</source>
+                <target>Καμία σημαντική ημερομηνία προς το παρόν.</target>
+            </trans-unit>
+            <trans-unit id="hqYGPbp">
+                <source>label.social_linkedin_page</source>
+                <target>Επιλογή Σελίδας LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="XCvVrcB">
+                <source>label.social_linkedin_page_current</source>
+                <target>Τρέχουσα Σελίδα</target>
+            </trans-unit>
+            <trans-unit id="MBLODuu">
+                <source>label.social_linkedin_page_pick</source>
+                <target>Επιλογή αυτής της Σελίδας</target>
+            </trans-unit>
+            <trans-unit id="Eyn1gXP">
+                <source>label.social_links</source>
+                <target>Κοινωνικά δίκτυα</target>
+            </trans-unit>
+            <trans-unit id="WW4VPUW">
+                <source>label.social_links_none</source>
+                <target>Κανένας σύνδεσμος προς το παρόν</target>
+            </trans-unit>
+            <trans-unit id="w1pJ779">
+                <source>label.social_media_alt</source>
+                <target>Περιγραφή (εναλλακτικό κείμενο)</target>
+            </trans-unit>
+            <trans-unit id="Z_lnag3">
+                <source>label.social_media_file</source>
+                <target>Αρχείο</target>
+            </trans-unit>
+            <trans-unit id="CbaMOYf">
+                <source>label.social_media_image_too_big</source>
+                <target>μια φωτογραφία ξεπερνά τα %max% MB</target>
+            </trans-unit>
+            <trans-unit id="bJsgnXw">
+                <source>label.social_media_network</source>
+                <target>Δίκτυο</target>
+            </trans-unit>
+            <trans-unit id="DDIce8Y">
+                <source>label.social_media_network_all</source>
+                <target>Όλα τα δίκτυα</target>
+            </trans-unit>
+            <trans-unit id="LLCgoW3">
+                <source>label.social_media_network_unticked</source>
+                <target>δεν είναι πια επιλεγμένο</target>
+            </trans-unit>
+            <trans-unit id="f6SQAxN">
+                <source>label.social_media_no_mix</source>
+                <target>φωτογραφίες και βίντεο δεν συνδυάζονται σε μία ανάρτηση</target>
+            </trans-unit>
+            <trans-unit id="yL9PkO5">
+                <source>label.social_media_no_video</source>
+                <target>χωρίς βίντεο</target>
+            </trans-unit>
+            <trans-unit id="jAaAgEa">
+                <source>label.social_media_one_video</source>
+                <target>ένα μόνο βίντεο ανά ανάρτηση</target>
+            </trans-unit>
+            <trans-unit id="dEEIWOF">
+                <source>label.social_media_pick</source>
+                <target>Προσθήκη από τον ιστότοπο</target>
+            </trans-unit>
+            <trans-unit id="feTTKlo">
+                <source>label.social_media_pick_none</source>
+                <target>Κανένα αρχείο πολυμέσων.</target>
+            </trans-unit>
+            <trans-unit id="t3sCURf">
+                <source>label.social_media_pick_search</source>
+                <target>Αναζήτηση κατά τίτλο</target>
+            </trans-unit>
+            <trans-unit id="4iYsdqL">
+                <source>label.social_media_pick_submit</source>
+                <target>Προσθήκη στην ανάρτηση</target>
+            </trans-unit>
+            <trans-unit id="wtfHnvu">
+                <source>label.social_media_position</source>
+                <target>Σειρά</target>
+            </trans-unit>
+            <trans-unit id="R0yQQrM">
+                <source>label.social_media_required</source>
+                <target>απαιτείται φωτογραφία ή βίντεο</target>
+            </trans-unit>
+            <trans-unit id="QH5X4ep">
+                <source>label.social_media_too_many</source>
+                <target>έως %max% φωτογραφίες</target>
+            </trans-unit>
+            <trans-unit id="RuMGVAu">
+                <source>label.social_media_video_required</source>
+                <target>Αυτό το δίκτυο δέχεται μόνο βίντεο: προσθέστε ένα στην ανάρτηση.</target>
+            </trans-unit>
+            <trans-unit id="kXejKxZ">
+                <source>label.social_media_video_too_big</source>
+                <target>το βίντεο ξεπερνά τα %max% MB</target>
+            </trans-unit>
+            <trans-unit id="U70TJeB">
+                <source>label.social_media_video_too_long</source>
+                <target>το βίντεο διαρκεί περισσότερο από %max% λεπτά</target>
+            </trans-unit>
+            <trans-unit id="aFKhq.k">
+                <source>label.social_media_video_too_short</source>
+                <target>το βίντεο διαρκεί λιγότερο από %min% δευτ.</target>
+            </trans-unit>
+            <trans-unit id="Ehl11pZ">
+                <source>label.social_media_video_type</source>
+                <target>δεκτό βίντεο μόνο σε μορφή %types%</target>
+            </trans-unit>
+            <trans-unit id="kbi4aVg">
+                <source>label.social_meta_page</source>
+                <target>Επιλογή Σελίδας</target>
+            </trans-unit>
+            <trans-unit id="ywnN0CZ">
+                <source>label.social_meta_page_current</source>
+                <target>Τρέχουσα Σελίδα</target>
+            </trans-unit>
+            <trans-unit id="Q9Z8sF0">
+                <source>label.social_meta_page_instagram_linked</source>
+                <target>Συνδεδεμένος επαγγελματικός λογαριασμός Instagram</target>
+            </trans-unit>
+            <trans-unit id="O.QWmc1">
+                <source>label.social_meta_page_pick</source>
+                <target>Επιλογή αυτής της Σελίδας</target>
+            </trans-unit>
+            <trans-unit id="L3B3.jU">
+                <source>label.social_pinterest_board</source>
+                <target>Επιλογή πίνακα Pinterest</target>
+            </trans-unit>
+            <trans-unit id="Ic7_UrU">
+                <source>label.social_pinterest_board_current</source>
+                <target>Τρέχων πίνακας</target>
+            </trans-unit>
+            <trans-unit id="iLpaHNv">
+                <source>label.social_pinterest_board_pick</source>
+                <target>Επιλογή αυτού του πίνακα</target>
+            </trans-unit>
+            <trans-unit id="z6GkQvQ">
+                <source>label.social_plan_tone</source>
+                <target>Ύφος</target>
+            </trans-unit>
+            <trans-unit id="yn8Otuj">
+                <source>label.social_plan_tone_none</source>
+                <target>Δεν έχει οριστεί ύφος: ρυθμίζεται στη διαμόρφωση του ιστοτόπου (social-ai-guidelines).</target>
+            </trans-unit>
+            <trans-unit id="tiqhi.Y">
+                <source>label.social_post</source>
+                <target>Ανάρτηση</target>
+            </trans-unit>
+            <trans-unit id="cCYS3xz">
+                <source>label.social_post_approve</source>
+                <target>Έγκριση</target>
+            </trans-unit>
+            <trans-unit id="1K_xpba">
+                <source>label.social_post_comment</source>
+                <target>Πρώτο σχόλιο</target>
+            </trans-unit>
+            <trans-unit id="BDnUgUx">
+                <source>label.social_post_created_at</source>
+                <target>Ετοιμάστηκε στις</target>
+            </trans-unit>
+            <trans-unit id="SKEd7Fa">
+                <source>label.social_post_failed_help</source>
+                <target>Απορρίφθηκε από το δίκτυο: %error%</target>
+            </trans-unit>
+            <trans-unit id="2vvsd7Y">
+                <source>label.social_post_locale</source>
+                <target>Γλώσσα</target>
+            </trans-unit>
+            <trans-unit id="3pF3BRH">
+                <source>label.social_post_medias</source>
+                <target>Φωτογραφίες και βίντεο</target>
+            </trans-unit>
+            <trans-unit id="kXR9uwq">
+                <source>label.social_post_minute_held</source>
+                <target>Αυτή τη στιγμή την έχει ήδη δεσμεύσει η ανάρτηση «%title%»: δύο αναρτήσεις δεν στέλνονται ποτέ στο ίδιο λεπτό.</target>
+            </trans-unit>
+            <trans-unit id="6O9YNYV">
+                <source>label.social_post_networks</source>
+                <target>Δίκτυα</target>
+            </trans-unit>
+            <trans-unit id=".4ENbZd">
+                <source>label.social_post_planned_at</source>
+                <target>Προγραμματισμένη για</target>
+            </trans-unit>
+            <trans-unit id="1wEVf6X">
+                <source>label.social_post_prepare</source>
+                <target>Προετοιμασία</target>
+            </trans-unit>
+            <trans-unit id="Ajfb2GE">
+                <source>label.social_post_prepare_url</source>
+                <target>Από διεύθυνση URL</target>
+            </trans-unit>
+            <trans-unit id="0b4w2zz">
+                <source>label.social_post_publish</source>
+                <target>Δημοσίευση</target>
+            </trans-unit>
+            <trans-unit id="dW0chIk">
+                <source>label.social_post_repost_help</source>
+                <target>Αναδημοσιεύει την ανάρτηση του λογαριασμού %account% που περιέχει τον σύνδεσμο αυτής της ανάρτησης: αυτό το κείμενο δεν στέλνεται ποτέ.</target>
+            </trans-unit>
+            <trans-unit id="pvdNhMC">
+                <source>label.social_post_reshare</source>
+                <target>Αναδημοσίευση στο προφίλ μου</target>
+            </trans-unit>
+            <trans-unit id="k5F77xT">
+                <source>label.social_post_retry</source>
+                <target>Νέα αποστολή της ανάρτησης</target>
+            </trans-unit>
+            <trans-unit id="kOWAu6X">
+                <source>label.social_post_retry_edit</source>
+                <target>Άνοιγμα για διόρθωση</target>
+            </trans-unit>
+            <trans-unit id="Xl5hMfH">
+                <source>label.social_post_retry_none</source>
+                <target>Κανένα δίκτυο δεν την απέρριψε: δεν υπάρχει κάτι για νέα αποστολή.</target>
+            </trans-unit>
+            <trans-unit id="mOYoCdT">
+                <source>label.social_post_retry_submit</source>
+                <target>Νέα αποστολή τώρα</target>
+            </trans-unit>
+            <trans-unit id="bFuD5Vi">
+                <source>label.social_post_send_on</source>
+                <target>Ανάρτηση σε</target>
+            </trans-unit>
+            <trans-unit id="3sXk__W">
+                <source>label.social_post_status_approved</source>
+                <target>Εγκεκριμένη</target>
+            </trans-unit>
+            <trans-unit id="NEMzvnD">
+                <source>label.social_post_status_draft</source>
+                <target>Πρόχειρο</target>
+            </trans-unit>
+            <trans-unit id="tucv7yH">
+                <source>label.social_post_status_failed</source>
+                <target>Αποτυχία</target>
+            </trans-unit>
+            <trans-unit id="1TUVASP">
+                <source>label.social_post_status_published</source>
+                <target>Αναρτημένη</target>
+            </trans-unit>
+            <trans-unit id="LOFdBAg">
+                <source>label.social_post_story</source>
+                <target>Και ως story</target>
+            </trans-unit>
+            <trans-unit id="dlGt4a2">
+                <source>label.social_post_text</source>
+                <target>Κείμενο</target>
+            </trans-unit>
+            <trans-unit id="HcZTdf9">
+                <source>label.social_post_text_help</source>
+                <target>Έως %max% χαρακτήρες.</target>
+            </trans-unit>
+            <trans-unit id="bn7.hzs">
+                <source>label.social_post_title</source>
+                <target>Περιεχόμενο</target>
+            </trans-unit>
+            <trans-unit id="3.CrzT8">
+                <source>label.social_post_unapprove</source>
+                <target>Επαναφορά σε πρόχειρο</target>
+            </trans-unit>
+            <trans-unit id="L40zOCk">
+                <source>label.social_post_url</source>
+                <target>Διεύθυνση</target>
+            </trans-unit>
+            <trans-unit id="ie73Hib">
+                <source>label.social_posts</source>
+                <target>Αναρτήσεις</target>
+            </trans-unit>
+            <trans-unit id="BOri2_L">
+                <source>label.social_sample_review_answered_author</source>
+                <target>Nadia Berthomieu</target>
+            </trans-unit>
+            <trans-unit id="lnVv1gI">
+                <source>label.social_sample_review_answered_comment</source>
+                <target>Τους βρήκαμε τυχαία, περνώντας απ’ έξω, και χαρήκαμε που σταματήσαμε. Αφιέρωσαν χρόνο για να μας εξηγήσουν, χωρίς να μας πιέσουν να αγοράσουμε.</target>
+            </trans-unit>
+            <trans-unit id="Bbw1Ga1">
+                <source>label.social_sample_review_answered_reply</source>
+                <target>Σας ευχαριστούμε, Nadia, θα χαρούμε να σας ξαναδούμε. Περάστε όποτε θέλετε, ακόμη και χωρίς να αγοράσετε κάτι.</target>
+            </trans-unit>
+            <trans-unit id="gAkADpU">
+                <source>label.social_sample_review_waiting_author</source>
+                <target>Thierry Combaz</target>
+            </trans-unit>
+            <trans-unit id="LlZoHrF">
+                <source>label.social_sample_review_waiting_comment</source>
+                <target>Η δουλειά είναι σοβαρή, δεν έχω να πω κάτι για αυτό. Το παρκάρισμα απ’ έξω, όμως, είναι δύσκολο το Σάββατο.</target>
+            </trans-unit>
+            <trans-unit id="xyJjbQD">
+                <source>label.social_series_all_sources</source>
+                <target>Περιεχόμενα του ιστοτόπου</target>
+            </trans-unit>
+            <trans-unit id="_olmR8R">
+                <source>label.social_series_count</source>
+                <target>Πλήθος αναρτήσεων</target>
+            </trans-unit>
+            <trans-unit id="P.6OKDc">
+                <source>label.social_series_delete</source>
+                <target>Διαγραφή σειράς</target>
+            </trans-unit>
+            <trans-unit id="NMEQBct">
+                <source>label.social_series_frequency</source>
+                <target>Ρυθμός</target>
+            </trans-unit>
+            <trans-unit id="oCTC_nE">
+                <source>label.social_series_frequency_days</source>
+                <target>Κάθε N ημέρες</target>
+            </trans-unit>
+            <trans-unit id="rNFxPxN">
+                <source>label.social_series_frequency_month</source>
+                <target>Κάθε μήνα</target>
+            </trans-unit>
+            <trans-unit id="OA845Cz">
+                <source>label.social_series_frequency_weekdays</source>
+                <target>Ορισμένες ημέρες της εβδομάδας</target>
+            </trans-unit>
+            <trans-unit id="LZyHW4t">
+                <source>label.social_series_generate</source>
+                <target>Δημιουργία σειράς</target>
+            </trans-unit>
+            <trans-unit id="D1GuluD">
+                <source>label.social_series_interval</source>
+                <target>Κάθε</target>
+            </trans-unit>
+            <trans-unit id="7rBrUdC">
+                <source>label.social_series_media</source>
+                <target>Φωτογραφία ή βίντεο</target>
+            </trans-unit>
+            <trans-unit id="Iq_6JNH">
+                <source>label.social_series_mode</source>
+                <target>Κείμενα</target>
+            </trans-unit>
+            <trans-unit id="W_3Bcge">
+                <source>label.social_series_mode_ai</source>
+                <target>Γραμμένα από την τεχνητή νοημοσύνη με βάση μια οδηγία</target>
+            </trans-unit>
+            <trans-unit id="HFEEXZa">
+                <source>label.social_series_mode_source</source>
+                <target>Τα επόμενα περιεχόμενα του ιστοτόπου (γκαλερί, σελίδες…)</target>
+            </trans-unit>
+            <trans-unit id="Sm7UvXD">
+                <source>label.social_series_mode_text</source>
+                <target>Το ίδιο κείμενο για όλες</target>
+            </trans-unit>
+            <trans-unit id="UI867RG">
+                <source>label.social_series_prolong</source>
+                <target>Παράταση σειράς</target>
+            </trans-unit>
+            <trans-unit id="hCTzTyg">
+                <source>label.social_series_review_all</source>
+                <target>Όλες (%count%)</target>
+            </trans-unit>
+            <trans-unit id="T.CHxdk">
+                <source>label.social_series_review_approve_picked</source>
+                <target>Έγκριση επιλεγμένων</target>
+            </trans-unit>
+            <trans-unit id="faaOpFd">
+                <source>label.social_series_review_approved</source>
+                <target>Εγκεκριμένες (%count%)</target>
+            </trans-unit>
+            <trans-unit id="KlrVFwi">
+                <source>label.social_series_review_approved_button</source>
+                <target>Εγκρίθηκε</target>
+            </trans-unit>
+            <trans-unit id="YJGoSRF">
+                <source>label.social_series_review_empty</source>
+                <target>Καμία ανάρτηση δεν έρχεται σε αυτή τη σειρά.</target>
+            </trans-unit>
+            <trans-unit id="tJaYuhR">
+                <source>label.social_series_review_ended</source>
+                <target>Ολοκληρωμένες σειρές (%count%)</target>
+            </trans-unit>
+            <trans-unit id="d35TKuO">
+                <source>label.social_series_review_ended_at</source>
+                <target>ολοκληρώθηκε στις %date%</target>
+            </trans-unit>
+            <trans-unit id="kVjSgHZ">
+                <source>label.social_series_review_last</source>
+                <target>Τελευταία ανάρτηση στις %date%</target>
+            </trans-unit>
+            <trans-unit id="B075NnB">
+                <source>label.social_series_review_menu</source>
+                <target>Σειρές</target>
+            </trans-unit>
+            <trans-unit id="Uhp7wZ6">
+                <source>label.social_series_review_no_image</source>
+                <target>Χωρίς εικόνα</target>
+            </trans-unit>
+            <trans-unit id="5ej7CCE">
+                <source>label.social_series_review_others</source>
+                <target>Σειρές σε εξέλιξη</target>
+            </trans-unit>
+            <trans-unit id="mNaPyds">
+                <source>label.social_series_review_pick</source>
+                <target>Επιλογή του «%title%»</target>
+            </trans-unit>
+            <trans-unit id="vQDK.B_">
+                <source>label.social_series_review_pick_all</source>
+                <target>Επιλογή όλων</target>
+            </trans-unit>
+            <trans-unit id="Rfyxs7q">
+                <source>label.social_series_review_repost</source>
+                <target>Αναδημοσίευση από %account%</target>
+            </trans-unit>
+            <trans-unit id="ZZMxgeB">
+                <source>label.social_series_review_skipped</source>
+                <target>Αναρτήσεις που δεν ήταν πια μελλοντικά πρόχειρα και έμειναν όπως είχαν: %count%.</target>
+            </trans-unit>
+            <trans-unit id="jgSzGJ0">
+                <source>label.social_series_review_text</source>
+                <target>Κείμενο της σειράς, που χρησιμοποιείται σε κάθε ανάρτηση</target>
+            </trans-unit>
+            <trans-unit id="c6beyQV">
+                <source>label.social_series_review_to_approve</source>
+                <target>Προς έγκριση (%count%)</target>
+            </trans-unit>
+            <trans-unit id="qCi9qFI">
+                <source>label.social_series_sources</source>
+                <target>Περιεχόμενα</target>
+            </trans-unit>
+            <trans-unit id="IfcRk0.">
+                <source>label.social_series_start</source>
+                <target>Πρώτη ανάρτηση</target>
+            </trans-unit>
+            <trans-unit id="qsVRukQ">
+                <source>label.social_series_story</source>
+                <target>Και ως story</target>
+            </trans-unit>
+            <trans-unit id="UKWcsrC">
+                <source>label.social_series_submit</source>
+                <target>Δημιουργήστε τα πρόχειρα</target>
+            </trans-unit>
+            <trans-unit id="i7_9dBk">
+                <source>label.social_series_text</source>
+                <target>Κείμενο ή οδηγία</target>
+            </trans-unit>
+            <trans-unit id="tZ0rqIs">
+                <source>label.social_series_text_required</source>
+                <target>Γράψτε το κείμενο ή την οδηγία.</target>
+            </trans-unit>
+            <trans-unit id="q8ovzU6">
+                <source>label.social_series_weekday_1</source>
+                <target>Δευτέρα</target>
+            </trans-unit>
+            <trans-unit id="SWNLeBx">
+                <source>label.social_series_weekday_2</source>
+                <target>Τρίτη</target>
+            </trans-unit>
+            <trans-unit id="bt1UcVO">
+                <source>label.social_series_weekday_3</source>
+                <target>Τετάρτη</target>
+            </trans-unit>
+            <trans-unit id=".htUwlJ">
+                <source>label.social_series_weekday_4</source>
+                <target>Πέμπτη</target>
+            </trans-unit>
+            <trans-unit id="mSnumel">
+                <source>label.social_series_weekday_5</source>
+                <target>Παρασκευή</target>
+            </trans-unit>
+            <trans-unit id="eoBgU68">
+                <source>label.social_series_weekday_6</source>
+                <target>Σάββατο</target>
+            </trans-unit>
+            <trans-unit id="OCRQTTx">
+                <source>label.social_series_weekday_7</source>
+                <target>Κυριακή</target>
+            </trans-unit>
+            <trans-unit id="ax51BiJ">
+                <source>label.social_series_weekdays</source>
+                <target>Ημέρες</target>
+            </trans-unit>
+            <trans-unit id="6prrGwu">
+                <source>label.social_series_weekdays_required</source>
+                <target>Επιλέξτε τουλάχιστον μία ημέρα της εβδομάδας.</target>
+            </trans-unit>
+            <trans-unit id="vTSiaj4">
+                <source>label.social_slot_clash</source>
+                <target>Ίδιο λεπτό με: %slots%</target>
+            </trans-unit>
+            <trans-unit id="tIiuu1x">
+                <source>label.social_slot_edit</source>
+                <target>Τροποποίηση της χρονοθυρίδας</target>
+            </trans-unit>
+            <trans-unit id="EM5JfCR">
+                <source>label.social_slot_instructions</source>
+                <target>Οδηγία</target>
+            </trans-unit>
+            <trans-unit id="EgHh_wY">
+                <source>label.social_slot_key</source>
+                <target>Κλειδί για τις εισαγωγές</target>
+            </trans-unit>
+            <trans-unit id="0sfUu_U">
+                <source>label.social_slot_label</source>
+                <target>Όνομα της χρονοθυρίδας</target>
+            </trans-unit>
+            <trans-unit id="c1ew3Vg">
+                <source>label.social_slot_missing</source>
+                <target>Η συχνότητα που επιλέξατε απαιτεί αυτό το πεδίο.</target>
+            </trans-unit>
+            <trans-unit id="DbfLLYb">
+                <source>label.social_slot_month_day</source>
+                <target>Ημέρα του μήνα</target>
+            </trans-unit>
+            <trans-unit id="zeuWXNa">
+                <source>label.social_slot_month_day_short</source>
+                <target>ημέρα %day% του μήνα</target>
+            </trans-unit>
+            <trans-unit id="K3LNbJD">
+                <source>label.social_slot_new</source>
+                <target>Νέα χρονοθυρίδα</target>
+            </trans-unit>
+            <trans-unit id="FDeiXkb">
+                <source>label.social_slot_pace</source>
+                <target>Συχνότητα</target>
+            </trans-unit>
+            <trans-unit id="gtCl62r">
+                <source>label.social_slot_pace_fortnight</source>
+                <target>Κάθε δεύτερη εβδομάδα</target>
+            </trans-unit>
+            <trans-unit id="dDaQZPV">
+                <source>label.social_slot_pace_month_day</source>
+                <target>Μία φορά τον μήνα, σε σταθερή ημερομηνία</target>
+            </trans-unit>
+            <trans-unit id="gZUmcel">
+                <source>label.social_slot_pace_month_rank</source>
+                <target>Μία φορά τον μήνα, κατά σειρά</target>
+            </trans-unit>
+            <trans-unit id="RaGID0E">
+                <source>label.social_slot_pace_week</source>
+                <target>Κάθε εβδομάδα</target>
+            </trans-unit>
+            <trans-unit id="cJ8I9kO">
+                <source>label.social_slot_rank</source>
+                <target>Σειρά μέσα στον μήνα</target>
+            </trans-unit>
+            <trans-unit id="WOG4hXo">
+                <source>label.social_slot_rank_1</source>
+                <target>1η</target>
+            </trans-unit>
+            <trans-unit id="D5algYP">
+                <source>label.social_slot_rank_2</source>
+                <target>2η</target>
+            </trans-unit>
+            <trans-unit id="D5aUYmt">
+                <source>label.social_slot_rank_3</source>
+                <target>3η</target>
+            </trans-unit>
+            <trans-unit id="Q7NTxkM">
+                <source>label.social_slot_rank_4</source>
+                <target>4η</target>
+            </trans-unit>
+            <trans-unit id="5x5ZV7K">
+                <source>label.social_slot_rank_last</source>
+                <target>Τελευταία</target>
+            </trans-unit>
+            <trans-unit id="Ezf3G30">
+                <source>label.social_slot_series</source>
+                <target>Σειρά που παρατείνεται σε αυτή τη χρονοθυρίδα</target>
+            </trans-unit>
+            <trans-unit id="OnesdLu">
+                <source>label.social_slot_starts_on</source>
+                <target>Πρώτη εβδομάδα</target>
+            </trans-unit>
+            <trans-unit id="ufaZLKK">
+                <source>label.social_slot_time</source>
+                <target>Ώρα</target>
+            </trans-unit>
+            <trans-unit id="AKl_Ij9">
+                <source>label.social_slot_weekday</source>
+                <target>Ημέρα</target>
+            </trans-unit>
+            <trans-unit id="y57XJtU">
+                <source>label.social_slots</source>
+                <target>Πλάνο επικοινωνίας</target>
+            </trans-unit>
+            <trans-unit id="GD6uz0h">
+                <source>label.social_slots_none</source>
+                <target>Καμία χρονοθυρίδα προς το παρόν: προσθέστε την πρώτη με τη φόρμα.</target>
+            </trans-unit>
+            <trans-unit id="auiEfOB">
+                <source>label.social_slots_off</source>
+                <target>Πρόχειρα εκτός χρονοθυρίδας: %count%</target>
+            </trans-unit>
+            <trans-unit id="zJXlNFv">
+                <source>label.social_slots_on</source>
+                <target>Πρόχειρα στις χρονοθυρίδες τους</target>
+            </trans-unit>
+            <trans-unit id="caT4.08">
+                <source>label.social_slots_relay</source>
+                <target>Ευθυγράμμιση προχείρων</target>
+            </trans-unit>
+            <trans-unit id="eO1TOZd">
+                <source>label.social_slots_series</source>
+                <target>Σειρές που παρατείνονται στις χρονοθυρίδες</target>
+            </trans-unit>
+            <trans-unit id="OHJ769G">
+                <source>label.social_tiktok_brand_content</source>
+                <target>Περιεχόμενο επωνυμίας</target>
+            </trans-unit>
+            <trans-unit id="PZCutA0">
+                <source>label.social_tiktok_brand_organic</source>
+                <target>Η επωνυμία σας</target>
+            </trans-unit>
+            <trans-unit id="u4DoElc">
+                <source>label.social_tiktok_branded_private</source>
+                <target>Ένα περιεχόμενο επωνυμίας δεν μπορεί να είναι ιδιωτικό στο TikTok.</target>
+            </trans-unit>
+            <trans-unit id="Pk9awg.">
+                <source>label.social_tiktok_cannot_post</source>
+                <target>Το TikTok δεν επιτρέπει προς το παρόν αναρτήσεις σε αυτόν τον λογαριασμό: %error%</target>
+            </trans-unit>
+            <trans-unit id="TQSdAwx">
+                <source>label.social_tiktok_comment</source>
+                <target>Να επιτρέπονται τα σχόλια</target>
+            </trans-unit>
+            <trans-unit id="RXOUwnj">
+                <source>label.social_tiktok_commercial</source>
+                <target>Γνωστοποίηση εμπορικού περιεχομένου</target>
+            </trans-unit>
+            <trans-unit id="8bqQfDZ">
+                <source>label.social_tiktok_commercial_required</source>
+                <target>Επιλέξτε «Η επωνυμία σας», «Περιεχόμενο επωνυμίας» ή και τα δύο, διαφορετικά αποεπιλέξτε τη γνωστοποίηση εμπορικού περιεχομένου.</target>
+            </trans-unit>
+            <trans-unit id="2PtEV.F">
+                <source>label.social_tiktok_consent</source>
+                <target>Με την ανάρτηση, αποδέχομαι τη &lt;a href="%music%" target="_blank" rel="noopener noreferrer"&gt;Music Usage Confirmation&lt;/a&gt; του TikTok και, για περιεχόμενο επωνυμίας, την &lt;a href="%branded%" target="_blank" rel="noopener noreferrer"&gt;Branded Content Policy&lt;/a&gt; του.</target>
+            </trans-unit>
+            <trans-unit id="ymVqNgY">
+                <source>label.social_tiktok_consent_required</source>
+                <target>Επιλέξτε τη συγκατάθεση για το TikTok.</target>
+            </trans-unit>
+            <trans-unit id="ErsI2fh">
+                <source>label.social_tiktok_duet</source>
+                <target>Να επιτρέπεται το Duet</target>
+            </trans-unit>
+            <trans-unit id="BHTiLZZ">
+                <source>label.social_tiktok_options</source>
+                <target>Επιλογές TikTok</target>
+            </trans-unit>
+            <trans-unit id="Bni75m3">
+                <source>label.social_tiktok_privacy</source>
+                <target>Ποιος μπορεί να δει αυτό το βίντεο</target>
+            </trans-unit>
+            <trans-unit id="WmyP1L3">
+                <source>label.social_tiktok_privacy_follower_of_creator</source>
+                <target>Ακόλουθοι</target>
+            </trans-unit>
+            <trans-unit id="xNEDPdU">
+                <source>label.social_tiktok_privacy_mutual_follow_friends</source>
+                <target>Φίλοι</target>
+            </trans-unit>
+            <trans-unit id="6tBajV6">
+                <source>label.social_tiktok_privacy_pick</source>
+                <target>Επιλογή…</target>
+            </trans-unit>
+            <trans-unit id="JwGpP59">
+                <source>label.social_tiktok_privacy_public_to_everyone</source>
+                <target>Όλοι</target>
+            </trans-unit>
+            <trans-unit id="SEvvsxi">
+                <source>label.social_tiktok_privacy_required</source>
+                <target>Επιλέξτε ποιος μπορεί να δει το βίντεο στο TikTok.</target>
+            </trans-unit>
+            <trans-unit id="lqqTDCI">
+                <source>label.social_tiktok_privacy_self_only</source>
+                <target>Μόνο εγώ</target>
+            </trans-unit>
+            <trans-unit id="Uyi0lAE">
+                <source>label.social_tiktok_privacy_unavailable</source>
+                <target>Ο λογαριασμός TikTok δεν προσφέρει πια αυτή τη ρύθμιση απορρήτου: επιλέξτε άλλη.</target>
+            </trans-unit>
+            <trans-unit id="IeKT3He">
+                <source>label.social_tiktok_stitch</source>
+                <target>Να επιτρέπεται το Stitch</target>
+            </trans-unit>
+            <trans-unit id="8gwiHSV">
+                <source>label.social_tiktok_video_too_long</source>
+                <target>Αυτός ο λογαριασμός TikTok δέχεται βίντεο έως %max% δευτερόλεπτα.</target>
+            </trans-unit>
+            <trans-unit id="jSl6lvB">
+                <source>label.social_youtube_kids</source>
+                <target>Βίντεο που προορίζεται για παιδιά</target>
+            </trans-unit>
+            <trans-unit id="nxxT0SP">
+                <source>label.social_youtube_kids_default_no</source>
+                <target>Ρύθμιση του ιστοτόπου: όχι</target>
+            </trans-unit>
+            <trans-unit id="EGasBmz">
+                <source>label.social_youtube_kids_default_yes</source>
+                <target>Ρύθμιση του ιστοτόπου: ναι</target>
+            </trans-unit>
+            <trans-unit id="yfl7BhB">
+                <source>label.social_youtube_kids_no</source>
+                <target>Όχι, απευθύνεται σε ενηλίκους</target>
+            </trans-unit>
+            <trans-unit id="Q71O6VX">
+                <source>label.social_youtube_kids_yes</source>
+                <target>Ναι, απευθύνεται σε παιδιά</target>
+            </trans-unit>
+            <trans-unit id="YcB96RE">
+                <source>label.social_youtube_options</source>
+                <target>Επιλογές YouTube</target>
+            </trans-unit>
+            <trans-unit id="XWMpUxP">
+                <source>label.style</source>
+                <target>Στιλ</target>
+            </trans-unit>
+            <trans-unit id="kOYnrgC">
+                <source>label.style_preview</source>
+                <target>Προεπισκόπηση</target>
+            </trans-unit>
+            <trans-unit id="mcQ1Bzu">
+                <source>label.url</source>
+                <target>URL</target>
+            </trans-unit>
+            <trans-unit id="rau13w0">
+                <source>review.google_authorization_refused</source>
+                <target>Η έγκριση πρόσβασης στο Google απορρίφθηκε.</target>
+            </trans-unit>
+            <trans-unit id="R5rv6GX">
+                <source>review.google_connected</source>
+                <target>Ο ιστότοπος συνδέθηκε με το Google: οι κριτικές θα εισαχθούν στον επόμενο συγχρονισμό.</target>
+            </trans-unit>
+            <trans-unit id="TQ449uD">
+                <source>review.google_not_configured</source>
+                <target>Συμπληρώστε πρώτα το αναγνωριστικό και το μυστικό του πελάτη OAuth Google.</target>
+            </trans-unit>
+            <trans-unit id="Vbjyj2g">
+                <source>review.google_state_mismatch</source>
+                <target>Η σύνδεση με το Google διακόπηκε: ξεκινήστε τη ξανά από τον πίνακα ελέγχου.</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

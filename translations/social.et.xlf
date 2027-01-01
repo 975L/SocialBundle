@@ -1,0 +1,2815 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="et" datatype="plaintext" original="social.fr.xlf">
+        <body>
+            <trans-unit id="H7R6pn9">
+                <source>block.google_reviews</source>
+                <target>Google’i arvustused</target>
+            </trans-unit>
+            <trans-unit id="Zc6TsoF">
+                <source>block.google_reviews_description</source>
+                <target>Google’i ettevõtteprofiililt imporditud arvustuste karussell koos keskmise hindega</target>
+            </trans-unit>
+            <trans-unit id="7SpI0nW">
+                <source>block.share_buttons_display</source>
+                <target>Jagamisnupud</target>
+            </trans-unit>
+            <trans-unit id="5psnf9R">
+                <source>block.share_buttons_display_description</source>
+                <target>Lisab töölaual seadistatud jagamisnupud</target>
+            </trans-unit>
+            <trans-unit id="frNa1k9">
+                <source>block.social_links</source>
+                <target>Sotsiaalmeedia</target>
+            </trans-unit>
+            <trans-unit id="LV_GO1c">
+                <source>block.social_links_description</source>
+                <target>Sotsiaalvõrgustike ikoonid, igaüks teie valitud URL-ile</target>
+            </trans-unit>
+            <trans-unit id="Xdf5gBw">
+                <source>block.social_links_display</source>
+                <target>Sotsiaalmeedia</target>
+            </trans-unit>
+            <trans-unit id="v3cHlpZ">
+                <source>block.social_links_display_description</source>
+                <target>Lisab töölaual seadistatud sotsiaalmeedia lingid, neid uuesti määramata</target>
+            </trans-unit>
+            <trans-unit id="hc2yGuH">
+                <source>description.guided_project_social_bluesky_connect</source>
+                <target>Sait seotakse teie Bluesky kontoga, rakendust loomata ja parooli sisestamata. Seda tehakse üks kord ja uuesti siis, kui ligipääs on tagasi võetud või paan teatab aegunud õigustest.</target>
+            </trans-unit>
+            <trans-unit id="DmlLCtb">
+                <source>description.guided_project_social_calendar</source>
+                <target>Iga postitus on näha oma kuupäeval ja kellaajal ning selle saab lohistades teise kohta viia.</target>
+            </trans-unit>
+            <trans-unit id="iWPxVLo">
+                <source>description.guided_project_social_comments_alert</source>
+                <target>Saate e-kirja, kui teie postitustel on uusi kommentaare, seal, kus võrgustikud ise neist ei teavita.</target>
+            </trans-unit>
+            <trans-unit id="Z4mtym8">
+                <source>description.guided_project_social_google_connect</source>
+                <target>Agentuuri osa: ligipääs Google’is, kaks võtit ja nõusolek. Seda tehakse üks kord ja uuesti siis, kui pääsutõend tühistatakse.</target>
+            </trans-unit>
+            <trans-unit id="VNxe2Mo">
+                <source>description.guided_project_social_google_reviews</source>
+                <target>Lugege, mida Google tõi, vastake, peitke mõni arvustus ja lisage arvustuste plokk lehele.</target>
+            </trans-unit>
+            <trans-unit id="yD3qstr">
+                <source>description.guided_project_social_instagram_connect</source>
+                <target>Agentuuri osa konto jaoks, mida Meta keeldub lehega sidumast: Meta rakenduse Instagrami seadistus, selle kaks võtit ja nõusolek. Seda tehakse üks kord: edaspidi uueneb ligipääs igal ööl.</target>
+            </trans-unit>
+            <trans-unit id="1Qxr9lg">
+                <source>description.guided_project_social_linkedin_connect</source>
+                <target>Agentuuri osa: LinkedIni rakendus, selle kaks võtit ja nõusolek. Seda tehakse üks kord: lehe puhul uueneb ligipääs edaspidi aasta jooksul ise, profiili puhul tuleb iga 60 päeva järel uuesti ühendada.</target>
+            </trans-unit>
+            <trans-unit id="FrDtWdT">
+                <source>description.guided_project_social_links</source>
+                <target>Üks loend kogu saidi jaoks, mida näidatakse kõikjal, kuhu on lisatud sotsiaalmeedia linkide plokk</target>
+            </trans-unit>
+            <trans-unit id="WjNRnbT">
+                <source>description.guided_project_social_meta_connect</source>
+                <target>Agentuuri osa: Meta rakendus, selle kaks võtit ja nõusolek. Seda tehakse üks kord ja uuesti siis, kui ligipääs on tagasi võetud.</target>
+            </trans-unit>
+            <trans-unit id="Vd8mLw7">
+                <source>description.guided_project_social_pinterest_connect</source>
+                <target>Agentuuri osa: Pinteresti rakendus, selle kaks võtit, nõusolek ja tahvel. Seda tehakse üks kord: edaspidi uueneb ligipääs igal ööl ise.</target>
+            </trans-unit>
+            <trans-unit id="osYKEjU">
+                <source>description.guided_project_social_posts</source>
+                <target>Teie postitused sotsiaalvõrgustikesse: looge terve seeria või valmistage ette üks postitus, lugege üle tekstid ja meediafailid ning seejärel kinnitage või saatke.</target>
+            </trans-unit>
+            <trans-unit id="eIR76HP">
+                <source>description.guided_project_social_series</source>
+                <target>Mitu mustandit korraga, korrapärase rütmiga: valige rütm ning see, kust tulevad tekstid ja meediafail, seejärel looge mustandid ülelugemiseks.</target>
+            </trans-unit>
+            <trans-unit id="GjyFwm5">
+                <source>description.guided_project_social_share_buttons</source>
+                <target>Valige külastajatele pakutavad võrgustikud, nende järjekord ja välimus</target>
+            </trans-unit>
+            <trans-unit id="vXJnSyN">
+                <source>description.guided_project_social_slots</source>
+                <target>Paigutage saidi postitusajad koos juhistega nädala peale, siduge nendega seeriad, märkige üles aasta tähtsündmused ja ajastage mustandid ümber, kui mõni postitusaeg muutub.</target>
+            </trans-unit>
+            <trans-unit id="ot1_rRx">
+                <source>description.guided_project_social_tiktok_connect</source>
+                <target>Agentuuri osa: TikToki rakendus, selle kaks võtit ja nõusolek. Seda tehakse üks kord: edaspidi uueneb ligipääs igal ööl ise.</target>
+            </trans-unit>
+            <trans-unit id="IsHF91L">
+                <source>description.guided_project_social_youtube_connect</source>
+                <target>Agentuuri osa: Google’i OAuthi klient, mis on avatud YouTube’ile, ja seejärel kanali nõusolek. Seda tehakse üks kord.</target>
+            </trans-unit>
+            <trans-unit id="0CvXFm7">
+                <source>description.guided_step_social_bluesky_connect</source>
+                <target>Klõpsake paanil „Bluesky“ nuppu „Ühenda“ (või „Ühenda uuesti“) ja andke Blueskys ligipääs. Sait salvestab seansi ise.</target>
+            </trans-unit>
+            <trans-unit id="opsSET4">
+                <source>description.guided_step_social_bluesky_handle</source>
+                <target>Valikuline, konfiguratsioonis: otsige üles „social-bluesky-handle“ ja sisestage sinna konto kasutajanimi, näiteks example.bsky.social, et seda järgmisel ühendamisel kohe pakutaks. Kui jätate välja tühjaks, valitakse konto Bluesky lehel.</target>
+            </trans-unit>
+            <trans-unit id="pX_uYzK">
+                <source>description.guided_step_social_bluesky_outdated</source>
+                <target>Kui paan „Bluesky“ teatab aegunud õigustest (seda tuletab meelde ka e-kiri) või kui sait peab postitusi edasi jagama, korrake ühendamise sammu nupuga „Ühenda uuesti“, sest seda luba küsitakse ainult uuel ühendamisel.</target>
+            </trans-unit>
+            <trans-unit id="L8sqUEj">
+                <source>description.guided_step_social_calendar_drafts</source>
+                <target>„Kinnitamist ootavad mustandid“ loetleb päevade kaupa kõik tulevased postitused kuni järgmise kuu 5. kuupäevani, kõik seeriad koos: lugege need üle ja kinnitage siis valitud või kõik korraga.</target>
+            </trans-unit>
+            <trans-unit id="6i891bK">
+                <source>description.guided_step_social_calendar_feed</source>
+                <target>Avage „Telli kalendrirakendusest“ ja looge salajane aadress: Outlooki, Evolutionisse või Google’i kalendrisse kleebituna näitab see seal plaanitud postitusi. Uuendamisel lakkab vana aadress töötamast. Kas samadele kontodele postitab mitu saiti? Kleepige nende aadressid ühe saidi seadistusse „Kalender: jagatud saidid“: selle kalender ja voog näitavad siis kõike.</target>
+            </trans-unit>
+            <trans-unit id="y3lKM_7">
+                <source>description.guided_step_social_calendar_move</source>
+                <target>Lohistage postitus nädala või päeva tulevasele kellaajale või kuu tulevasele päevale, kus see säilitab oma kellaaja: postitus ajastatakse sinna, kinnitus ei muutu.</target>
+            </trans-unit>
+            <trans-unit id="H0wxayG">
+                <source>description.guided_step_social_calendar_networks</source>
+                <target>Paneelil on märgitud ühendatud võrgustikud, kuhu postitus läheb: lisage või eemaldage märkeid ja klõpsake „Salvesta võrgustikud“; märgitud võrgustik saab oma teksti. Kui postitus on juba kuhugi läinud, jäävad selle võrgustikud samaks.</target>
+            </trans-unit>
+            <trans-unit id="QikFj7G">
+                <source>description.guided_step_social_calendar_new</source>
+                <target>„Uus postitus“ avab kirjutamiseks postituse, mis on ajastatud järgmisele veerandtunnile. Topeltklõps nädala või päeva tulevasel kellaajal või kuu mõnel päeval avab selle kohe just selleks hetkeks.</target>
+            </trans-unit>
+            <trans-unit id="17dUjo3">
+                <source>description.guided_step_social_calendar_open</source>
+                <target>Postituste nädal: avaldatud ja kõik tulevased postitused oma kuupäeval ja kellaajal, punasega kinnitamist ootavad, rohelisega kinnitatud. „Päev“ näitab ühte päeva, „Kuu“ tervet kuud; päeva avamiseks klõpsake selle kuupäeval. Näidatavad kellaajad määratakse konfiguratsioonis.</target>
+            </trans-unit>
+            <trans-unit id="UA0SeWu">
+                <source>description.guided_step_social_calendar_panel</source>
+                <target>Klõpsake postitusel: selle paneelil saab muuta kuupäeva ja kellaaega, postituse kinnitada või mustandiks tagasi võtta, kinnitada korraga kogu seeria või selle avada, et postitusi kõrvuti üle lugeda, liikuda nooltega eelmisele või järgmisele postitusele, meediafaile ümber järjestada või eemaldada, jätta mõni neist ainult ühele võrgustikule, neid ühe klõpsuga suurendada või videoid esitada, lisada meediafaile saidilt või faile lohistades, vahetada sisu, saata postitus kohe uuesti võrgustikku, mis selle tagasi lükkas, kopeerida see järgmisele päevale või kustutada.</target>
+            </trans-unit>
+            <trans-unit id="DKossy4">
+                <source>description.guided_step_social_calendar_texts</source>
+                <target>Paneelil on iga võrgustiku tekst: parandage seda kohapeal ja klõpsake „Salvesta tekstid“; juba avaldatud teksti saab ainult lugeda. „Täisvaade“ avab kogu postituse, et muuta ühist teksti või see ümber sõnastada.</target>
+            </trans-unit>
+            <trans-unit id="uqOW6UK">
+                <source>description.guided_step_social_comments_days</source>
+                <target>Otsige konfiguratsioonis üles „social-comments-alert-days“ ja sisestage, mitu päeva postitust jälgitakse. 0 korral ei jälgita midagi.</target>
+            </trans-unit>
+            <trans-unit id="LxI8f0T">
+                <source>description.guided_step_social_comments_email</source>
+                <target>Iga kolme tunni järel loeb sait Bluesky, Instagrami ja YouTube’i kommentaarid ning saadab aadressile „email-to“ ühe e-kirja, mis tsiteerib iga uut kommentaari koos selle aadressiga, et saaksite vastata või selle kustutada, ja postituse aadressiga. LinkedIn ja Facebook teavitavad juba ise.</target>
+            </trans-unit>
+            <trans-unit id="hLyq6N2">
+                <source>description.guided_step_social_connections_open</source>
+                <target>Vaade „Ühendused“ külgriba menüüs „Sotsiaalmeedia“: igal võrgustikul on seal oma paan, millel on selle olek, kontod, milleni see ulatub (avanevad võrgustikus ühe klõpsuga), ja nupp „Ühenda“.</target>
+            </trans-unit>
+            <trans-unit id="Q2.88W1">
+                <source>description.guided_step_social_google_connect</source>
+                <target>Klõpsake paanil „Google’i ettevõtteprofiil“ nuppu „Ühenda“ ja andke ligipääs Google’i kontoga, millele ettevõtteprofiil kuulub. Sait salvestab pääsutõendi, konto ja profiili ise.</target>
+            </trans-unit>
+            <trans-unit id="XzEU5fT">
+                <source>description.guided_step_social_google_credentials</source>
+                <target>Otsige loendist üles „social-google-oauth-client-id“ ja „social-google-oauth-client-secret“ ning kleepige sinna kaks Google Cloudi konsoolist võetud väärtust. Saladust näeb ainult nupuga „Kuva tundlikud andmed“. Pääsutõend, konto ja ettevõtteprofiil täituvad järgmisel sammul ise.</target>
+            </trans-unit>
+            <trans-unit id="RJQ_vuA">
+                <source>description.guided_step_social_google_display</source>
+                <target>Lisage soovitud lehele plokk „Google’i arvustused“: nähtavate arvustuste karussell koos keskmise hinnangu ja lingiga Google’i ettevõtteprofiilile. Kui ühtegi arvustust näidata ei ole, plokki ei kuvata. Ploki riba nupp „peida“ eemaldab selle lehelt.</target>
+            </trans-unit>
+            <trans-unit id="a8hhPTh">
+                <source>description.guided_step_social_google_hide</source>
+                <target>Rea lüliti Nähtav peidab arvustuse saidil või toob selle tagasi ühe klõpsuga. Peidetud arvustus jääb peidetuks: öine import ei avalda seda uuesti. Plokk tuletab meelde, et arvustused pärinevad Google’ist, ja viitab kõigile teistele.</target>
+            </trans-unit>
+            <trans-unit id="ae2tGGD">
+                <source>description.guided_step_social_google_posts</source>
+                <target>Google’i ettevõtteprofiil on üks postituse võrgustikest, kuid seda ei märgita kunagi automaatselt: märkige see oluliste postituste juures (uudis, pakkumine, sündmus), umbes üks kord nädalas. Tekst läheb välja ilma lingita, lehele viib nupp „Lisateave“.</target>
+            </trans-unit>
+            <trans-unit id="6xgYazB">
+                <source>description.guided_step_social_google_prerequisites</source>
+                <target>See esimene osa toimub Google’is ja võtab 7 kuni 10 tööpäeva: ligipääs Business Profile’i API-le ja seejärel OAuthi rakenduse avaldamine. Abijuhend „Näita oma ettevõtte Google’i arvustusi“ annab lingid ja täpse järjekorra. Tulge siia tagasi, kui ligipääs on antud.</target>
+            </trans-unit>
+            <trans-unit id="cFM7OuY">
+                <source>description.guided_step_social_google_reply</source>
+                <target>Noolekujuline nupp avab avaliku vastuse, mis läheb Google’isse kohe pärast salvestamist. Arvustuse tekst ja hinnang kuuluvad selle autorile: neid ei saa muuta ega kustutada. Väärkasutusega arvustusest teatage Google’ile.</target>
+            </trans-unit>
+            <trans-unit id="pu1hp1o">
+                <source>description.guided_step_social_google_reviews</source>
+                <target>Kõik saidi arvustused, olenemata platvormist. Google’i arvustused saabuvad igal ööl ise: loend on tühi, kuni esimene sünkroonimine on tehtud.</target>
+            </trans-unit>
+            <trans-unit id="r_RYin.">
+                <source>description.guided_step_social_google_sync</source>
+                <target>Arvustused saabuvad igal ööl ise, toimingu „c975l:social:reviews:sync“ ajastab moodul. Jääb veel üks valikuline võti, „social-google-listing-url“: ettevõtteprofiili avalik aadress, mida kasutatakse saidi struktureeritud andmetes.</target>
+            </trans-unit>
+            <trans-unit id="QOWDZgK">
+                <source>description.guided_step_social_instagram_connect</source>
+                <target>Klõpsake paanil „Instagram ilma leheta“ nuppu „Ühenda“, logige sisse postitava kontoga ja andke ligipääs. Sait salvestab pääsutõendi ja konto ise ning postitab edaspidi sinna.</target>
+            </trans-unit>
+            <trans-unit id="2ldAs97">
+                <source>description.guided_step_social_instagram_credentials</source>
+                <target>Otsige loendist üles „social-instagram-app-id“ ja „social-instagram-app-secret“ ning kleepige sinna Instagrami rakenduse ID ja salajane võti. Salajast võtit näeb ainult nupuga „Kuva tundlikud andmed“. Paan „Instagram ilma leheta“ ilmub vaatesse „Ühendused“ alles siis, kui mõlemad võtmed on sisestatud. Pääsutõend ja konto täituvad järgmisel sammul.</target>
+            </trans-unit>
+            <trans-unit id="sP4YKFK">
+                <source>description.guided_step_social_instagram_prerequisites</source>
+                <target>See osa toimub aadressil developers.facebook.com, Meta rakenduse jaotises „API setup with Instagram login“: lisage õigused instagram_business_basic, instagram_business_content_publish ja instagram_business_manage_comments, määrake ümbersuunamisaadressiks saidi aadress, mille järel on „/social/instagram/callback“, seejärel kutsuge konto Instagrami testijaks ja võtke kutse vastu Instagrami seadete jaotises „Apps and websites“. Tulge siia tagasi Instagrami rakenduse ID ja salajase võtmega.</target>
+            </trans-unit>
+            <trans-unit id="2BLT8wV">
+                <source>description.guided_step_social_linkedin_connect</source>
+                <target>Klõpsake paanil „LinkedIn“ nuppu „Ühenda profiil“ või leherakenduse korral „Ühenda leht“ ja andke ligipääs vastava LinkedIni kontoga. Sait salvestab ise pääsutõendi, liikme ja vajaduse korral lehe, mille saab valida järgmises vaates, kui konto haldab mitut lehte.</target>
+            </trans-unit>
+            <trans-unit id="w.Eq8PT">
+                <source>description.guided_step_social_linkedin_credentials</source>
+                <target>Otsige loendist üles „social-linkedin-client-id“ ja „social-linkedin-client-secret“ ning kleepige sinna rakenduse kaks väärtust. Saladust näeb ainult nupuga „Kuva tundlikud andmed“. Pääsutõend ja konto täituvad järgmisel sammul ise.</target>
+            </trans-unit>
+            <trans-unit id="h8ze_vb">
+                <source>description.guided_step_social_linkedin_prerequisites</source>
+                <target>See osa toimub aadressil linkedin.com/developers: looge rakendus, mis on seotud teie hallatava LinkedIni lehega, lisage sellele tooted „Share on LinkedIn“ ja „Sign In with LinkedIn using OpenID Connect“ ning määrake ümbersuunamisaadressiks saidi aadress, mille järel on „/social/linkedin/callback“. Kui soovite postitada profiili asemel lehele, looge eraldi rakendus, millel on ainult toode „Community Management API“; selle annab LinkedIn pärast taotluse läbivaatamist. Tulge siia tagasi rakenduse ID ja salajase võtmega.</target>
+            </trans-unit>
+            <trans-unit id="vgXH0gX">
+                <source>description.guided_step_social_links_display_label</source>
+                <target>Kui märge on eemaldatud, loevad ekraanilugejad nime endiselt ette: see kaob ekraanilt, aga mitte kunagi ligipääsetavusest.</target>
+            </trans-unit>
+            <trans-unit id="TOBz.H3">
+                <source>description.guided_step_social_links_edit</source>
+                <target>Kui seda veel ei ole, looge see, muul juhul avage: kogu saidi kohta on ainult üks.</target>
+            </trans-unit>
+            <trans-unit id="ajiJRR8">
+                <source>description.guided_step_social_links_entries</source>
+                <target>Üks rida iga võrgustiku kohta: ikoon, teie sealse lehe aadress ja silt, kui soovite võrgustiku enda nime asendada. Kuvamise järjekorra muutmiseks lohistage rida pidemest.</target>
+            </trans-unit>
+            <trans-unit id="CbQbxws">
+                <source>description.guided_step_social_links_icon_style</source>
+                <target>Ainult ikoon, võrgustiku värvides märgis, kursori all täituv rõngas või ainult tekst ilma ikoonita. Tulemust näitab eelvaade otse allpool.</target>
+            </trans-unit>
+            <trans-unit id="XKnrijD">
+                <source>description.guided_step_social_links_intro</source>
+                <target>Valikuline: rida ikoonide kohal, mis kutsub teid jälgima. Kui see on tühi, ei kuvata midagi.</target>
+            </trans-unit>
+            <trans-unit id="IiZiN6F">
+                <source>description.guided_step_social_links_open</source>
+                <target>Teie võrgustikud ei ole lehe sisu: need sisestatakse siin üks kord ja sait kasutab neid kõikjal.</target>
+            </trans-unit>
+            <trans-unit id="qTr5m1O">
+                <source>description.guided_step_social_links_place</source>
+                <target>Lisage sotsiaalmeedia linkide plokk lehele või jalusesse: see näitab seda loendit, kus iganes see ka ei asu.</target>
+            </trans-unit>
+            <trans-unit id="a4QkcYj">
+                <source>description.guided_step_social_meta_connect</source>
+                <target>Klõpsake paanil „Facebook ja Instagram“ nuppu „Ühenda“ ja andke ligipääs Facebooki kontoga, mis lehte haldab, märkides lehe ja selle Instagrami konto jaotises „Muuda ligipääsu“. Kui konto haldab mitut lehte, küsib sait seejärel, milline valida. Sait salvestab ise lehe, selle pääsutõendi ja Instagrami konto ning näitab neid paanil nimepidi.</target>
+            </trans-unit>
+            <trans-unit id="0xEpiaR">
+                <source>description.guided_step_social_meta_credentials</source>
+                <target>Otsige loendist üles „social-meta-app-id“ ja „social-meta-app-secret“ ning kleepige sinna rakenduse kaks väärtust. Saladust näeb ainult nupuga „Kuva tundlikud andmed“. Pääsutõend ja Instagrami konto täituvad järgmisel sammul ise.</target>
+            </trans-unit>
+            <trans-unit id="JCFGCmV">
+                <source>description.guided_step_social_meta_prerequisites</source>
+                <target>See osa toimub aadressil developers.facebook.com: looge rakendus, lisage sellele Facebooki sisselogimine, mille ümbersuunamisaadress on saidi aadress koos lõpuga „/social/meta/callback“, ja jätke rakendus arendusrežiimi. Leht peab olema seotud Instagrami professionaalse kontoga. Tulge siia tagasi rakenduse ID ja salajase võtmega.</target>
+            </trans-unit>
+            <trans-unit id="r5uBYQS">
+                <source>description.guided_step_social_pinterest_board</source>
+                <target>Pärast loa andmist avanevas vaates klõpsake „Vali see tahvel“ selle tahvli all, kuhu nööpnõelad lähevad. Kui avalik tahvel on ainult üks, valitakse see automaatselt. Kui avalikku tahvlit ei ole, looge see enne Pinterestis. Hiljem toob tahvli vahetamiseks siia tagasi paani nupp „Vali Pinteresti tahvel“.</target>
+            </trans-unit>
+            <trans-unit id="OBOzS8E">
+                <source>description.guided_step_social_pinterest_connect</source>
+                <target>Klõpsake paanil „Pinterest“ nuppu „Ühenda“ ja andke ligipääs ärikontoga, mis nööpnõelu lisab. Sait salvestab pääsutõendid ja konto ise ning valib seejärel tahvli, kui neid on ainult üks.</target>
+            </trans-unit>
+            <trans-unit id="R_0tjWV">
+                <source>description.guided_step_social_pinterest_credentials</source>
+                <target>Otsige loendist üles „social-pinterest-client-id“ ja „social-pinterest-client-secret“ ning kleepige sinna App ID ja App secret key. Saladust näeb ainult nupuga „Kuva tundlikud andmed“. Pääsutõendid, konto ja tahvel täituvad järgmistel sammudel ise.</target>
+            </trans-unit>
+            <trans-unit id="08tI43H">
+                <source>description.guided_step_social_pinterest_prerequisites</source>
+                <target>See osa toimub aadressil developers.pinterest.com Pinteresti ärikontoga: looge rakendus ja määrake ümbersuunamisaadressiks saidi aadress, mille järel on „/social/pinterest/callback“. Prooviligipääsuga lähevad läbi ainult rakenduse omaniku konto nööpnõelad, mida näeb ainult tema ise; Standard-ligipääsu taotletakse seejärel demovideoga. Tulge siia tagasi App ID ja App secret key väärtusega.</target>
+            </trans-unit>
+            <trans-unit id="2_2asy8">
+                <source>description.guided_step_social_posts_approve</source>
+                <target>Avage kalendris postitus uuesti: selle paneeli nupp „Kinnita“ jätab postituse plaanitud kuupäeva ootama. See läheb siis välja iseenesest, mitte kohe. „Kinnitamist ootavad mustandid“ kinnitab mitu korraga. Mustandit tuletatakse teile e-kirjaga meelde igal hommikul alates kahest päevast enne tähtaega kuni kinnitamiseni.</target>
+            </trans-unit>
+            <trans-unit id="cJ_J6x4">
+                <source>description.guided_step_social_posts_change_content</source>
+                <target>Saidi sisust koostatud postituse puhul võtab „Muuda sisu“ teise foto: kas loositakse see samast galeriist uuesti või valite selle veel vabade hulgast. Tekstid kirjutatakse uue foto jaoks ümber.</target>
+            </trans-unit>
+            <trans-unit id="hq1t6co">
+                <source>description.guided_step_social_posts_edit</source>
+                <target>Klõpsake postitusel ja seejärel selle paneelil „Täisvaade“: iga võrgustiku jaoks on oma tekst, mille pikkust piirab võrgustiku lubatud maht, nende fotode või video all, mis koos tekstiga välja lähevad.</target>
+            </trans-unit>
+            <trans-unit id="xXIWC.O">
+                <source>description.guided_step_social_posts_open</source>
+                <target>Igal postitusel on kalendris oma koht kuupäeva ja kellaaja järgi. Punased mustandid ootavad, et loeksite need üle ja seejärel kinnitaksite.</target>
+            </trans-unit>
+            <trans-unit id="hc6ecvb">
+                <source>description.guided_step_social_posts_prepare</source>
+                <target>„Aadressi põhjal“ koostab valitud kuupäevaks mustandi mis tahes lehest, olgu see sellel või mõnel teisel saidil, selle Open Graphi siltide järgi.</target>
+            </trans-unit>
+            <trans-unit id="SvQRq5R">
+                <source>description.guided_step_social_posts_publish</source>
+                <target>Postituse paneeli nupp „Avalda“ saadab selle kohe igasse võrgustikku, kuhu see veel jõudnud ei ole. Kui võrgustik keeldub, jääb veateade alles ja „Avalda“ proovib uuesti.</target>
+            </trans-unit>
+            <trans-unit id="QWFdKJe">
+                <source>description.guided_step_social_posts_series</source>
+                <target>Koostab korraga mitu mustandit, iga päeva, nädala või kuu jaoks: üks ja sama tekst, tehisaru juhise järgi kirjutatud tekstid või saidi järgmised sisud. Seejärel loetakse need üle ja kinnitatakse ükshaaval või koos.</target>
+            </trans-unit>
+            <trans-unit id="6zlzogz">
+                <source>description.guided_step_social_posts_youtube_options</source>
+                <target>YouTube küsib iga video kohta, kas see on mõeldud lastele. YouTube’i mineva postituse vaates järgib plokk „YouTube’i valikud“ saidi seadistust, kui siin ei ole vastatud teisiti: nii saab lastekanal mõnes videos pöörduda vanemate poole. Lastele suunatud video jääb märkega „mõeldud lastele“.</target>
+            </trans-unit>
+            <trans-unit id="OFmbv9e">
+                <source>description.guided_step_social_series_approve_picked</source>
+                <target>Alguses on märgitud kõik mustandid: eemaldage märge neilt, mis jäävad mustandiks, seejärel kinnitab „Kinnita valitud“ ülejäänud korraga, igaühe oma ajaks. „Vali kõik“ märgib kõik või eemaldab kõik märked.</target>
+            </trans-unit>
+            <trans-unit id="hdT6lTG">
+                <source>description.guided_step_social_series_delete</source>
+                <target>Seeria lehe ülaosas olev „Kustuta seeria“ tühistab pärast kinnituse küsimist postitused, mis ei ole veel välja läinud, ja jätab juba avaldatud alles, kuid seeriast välja.</target>
+            </trans-unit>
+            <trans-unit id="T.dB46C">
+                <source>description.guided_step_social_series_ended</source>
+                <target>Lõppenud seeria kaob käimasolevate loendist: seeria lehel kokkuvolditud „Lõppenud seeriad“ hoiab seda koos lõppkuupäevaga alles, et saaksite seda uuesti lugeda, pikendada või kustutada.</target>
+            </trans-unit>
+            <trans-unit id="Sr07Dp3">
+                <source>description.guided_step_social_series_frequency</source>
+                <target>Üks mustand iga N päeva järel (1 tähendab iga päev, 2 üle päeva, 7 iga nädal), kindlatel nädalapäevadel või iga kuu, alates valitud hetkest.</target>
+            </trans-unit>
+            <trans-unit id="lAe7DDv">
+                <source>description.guided_step_social_series_generate</source>
+                <target>Mustandid luuakse ja kalender avaneb esimese juures: lugege need üle ja kinnitage ükshaaval või kõik korraga nupuga „Kinnita seeria“, mis on iga mustandi paneelil.</target>
+            </trans-unit>
+            <trans-unit id="3sBXLnS">
+                <source>description.guided_step_social_series_mode</source>
+                <target>Kõigil üks ja sama tekst, tehisaru juhise järgi kirjutatud tekstid või saidi järgmised sisud, igaüks oma tekstiga.</target>
+            </trans-unit>
+            <trans-unit id="9.bO7zc">
+                <source>description.guided_step_social_series_open</source>
+                <target>Seeria vaade, mille avab kalendrist ka „Loo seeria“: mitu mustandit, mis ajast alates ja millistesse võrgustikesse.</target>
+            </trans-unit>
+            <trans-unit id="bP6r1Lp">
+                <source>description.guided_step_social_series_open_panel</source>
+                <target>Klõpsake postituse pildil või pealkirjal: seeria lehel avaneb kalendri paneel, mille nooled viivad eelmise või järgmise postituse juurde ja mille „Kinnita“ avab kohe järgmise mustandi ülelugemiseks. Seal tehtud muudatused on kohe näha ka postituse kaardil.</target>
+            </trans-unit>
+            <trans-unit id="YQtvut9">
+                <source>description.guided_step_social_series_prolong</source>
+                <target>Kui seeria hakkab lõppema, annab sellest teada e-kiri. „Pikenda seeriat“ selle lehe ülaosas („Vaata seeriat“ mõne selle postituse paneelil) või postituse vaates loob samas rütmis sama palju postitusi juurde; kui seeria lõppes juba ammu, siis alates tänasest, mitte kunagi minevikku.</target>
+            </trans-unit>
+            <trans-unit id="1LrVmDy">
+                <source>description.guided_step_social_series_review</source>
+                <target>„Seeriad“ kalendri ülaosas või „Vaata seeriat“ mõne postituse paneelil näitab kõrvuti kõiki seeria tulevasi postitusi: kinnitage neid ükshaaval, lisage või eemaldage võrgustik selle märgisel klõpsates, esitage video ühe klõpsuga. Pildita postitus annab sellest märku. Filtrid eraldavad kinnitamist ootavad kinnitatutest.</target>
+            </trans-unit>
+            <trans-unit id="i3T88kV">
+                <source>description.guided_step_social_share_buttons_anchor</source>
+                <target>Valikuline: lühike tunnus („jagamine“), et menüükirje saaks viidata otse ribale. Ilma ankruta jõuab ribani lehte kerides.</target>
+            </trans-unit>
+            <trans-unit id="qRGp6fm">
+                <source>description.guided_step_social_share_buttons_check</source>
+                <target>Avage mis tahes avaldatud leht: nupud on seal just sellise välimusega, nagu äsja valisite. Kui viite kursori ribale, ilmub nupp, mis toob teid otse siia tagasi.</target>
+            </trans-unit>
+            <trans-unit id="XoOi0Jd">
+                <source>description.guided_step_social_share_buttons_display_intro</source>
+                <target>Rida „jagage seda lehte“ nuppude kohal: selle tekst on saidi oma, siin määratakse ainult selle kuvamine.</target>
+            </trans-unit>
+            <trans-unit id="dcxhtln">
+                <source>description.guided_step_social_share_buttons_edit</source>
+                <target>Kui neid veel ei ole, looge need, muul juhul avage: kogu saidi kohta on ainult üks komplekt.</target>
+            </trans-unit>
+            <trans-unit id="k0_UuQi">
+                <source>description.guided_step_social_share_buttons_fill</source>
+                <target>Otse allpool olev eelvaade uueneb iga muudatusega, juba enne salvestamist.</target>
+            </trans-unit>
+            <trans-unit id="XwJ3XNI">
+                <source>description.guided_step_social_share_buttons_networks</source>
+                <target>Märkige soovitud võrgustikud ja lohistage neid: loendi järjekord on ka kuvamise järjekord.</target>
+            </trans-unit>
+            <trans-unit id="LxtX23p">
+                <source>description.guided_step_social_share_buttons_open</source>
+                <target>Jagamisnupud on näha teie lehtedel: siin määratakse, millised need on ja kuidas välja näevad. Kui hoiatus teatab, et need on välja lülitatud, lülitage need kõigepealt uuesti sisse.</target>
+            </trans-unit>
+            <trans-unit id="bRoisnG">
+                <source>description.guided_step_social_share_buttons_shape</source>
+                <target>Lai, kandiline või ümar nupp: sellest oleneb, kui palju ruumi nupud teie lehtede all võtavad.</target>
+            </trans-unit>
+            <trans-unit id="w9By57C">
+                <source>description.guided_step_social_slots_highlights</source>
+                <target>Avage „Tähtsündmused“ ja klõpsake „Lisa tähtsündmus“. Tähtsündmus on oluline kuupäev, ühekordne või iga-aastane, koos sellega, mida postitada: lähipäevade plaan tuletab seda meelde, kuni sellel postitust ei ole.</target>
+            </trans-unit>
+            <trans-unit id="H2E3UgN">
+                <source>description.guided_step_social_slots_instructions</source>
+                <target>Juhis ütleb, mida sellel postitusajal avaldatakse, kust sisu tuleb ja kuidas see on tehtud: just see loetakse enne kuu ajastamist uuesti üle.</target>
+            </trans-unit>
+            <trans-unit id="Yaw_48M">
+                <source>description.guided_step_social_slots_new</source>
+                <target>Klõpsake „Uus postitusaeg“, andke sellele nimi, valige sagedus (iga nädal, üle nädala või kord kuus kindlal nädalapäeval või kuupäeval) ja kellaaeg veerandtunni täpsusega.</target>
+            </trans-unit>
+            <trans-unit id="sJEZ3fW">
+                <source>description.guided_step_social_slots_open</source>
+                <target>Iga postitusaeg asub oma päeva all oma kellaajal; kui see langeb teisega samale minutile, märgitakse see punasega.</target>
+            </trans-unit>
+            <trans-unit id="lzMAB3p">
+                <source>description.guided_step_social_slots_relay</source>
+                <target>Kui olete postitusaega nihutanud, viib „Ajasta mustandid ümber“ seeria tulevased mustandid tagasi selle postitusaegadele; kinnitatud postitus jääb paigale.</target>
+            </trans-unit>
+            <trans-unit id="uUlopHU">
+                <source>description.guided_step_social_slots_series</source>
+                <target>Postitusaegadega seotud seeriat pikendatakse nende järgi. Imporditava faili jaoks andke postitusajale hoopis võti: fail nimetab võtme ja ainult kuupäeva.</target>
+            </trans-unit>
+            <trans-unit id="UmUOu7_">
+                <source>description.guided_step_social_tiktok_connect</source>
+                <target>Klõpsake paanil „TikTok“ nuppu „Ühenda“ ja andke ligipääs postitava kontoga. Sait salvestab pääsutõendid ja konto nime ise.</target>
+            </trans-unit>
+            <trans-unit id="X4u3z5G">
+                <source>description.guided_step_social_tiktok_credentials</source>
+                <target>Otsige loendist üles „social-tiktok-client-key“ ja „social-tiktok-client-secret“ ning kleepige sinna Client key ja Client secret; kuni rakendust ei ole auditeeritud, kasutage testkeskkonna omi. Saladust näeb ainult nupuga „Kuva tundlikud andmed“. Pääsutõendid ja konto täituvad järgmisel sammul ise.</target>
+            </trans-unit>
+            <trans-unit id="0Gnq4vD">
+                <source>description.guided_step_social_tiktok_options</source>
+                <target>TikTok küsib valikuid iga postituse kohta eraldi: TikToki mineva postituse vaates on plokis „TikToki valikud“ konto, kes videot näha võivad, millised tegevused on lubatud, teave kaubandusliku sisu kohta ja nõusolek. Ilma nendeta postitust kinnitada ei saa. Video peab asuma domeenil, mis on rakenduses kinnitatud.</target>
+            </trans-unit>
+            <trans-unit id="253geAg">
+                <source>description.guided_step_social_tiktok_prerequisites</source>
+                <target>See osa toimub aadressil developers.tiktok.com: looge rakendus toodetega Login Kit ja Content Posting API (otsepostitamine sisse lülitatud), määrake ümbersuunamisaadressiks saidi aadress, mille järel on „/social/tiktok/callback“, ja kinnitage saidi domeen, kust TikTok videod võtab. Kuni TikTok ei ole rakendust auditeerinud, toimub kõik selle testkeskkonnas: postitav konto lisatakse sinna testkasutajana ja muudetakse privaatseks ning selle videod jäävad privaatseks. Tulge siia tagasi võtme ja saladusega.</target>
+            </trans-unit>
+            <trans-unit id="2LBFP3E">
+                <source>description.guided_step_social_youtube_connect</source>
+                <target>Klõpsake paanil „YouTube“ nuppu „Ühenda“, valige konto, millele kanal kuulub (brändikanal valitakse Google’i loendist), ja andke ligipääs. Seejärel näitab paan kanali nime: kontrollige, kas see on õige.</target>
+            </trans-unit>
+            <trans-unit id="WMePrm1">
+                <source>description.guided_step_social_youtube_credentials</source>
+                <target>Kui te ei ole seda Google’i ettevõtteprofiili jaoks juba teinud, kleepige kliendi kaks väärtust kirjetesse „social-google-oauth-client-id“ ja „social-google-oauth-client-secret“. Lastekanali puhul märkige „social-youtube-made-for-kids“. Pääsutõend ja kanal täituvad järgmisel sammul ise.</target>
+            </trans-unit>
+            <trans-unit id="7jaXTbn">
+                <source>description.guided_step_social_youtube_prerequisites</source>
+                <target>See osa toimub aadressil console.cloud.google.com, Google’i OAuthi kliendi projektis (ettevõtteprofiili oma või uus): lülitage sisse „YouTube Data API v3“, lisage nõusolekuvaatele õigused youtube.upload, youtube.readonly ja youtube.force-ssl ning seadke selle olekuks „In production“, seejärel lisage OAuthi kliendile saidi aadress, mille järel on „/social/youtube/callback“.</target>
+            </trans-unit>
+            <trans-unit id="yuPeBS_">
+                <source>description.social_drafts_due</source>
+                <target>Mustand ei lähe ise välja: kinnitage see enne õiget aega. Esimene: „%title%“, %time%.</target>
+            </trans-unit>
+            <trans-unit id="SPQyqak">
+                <source>email.social_bluesky_reminder_body</source>
+                <target>Bluesky nõuab nüüd õigusi, mida saidi ühendus ei ole saanud (näiteks videote üleslaadimiseks): postitused, mis neid vajavad, lükatakse seal tagasi. Klõpsake vaate „Ühendused“ Bluesky paanil „Ühenda uuesti“ ja andke uus nõusolek:</target>
+            </trans-unit>
+            <trans-unit id="StIQtBJ">
+                <source>email.social_bluesky_reminder_subject</source>
+                <target>Ühendage Bluesky uuesti</target>
+            </trans-unit>
+            <trans-unit id="08Si0qd">
+                <source>email.social_comments_body</source>
+                <target>Uued kommentaarid ootavad vastust. Kommentaari aadress avab selle, et saaksite vastata või selle kustutada, nupp avab postituse:</target>
+            </trans-unit>
+            <trans-unit id="eJCBQmL">
+                <source>email.social_comments_quote</source>
+                <target>„%text%“</target>
+            </trans-unit>
+            <trans-unit id="9p8rLGp">
+                <source>email.social_comments_subject</source>
+                <target>Uusi kommentaare teie postitustel: %count%</target>
+            </trans-unit>
+            <trans-unit id="D.UQAAl">
+                <source>email.social_comments_unread</source>
+                <target>Teksti ei loetud: et seda siin tsiteeritaks, ühendage see võrgustik vaates „Ühendused“ uuesti:</target>
+            </trans-unit>
+            <trans-unit id="h2bpfmG">
+                <source>email.social_drafts_reminder_body</source>
+                <target>Need postitused on plaanitud hiljemalt ülehomseks, kuid ootavad märgitud võrgustikes veel teie kinnitust: mustand ei lähe kunagi ise välja. Iga link avab postituse paneeli kalendris:</target>
+            </trans-unit>
+            <trans-unit id="V15sv54">
+                <source>email.social_drafts_reminder_subject</source>
+                <target>Hiljemalt ülehomseks kinnitamist vajavaid mustandeid: %count%</target>
+            </trans-unit>
+            <trans-unit id="jdGTNCS">
+                <source>email.social_instagram_refresh_failed_body</source>
+                <target>Instagram keeldus saidi ligipääsu uuendamast (%error%). Kui pääsutõend aegub, ei lähe sinna enam midagi, kuni konto on vaates „Ühendused“ uuesti ühendatud:</target>
+            </trans-unit>
+            <trans-unit id="2Eb1h7d">
+                <source>email.social_instagram_refresh_failed_subject</source>
+                <target>Ühendage Instagram uuesti</target>
+            </trans-unit>
+            <trans-unit id="fcDzyeM">
+                <source>email.social_linkedin_reminder_body</source>
+                <target>Saidi ligipääs LinkedInile lõpeb %date%. Pärast seda ei lähe sinna enam midagi. Klõpsake vaate „Ühendused“ LinkedIni paanil „Ühenda profiil“ või „Ühenda leht“, olenevalt sellest, millise kontoga sait postitab:</target>
+            </trans-unit>
+            <trans-unit id="D5AHhy9">
+                <source>email.social_linkedin_reminder_subject</source>
+                <target>Ühendage LinkedIn uuesti, tähtaeg: %date%</target>
+            </trans-unit>
+            <trans-unit id="qmfkMYq">
+                <source>email.social_pinterest_refresh_failed_body</source>
+                <target>Pinterest keeldus saidi ligipääsu uuendamast (%error%). Sinna ei lisata enam ühtegi nööpnõela, kuni konto on vaates „Ühendused“ uuesti ühendatud:</target>
+            </trans-unit>
+            <trans-unit id="Z4dMkeM">
+                <source>email.social_pinterest_refresh_failed_subject</source>
+                <target>Ühendage Pinterest uuesti</target>
+            </trans-unit>
+            <trans-unit id="Zcn3ppA">
+                <source>email.social_post_comment_failed</source>
+                <target>postitus läks välja, kuid selle esimene kommentaar lükati tagasi (%error%): uuesti saadetakse ainult kommentaar</target>
+            </trans-unit>
+            <trans-unit id="nVJ6Jbx">
+                <source>email.social_post_failed_body</source>
+                <target>Võrgustik lükkas need postitused avaldamise ajal tagasi. Avage link, et näha põhjust ja saata postitus uuesti või see enne parandada:</target>
+            </trans-unit>
+            <trans-unit id="fKPJ625">
+                <source>email.social_post_failed_subject</source>
+                <target>Võrgustiku tagasi lükatud postitusi: %count%</target>
+            </trans-unit>
+            <trans-unit id="cEP13_X">
+                <source>email.social_post_reshare_failed</source>
+                <target>postitus läks välja, kuid selle edasijagamine teie profiilil lükati tagasi (%error%): uuesti saadetakse ainult edasijagamine</target>
+            </trans-unit>
+            <trans-unit id="VNA_ep4">
+                <source>email.social_post_story_failed</source>
+                <target>postitus läks välja, kuid selle lugu lükati tagasi (%error%): uuesti saadetakse ainult lugu</target>
+            </trans-unit>
+            <trans-unit id="fFRxt4W">
+                <source>email.social_series_ending_body</source>
+                <target>Need seeriad on jõudmas viimase postituseni. Iga link avab seeria lehe, kus „Pikenda seeriat“ jätkab samade seadistustega:</target>
+            </trans-unit>
+            <trans-unit id="cV8_CqX">
+                <source>email.social_series_ending_import</source>
+                <target>imporditud mustandid: valmistage ette järgmised</target>
+            </trans-unit>
+            <trans-unit id="KWHHNzs">
+                <source>email.social_series_ending_subject</source>
+                <target>Peagi lõppevaid postituste seeriaid: %count%</target>
+            </trans-unit>
+            <trans-unit id="Coi_ugY">
+                <source>email.social_tiktok_refresh_failed_body</source>
+                <target>TikTok keeldus saidi ligipääsu uuendamast (%error%). TikTokis ei avaldata enam midagi, kuni konto on vaates „Ühendused“ uuesti ühendatud:</target>
+            </trans-unit>
+            <trans-unit id="9z3Zlp2">
+                <source>email.social_tiktok_refresh_failed_subject</source>
+                <target>Ühendage TikTok uuesti</target>
+            </trans-unit>
+            <trans-unit id="0h0NDdA">
+                <source>flash.bluesky_connected</source>
+                <target>Bluesky konto on ühendatud.</target>
+            </trans-unit>
+            <trans-unit id="10Bz8lS">
+                <source>flash.bluesky_refused</source>
+                <target>Bluesky ühendamine katkes: alustage seda töölaualt uuesti.</target>
+            </trans-unit>
+            <trans-unit id="JaWFl_W">
+                <source>flash.bluesky_unreachable</source>
+                <target>Bluesky serveritega ei saanud ühendust: proovige hiljem uuesti.</target>
+            </trans-unit>
+            <trans-unit id="4_w_WZC">
+                <source>flash.bluesky_wrong_host</source>
+                <target>Blueskyd saab ühendada ainult aadressilt %url%, mille järgi see saiti tunneb.</target>
+            </trans-unit>
+            <trans-unit id="AUZjEja">
+                <source>flash.instagram_connected</source>
+                <target>Instagram on ühendatud kontoga %name%.</target>
+            </trans-unit>
+            <trans-unit id="8TQgf3S">
+                <source>flash.instagram_not_configured</source>
+                <target>Sisestage esmalt konfiguratsioonis oma Instagrami rakenduse ID ja salajane võti.</target>
+            </trans-unit>
+            <trans-unit id="Pcga9Dd">
+                <source>flash.instagram_refused</source>
+                <target>Instagrami ühendamisest keelduti või see katkes.</target>
+            </trans-unit>
+            <trans-unit id="ZAt717E">
+                <source>flash.linkedin_connected</source>
+                <target>LinkedIni profiil on ühendatud: %name%, kehtib kuni %date%.</target>
+            </trans-unit>
+            <trans-unit id="JwEE9Ar">
+                <source>flash.linkedin_no_page</source>
+                <target>LinkedIni konto %name% ei halda ühtegi lehte: midagi ei muudetud.</target>
+            </trans-unit>
+            <trans-unit id="r5XMty8">
+                <source>flash.linkedin_not_configured</source>
+                <target>Sisestage esmalt konfiguratsioonis oma LinkedIni rakenduse ID ja salajane võti.</target>
+            </trans-unit>
+            <trans-unit id="O5Ratfy">
+                <source>flash.linkedin_page_connected</source>
+                <target>LinkedIni leht on ühendatud: %name%, kehtib kuni %date%.</target>
+            </trans-unit>
+            <trans-unit id="8bBT9e3">
+                <source>flash.linkedin_page_invalid</source>
+                <target>Seda valikut ei saanud salvestada: laadige leht uuesti ja valige uuesti.</target>
+            </trans-unit>
+            <trans-unit id="kYVRLNI">
+                <source>flash.linkedin_refused</source>
+                <target>LinkedIni ühendamisest keelduti või see katkes.</target>
+            </trans-unit>
+            <trans-unit id="yx.oG_O">
+                <source>flash.linkedin_wrong_app</source>
+                <target>Konfigureeritud LinkedIni rakendus seda tüüpi ühendust ei võimalda: kasutage teist nuppu või selleks mõeldud rakendust.</target>
+            </trans-unit>
+            <trans-unit id="iOFL8AK">
+                <source>flash.meta_connected</source>
+                <target>Facebooki leht ja Instagrami konto on ühendatud.</target>
+            </trans-unit>
+            <trans-unit id="YHOn7V4">
+                <source>flash.meta_connected_without_instagram</source>
+                <target>Facebooki leht on ühendatud. Selle lehega ei ole seotud ühtegi Instagrami professionaalset kontot.</target>
+            </trans-unit>
+            <trans-unit id="im1osly">
+                <source>flash.meta_not_configured</source>
+                <target>Sisestage esmalt konfiguratsioonis oma Meta rakenduse ID ja salajane võti.</target>
+            </trans-unit>
+            <trans-unit id="VUEJdjL">
+                <source>flash.meta_page_invalid</source>
+                <target>Seda valikut ei saanud salvestada: laadige leht uuesti ja valige uuesti.</target>
+            </trans-unit>
+            <trans-unit id="XAjNZmW">
+                <source>flash.meta_refused</source>
+                <target>Meta ühendamisest keelduti või see katkes.</target>
+            </trans-unit>
+            <trans-unit id="UFJQCAs">
+                <source>flash.pinterest_board_invalid</source>
+                <target>Seda tahvlit ei saanud valida: laadige leht uuesti ja proovige veel kord.</target>
+            </trans-unit>
+            <trans-unit id="MMzQZm4">
+                <source>flash.pinterest_board_picked</source>
+                <target>Nööpnõelad lähevad tahvlile „%name%“.</target>
+            </trans-unit>
+            <trans-unit id="jiRwSLU">
+                <source>flash.pinterest_connected</source>
+                <target>Pinterest on ühendatud kontoga %name%.</target>
+            </trans-unit>
+            <trans-unit id="R3wxs8E">
+                <source>flash.pinterest_no_board</source>
+                <target>Sellel Pinteresti kontol ei ole ühtegi avalikku tahvlit: looge see Pinterestis ja valige siis siin.</target>
+            </trans-unit>
+            <trans-unit id="aKOIwUl">
+                <source>flash.pinterest_not_configured</source>
+                <target>Sisestage esmalt konfiguratsioonis oma Pinteresti rakenduse ID ja salajane võti.</target>
+            </trans-unit>
+            <trans-unit id="SEFk2aH">
+                <source>flash.pinterest_refused</source>
+                <target>Pinteresti ühendamisest keelduti või see katkes.</target>
+            </trans-unit>
+            <trans-unit id="sgZ4.jB">
+                <source>flash.social_calendar_feed_created</source>
+                <target>Uus tellimisaadress on loodud: vana enam ei tööta.</target>
+            </trans-unit>
+            <trans-unit id="iZFVnLR">
+                <source>flash.social_content_changed</source>
+                <target>Postitus on seotud teise sisuga, eelmine on jälle vaba.</target>
+            </trans-unit>
+            <trans-unit id="XKmpGCm">
+                <source>flash.social_content_unchanged</source>
+                <target>Ühtegi muud vaba sisu ei ole: postituse sisu jääb samaks.</target>
+            </trans-unit>
+            <trans-unit id="j31Wjl1">
+                <source>flash.social_highlight_deleted</source>
+                <target>Tähtsündmus on kustutatud.</target>
+            </trans-unit>
+            <trans-unit id="dGPaQBa">
+                <source>flash.social_highlight_saved</source>
+                <target>Tähtsündmus on salvestatud.</target>
+            </trans-unit>
+            <trans-unit id="IAy1Rxc">
+                <source>flash.social_media_picked</source>
+                <target>Lisatud meediafaile: %count%.</target>
+            </trans-unit>
+            <trans-unit id="87Pcbcr">
+                <source>flash.social_post_draft</source>
+                <target>Ette valmistatud võrgustikule %network%, ootab teie ülelugemist.</target>
+            </trans-unit>
+            <trans-unit id="k5cHJcN">
+                <source>flash.social_post_failed</source>
+                <target>%network% lükkas postituse tagasi: %error%</target>
+            </trans-unit>
+            <trans-unit id="oa5njhM">
+                <source>flash.social_post_gone_out</source>
+                <target>See postitus on juba välja läinud: see jääb alles tõendina sellest, mis saadeti.</target>
+            </trans-unit>
+            <trans-unit id="14WGC.k">
+                <source>flash.social_post_nothing</source>
+                <target>Ette valmistada ei ole midagi: ükski võrgustik ei ole seadistatud või ei ole enam sisu, mida postitada.</target>
+            </trans-unit>
+            <trans-unit id="WiyMFq7">
+                <source>flash.social_post_published</source>
+                <target>Avaldatud võrgustikus %network%.</target>
+            </trans-unit>
+            <trans-unit id="CfxlZSK">
+                <source>flash.social_post_publishing</source>
+                <target>Seda postitust juba saadetakse: oodake, kuni saatmine lõpeb.</target>
+            </trans-unit>
+            <trans-unit id="1ZZu95h">
+                <source>flash.social_series_delete_sending</source>
+                <target>Üht seeria postitust parajasti saadetakse: proovige hetke pärast uuesti.</target>
+            </trans-unit>
+            <trans-unit id="rf6o3Oc">
+                <source>flash.social_series_deleted</source>
+                <target>Seeria „%title%“ on kustutatud. Tühistatud postitusi: %cancelled%, alles jäetud: %kept%.</target>
+            </trans-unit>
+            <trans-unit id="BmODYyf">
+                <source>flash.social_series_generated</source>
+                <target>Loodud mustandeid: %count%. Lugege need üle ja kinnitage.</target>
+            </trans-unit>
+            <trans-unit id="wGkF9zA">
+                <source>flash.social_series_none</source>
+                <target>Käimasolevaid seeriaid ei ole: looge seeria nupuga „Loo seeria“.</target>
+            </trans-unit>
+            <trans-unit id="sHVtxBx">
+                <source>flash.social_series_skipped</source>
+                <target>Vahele jäetud postitusajad, mille on juba hõivanud teine postitus: %moments%.</target>
+            </trans-unit>
+            <trans-unit id="zXemgpG">
+                <source>flash.social_slot_deleted</source>
+                <target>Postitusaeg on kustutatud.</target>
+            </trans-unit>
+            <trans-unit id="Dwd77pE">
+                <source>flash.social_slot_relayed</source>
+                <target>Seeria postitusaegadele ümber ajastatud mustandeid: %count%.</target>
+            </trans-unit>
+            <trans-unit id="RH00bQq">
+                <source>flash.social_slot_saved</source>
+                <target>Postitusaeg on salvestatud.</target>
+            </trans-unit>
+            <trans-unit id="K4CZlG4">
+                <source>flash.tiktok_connected</source>
+                <target>TikTok on ühendatud kontoga %name%.</target>
+            </trans-unit>
+            <trans-unit id="D4sXXDX">
+                <source>flash.tiktok_not_configured</source>
+                <target>Sisestage esmalt konfiguratsioonis oma TikToki rakenduse võti ja saladus.</target>
+            </trans-unit>
+            <trans-unit id="a4J.l97">
+                <source>flash.tiktok_refused</source>
+                <target>TikToki ühendamisest keelduti või see katkes.</target>
+            </trans-unit>
+            <trans-unit id="cjgig6f">
+                <source>flash.youtube_connected</source>
+                <target>YouTube’i kanal „%name%“ on ühendatud.</target>
+            </trans-unit>
+            <trans-unit id="zdX6Mym">
+                <source>flash.youtube_not_configured</source>
+                <target>Sisestage esmalt konfiguratsioonis Google’i OAuthi kliendi ID ja saladus.</target>
+            </trans-unit>
+            <trans-unit id="CQahOw1">
+                <source>flash.youtube_refused</source>
+                <target>YouTube’i ühendamisest keelduti või see katkes.</target>
+            </trans-unit>
+            <trans-unit id="r8RnTTk">
+                <source>help.social_calendar_drop</source>
+                <target>Need lisatakse postituse meediafailide järele. JPEG, PNG, WebP, GIF, MP4 või MOV.</target>
+            </trans-unit>
+            <trans-unit id="MtGVTQR">
+                <source>help.social_calendar_feed</source>
+                <target>Kopeerige see aadress oma kalendrisse: Evolutionis „Uus“ ja seejärel veebikalender; Google’i kalendris „Muud kalendrid“ ja „URL-i kaudu“ (seejärel on see näha ka Androidis); Outlookis „Lisa kalender“ ja „Telli veebist“. Ainult lugemiseks, kalender uuendab seda omas rütmis. Hoidke aadress salajas: uuendamisel lakkab vana töötamast. Mitme saidi ühise kalendri jaoks kleepige iga saidi aadress neid koondava saidi kirjesse „Kalender: jagatud saidid“.</target>
+            </trans-unit>
+            <trans-unit id="hs5kZPn">
+                <source>help.social_calendar_feed_none</source>
+                <target>Looge salajane aadress, et näha postitusi oma kalendris ainult lugemiseks.</target>
+            </trans-unit>
+            <trans-unit id="8ZHKXrI">
+                <source>help.social_calendar_medias</source>
+                <target>Järjekorra muutmiseks lohistage üks meediafail teise peale.</target>
+            </trans-unit>
+            <trans-unit id="ab2SmZ5">
+                <source>help.social_calendar_plan</source>
+                <target>Valige kuupäev ja kellaaeg (veerandtunni täpsusega) ning klõpsake „Ajasta ümber“.</target>
+            </trans-unit>
+            <trans-unit id="g2.GYCB">
+                <source>help.social_highlight_instructions</source>
+                <target>Mida sel päeval avaldada, millistes võrgustikes ja millise sisu põhjal.</target>
+            </trans-unit>
+            <trans-unit id="DK6lXje">
+                <source>help.social_media_network</source>
+                <target>Ainult sellele võrgustikule mõeldud fail asendab seal kõigi võrgustike ühised meediafailid; teised võrgustikud seda ei saa.</target>
+            </trans-unit>
+            <trans-unit id="TRKXywk">
+                <source>help.social_media_reference</source>
+                <target>Saidi enda fail (meediakogust või galeriist): seda muudetakse seal, kus seda hoitakse, ja koos postitusega seda kunagi ei kustutata.</target>
+            </trans-unit>
+            <trans-unit id="pIwpMTT">
+                <source>help.social_post_comment</source>
+                <target>Postitatakse kohe pärast postitust teie nimel. Kui väli on täidetud, läheb postitus välja ilma lingikaardita: kirjutage link siia lühikese lause järele.</target>
+            </trans-unit>
+            <trans-unit id="eLp064i">
+                <source>help.social_post_locale</source>
+                <target>Keel, milles postitus on kirjutatud. Bluesky liigitab selle sellesse keelde; kui väli on tühi, kasutatakse saidi keelt.</target>
+            </trans-unit>
+            <trans-unit id="MzBnBYd">
+                <source>help.social_post_medias</source>
+                <target>Avaldamise järjekorras. Foto salvestatakse JPEG-vormingus, ainsas, mida võtavad vastu kõik võrgustikud. „Lisa saidilt“ võtab foto või video meediakogust või galeriist, kui see saidil on. Kui fotot ega videot ei ole, läheb sisu põhjal koostatud postitus välja selle sisu pildiga. Iga märgitud võrgustiku reegleid kontrollitakse salvestamisel ja postitust ei saa kinnitada, kuni mõni võrgustik meediafaile vastu ei võta. Ühele võrgustikule mõeldud meediafail asendab seal teised: ühele üksainus pilt, teisele karussell.</target>
+            </trans-unit>
+            <trans-unit id="6dpEFVs">
+                <source>help.social_post_planned_at</source>
+                <target>Kuupäev ja kellaaeg, mil kinnitatud postitus välja läheb, veerandtunni täpsusega.</target>
+            </trans-unit>
+            <trans-unit id="SXWNZZj">
+                <source>help.social_post_reshare</source>
+                <target>Postitus avaldatakse lehel ja jagatakse seejärel teie profiilil edasi, selle kohal siin olev tekst. Kui väli on tühi, edasi ei jagata.</target>
+            </trans-unit>
+            <trans-unit id="PoY.WA0">
+                <source>help.social_post_send_on</source>
+                <target>Eemaldage võrgustikult märge, kui seda postitust sinna avaldada ei soovi; märkige võrgustik, et sellele koostataks tekst, mis ilmub postituse järgmisel avamisel. Hall võrgustik ei ole ühendatud: vaadake „Ühendused“.</target>
+            </trans-unit>
+            <trans-unit id="UvEM6_l">
+                <source>help.social_post_story</source>
+                <target>Kohe pärast postitust läheb see välja ka loona, mis on nähtav 24 h; linki postitusele lool ei ole, sest API seda ei võimalda. Kasutatakse postituse videot, kui see on olemas (püstine, kuni 60 s), muul juhul selle esimest pilti või sisu pilti, 9:16 (1080 × 1920) saidi taustal koos pealkirja ja saidi nimega kujunduse fontides. Saidi vaikepilt loona ei lähe ja pildil, mis juba täidab kogu ekraani, on need tekstid ribal.</target>
+            </trans-unit>
+            <trans-unit id="BPzQBuz">
+                <source>help.social_post_text</source>
+                <target>Postituse tekst, mida saab Donovaniga ümber sõnastada või tõlkida. Iga võrgustik saab sellest oma pikkuseni kärbitud koopia, mida saab seejärel võrgustike kaupa muuta; selle teksti muutmine kirjutab kõik koopiad üle.</target>
+            </trans-unit>
+            <trans-unit id="6EH5xQL">
+                <source>help.social_series_interval</source>
+                <target>Päevades, valiku „Iga N päeva järel“ jaoks: 1 tähendab iga päev, 2 üle päeva, 7 iga nädal.</target>
+            </trans-unit>
+            <trans-unit id="OixUWN1">
+                <source>help.social_series_media</source>
+                <target>Valikuline: lisatakse igale siin kirjutatud postitusele märgitud sisude fotode asemel, salvestatakse ainult üks kord.</target>
+            </trans-unit>
+            <trans-unit id="a1xocww">
+                <source>help.social_series_sources</source>
+                <target>Saidi sisude puhul kasutatakse järjest kõiki, kui midagi ei ole märgitud. Teksti või tehisaru puhul saab iga postitus märgitud sisude hulgast juhusliku foto, mis on sellele reserveeritud kuni avaldamiseni ja mida saab postituse vaates muuta. Kuupäevaga seotud sisu avaldatakse ainult sel päeval, sisuta päev jäetakse vahele. Vahele jäetakse ka pildita sisu, välja arvatud juhul, kui seerial on oma meediafail.</target>
+            </trans-unit>
+            <trans-unit id="J69dshv">
+                <source>help.social_series_story</source>
+                <target>Iga seeria ja selle pikenduste postitus läheb Facebookis ja Instagramis välja ka loona: kasutatakse selle videot, video puudumisel pilti.</target>
+            </trans-unit>
+            <trans-unit id="4h1xjIz">
+                <source>help.social_series_text</source>
+                <target>Iga postituse tekst või tehisaru puhul see, millest postitused räägivad: tehisaru kirjutab igaühele erineva versiooni, mille pikkuse määrab lühima piiranguga märgitud võrgustik. Saidi sisude puhul ei ole seda vaja.</target>
+            </trans-unit>
+            <trans-unit id="ID5.WEL">
+                <source>help.social_slot_instructions</source>
+                <target>Mida sellel postitusajal avaldatakse, kust sisu tuleb ja kuidas see on tehtud.</target>
+            </trans-unit>
+            <trans-unit id="pg.lFOS">
+                <source>help.social_slot_key</source>
+                <target>Nimi, mida kasutab imporditud fail („slot“): väiketähed, numbrid ja sidekriipsud.</target>
+            </trans-unit>
+            <trans-unit id="4akQ51G">
+                <source>help.social_slot_month_day</source>
+                <target>Valiku „kord kuus kindlal kuupäeval“ jaoks: lühemas kuus kasutatakse selle viimast päeva.</target>
+            </trans-unit>
+            <trans-unit id="Vo194QS">
+                <source>help.social_slot_rank</source>
+                <target>Valiku „kord kuus kindlal nädalapäeval“ jaoks: valitud päeva 1., 2., 3., 4. või viimane kord kuus.</target>
+            </trans-unit>
+            <trans-unit id="gkhKT6j">
+                <source>help.social_slot_series</source>
+                <target>Seeriat pikendatakse selle postitusaegadel, mitte viimase postituse kellaajal.</target>
+            </trans-unit>
+            <trans-unit id="DJg9Zl7">
+                <source>help.social_slot_starts_on</source>
+                <target>Valiku „üle nädala“ jaoks: mõni päev esimesest nädalast, millele postitusaeg langeb.</target>
+            </trans-unit>
+            <trans-unit id="cp157Z.">
+                <source>help.social_slot_weekday</source>
+                <target>Kuu kindla kuupäeva puhul ei kasutata.</target>
+            </trans-unit>
+            <trans-unit id="I8AKzzK">
+                <source>help.social_tiktok_account</source>
+                <target>Avaldatakse TikToki kontol %name%.</target>
+            </trans-unit>
+            <trans-unit id="A798mEK">
+                <source>help.social_tiktok_brand_content</source>
+                <target>Reklaamite teist brändi või kolmandat isikut. Video saab märke „Tasuline partnerlus“ ega saa olla privaatne: vajaduse korral muudetakse valikuks „Kõik“.</target>
+            </trans-unit>
+            <trans-unit id="Chxpur_">
+                <source>help.social_tiktok_brand_organic</source>
+                <target>Reklaamite iseennast või oma ettevõtet. Video saab märke „Reklaamsisu“.</target>
+            </trans-unit>
+            <trans-unit id="aPHYhn1">
+                <source>help.social_tiktok_commercial</source>
+                <target>Märkige, kas see video reklaamib teid ennast, kolmandat isikut või mõlemat.</target>
+            </trans-unit>
+            <trans-unit id="Z23.ypc">
+                <source>help.social_tiktok_interaction_disabled</source>
+                <target>TikToki konto seadetes välja lülitatud.</target>
+            </trans-unit>
+            <trans-unit id="Em2VFga">
+                <source>help.social_tiktok_processing</source>
+                <target>Pärast saatmist töötleb TikTok videot mõne minuti: see ei pruugi profiilil kohe nähtav olla.</target>
+            </trans-unit>
+            <trans-unit id="eqiNMyu">
+                <source>help.social_youtube_kids</source>
+                <target>„Ei“ sobib videole, mis räägib vanematega (rakendus, raamatud, telgitagused): kommentaarid ja teavitused jäävad alles. Lastele suunatud video puhul peab jääma „Jah“, seda nõuab YouTube.</target>
+            </trans-unit>
+            <trans-unit id="PmT6SQr">
+                <source>label.anchor</source>
+                <target>Ankur</target>
+            </trans-unit>
+            <trans-unit id="ufovuez">
+                <source>label.anchor_help</source>
+                <target>Lühike tunnus, millega siduda menüükirje selle ribaga (nt „jagamine“). Ilma ankruta ei saa menüüst sellele viidata.</target>
+            </trans-unit>
+            <trans-unit id="tKFuD86">
+                <source>label.category_navigation</source>
+                <target>Navigeerimine</target>
+            </trans-unit>
+            <trans-unit id="h7bW5vi">
+                <source>label.connection_connect</source>
+                <target>Ühenda</target>
+            </trans-unit>
+            <trans-unit id="gzBt7O4">
+                <source>label.connection_connect_page</source>
+                <target>Ühenda leht</target>
+            </trans-unit>
+            <trans-unit id="DBPgQhx">
+                <source>label.connection_connect_profile</source>
+                <target>Ühenda profiil</target>
+            </trans-unit>
+            <trans-unit id="aIBoIFC">
+                <source>label.connection_connected</source>
+                <target>Ühendatud</target>
+            </trans-unit>
+            <trans-unit id="vlvWStb">
+                <source>label.connection_expires</source>
+                <target>Kehtib kuni %date%.</target>
+            </trans-unit>
+            <trans-unit id="eYUcNRk">
+                <source>label.connection_instagram_missing</source>
+                <target>Facebooki lehega ei ole seotud ühtegi Instagrami professionaalset kontot: postitused saab ainult Facebook.</target>
+            </trans-unit>
+            <trans-unit id="UxBN9pJ">
+                <source>label.connection_not_configured</source>
+                <target>Rakendus vajab seadistamist</target>
+            </trans-unit>
+            <trans-unit id="ovlfB2H">
+                <source>label.connection_not_connected</source>
+                <target>Ühendamata</target>
+            </trans-unit>
+            <trans-unit id="JOD96Pj">
+                <source>label.connection_pinterest_board_missing</source>
+                <target>Ühtegi tahvlit ei ole valitud: kuni see puudub, nööpnõelu ei lisata.</target>
+            </trans-unit>
+            <trans-unit id="B8XG1pX">
+                <source>label.connection_reconnect</source>
+                <target>Ühenda uuesti</target>
+            </trans-unit>
+            <trans-unit id="bc8ME_G">
+                <source>label.connection_scope_outdated</source>
+                <target>Ühendus on loodud enne praeguste õiguste kehtestamist (sh videod): ühendage see uuesti, et kõik sinna välja läheks.</target>
+            </trans-unit>
+            <trans-unit id="JQ_3soN">
+                <source>label.connection_wrong_host</source>
+                <target>Bluesky tunneb saiti ainult selle aadressi järgi: ühendage see aadressilt %url%.</target>
+            </trans-unit>
+            <trans-unit id="QVohPpC">
+                <source>label.copy_link</source>
+                <target>Kopeeri link</target>
+            </trans-unit>
+            <trans-unit id="cnGpTz.">
+                <source>label.display_label</source>
+                <target>Kuva silt</target>
+            </trans-unit>
+            <trans-unit id="rw_F3pR">
+                <source>label.display_share_intro</source>
+                <target>Kuva kutsetekst</target>
+            </trans-unit>
+            <trans-unit id="K89VtQk">
+                <source>label.display_share_intro_help</source>
+                <target>Nuppude kohal kuvatav rida, vaadake eelvaadet allpool.</target>
+            </trans-unit>
+            <trans-unit id="ShygsJr">
+                <source>label.fill</source>
+                <target>Täide</target>
+            </trans-unit>
+            <trans-unit id="5qL7rY1">
+                <source>label.fill_help</source>
+                <target>Valikul „Läbipaistev“ ei ole oma värvi: see on näha ainult ribal, mis on värvitud muutujaga --social-share-background</target>
+            </trans-unit>
+            <trans-unit id="aCKBcFm">
+                <source>label.fill_minimal</source>
+                <target>Minimalistlik</target>
+            </trans-unit>
+            <trans-unit id="qgzorvj">
+                <source>label.fill_outline</source>
+                <target>Kontuur</target>
+            </trans-unit>
+            <trans-unit id="jF.QrcU">
+                <source>label.fill_solid</source>
+                <target>Brändi värv</target>
+            </trans-unit>
+            <trans-unit id="p42povi">
+                <source>label.fill_transparent</source>
+                <target>Läbipaistev</target>
+            </trans-unit>
+            <trans-unit id="2Lwfwsw">
+                <source>label.gallery_showcase_google_reviews</source>
+                <target>Google’i arvustused</target>
+            </trans-unit>
+            <trans-unit id="EtUmQgH">
+                <source>label.gallery_showcase_google_reviews_description</source>
+                <target>Google’i ettevõtteprofiili arvustused karussellis koos keskmise hinnangu ja päritoluga.</target>
+            </trans-unit>
+            <trans-unit id="hZcDv5c">
+                <source>label.gallery_showcase_google_reviews_sample_1</source>
+                <target>Soe vastuvõtt ja hoolikas töö, soovitan kõhklemata.</target>
+            </trans-unit>
+            <trans-unit id="4rcDWYJ">
+                <source>label.gallery_showcase_google_reviews_sample_2</source>
+                <target>Kiire, hindades selge ja tulemus on täiuslik.</target>
+            </trans-unit>
+            <trans-unit id="BZjPMO7">
+                <source>label.gallery_showcase_google_reviews_sample_3</source>
+                <target>Väga hea teenindus, aega tuli natuke oodata.</target>
+            </trans-unit>
+            <trans-unit id="iWUyO.e">
+                <source>label.gallery_showcase_google_reviews_sample_4</source>
+                <target>Alati hea nõu, läheme kindlasti tagasi.</target>
+            </trans-unit>
+            <trans-unit id="QI77jSF">
+                <source>label.gallery_showcase_share_buttons</source>
+                <target>Jagamisnupud</target>
+            </trans-unit>
+            <trans-unit id="1oW5S0c">
+                <source>label.gallery_showcase_share_buttons_description</source>
+                <target>Jagamisnuppude saadaolevad stiilid.</target>
+            </trans-unit>
+            <trans-unit id="nhQVvug">
+                <source>label.gallery_showcase_social_links</source>
+                <target>Sotsiaalvõrgustikud</target>
+            </trans-unit>
+            <trans-unit id="nECqDP1">
+                <source>label.gallery_showcase_social_links_description</source>
+                <target>Sotsiaalmeedia linkide saadaolevad stiilid.</target>
+            </trans-unit>
+            <trans-unit id="uPwqG0b">
+                <source>label.google_reviews_average</source>
+                <target>Keskmine hinnang: %average%, maksimum 5, arvustusi: %count%</target>
+            </trans-unit>
+            <trans-unit id="RfNflLq">
+                <source>label.google_reviews_count</source>
+                <target>Arvustusi: %count%</target>
+            </trans-unit>
+            <trans-unit id="sFFqrHJ">
+                <source>label.google_reviews_duration</source>
+                <target>Sekundeid kahe kerimise vahel</target>
+            </trans-unit>
+            <trans-unit id=".Q7GrOI">
+                <source>label.google_reviews_duration_help</source>
+                <target>0 tähendab käsitsi kerimist nooltega.</target>
+            </trans-unit>
+            <trans-unit id="IhVUFIX">
+                <source>label.google_reviews_limit</source>
+                <target>Arvustuste arv</target>
+            </trans-unit>
+            <trans-unit id=".Qlrbbe">
+                <source>label.google_reviews_limit_help</source>
+                <target>Uuemad eespool. Kui väli on tühi, näidatakse kõiki nähtavaid arvustusi.</target>
+            </trans-unit>
+            <trans-unit id="qSa3Ka2">
+                <source>label.google_reviews_see_all</source>
+                <target>Vaata kõiki arvustusi Google’is</target>
+            </trans-unit>
+            <trans-unit id="1zdyp5b">
+                <source>label.google_reviews_slider</source>
+                <target>Google’i arvustused</target>
+            </trans-unit>
+            <trans-unit id="REMQqyu">
+                <source>label.google_reviews_source</source>
+                <target>Arvustused pärinevad meie Google’i ettevõtteprofiililt.</target>
+            </trans-unit>
+            <trans-unit id="wgImOkz">
+                <source>label.google_reviews_title</source>
+                <target>Pealkiri</target>
+            </trans-unit>
+            <trans-unit id="tf7xOaW">
+                <source>label.guided_project_social_bluesky_connect</source>
+                <target>Ühenda Bluesky konto</target>
+            </trans-unit>
+            <trans-unit id="4Y81vK8">
+                <source>label.guided_project_social_calendar</source>
+                <target>Ajasta postitused kalendris</target>
+            </trans-unit>
+            <trans-unit id="lSKhzC_">
+                <source>label.guided_project_social_comments_alert</source>
+                <target>Saa teada kommentaaridest</target>
+            </trans-unit>
+            <trans-unit id="viNLaDg">
+                <source>label.guided_project_social_google_connect</source>
+                <target>Ühenda ettevõtte Google’i profiil</target>
+            </trans-unit>
+            <trans-unit id="9gMwOTb">
+                <source>label.guided_project_social_google_reviews</source>
+                <target>Loe ja kuva Google’i arvustusi</target>
+            </trans-unit>
+            <trans-unit id="VIajr34">
+                <source>label.guided_project_social_instagram_connect</source>
+                <target>Ühenda Instagram ilma leheta</target>
+            </trans-unit>
+            <trans-unit id="M.lArB1">
+                <source>label.guided_project_social_linkedin_connect</source>
+                <target>Ühenda LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="__S_HiT">
+                <source>label.guided_project_social_links</source>
+                <target>Lisa lingid oma võrgustikele</target>
+            </trans-unit>
+            <trans-unit id="vmn9fNr">
+                <source>label.guided_project_social_meta_connect</source>
+                <target>Ühenda Facebooki leht ja Instagram</target>
+            </trans-unit>
+            <trans-unit id="gd7_sA.">
+                <source>label.guided_project_social_pinterest_connect</source>
+                <target>Ühenda Pinterest</target>
+            </trans-unit>
+            <trans-unit id="Wh.sgxE">
+                <source>label.guided_project_social_posts</source>
+                <target>Loe üle ja avalda oma võrgustikes</target>
+            </trans-unit>
+            <trans-unit id="xnZAeX8">
+                <source>label.guided_project_social_series</source>
+                <target>Loo postituste seeria</target>
+            </trans-unit>
+            <trans-unit id="QAWYjtj">
+                <source>label.guided_project_social_share_buttons</source>
+                <target>Seadista jagamisnupud</target>
+            </trans-unit>
+            <trans-unit id="FWLJ19H">
+                <source>label.guided_project_social_slots</source>
+                <target>Pea kommunikatsiooniplaani</target>
+            </trans-unit>
+            <trans-unit id="K_sxbNO">
+                <source>label.guided_project_social_tiktok_connect</source>
+                <target>Ühenda TikTok</target>
+            </trans-unit>
+            <trans-unit id="iENBvgq">
+                <source>label.guided_project_social_youtube_connect</source>
+                <target>Ühenda YouTube’i kanal</target>
+            </trans-unit>
+            <trans-unit id="FCqhtF4">
+                <source>label.guided_step_social_bluesky_connect</source>
+                <target>Alusta ühendamist</target>
+            </trans-unit>
+            <trans-unit id="WAKi3s4">
+                <source>label.guided_step_social_bluesky_handle</source>
+                <target>Määra konto</target>
+            </trans-unit>
+            <trans-unit id="AU4DMuj">
+                <source>label.guided_step_social_bluesky_outdated</source>
+                <target>Ühenda vajaduse korral uuesti</target>
+            </trans-unit>
+            <trans-unit id="lfXvHb6">
+                <source>label.guided_step_social_calendar_drafts</source>
+                <target>Kinnita kõik korraga</target>
+            </trans-unit>
+            <trans-unit id="TL21sYA">
+                <source>label.guided_step_social_calendar_feed</source>
+                <target>Telli kalendrirakendusest</target>
+            </trans-unit>
+            <trans-unit id="CF6D8_T">
+                <source>label.guided_step_social_calendar_move</source>
+                <target>Teisalda postitus</target>
+            </trans-unit>
+            <trans-unit id="vTQDiCm">
+                <source>label.guided_step_social_calendar_networks</source>
+                <target>Vali võrgustikud</target>
+            </trans-unit>
+            <trans-unit id="k.rSJli">
+                <source>label.guided_step_social_calendar_new</source>
+                <target>Kirjuta postitus</target>
+            </trans-unit>
+            <trans-unit id="a8cneSW">
+                <source>label.guided_step_social_calendar_open</source>
+                <target>Ava kalender</target>
+            </trans-unit>
+            <trans-unit id="9fHDZ.c">
+                <source>label.guided_step_social_calendar_panel</source>
+                <target>Ava postitus</target>
+            </trans-unit>
+            <trans-unit id="7.d72qh">
+                <source>label.guided_step_social_calendar_texts</source>
+                <target>Paranda tekste</target>
+            </trans-unit>
+            <trans-unit id="cDFiImd">
+                <source>label.guided_step_social_comments_days</source>
+                <target>Määra jälgimise kestus</target>
+            </trans-unit>
+            <trans-unit id="VxEP_J1">
+                <source>label.guided_step_social_comments_email</source>
+                <target>Loe e-kirja</target>
+            </trans-unit>
+            <trans-unit id="tVdTpfQ">
+                <source>label.guided_step_social_connections_open</source>
+                <target>Ava ühendused</target>
+            </trans-unit>
+            <trans-unit id="WWlxIlv">
+                <source>label.guided_step_social_google_connect</source>
+                <target>Alusta ühendamist</target>
+            </trans-unit>
+            <trans-unit id="mAuOzTf">
+                <source>label.guided_step_social_google_credentials</source>
+                <target>Sisesta kaks OAuthi võtit</target>
+            </trans-unit>
+            <trans-unit id="jO4qa1.">
+                <source>label.guided_step_social_google_display</source>
+                <target>Kuva arvustused lehel</target>
+            </trans-unit>
+            <trans-unit id="zE1MrrB">
+                <source>label.guided_step_social_google_hide</source>
+                <target>Peida arvustus</target>
+            </trans-unit>
+            <trans-unit id="drgfQ6H">
+                <source>label.guided_step_social_google_posts</source>
+                <target>Postita ettevõtteprofiilile postituste kaupa</target>
+            </trans-unit>
+            <trans-unit id="ilGA6aD">
+                <source>label.guided_step_social_google_prerequisites</source>
+                <target>Valmista ligipääs Google’is ette</target>
+            </trans-unit>
+            <trans-unit id="cZJLDf8">
+                <source>label.guided_step_social_google_reply</source>
+                <target>Vasta arvustusele</target>
+            </trans-unit>
+            <trans-unit id="SupTUqT">
+                <source>label.guided_step_social_google_reviews</source>
+                <target>Loe imporditud arvustusi</target>
+            </trans-unit>
+            <trans-unit id="oqWYK8u">
+                <source>label.guided_step_social_google_sync</source>
+                <target>Jäta ülejäänu sünkroonimise hooleks</target>
+            </trans-unit>
+            <trans-unit id="m2ayELo">
+                <source>label.guided_step_social_instagram_connect</source>
+                <target>Anna kontole luba</target>
+            </trans-unit>
+            <trans-unit id=".CR3q_I">
+                <source>label.guided_step_social_instagram_credentials</source>
+                <target>Sisesta kaks võtit</target>
+            </trans-unit>
+            <trans-unit id="Ja1bSVB">
+                <source>label.guided_step_social_instagram_prerequisites</source>
+                <target>Seadista Instagram Meta rakenduses</target>
+            </trans-unit>
+            <trans-unit id="Qr2OOFV">
+                <source>label.guided_step_social_linkedin_connect</source>
+                <target>Alusta ühendamist</target>
+            </trans-unit>
+            <trans-unit id="vKAjE7P">
+                <source>label.guided_step_social_linkedin_credentials</source>
+                <target>Sisesta rakenduse kaks võtit</target>
+            </trans-unit>
+            <trans-unit id="n1.S19b">
+                <source>label.guided_step_social_linkedin_prerequisites</source>
+                <target>Loo LinkedIni rakendus</target>
+            </trans-unit>
+            <trans-unit id="xNJPblz">
+                <source>label.guided_step_social_links_display_label</source>
+                <target>Kuva või peida võrgustiku nimi</target>
+            </trans-unit>
+            <trans-unit id="PjuQ1t4">
+                <source>label.guided_step_social_links_edit</source>
+                <target>Ava loend</target>
+            </trans-unit>
+            <trans-unit id="bVVoZ2.">
+                <source>label.guided_step_social_links_entries</source>
+                <target>Lisa võrgustik</target>
+            </trans-unit>
+            <trans-unit id="3ATLUxM">
+                <source>label.guided_step_social_links_icon_style</source>
+                <target>Vali ikoonide stiil</target>
+            </trans-unit>
+            <trans-unit id="Hvrgr.T">
+                <source>label.guided_step_social_links_intro</source>
+                <target>Lisa sissejuhatav lause</target>
+            </trans-unit>
+            <trans-unit id="X38SgbN">
+                <source>label.guided_step_social_links_open</source>
+                <target>Ava sotsiaalmeedia lingid</target>
+            </trans-unit>
+            <trans-unit id="pHgHpAK">
+                <source>label.guided_step_social_links_place</source>
+                <target>Paiguta need saidile</target>
+            </trans-unit>
+            <trans-unit id="VwEvHxL">
+                <source>label.guided_step_social_links_save</source>
+                <target>Salvesta</target>
+            </trans-unit>
+            <trans-unit id="hkmOdgD">
+                <source>label.guided_step_social_meta_connect</source>
+                <target>Alusta ühendamist</target>
+            </trans-unit>
+            <trans-unit id="Ahhq3XF">
+                <source>label.guided_step_social_meta_credentials</source>
+                <target>Sisesta rakenduse kaks võtit</target>
+            </trans-unit>
+            <trans-unit id="BzznW61">
+                <source>label.guided_step_social_meta_prerequisites</source>
+                <target>Loo Meta rakendus</target>
+            </trans-unit>
+            <trans-unit id="3zgWo9F">
+                <source>label.guided_step_social_pinterest_board</source>
+                <target>Vali tahvel</target>
+            </trans-unit>
+            <trans-unit id="Jgkpl7L">
+                <source>label.guided_step_social_pinterest_connect</source>
+                <target>Alusta ühendamist</target>
+            </trans-unit>
+            <trans-unit id="Em24tUV">
+                <source>label.guided_step_social_pinterest_credentials</source>
+                <target>Sisesta rakenduse kaks võtit</target>
+            </trans-unit>
+            <trans-unit id="VXe0gNo">
+                <source>label.guided_step_social_pinterest_prerequisites</source>
+                <target>Loo Pinteresti rakendus</target>
+            </trans-unit>
+            <trans-unit id="bIP872E">
+                <source>label.guided_step_social_posts_approve</source>
+                <target>Kinnita</target>
+            </trans-unit>
+            <trans-unit id="XkyAGQR">
+                <source>label.guided_step_social_posts_change_content</source>
+                <target>Muuda sisu</target>
+            </trans-unit>
+            <trans-unit id="cC4fId_">
+                <source>label.guided_step_social_posts_comment</source>
+                <target>Lisa esimene kommentaar</target>
+            </trans-unit>
+            <trans-unit id="9zRMIWa">
+                <source>label.guided_step_social_posts_edit</source>
+                <target>Loe tekstid üle</target>
+            </trans-unit>
+            <trans-unit id="fvKKV3M">
+                <source>label.guided_step_social_posts_medias</source>
+                <target>Lisa fotosid või video</target>
+            </trans-unit>
+            <trans-unit id="P_m5tZm">
+                <source>label.guided_step_social_posts_networks</source>
+                <target>Vali võrgustikud</target>
+            </trans-unit>
+            <trans-unit id="WTphy6s">
+                <source>label.guided_step_social_posts_open</source>
+                <target>Ava kalender</target>
+            </trans-unit>
+            <trans-unit id="P0gG9kM">
+                <source>label.guided_step_social_posts_planned_at</source>
+                <target>Vali kuupäev</target>
+            </trans-unit>
+            <trans-unit id="2IN5mPN">
+                <source>label.guided_step_social_posts_prepare</source>
+                <target>Koosta aadressi põhjal</target>
+            </trans-unit>
+            <trans-unit id="SPmUXau">
+                <source>label.guided_step_social_posts_publish</source>
+                <target>Avalda</target>
+            </trans-unit>
+            <trans-unit id="P5REh5X">
+                <source>label.guided_step_social_posts_reshare</source>
+                <target>Jaga oma profiilil edasi</target>
+            </trans-unit>
+            <trans-unit id="M9j6s0Y">
+                <source>label.guided_step_social_posts_save</source>
+                <target>Salvesta</target>
+            </trans-unit>
+            <trans-unit id="IhPZtGG">
+                <source>label.guided_step_social_posts_series</source>
+                <target>Loo seeria</target>
+            </trans-unit>
+            <trans-unit id="8rAjvT7">
+                <source>label.guided_step_social_posts_story</source>
+                <target>Avalda ka loona</target>
+            </trans-unit>
+            <trans-unit id="JFghIOt">
+                <source>label.guided_step_social_posts_youtube_options</source>
+                <target>Märgi, kas YouTube’i video on lastele</target>
+            </trans-unit>
+            <trans-unit id="OSuwsuF">
+                <source>label.guided_step_social_series_approve_picked</source>
+                <target>Kinnita valitud</target>
+            </trans-unit>
+            <trans-unit id="zOe8TYJ">
+                <source>label.guided_step_social_series_delete</source>
+                <target>Kustuta seeria</target>
+            </trans-unit>
+            <trans-unit id="KrkNKln">
+                <source>label.guided_step_social_series_ended</source>
+                <target>Leia lõppenud seeria</target>
+            </trans-unit>
+            <trans-unit id="auA9NI7">
+                <source>label.guided_step_social_series_frequency</source>
+                <target>Vali rütm</target>
+            </trans-unit>
+            <trans-unit id="2T0pkTO">
+                <source>label.guided_step_social_series_generate</source>
+                <target>Loo mustandid</target>
+            </trans-unit>
+            <trans-unit id="7D1JXLf">
+                <source>label.guided_step_social_series_media</source>
+                <target>Lisa foto või video</target>
+            </trans-unit>
+            <trans-unit id="_PTnfm9">
+                <source>label.guided_step_social_series_mode</source>
+                <target>Vali tekstid</target>
+            </trans-unit>
+            <trans-unit id="MrMnSQv">
+                <source>label.guided_step_social_series_open</source>
+                <target>Ava seeria loomine</target>
+            </trans-unit>
+            <trans-unit id="K1iVkKH">
+                <source>label.guided_step_social_series_open_panel</source>
+                <target>Ava seeria postitus</target>
+            </trans-unit>
+            <trans-unit id="T2cR_XR">
+                <source>label.guided_step_social_series_prolong</source>
+                <target>Pikenda seeriat</target>
+            </trans-unit>
+            <trans-unit id="hccR_22">
+                <source>label.guided_step_social_series_review</source>
+                <target>Loe seeria üle</target>
+            </trans-unit>
+            <trans-unit id="G5A1L8U">
+                <source>label.guided_step_social_series_text</source>
+                <target>Kirjuta tekst</target>
+            </trans-unit>
+            <trans-unit id="GHatm_S">
+                <source>label.guided_step_social_share_buttons_anchor</source>
+                <target>Anna ribale nimi</target>
+            </trans-unit>
+            <trans-unit id="eSKLNGw">
+                <source>label.guided_step_social_share_buttons_check</source>
+                <target>Kontrolli lehel</target>
+            </trans-unit>
+            <trans-unit id="Vk569UO">
+                <source>label.guided_step_social_share_buttons_display_intro</source>
+                <target>Kuva või peida kutselause</target>
+            </trans-unit>
+            <trans-unit id="mMv1zf_">
+                <source>label.guided_step_social_share_buttons_edit</source>
+                <target>Ava seaded</target>
+            </trans-unit>
+            <trans-unit id="pTxyhi3">
+                <source>label.guided_step_social_share_buttons_fill</source>
+                <target>Vali täide</target>
+            </trans-unit>
+            <trans-unit id="88vw93b">
+                <source>label.guided_step_social_share_buttons_networks</source>
+                <target>Vali võrgustikud</target>
+            </trans-unit>
+            <trans-unit id="WKTLxCm">
+                <source>label.guided_step_social_share_buttons_open</source>
+                <target>Ava jagamise seaded</target>
+            </trans-unit>
+            <trans-unit id="YIUIIz9">
+                <source>label.guided_step_social_share_buttons_save</source>
+                <target>Salvesta</target>
+            </trans-unit>
+            <trans-unit id="YskjhFu">
+                <source>label.guided_step_social_share_buttons_shape</source>
+                <target>Vali kuju</target>
+            </trans-unit>
+            <trans-unit id="xWe8GeB">
+                <source>label.guided_step_social_slots_highlights</source>
+                <target>Lisa tähtsündmus</target>
+            </trans-unit>
+            <trans-unit id="EFL00Z1">
+                <source>label.guided_step_social_slots_instructions</source>
+                <target>Kirjuta juhis</target>
+            </trans-unit>
+            <trans-unit id="gQpCmqi">
+                <source>label.guided_step_social_slots_new</source>
+                <target>Lisa postitusaeg</target>
+            </trans-unit>
+            <trans-unit id="hf7HiQU">
+                <source>label.guided_step_social_slots_open</source>
+                <target>Ava kommunikatsiooniplaan</target>
+            </trans-unit>
+            <trans-unit id="FgWbhhH">
+                <source>label.guided_step_social_slots_relay</source>
+                <target>Ajasta mustandid ümber</target>
+            </trans-unit>
+            <trans-unit id="A1NoepV">
+                <source>label.guided_step_social_slots_series</source>
+                <target>Seo seeria</target>
+            </trans-unit>
+            <trans-unit id="a5R1HzE">
+                <source>label.guided_step_social_tiktok_connect</source>
+                <target>Alusta ühendamist</target>
+            </trans-unit>
+            <trans-unit id="2jIg5Ds">
+                <source>label.guided_step_social_tiktok_credentials</source>
+                <target>Sisesta rakenduse kaks võtit</target>
+            </trans-unit>
+            <trans-unit id="h_KwCrF">
+                <source>label.guided_step_social_tiktok_options</source>
+                <target>Tee iga postituse TikToki valikud</target>
+            </trans-unit>
+            <trans-unit id="v9cLa_x">
+                <source>label.guided_step_social_tiktok_prerequisites</source>
+                <target>Loo TikToki rakendus</target>
+            </trans-unit>
+            <trans-unit id="DYt2MRn">
+                <source>label.guided_step_social_youtube_connect</source>
+                <target>Alusta ühendamist</target>
+            </trans-unit>
+            <trans-unit id="ZjuJYl5">
+                <source>label.guided_step_social_youtube_credentials</source>
+                <target>Sisesta klient ja laste seadistus</target>
+            </trans-unit>
+            <trans-unit id=".diy02V">
+                <source>label.guided_step_social_youtube_prerequisites</source>
+                <target>Ava Google’i klient YouTube’ile</target>
+            </trans-unit>
+            <trans-unit id="lqEFtzf">
+                <source>label.icon</source>
+                <target>Ikoon</target>
+            </trans-unit>
+            <trans-unit id="6oOiQbB">
+                <source>label.icon_style</source>
+                <target>Ikoonide stiil</target>
+            </trans-unit>
+            <trans-unit id="JYZqOsl">
+                <source>label.icon_style_colored</source>
+                <target>Värviline versioon</target>
+            </trans-unit>
+            <trans-unit id="M_AiKSK">
+                <source>label.icon_style_minimal</source>
+                <target>Minimalistlik (neutraalne ikoon)</target>
+            </trans-unit>
+            <trans-unit id="eu0IPxW">
+                <source>label.icon_style_outline</source>
+                <target>Kontuur</target>
+            </trans-unit>
+            <trans-unit id="eTKzqbN">
+                <source>label.icon_style_text</source>
+                <target>Ainult tekst</target>
+            </trans-unit>
+            <trans-unit id="KowqnWD">
+                <source>label.info_bluesky_connect</source>
+                <target>Seob saidi teie Bluesky kontoga: annate ligipääsu Blueskys, ilma et peaksite rakendust looma või parooli sisestama. Seda tehakse üks kord ja uuesti siis, kui ligipääs tühistatakse.</target>
+            </trans-unit>
+            <trans-unit id="stDBjT.">
+                <source>label.info_google_connect</source>
+                <target>Lubab saidil lugeda teie Google’i ettevõtteprofiili arvustusi, neile vastata ja avaldada seal postitusi, mille juures selle märgite.</target>
+            </trans-unit>
+            <trans-unit id="8MsrPrS">
+                <source>label.info_google_not_configured</source>
+                <target>Sisestage esmalt konfiguratsioonis Google’i OAuthi kliendi ID ja saladus („social-google-oauth-client-id“ ja „social-google-oauth-client-secret“).</target>
+            </trans-unit>
+            <trans-unit id="jhpef3t">
+                <source>label.info_instagram_connect</source>
+                <target>Seob saidi Instagrami professionaalse kontoga ilma Facebooki leheta, kui Meta keeldub kontot lehega sidumast. Pärast ühendamist asendab see lehega seotud konto. Pääsutõend uueneb igal ööl.</target>
+            </trans-unit>
+            <trans-unit id="0cTMFAS">
+                <source>label.info_linkedin_connect</source>
+                <target>Seob saidi teie isikliku LinkedIni profiiliga või lehega, mida haldate eraldi rakenduse kaudu. Lehe puhul uueneb ligipääs aasta jooksul ise; profiili puhul kestab see 60 päeva: ühendage enne aegumist uuesti.</target>
+            </trans-unit>
+            <trans-unit id="95gY_Ya">
+                <source>label.info_linkedin_not_configured</source>
+                <target>Sisestage esmalt konfiguratsioonis LinkedIni rakenduse ID ja saladus („social-linkedin-client-id“ ja „social-linkedin-client-secret“).</target>
+            </trans-unit>
+            <trans-unit id="QtqwtAv">
+                <source>label.info_meta_connect</source>
+                <target>Seob saidi teie Facebooki lehe ja sellega seotud Instagrami professionaalse kontoga: seda tehakse üks kord ja uuesti siis, kui ligipääs tühistatakse. Kui Instagrami konto nimi muutub, ühendage lingi uuendamiseks uuesti.</target>
+            </trans-unit>
+            <trans-unit id="to_3wK2">
+                <source>label.info_meta_not_configured</source>
+                <target>Sisestage esmalt konfiguratsioonis Meta rakenduse ID ja saladus („social-meta-app-id“ ja „social-meta-app-secret“).</target>
+            </trans-unit>
+            <trans-unit id="C_Ulqfe">
+                <source>label.info_no_connected_network</source>
+                <target>Ükski võrgustik ei ole veel ühendatud: seni ei avaldata midagi.</target>
+            </trans-unit>
+            <trans-unit id="QGfKhEv">
+                <source>label.info_pinterest_connect</source>
+                <target>Seob saidi Pinteresti ärikontoga: igast postitusest saab valitud tahvlil nööpnõel koos pildi või video ja lingiga. Pääsutõendid uuenevad igal ööl ise.</target>
+            </trans-unit>
+            <trans-unit id="tu1qmPl">
+                <source>label.info_pinterest_not_configured</source>
+                <target>Sisestage esmalt konfiguratsioonis Pinteresti rakenduse ID ja saladus („social-pinterest-client-id“ ja „social-pinterest-client-secret“).</target>
+            </trans-unit>
+            <trans-unit id="lZ1hyGi">
+                <source>label.info_share_buttons_disabled</source>
+                <target>Jagamisnupud on kogu saidil välja lülitatud: neid ei näita ükski leht, seega ei ole neil seadetel praegu mõju.</target>
+            </trans-unit>
+            <trans-unit id="AuLTjz5">
+                <source>label.info_share_buttons_settings</source>
+                <target>Jagamisnuppude vaikimisi võrgustikud ja stiil: ainus komplekt, mida saab lehe kaupa üle kirjutada plokiga „share_buttons_display“. Muutke aktiivseid võrgustikke, nende järjekorda ja kuvamisstiili.</target>
+            </trans-unit>
+            <trans-unit id="k1q7HYe">
+                <source>label.info_social_calendar</source>
+                <target>Postituste kalender: juba avaldatud ja kõik tulevased postitused oma kuupäeval ja kellaajal. Klõpsake postitusel, et see avada, kinnitada või kohe avaldada; ülaosa nupud loovad postituse, koostavad selle aadressi põhjal, loovad seeria ning avavad seeriad või kinnitamist ootavad mustandid.</target>
+            </trans-unit>
+            <trans-unit id="G03WcyU">
+                <source>label.info_social_connections</source>
+                <target>Võrgustikud, millega sait on ühendatud. Pärast ühendamist saavad need vaates „Kalender“ ette valmistatud postitused, midagi muud sisse lülitada ei ole vaja. Google annab ligipääsu teie ettevõtteprofiili arvustustele.</target>
+            </trans-unit>
+            <trans-unit id="CJ1xpE7">
+                <source>label.info_social_content_change</source>
+                <target>„%title%“: loosige samast kategooriast juhuslikult teine sisu või valige mõni, mis ei ole reserveeritud ega avaldatud. Eelmine vabaneb.</target>
+            </trans-unit>
+            <trans-unit id="Rj7wVTQ">
+                <source>label.info_social_drafts_review</source>
+                <target>Kõik tulevased postitused kuni valitud päevani, kõik seeriad koos, päevade kaupa: iga postitus loetakse üle, selle võrgustikud märgitakse ja seejärel kinnitatakse see eraldi, koos valitutega või kõik korraga.</target>
+            </trans-unit>
+            <trans-unit id="UuyJ_zq">
+                <source>label.info_social_highlights</source>
+                <target>Saidi jaoks olulised kuupäevad, ühekordsed või iga-aastased: lähipäevade plaan näitab, millistel neist postitust ei ole.</target>
+            </trans-unit>
+            <trans-unit id="lvU0n1T">
+                <source>label.info_social_linkedin_page</source>
+                <target>See LinkedIni konto haldab mitut lehte: valige see, kuhu sait postitab.</target>
+            </trans-unit>
+            <trans-unit id="RKLGNte">
+                <source>label.info_social_links</source>
+                <target>Jaluses kuvatavad sotsiaalmeedia lingid: kogu saidi kohta on üks komplekt. Muutke loendit, et võrgustikke lisada, eemaldada või ümber järjestada.</target>
+            </trans-unit>
+            <trans-unit id="LYuSraW">
+                <source>label.info_social_media_pick</source>
+                <target>Märkige saidi fotod või videod, mis lisada postitusele „%title%“ selle meediafailide järele. Foto kopeeritakse postituse jaoks JPEG-vormingusse, video jääb saidi omaks. Salvestage kõigepealt postitus: selle salvestamata muudatusi kaasa ei võeta.</target>
+            </trans-unit>
+            <trans-unit id="eZ5rH.c">
+                <source>label.info_social_meta_page</source>
+                <target>See Facebooki konto haldab mitut lehte: valige see, kuhu sait postitab. Instagrami konto on see, mille Meta on lehega sidunud; selle vahetamiseks muutke seost teenuses Meta Business Suite ja ühendage siis uuesti.</target>
+            </trans-unit>
+            <trans-unit id="O2FzWfg">
+                <source>label.info_social_pinterest_board</source>
+                <target>Kontol %name% on mitu avalikku tahvlit: valige see, kuhu sait nööpnõelu lisab.</target>
+            </trans-unit>
+            <trans-unit id="td4VA3T">
+                <source>label.info_social_post_prepare_url</source>
+                <target>Selle või mõne teise saidi lehe aadress: selle pealkirjast, kokkuvõttest ja jagamispildist saab postitus, mis tuleb enne avaldamist üle lugeda.</target>
+            </trans-unit>
+            <trans-unit id="68T_uBv">
+                <source>label.info_social_series</source>
+                <target>Koostab korraga terve seeria mustandeid kindla vahega. Need ilmuvad kalendrisse punasena: lugege need üle, parandage ja kinnitage siis seeria lehel ükshaaval või koos. Kui seeria on välja läinud, looge uus.</target>
+            </trans-unit>
+            <trans-unit id="eC05Jip">
+                <source>label.info_social_series_delete</source>
+                <target>„%title%“: kustutatavaid postitusi, mis ei ole veel välja läinud: %cancelled%, seeriast välja jäetavaid juba avaldatud postitusi: %kept%. Kustutamist ei saa tagasi võtta.</target>
+            </trans-unit>
+            <trans-unit id="UQgKT5o">
+                <source>label.info_social_series_prolong</source>
+                <target>„%title%“: uusi mustandeid samade seadistustega: %count%, alates viimasest postitusest (%date%).</target>
+            </trans-unit>
+            <trans-unit id="6QJC8SM">
+                <source>label.info_social_series_review</source>
+                <target>Seeria tulevased postitused kõrvuti: iga postitus loetakse üle, selle võrgustikud märgitakse ja seejärel kinnitatakse see eraldi või koos teistega.</target>
+            </trans-unit>
+            <trans-unit id="TwS1CzI">
+                <source>label.info_social_slots</source>
+                <target>Nädala postitusajad. Avamiseks klõpsake postitusajal.</target>
+            </trans-unit>
+            <trans-unit id="WjZtbyj">
+                <source>label.info_tiktok_connect</source>
+                <target>Seob saidi TikToki kontoga: seal avaldatakse iga postituse video, mille kirjelduseks on postituse tekst, koos valikutega, mida TikTok postituse vaates küsib. Pääsutõendid uuenevad igal ööl ise.</target>
+            </trans-unit>
+            <trans-unit id="Q9cY5V4">
+                <source>label.info_tiktok_not_configured</source>
+                <target>Sisestage esmalt konfiguratsioonis TikToki rakenduse võti ja saladus („social-tiktok-client-key“ ja „social-tiktok-client-secret“).</target>
+            </trans-unit>
+            <trans-unit id="E9Dv0_T">
+                <source>label.info_youtube_connect</source>
+                <target>Seob saidi YouTube’i kanaliga: videoga postitus saadetakse sinna, ja kui video on püstine ning lühem kui kolm minutit, siis Shortsi videona.</target>
+            </trans-unit>
+            <trans-unit id="04m7CjR">
+                <source>label.info_youtube_not_configured</source>
+                <target>Sisestage esmalt konfiguratsioonis Google’i OAuthi kliendi ID ja saladus („social-google-oauth-client-id“ ja „social-google-oauth-client-secret“), sama klient mis Google’i ettevõtteprofiili puhul.</target>
+            </trans-unit>
+            <trans-unit id="YtqDGiK">
+                <source>label.intro</source>
+                <target>Sissejuhatav tekst</target>
+            </trans-unit>
+            <trans-unit id="4f9lXsG">
+                <source>label.intro_help</source>
+                <target>Kuvatakse ikoonide kohal keskel. Kui väli on tühi, ei kuvata midagi.</target>
+            </trans-unit>
+            <trans-unit id="y.9x3G.">
+                <source>label.label</source>
+                <target>Silt</target>
+            </trans-unit>
+            <trans-unit id="FBmE4L8">
+                <source>label.link_copied</source>
+                <target>Link on kopeeritud</target>
+            </trans-unit>
+            <trans-unit id="qW0z.EV">
+                <source>label.network</source>
+                <target>Võrgustik</target>
+            </trans-unit>
+            <trans-unit id="duvrD74">
+                <source>label.network_bluesky</source>
+                <target>Bluesky</target>
+            </trans-unit>
+            <trans-unit id="D77Jgwt">
+                <source>label.network_google</source>
+                <target>Google’i ettevõtteprofiil</target>
+            </trans-unit>
+            <trans-unit id="CUspUFH">
+                <source>label.network_instagram</source>
+                <target>Instagram ilma leheta</target>
+            </trans-unit>
+            <trans-unit id="aMSshQf">
+                <source>label.network_linkedin</source>
+                <target>LinkedIn</target>
+            </trans-unit>
+            <trans-unit id="BgAx0DX">
+                <source>label.network_meta</source>
+                <target>Facebook ja Instagram</target>
+            </trans-unit>
+            <trans-unit id="MnnG0dN">
+                <source>label.network_not_connected</source>
+                <target>%network% (ühendamata)</target>
+            </trans-unit>
+            <trans-unit id="o71OlA1">
+                <source>label.network_off</source>
+                <target>ühendamata</target>
+            </trans-unit>
+            <trans-unit id="tvLY2Yw">
+                <source>label.network_pinterest</source>
+                <target>Pinterest</target>
+            </trans-unit>
+            <trans-unit id="SBF0gXI">
+                <source>label.network_tiktok</source>
+                <target>TikTok</target>
+            </trans-unit>
+            <trans-unit id="ROhCU6T">
+                <source>label.network_youtube</source>
+                <target>YouTube</target>
+            </trans-unit>
+            <trans-unit id="NFkKnJC">
+                <source>label.networks</source>
+                <target>Võrgustikud</target>
+            </trans-unit>
+            <trans-unit id="Fa3jTj1">
+                <source>label.preview</source>
+                <target>Eelvaade</target>
+            </trans-unit>
+            <trans-unit id="TRS_z2w">
+                <source>label.shape</source>
+                <target>Kuju</target>
+            </trans-unit>
+            <trans-unit id="SUMjBUS">
+                <source>label.shape_circle</source>
+                <target>Ring</target>
+            </trans-unit>
+            <trans-unit id="29fwXaP">
+                <source>label.shape_ellipse</source>
+                <target>Ellips</target>
+            </trans-unit>
+            <trans-unit id="OKH2tFU">
+                <source>label.shape_rounded</source>
+                <target>Ümardatud</target>
+            </trans-unit>
+            <trans-unit id="5MAcXvo">
+                <source>label.shape_square</source>
+                <target>Kandiline</target>
+            </trans-unit>
+            <trans-unit id=".NVRNIf">
+                <source>label.shape_wide</source>
+                <target>Lai</target>
+            </trans-unit>
+            <trans-unit id="evThGHm">
+                <source>label.share_buttons_enable</source>
+                <target>Lülita sisse</target>
+            </trans-unit>
+            <trans-unit id="QGQ5OoP">
+                <source>label.share_buttons_settings</source>
+                <target>Jagamisnupud</target>
+            </trans-unit>
+            <trans-unit id="HxmLC3v">
+                <source>label.share_intro</source>
+                <target>Kas see leht meeldis teile? Jagage seda!</target>
+            </trans-unit>
+            <trans-unit id="YKoIXTJ">
+                <source>label.share_on</source>
+                <target>Jaga: %network%</target>
+            </trans-unit>
+            <trans-unit id="ihLkvSa">
+                <source>label.social</source>
+                <target>Sotsiaalmeedia</target>
+            </trans-unit>
+            <trans-unit id="sEl8agd">
+                <source>label.social_calendar</source>
+                <target>Kalender</target>
+            </trans-unit>
+            <trans-unit id="s2WL6hD">
+                <source>label.social_calendar_approve_series</source>
+                <target>Kinnita seeria (%count%)</target>
+            </trans-unit>
+            <trans-unit id="bSspzgN">
+                <source>label.social_calendar_close</source>
+                <target>Sule</target>
+            </trans-unit>
+            <trans-unit id="7W.yGmo">
+                <source>label.social_calendar_day</source>
+                <target>Päev</target>
+            </trans-unit>
+            <trans-unit id="sUdZ_OX">
+                <source>label.social_calendar_delete</source>
+                <target>Kustuta</target>
+            </trans-unit>
+            <trans-unit id="hYDcRDD">
+                <source>label.social_calendar_delete_confirm</source>
+                <target>Kas kustutada see postitus? See ei lähe siis välja.</target>
+            </trans-unit>
+            <trans-unit id="Cc91PTx">
+                <source>label.social_calendar_dialog_cancel</source>
+                <target>Loobu</target>
+            </trans-unit>
+            <trans-unit id="N.h9cl0">
+                <source>label.social_calendar_dialog_close</source>
+                <target>OK</target>
+            </trans-unit>
+            <trans-unit id="k7nV2Ju">
+                <source>label.social_calendar_dialog_confirm</source>
+                <target>Kinnita</target>
+            </trans-unit>
+            <trans-unit id="l0Dqa_D">
+                <source>label.social_calendar_drag_hint</source>
+                <target>Postituse kirjutamiseks topeltklõpsake tulevasel kellaajal või kuuvaates mõnel päeval; teisaldamiseks lohistage postitus teisele kellaajale või päevale, selle kinnitus ei muutu.</target>
+            </trans-unit>
+            <trans-unit id="6NlEPFx">
+                <source>label.social_calendar_drop</source>
+                <target>Lohistage siia pilte või videoid või klõpsake nende valimiseks</target>
+            </trans-unit>
+            <trans-unit id="Pf81mFx">
+                <source>label.social_calendar_duplicate</source>
+                <target>Tee koopia</target>
+            </trans-unit>
+            <trans-unit id="6zf3y2m">
+                <source>label.social_calendar_edit_texts</source>
+                <target>Täisvaade</target>
+            </trans-unit>
+            <trans-unit id="mGq6bLy">
+                <source>label.social_calendar_feed</source>
+                <target>Telli kalendrirakendusest (Outlook, Evolution, Google’i kalender)</target>
+            </trans-unit>
+            <trans-unit id="xkmGyUz">
+                <source>label.social_calendar_feed_create</source>
+                <target>Loo aadress</target>
+            </trans-unit>
+            <trans-unit id="hK45uK1">
+                <source>label.social_calendar_feed_renew</source>
+                <target>Uuenda aadressi</target>
+            </trans-unit>
+            <trans-unit id="9jS6kqH">
+                <source>label.social_calendar_has_video</source>
+                <target>Sellel on ka video</target>
+            </trans-unit>
+            <trans-unit id="GP4H_YZ">
+                <source>label.social_calendar_media_play</source>
+                <target>Esita video</target>
+            </trans-unit>
+            <trans-unit id="ok5Kn2u">
+                <source>label.social_calendar_media_remove</source>
+                <target>Eemalda see meediafail</target>
+            </trans-unit>
+            <trans-unit id="8DF.bv2">
+                <source>label.social_calendar_media_remove_confirm</source>
+                <target>Kas eemaldada see meediafail postitusest?</target>
+            </trans-unit>
+            <trans-unit id="I.gKrUL">
+                <source>label.social_calendar_media_zoom</source>
+                <target>Vaata suurelt</target>
+            </trans-unit>
+            <trans-unit id="quz2fN2">
+                <source>label.social_calendar_month</source>
+                <target>Kuu</target>
+            </trans-unit>
+            <trans-unit id="o6LGnzr">
+                <source>label.social_calendar_move_failed</source>
+                <target>Teisaldamist ei salvestatud. Leht laaditakse uuesti.</target>
+            </trans-unit>
+            <trans-unit id="kH3__25">
+                <source>label.social_calendar_new</source>
+                <target>Uus postitus</target>
+            </trans-unit>
+            <trans-unit id="NUU5AmN">
+                <source>label.social_calendar_next</source>
+                <target>Edasi</target>
+            </trans-unit>
+            <trans-unit id="7xBlqmM">
+                <source>label.social_calendar_open_failed</source>
+                <target>Seda postitust ei saanud avada: võib-olla on see vahepeal kustutatud.</target>
+            </trans-unit>
+            <trans-unit id="cr3425p">
+                <source>label.social_calendar_options_pending</source>
+                <target>Tee postituse vaates valikud: %network%</target>
+            </trans-unit>
+            <trans-unit id="m2MIvc9">
+                <source>label.social_calendar_panel_next</source>
+                <target>Seeria järgmine postitus</target>
+            </trans-unit>
+            <trans-unit id="tHvvxwV">
+                <source>label.social_calendar_panel_previous</source>
+                <target>Seeria eelmine postitus</target>
+            </trans-unit>
+            <trans-unit id="oZ_OaKV">
+                <source>label.social_calendar_plan</source>
+                <target>Ajasta ümber</target>
+            </trans-unit>
+            <trans-unit id="mVWRLZ8">
+                <source>label.social_calendar_plan_at</source>
+                <target>Avaldamise aeg</target>
+            </trans-unit>
+            <trans-unit id="x_A7kw0">
+                <source>label.social_calendar_previous</source>
+                <target>Tagasi</target>
+            </trans-unit>
+            <trans-unit id="S_ODLRf">
+                <source>label.social_calendar_retry</source>
+                <target>Avalda uuesti: %network%</target>
+            </trans-unit>
+            <trans-unit id="ceizl1c">
+                <source>label.social_calendar_retry_comment</source>
+                <target>Saada kommentaar uuesti: %network%</target>
+            </trans-unit>
+            <trans-unit id="rQdsc_U">
+                <source>label.social_calendar_retry_failed</source>
+                <target>Postitust ei saanud uuesti saata.</target>
+            </trans-unit>
+            <trans-unit id="3xEccVy">
+                <source>label.social_calendar_retry_nothing</source>
+                <target>Selles võrgustikus ei ole midagi uuesti saata: laadige leht uuesti.</target>
+            </trans-unit>
+            <trans-unit id="IlTsjzj">
+                <source>label.social_calendar_retry_reshare</source>
+                <target>Jaga uuesti edasi: %network%</target>
+            </trans-unit>
+            <trans-unit id="rVjecu_">
+                <source>label.social_calendar_retry_story</source>
+                <target>Saada lugu uuesti: %network%</target>
+            </trans-unit>
+            <trans-unit id="Tbz6Hmi">
+                <source>label.social_calendar_save_networks</source>
+                <target>Salvesta võrgustikud</target>
+            </trans-unit>
+            <trans-unit id="D8RSkan">
+                <source>label.social_calendar_save_texts</source>
+                <target>Salvesta tekstid</target>
+            </trans-unit>
+            <trans-unit id="Oh3g0mi">
+                <source>label.social_calendar_series_view</source>
+                <target>Vaata seeriat</target>
+            </trans-unit>
+            <trans-unit id="fjAINU5">
+                <source>label.social_calendar_shared_failed</source>
+                <target>Lugemata jäänud jagatud kalendreid: %count%</target>
+            </trans-unit>
+            <trans-unit id="Gtmv2ay">
+                <source>label.social_calendar_shared_invalid</source>
+                <target>Saidi %site% voogu ei saa lugeda</target>
+            </trans-unit>
+            <trans-unit id="Yhxhwl0">
+                <source>label.social_calendar_shared_malformed</source>
+                <target>Kirjel „%site%“ ei ole kehtivat voo aadressi</target>
+            </trans-unit>
+            <trans-unit id="hr3egGJ">
+                <source>label.social_calendar_shared_refused</source>
+                <target>Saidi %site% kalender: aadress lükati tagasi, kleepige see oma saidilt uuesti</target>
+            </trans-unit>
+            <trans-unit id="1SxQDNO">
+                <source>label.social_calendar_shared_unreachable</source>
+                <target>Saidi %site% kalender ei ole kättesaadav</target>
+            </trans-unit>
+            <trans-unit id="q59uuo1">
+                <source>label.social_calendar_state_approved</source>
+                <target>Kinnitatud</target>
+            </trans-unit>
+            <trans-unit id="XoPg4k5">
+                <source>label.social_calendar_state_draft</source>
+                <target>Vajab kinnitamist</target>
+            </trans-unit>
+            <trans-unit id="T6Xt2Wg">
+                <source>label.social_calendar_state_failed</source>
+                <target>Ebaõnnestunud</target>
+            </trans-unit>
+            <trans-unit id="gifHQBY">
+                <source>label.social_calendar_state_failed_on</source>
+                <target>Ebaõnnestunud: %networks%</target>
+            </trans-unit>
+            <trans-unit id="1FWwu6R">
+                <source>label.social_calendar_state_published</source>
+                <target>Avaldatud</target>
+            </trans-unit>
+            <trans-unit id="yJ1wHuh">
+                <source>label.social_calendar_text_empty</source>
+                <target>tekst ei tohi olla tühi.</target>
+            </trans-unit>
+            <trans-unit id=".wi1q9a">
+                <source>label.social_calendar_text_refused</source>
+                <target>%network%: %reason%</target>
+            </trans-unit>
+            <trans-unit id="Ai8R5VZ">
+                <source>label.social_calendar_texts_failed</source>
+                <target>Tekste ei salvestatud.</target>
+            </trans-unit>
+            <trans-unit id="PBdq0dl">
+                <source>label.social_calendar_texts_saved</source>
+                <target>Tekstid on salvestatud.</target>
+            </trans-unit>
+            <trans-unit id="zGk8.GX">
+                <source>label.social_calendar_today</source>
+                <target>Täna</target>
+            </trans-unit>
+            <trans-unit id="6sKyWv4">
+                <source>label.social_calendar_upload_refused</source>
+                <target>%name%: see fail ei ole lubatud pilt ega video või ei jõudnud see tervikuna kohale. Midagi ei lisatud.</target>
+            </trans-unit>
+            <trans-unit id="X6hDpRL">
+                <source>label.social_calendar_uploading</source>
+                <target>Üleslaadimine…</target>
+            </trans-unit>
+            <trans-unit id="9cqH5Ke">
+                <source>label.social_calendar_week</source>
+                <target>Nädal</target>
+            </trans-unit>
+            <trans-unit id="J4QK2iR">
+                <source>label.social_connections</source>
+                <target>Ühendused</target>
+            </trans-unit>
+            <trans-unit id="FPjmrw6">
+                <source>label.social_content_all_scopes</source>
+                <target>Kõik kategooriad</target>
+            </trans-unit>
+            <trans-unit id="hFURYrF">
+                <source>label.social_content_change</source>
+                <target>Muuda sisu</target>
+            </trans-unit>
+            <trans-unit id="2RhuuI2">
+                <source>label.social_content_choose</source>
+                <target>Vali see</target>
+            </trans-unit>
+            <trans-unit id="uLb8Dsy">
+                <source>label.social_content_none</source>
+                <target>Siin ei ole vaba sisu.</target>
+            </trans-unit>
+            <trans-unit id=".AP7YxM">
+                <source>label.social_content_redraw</source>
+                <target>Loosi uus</target>
+            </trans-unit>
+            <trans-unit id="CPMj.aO">
+                <source>label.social_drafts_due</source>
+                <target>Postitusi, mis on mõnes võrgustikus järgmise 24 h jooksul veel mustandina: %count%</target>
+            </trans-unit>
+            <trans-unit id="yjMBwsH">
+                <source>label.social_drafts_review</source>
+                <target>Kinnitamist ootavad mustandid</target>
+            </trans-unit>
+            <trans-unit id="0fwXRbF">
+                <source>label.social_drafts_review_approve_all</source>
+                <target>Kinnita kõik (%count%)</target>
+            </trans-unit>
+            <trans-unit id="FJUYCpZ">
+                <source>label.social_drafts_review_approve_all_confirm</source>
+                <target>Kas kinnitada kõik selle ajavahemiku mustandid (%count%), igaüks oma ajaks?</target>
+            </trans-unit>
+            <trans-unit id="DM20_Gv">
+                <source>label.social_drafts_review_empty</source>
+                <target>Sellel ajavahemikul ei ole ühtegi tulevast postitust.</target>
+            </trans-unit>
+            <trans-unit id="U0MrjEY">
+                <source>label.social_drafts_review_menu</source>
+                <target>Kinnitamist ootavad mustandid</target>
+            </trans-unit>
+            <trans-unit id="4x1kfEJ">
+                <source>label.social_drafts_review_period</source>
+                <target>%from% – %until%: kinnitamist ootab %to_approve%, kinnitatud %approved%</target>
+            </trans-unit>
+            <trans-unit id="XGCvNAR">
+                <source>label.social_drafts_review_until</source>
+                <target>Kuni</target>
+            </trans-unit>
+            <trans-unit id="FVl8DfW">
+                <source>label.social_drafts_review_until_submit</source>
+                <target>Kuva</target>
+            </trans-unit>
+            <trans-unit id="Uh22XWf">
+                <source>label.social_highlight_day</source>
+                <target>Päev</target>
+            </trans-unit>
+            <trans-unit id="M0PKvaS">
+                <source>label.social_highlight_edit</source>
+                <target>Muuda tähtsündmust</target>
+            </trans-unit>
+            <trans-unit id="BFfb7um">
+                <source>label.social_highlight_instructions</source>
+                <target>Juhis</target>
+            </trans-unit>
+            <trans-unit id="eLPze79">
+                <source>label.social_highlight_new</source>
+                <target>Lisa tähtsündmus</target>
+            </trans-unit>
+            <trans-unit id="YrmUdSx">
+                <source>label.social_highlight_title</source>
+                <target>Pealkiri</target>
+            </trans-unit>
+            <trans-unit id="MgRvbn5">
+                <source>label.social_highlight_yearly</source>
+                <target>Igal aastal</target>
+            </trans-unit>
+            <trans-unit id="wuRGyoM">
+                <source>label.social_highlights</source>
+                <target>Tähtsündmused</target>
+            </trans-unit>
+            <trans-unit id="Mo2pr83">
+                <source>label.social_highlights_none</source>
+                <target>Tähtsündmusi veel ei ole.</target>
+            </trans-unit>
+            <trans-unit id="hqYGPbp">
+                <source>label.social_linkedin_page</source>
+                <target>Vali LinkedIni leht</target>
+            </trans-unit>
+            <trans-unit id="XCvVrcB">
+                <source>label.social_linkedin_page_current</source>
+                <target>Praegune leht</target>
+            </trans-unit>
+            <trans-unit id="MBLODuu">
+                <source>label.social_linkedin_page_pick</source>
+                <target>Vali see leht</target>
+            </trans-unit>
+            <trans-unit id="Eyn1gXP">
+                <source>label.social_links</source>
+                <target>Sotsiaalmeedia</target>
+            </trans-unit>
+            <trans-unit id="WW4VPUW">
+                <source>label.social_links_none</source>
+                <target>Linke veel ei ole</target>
+            </trans-unit>
+            <trans-unit id="w1pJ779">
+                <source>label.social_media_alt</source>
+                <target>Kirjeldus (alternatiivtekst)</target>
+            </trans-unit>
+            <trans-unit id="Z_lnag3">
+                <source>label.social_media_file</source>
+                <target>Fail</target>
+            </trans-unit>
+            <trans-unit id="CbaMOYf">
+                <source>label.social_media_image_too_big</source>
+                <target>foto on suurem kui %max% MB</target>
+            </trans-unit>
+            <trans-unit id="bJsgnXw">
+                <source>label.social_media_network</source>
+                <target>Võrgustik</target>
+            </trans-unit>
+            <trans-unit id="DDIce8Y">
+                <source>label.social_media_network_all</source>
+                <target>Kõik võrgustikud</target>
+            </trans-unit>
+            <trans-unit id="LLCgoW3">
+                <source>label.social_media_network_unticked</source>
+                <target>enam ei ole märgitud</target>
+            </trans-unit>
+            <trans-unit id="f6SQAxN">
+                <source>label.social_media_no_mix</source>
+                <target>fotosid ja videot ei saa ühes postituses koos kasutada</target>
+            </trans-unit>
+            <trans-unit id="yL9PkO5">
+                <source>label.social_media_no_video</source>
+                <target>videot ei saa lisada</target>
+            </trans-unit>
+            <trans-unit id="jAaAgEa">
+                <source>label.social_media_one_video</source>
+                <target>postituses saab olla ainult üks video</target>
+            </trans-unit>
+            <trans-unit id="dEEIWOF">
+                <source>label.social_media_pick</source>
+                <target>Lisa saidilt</target>
+            </trans-unit>
+            <trans-unit id="feTTKlo">
+                <source>label.social_media_pick_none</source>
+                <target>Meediafaile ei ole.</target>
+            </trans-unit>
+            <trans-unit id="t3sCURf">
+                <source>label.social_media_pick_search</source>
+                <target>Otsi pealkirja järgi</target>
+            </trans-unit>
+            <trans-unit id="4iYsdqL">
+                <source>label.social_media_pick_submit</source>
+                <target>Lisa postitusele</target>
+            </trans-unit>
+            <trans-unit id="wtfHnvu">
+                <source>label.social_media_position</source>
+                <target>Järjekord</target>
+            </trans-unit>
+            <trans-unit id="R0yQQrM">
+                <source>label.social_media_required</source>
+                <target>foto või video on kohustuslik</target>
+            </trans-unit>
+            <trans-unit id="QH5X4ep">
+                <source>label.social_media_too_many</source>
+                <target>fotosid võib olla kuni %max%</target>
+            </trans-unit>
+            <trans-unit id="RuMGVAu">
+                <source>label.social_media_video_required</source>
+                <target>See võrgustik võtab vastu ainult videoid: lisage postitusele video.</target>
+            </trans-unit>
+            <trans-unit id="kXejKxZ">
+                <source>label.social_media_video_too_big</source>
+                <target>video on suurem kui %max% MB</target>
+            </trans-unit>
+            <trans-unit id="U70TJeB">
+                <source>label.social_media_video_too_long</source>
+                <target>video on pikem kui %max% min</target>
+            </trans-unit>
+            <trans-unit id="aFKhq.k">
+                <source>label.social_media_video_too_short</source>
+                <target>video on lühem kui %min% s</target>
+            </trans-unit>
+            <trans-unit id="Ehl11pZ">
+                <source>label.social_media_video_type</source>
+                <target>video lubatud vormingud: %types%</target>
+            </trans-unit>
+            <trans-unit id="kbi4aVg">
+                <source>label.social_meta_page</source>
+                <target>Vali leht</target>
+            </trans-unit>
+            <trans-unit id="ywnN0CZ">
+                <source>label.social_meta_page_current</source>
+                <target>Praegune leht</target>
+            </trans-unit>
+            <trans-unit id="Q9Z8sF0">
+                <source>label.social_meta_page_instagram_linked</source>
+                <target>Seotud Instagrami professionaalne konto</target>
+            </trans-unit>
+            <trans-unit id="O.QWmc1">
+                <source>label.social_meta_page_pick</source>
+                <target>Vali see leht</target>
+            </trans-unit>
+            <trans-unit id="L3B3.jU">
+                <source>label.social_pinterest_board</source>
+                <target>Vali Pinteresti tahvel</target>
+            </trans-unit>
+            <trans-unit id="Ic7_UrU">
+                <source>label.social_pinterest_board_current</source>
+                <target>Praegune tahvel</target>
+            </trans-unit>
+            <trans-unit id="iLpaHNv">
+                <source>label.social_pinterest_board_pick</source>
+                <target>Vali see tahvel</target>
+            </trans-unit>
+            <trans-unit id="z6GkQvQ">
+                <source>label.social_plan_tone</source>
+                <target>Toon</target>
+            </trans-unit>
+            <trans-unit id="yn8Otuj">
+                <source>label.social_plan_tone_none</source>
+                <target>Tooni ei ole määratud: seda saab teha saidi konfiguratsioonis (social-ai-guidelines).</target>
+            </trans-unit>
+            <trans-unit id="tiqhi.Y">
+                <source>label.social_post</source>
+                <target>Postitus</target>
+            </trans-unit>
+            <trans-unit id="cCYS3xz">
+                <source>label.social_post_approve</source>
+                <target>Kinnita</target>
+            </trans-unit>
+            <trans-unit id="1K_xpba">
+                <source>label.social_post_comment</source>
+                <target>Esimene kommentaar</target>
+            </trans-unit>
+            <trans-unit id="BDnUgUx">
+                <source>label.social_post_created_at</source>
+                <target>Ette valmistatud</target>
+            </trans-unit>
+            <trans-unit id="SKEd7Fa">
+                <source>label.social_post_failed_help</source>
+                <target>Võrgustik lükkas tagasi: %error%</target>
+            </trans-unit>
+            <trans-unit id="2vvsd7Y">
+                <source>label.social_post_locale</source>
+                <target>Keel</target>
+            </trans-unit>
+            <trans-unit id="3pF3BRH">
+                <source>label.social_post_medias</source>
+                <target>Fotod ja videod</target>
+            </trans-unit>
+            <trans-unit id="kXR9uwq">
+                <source>label.social_post_minute_held</source>
+                <target>Selle aja on juba hõivanud „%title%“: kaks postitust ei lähe kunagi välja samal minutil.</target>
+            </trans-unit>
+            <trans-unit id="6O9YNYV">
+                <source>label.social_post_networks</source>
+                <target>Võrgustikud</target>
+            </trans-unit>
+            <trans-unit id=".4ENbZd">
+                <source>label.social_post_planned_at</source>
+                <target>Plaanitud aeg</target>
+            </trans-unit>
+            <trans-unit id="1wEVf6X">
+                <source>label.social_post_prepare</source>
+                <target>Koosta</target>
+            </trans-unit>
+            <trans-unit id="Ajfb2GE">
+                <source>label.social_post_prepare_url</source>
+                <target>Aadressi põhjal</target>
+            </trans-unit>
+            <trans-unit id="0b4w2zz">
+                <source>label.social_post_publish</source>
+                <target>Avalda</target>
+            </trans-unit>
+            <trans-unit id="dW0chIk">
+                <source>label.social_post_repost_help</source>
+                <target>Jagab edasi konto %account% postitust, milles on selle postituse link: seda teksti kunagi ei saadeta.</target>
+            </trans-unit>
+            <trans-unit id="pvdNhMC">
+                <source>label.social_post_reshare</source>
+                <target>Jaga minu profiilil edasi</target>
+            </trans-unit>
+            <trans-unit id="k5F77xT">
+                <source>label.social_post_retry</source>
+                <target>Saada postitus uuesti</target>
+            </trans-unit>
+            <trans-unit id="kOWAu6X">
+                <source>label.social_post_retry_edit</source>
+                <target>Ava parandamiseks</target>
+            </trans-unit>
+            <trans-unit id="Xl5hMfH">
+                <source>label.social_post_retry_none</source>
+                <target>Ükski võrgustik ei ole seda tagasi lükanud: uuesti ei ole midagi saata.</target>
+            </trans-unit>
+            <trans-unit id="mOYoCdT">
+                <source>label.social_post_retry_submit</source>
+                <target>Saada kohe uuesti</target>
+            </trans-unit>
+            <trans-unit id="bFuD5Vi">
+                <source>label.social_post_send_on</source>
+                <target>Avaldamiskohad</target>
+            </trans-unit>
+            <trans-unit id="3sXk__W">
+                <source>label.social_post_status_approved</source>
+                <target>Kinnitatud</target>
+            </trans-unit>
+            <trans-unit id="NEMzvnD">
+                <source>label.social_post_status_draft</source>
+                <target>Mustand</target>
+            </trans-unit>
+            <trans-unit id="tucv7yH">
+                <source>label.social_post_status_failed</source>
+                <target>Ebaõnnestunud</target>
+            </trans-unit>
+            <trans-unit id="1TUVASP">
+                <source>label.social_post_status_published</source>
+                <target>Avaldatud</target>
+            </trans-unit>
+            <trans-unit id="LOFdBAg">
+                <source>label.social_post_story</source>
+                <target>Ka loona</target>
+            </trans-unit>
+            <trans-unit id="dlGt4a2">
+                <source>label.social_post_text</source>
+                <target>Tekst</target>
+            </trans-unit>
+            <trans-unit id="HcZTdf9">
+                <source>label.social_post_text_help</source>
+                <target>Kuni %max% tähemärki.</target>
+            </trans-unit>
+            <trans-unit id="bn7.hzs">
+                <source>label.social_post_title</source>
+                <target>Sisu</target>
+            </trans-unit>
+            <trans-unit id="3.CrzT8">
+                <source>label.social_post_unapprove</source>
+                <target>Muuda tagasi mustandiks</target>
+            </trans-unit>
+            <trans-unit id="L40zOCk">
+                <source>label.social_post_url</source>
+                <target>Aadress</target>
+            </trans-unit>
+            <trans-unit id="ie73Hib">
+                <source>label.social_posts</source>
+                <target>Postitused</target>
+            </trans-unit>
+            <trans-unit id="BOri2_L">
+                <source>label.social_sample_review_answered_author</source>
+                <target>Nadia Berthomieu</target>
+            </trans-unit>
+            <trans-unit id="lnVv1gI">
+                <source>label.social_sample_review_answered_comment</source>
+                <target>Leidsime nad juhuslikult, kui mööda jalutasime, ja meil on hea meel, et sisse astusime. Meile selgitati kõike rahulikult, ilma ostma sundimata.</target>
+            </trans-unit>
+            <trans-unit id="Bbw1Ga1">
+                <source>label.social_sample_review_answered_reply</source>
+                <target>Aitäh, Nadia, rõõmsa taaskohtumiseni! Astuge läbi, millal soovite, ka siis, kui midagi osta ei plaani.</target>
+            </trans-unit>
+            <trans-unit id="gAkADpU">
+                <source>label.social_sample_review_waiting_author</source>
+                <target>Thierry Combaz</target>
+            </trans-unit>
+            <trans-unit id="LlZoHrF">
+                <source>label.social_sample_review_waiting_comment</source>
+                <target>Töö on korralik, selle kohta pole midagi öelda. Maja ees parkimine on laupäeviti aga keeruline.</target>
+            </trans-unit>
+            <trans-unit id="xyJjbQD">
+                <source>label.social_series_all_sources</source>
+                <target>Saidi sisud</target>
+            </trans-unit>
+            <trans-unit id="_olmR8R">
+                <source>label.social_series_count</source>
+                <target>Postituste arv</target>
+            </trans-unit>
+            <trans-unit id="P.6OKDc">
+                <source>label.social_series_delete</source>
+                <target>Kustuta seeria</target>
+            </trans-unit>
+            <trans-unit id="NMEQBct">
+                <source>label.social_series_frequency</source>
+                <target>Rütm</target>
+            </trans-unit>
+            <trans-unit id="oCTC_nE">
+                <source>label.social_series_frequency_days</source>
+                <target>Iga N päeva järel</target>
+            </trans-unit>
+            <trans-unit id="rNFxPxN">
+                <source>label.social_series_frequency_month</source>
+                <target>Iga kuu</target>
+            </trans-unit>
+            <trans-unit id="OA845Cz">
+                <source>label.social_series_frequency_weekdays</source>
+                <target>Kindlatel nädalapäevadel</target>
+            </trans-unit>
+            <trans-unit id="LZyHW4t">
+                <source>label.social_series_generate</source>
+                <target>Loo seeria</target>
+            </trans-unit>
+            <trans-unit id="D1GuluD">
+                <source>label.social_series_interval</source>
+                <target>Vahe päevades</target>
+            </trans-unit>
+            <trans-unit id="7rBrUdC">
+                <source>label.social_series_media</source>
+                <target>Foto või video</target>
+            </trans-unit>
+            <trans-unit id="Iq_6JNH">
+                <source>label.social_series_mode</source>
+                <target>Tekstid</target>
+            </trans-unit>
+            <trans-unit id="W_3Bcge">
+                <source>label.social_series_mode_ai</source>
+                <target>Tehisaru kirjutab juhise järgi</target>
+            </trans-unit>
+            <trans-unit id="HFEEXZa">
+                <source>label.social_series_mode_source</source>
+                <target>Saidi järgmised sisud (galerii, lehed…)</target>
+            </trans-unit>
+            <trans-unit id="Sm7UvXD">
+                <source>label.social_series_mode_text</source>
+                <target>Kõigile üks ja sama tekst</target>
+            </trans-unit>
+            <trans-unit id="UI867RG">
+                <source>label.social_series_prolong</source>
+                <target>Pikenda seeriat</target>
+            </trans-unit>
+            <trans-unit id="hCTzTyg">
+                <source>label.social_series_review_all</source>
+                <target>Kõik (%count%)</target>
+            </trans-unit>
+            <trans-unit id="T.CHxdk">
+                <source>label.social_series_review_approve_picked</source>
+                <target>Kinnita valitud</target>
+            </trans-unit>
+            <trans-unit id="faaOpFd">
+                <source>label.social_series_review_approved</source>
+                <target>Kinnitatud (%count%)</target>
+            </trans-unit>
+            <trans-unit id="KlrVFwi">
+                <source>label.social_series_review_approved_button</source>
+                <target>Kinnitatud</target>
+            </trans-unit>
+            <trans-unit id="YJGoSRF">
+                <source>label.social_series_review_empty</source>
+                <target>Selles seerias ei ole ühtegi tulevast postitust.</target>
+            </trans-unit>
+            <trans-unit id="tJaYuhR">
+                <source>label.social_series_review_ended</source>
+                <target>Lõppenud seeriad (%count%)</target>
+            </trans-unit>
+            <trans-unit id="d35TKuO">
+                <source>label.social_series_review_ended_at</source>
+                <target>lõppes %date%</target>
+            </trans-unit>
+            <trans-unit id="kVjSgHZ">
+                <source>label.social_series_review_last</source>
+                <target>Viimane postitus: %date%</target>
+            </trans-unit>
+            <trans-unit id="B075NnB">
+                <source>label.social_series_review_menu</source>
+                <target>Seeriad</target>
+            </trans-unit>
+            <trans-unit id="Uhp7wZ6">
+                <source>label.social_series_review_no_image</source>
+                <target>Ilma pildita</target>
+            </trans-unit>
+            <trans-unit id="5ej7CCE">
+                <source>label.social_series_review_others</source>
+                <target>Käimasolevad seeriad</target>
+            </trans-unit>
+            <trans-unit id="mNaPyds">
+                <source>label.social_series_review_pick</source>
+                <target>Vali „%title%“</target>
+            </trans-unit>
+            <trans-unit id="vQDK.B_">
+                <source>label.social_series_review_pick_all</source>
+                <target>Vali kõik</target>
+            </trans-unit>
+            <trans-unit id="Rfyxs7q">
+                <source>label.social_series_review_repost</source>
+                <target>Edasi jagatud kontolt %account%</target>
+            </trans-unit>
+            <trans-unit id="ZZMxgeB">
+                <source>label.social_series_review_skipped</source>
+                <target>Postitusi, mis ei olnud enam tulevased mustandid ja jäeti muutmata: %count%.</target>
+            </trans-unit>
+            <trans-unit id="jgSzGJ0">
+                <source>label.social_series_review_text</source>
+                <target>Seeria tekst, mida kasutatakse igas postituses</target>
+            </trans-unit>
+            <trans-unit id="c6beyQV">
+                <source>label.social_series_review_to_approve</source>
+                <target>Vajab kinnitamist (%count%)</target>
+            </trans-unit>
+            <trans-unit id="qCi9qFI">
+                <source>label.social_series_sources</source>
+                <target>Sisud</target>
+            </trans-unit>
+            <trans-unit id="IfcRk0.">
+                <source>label.social_series_start</source>
+                <target>Esimene postitus</target>
+            </trans-unit>
+            <trans-unit id="qsVRukQ">
+                <source>label.social_series_story</source>
+                <target>Ka loona</target>
+            </trans-unit>
+            <trans-unit id="UKWcsrC">
+                <source>label.social_series_submit</source>
+                <target>Loo mustandid</target>
+            </trans-unit>
+            <trans-unit id="i7_9dBk">
+                <source>label.social_series_text</source>
+                <target>Tekst või juhis</target>
+            </trans-unit>
+            <trans-unit id="tZ0rqIs">
+                <source>label.social_series_text_required</source>
+                <target>Kirjutage tekst või juhis.</target>
+            </trans-unit>
+            <trans-unit id="q8ovzU6">
+                <source>label.social_series_weekday_1</source>
+                <target>esmaspäev</target>
+            </trans-unit>
+            <trans-unit id="SWNLeBx">
+                <source>label.social_series_weekday_2</source>
+                <target>teisipäev</target>
+            </trans-unit>
+            <trans-unit id="bt1UcVO">
+                <source>label.social_series_weekday_3</source>
+                <target>kolmapäev</target>
+            </trans-unit>
+            <trans-unit id=".htUwlJ">
+                <source>label.social_series_weekday_4</source>
+                <target>neljapäev</target>
+            </trans-unit>
+            <trans-unit id="mSnumel">
+                <source>label.social_series_weekday_5</source>
+                <target>reede</target>
+            </trans-unit>
+            <trans-unit id="eoBgU68">
+                <source>label.social_series_weekday_6</source>
+                <target>laupäev</target>
+            </trans-unit>
+            <trans-unit id="OCRQTTx">
+                <source>label.social_series_weekday_7</source>
+                <target>pühapäev</target>
+            </trans-unit>
+            <trans-unit id="ax51BiJ">
+                <source>label.social_series_weekdays</source>
+                <target>Päevad</target>
+            </trans-unit>
+            <trans-unit id="6prrGwu">
+                <source>label.social_series_weekdays_required</source>
+                <target>Märkige vähemalt üks nädalapäev.</target>
+            </trans-unit>
+            <trans-unit id="vTSiaj4">
+                <source>label.social_slot_clash</source>
+                <target>Samal minutil: %slots%</target>
+            </trans-unit>
+            <trans-unit id="tIiuu1x">
+                <source>label.social_slot_edit</source>
+                <target>Muuda postitusaega</target>
+            </trans-unit>
+            <trans-unit id="EM5JfCR">
+                <source>label.social_slot_instructions</source>
+                <target>Juhis</target>
+            </trans-unit>
+            <trans-unit id="EgHh_wY">
+                <source>label.social_slot_key</source>
+                <target>Võti importimiseks</target>
+            </trans-unit>
+            <trans-unit id="0sfUu_U">
+                <source>label.social_slot_label</source>
+                <target>Postitusaja nimi</target>
+            </trans-unit>
+            <trans-unit id="c1ew3Vg">
+                <source>label.social_slot_missing</source>
+                <target>Valitud sagedus nõuab selle välja täitmist.</target>
+            </trans-unit>
+            <trans-unit id="DbfLLYb">
+                <source>label.social_slot_month_day</source>
+                <target>Kuupäev kuus</target>
+            </trans-unit>
+            <trans-unit id="zeuWXNa">
+                <source>label.social_slot_month_day_short</source>
+                <target>kuu %day%. päeval</target>
+            </trans-unit>
+            <trans-unit id="K3LNbJD">
+                <source>label.social_slot_new</source>
+                <target>Uus postitusaeg</target>
+            </trans-unit>
+            <trans-unit id="FDeiXkb">
+                <source>label.social_slot_pace</source>
+                <target>Sagedus</target>
+            </trans-unit>
+            <trans-unit id="gtCl62r">
+                <source>label.social_slot_pace_fortnight</source>
+                <target>Üle nädala</target>
+            </trans-unit>
+            <trans-unit id="dDaQZPV">
+                <source>label.social_slot_pace_month_day</source>
+                <target>Kord kuus kindlal kuupäeval</target>
+            </trans-unit>
+            <trans-unit id="gZUmcel">
+                <source>label.social_slot_pace_month_rank</source>
+                <target>Kord kuus kindlal nädalapäeval</target>
+            </trans-unit>
+            <trans-unit id="RaGID0E">
+                <source>label.social_slot_pace_week</source>
+                <target>Iga nädal</target>
+            </trans-unit>
+            <trans-unit id="cJ8I9kO">
+                <source>label.social_slot_rank</source>
+                <target>Mitmes kord kuus</target>
+            </trans-unit>
+            <trans-unit id="WOG4hXo">
+                <source>label.social_slot_rank_1</source>
+                <target>1.</target>
+            </trans-unit>
+            <trans-unit id="D5algYP">
+                <source>label.social_slot_rank_2</source>
+                <target>2.</target>
+            </trans-unit>
+            <trans-unit id="D5aUYmt">
+                <source>label.social_slot_rank_3</source>
+                <target>3.</target>
+            </trans-unit>
+            <trans-unit id="Q7NTxkM">
+                <source>label.social_slot_rank_4</source>
+                <target>4.</target>
+            </trans-unit>
+            <trans-unit id="5x5ZV7K">
+                <source>label.social_slot_rank_last</source>
+                <target>Viimane</target>
+            </trans-unit>
+            <trans-unit id="Ezf3G30">
+                <source>label.social_slot_series</source>
+                <target>Sellel postitusajal pikendatav seeria</target>
+            </trans-unit>
+            <trans-unit id="OnesdLu">
+                <source>label.social_slot_starts_on</source>
+                <target>Esimene nädal</target>
+            </trans-unit>
+            <trans-unit id="ufaZLKK">
+                <source>label.social_slot_time</source>
+                <target>Kellaaeg</target>
+            </trans-unit>
+            <trans-unit id="AKl_Ij9">
+                <source>label.social_slot_weekday</source>
+                <target>Päev</target>
+            </trans-unit>
+            <trans-unit id="y57XJtU">
+                <source>label.social_slots</source>
+                <target>Kommunikatsiooniplaan</target>
+            </trans-unit>
+            <trans-unit id="GD6uz0h">
+                <source>label.social_slots_none</source>
+                <target>Postitusaegu veel ei ole: lisage esimene vormi abil.</target>
+            </trans-unit>
+            <trans-unit id="auiEfOB">
+                <source>label.social_slots_off</source>
+                <target>Postitusaegadest väljas mustandeid: %count%</target>
+            </trans-unit>
+            <trans-unit id="zJXlNFv">
+                <source>label.social_slots_on</source>
+                <target>Mustandid on oma postitusaegadel</target>
+            </trans-unit>
+            <trans-unit id="caT4.08">
+                <source>label.social_slots_relay</source>
+                <target>Ajasta mustandid ümber</target>
+            </trans-unit>
+            <trans-unit id="eO1TOZd">
+                <source>label.social_slots_series</source>
+                <target>Postitusaegadel pikendatavad seeriad</target>
+            </trans-unit>
+            <trans-unit id="OHJ769G">
+                <source>label.social_tiktok_brand_content</source>
+                <target>Brändisisu</target>
+            </trans-unit>
+            <trans-unit id="PZCutA0">
+                <source>label.social_tiktok_brand_organic</source>
+                <target>Teie bränd</target>
+            </trans-unit>
+            <trans-unit id="u4DoElc">
+                <source>label.social_tiktok_branded_private</source>
+                <target>Brändisisu ei saa TikTokis olla privaatne.</target>
+            </trans-unit>
+            <trans-unit id="Pk9awg.">
+                <source>label.social_tiktok_cannot_post</source>
+                <target>TikTok ei luba sellele kontole praegu postitada: %error%</target>
+            </trans-unit>
+            <trans-unit id="TQSdAwx">
+                <source>label.social_tiktok_comment</source>
+                <target>Luba kommentaarid</target>
+            </trans-unit>
+            <trans-unit id="RXOUwnj">
+                <source>label.social_tiktok_commercial</source>
+                <target>Teavita kaubanduslikust sisust</target>
+            </trans-unit>
+            <trans-unit id="8bqQfDZ">
+                <source>label.social_tiktok_commercial_required</source>
+                <target>Märkige „Teie bränd“, „Brändisisu“ või mõlemad või eemaldage kaubanduslikust sisust teavitamise märge.</target>
+            </trans-unit>
+            <trans-unit id="2PtEV.F">
+                <source>label.social_tiktok_consent</source>
+                <target>Avaldades nõustun TikToki dokumendiga &lt;a href="%music%" target="_blank" rel="noopener noreferrer"&gt;Music Usage Confirmation&lt;/a&gt; ja brändisisu puhul ka dokumendiga &lt;a href="%branded%" target="_blank" rel="noopener noreferrer"&gt;Branded Content Policy&lt;/a&gt;.</target>
+            </trans-unit>
+            <trans-unit id="ymVqNgY">
+                <source>label.social_tiktok_consent_required</source>
+                <target>Märkige TikToki nõusolek.</target>
+            </trans-unit>
+            <trans-unit id="ErsI2fh">
+                <source>label.social_tiktok_duet</source>
+                <target>Luba duetid</target>
+            </trans-unit>
+            <trans-unit id="BHTiLZZ">
+                <source>label.social_tiktok_options</source>
+                <target>TikToki valikud</target>
+            </trans-unit>
+            <trans-unit id="Bni75m3">
+                <source>label.social_tiktok_privacy</source>
+                <target>Kes saab seda videot vaadata</target>
+            </trans-unit>
+            <trans-unit id="WmyP1L3">
+                <source>label.social_tiktok_privacy_follower_of_creator</source>
+                <target>Jälgijad</target>
+            </trans-unit>
+            <trans-unit id="xNEDPdU">
+                <source>label.social_tiktok_privacy_mutual_follow_friends</source>
+                <target>Sõbrad</target>
+            </trans-unit>
+            <trans-unit id="6tBajV6">
+                <source>label.social_tiktok_privacy_pick</source>
+                <target>Valige…</target>
+            </trans-unit>
+            <trans-unit id="JwGpP59">
+                <source>label.social_tiktok_privacy_public_to_everyone</source>
+                <target>Kõik</target>
+            </trans-unit>
+            <trans-unit id="SEvvsxi">
+                <source>label.social_tiktok_privacy_required</source>
+                <target>Valige, kes saab videot TikTokis vaadata.</target>
+            </trans-unit>
+            <trans-unit id="lqqTDCI">
+                <source>label.social_tiktok_privacy_self_only</source>
+                <target>Ainult mina</target>
+            </trans-unit>
+            <trans-unit id="Uyi0lAE">
+                <source>label.social_tiktok_privacy_unavailable</source>
+                <target>TikToki konto seda privaatsusvalikut enam ei paku: valige mõni teine.</target>
+            </trans-unit>
+            <trans-unit id="IeKT3He">
+                <source>label.social_tiktok_stitch</source>
+                <target>Luba kokkulõiked (Stitch)</target>
+            </trans-unit>
+            <trans-unit id="8gwiHSV">
+                <source>label.social_tiktok_video_too_long</source>
+                <target>Selle TikToki konto video võib kesta kuni %max% sekundit.</target>
+            </trans-unit>
+            <trans-unit id="jSl6lvB">
+                <source>label.social_youtube_kids</source>
+                <target>Lastele mõeldud video</target>
+            </trans-unit>
+            <trans-unit id="nxxT0SP">
+                <source>label.social_youtube_kids_default_no</source>
+                <target>Saidi seadistus: ei</target>
+            </trans-unit>
+            <trans-unit id="EGasBmz">
+                <source>label.social_youtube_kids_default_yes</source>
+                <target>Saidi seadistus: jah</target>
+            </trans-unit>
+            <trans-unit id="yfl7BhB">
+                <source>label.social_youtube_kids_no</source>
+                <target>Ei, see on suunatud täiskasvanutele</target>
+            </trans-unit>
+            <trans-unit id="Q71O6VX">
+                <source>label.social_youtube_kids_yes</source>
+                <target>Jah, see on suunatud lastele</target>
+            </trans-unit>
+            <trans-unit id="YcB96RE">
+                <source>label.social_youtube_options</source>
+                <target>YouTube’i valikud</target>
+            </trans-unit>
+            <trans-unit id="XWMpUxP">
+                <source>label.style</source>
+                <target>Stiil</target>
+            </trans-unit>
+            <trans-unit id="kOYnrgC">
+                <source>label.style_preview</source>
+                <target>Eelvaade</target>
+            </trans-unit>
+            <trans-unit id="mcQ1Bzu">
+                <source>label.url</source>
+                <target>URL</target>
+            </trans-unit>
+            <trans-unit id="rau13w0">
+                <source>review.google_authorization_refused</source>
+                <target>Google’i ligipääsust keelduti.</target>
+            </trans-unit>
+            <trans-unit id="R5rv6GX">
+                <source>review.google_connected</source>
+                <target>Sait on Google’iga ühendatud: arvustused imporditakse järgmisel sünkroonimisel.</target>
+            </trans-unit>
+            <trans-unit id="TQ449uD">
+                <source>review.google_not_configured</source>
+                <target>Sisestage esmalt Google’i OAuthi kliendi ID ja saladus.</target>
+            </trans-unit>
+            <trans-unit id="Vbjyj2g">
+                <source>review.google_state_mismatch</source>
+                <target>Google’i ühendamine katkes: alustage seda töölaualt uuesti.</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

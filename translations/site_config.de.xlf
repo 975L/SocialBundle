@@ -20,7 +20,7 @@
             </trans-unit>
             <trans-unit id="4Q5pl6G">
                 <source>description.social_bluesky_oauth_session</source>
-                <target>Wird durch „Bluesky verbinden“ ausgefüllt, nie von Hand. Wird das Feld geleert, wird das Konto getrennt.</target>
+                <target>Wird durch „Verbinden“ auf der Kachel „Bluesky“ unter „Verbindungen“ ausgefüllt, nie von Hand. Wird das Feld geleert, wird das Konto getrennt.</target>
             </trans-unit>
             <trans-unit id="r0wZwja">
                 <source>description.social_calendar_hour_end</source>
@@ -148,23 +148,23 @@
             </trans-unit>
             <trans-unit id="L9TwCh5">
                 <source>description.social_meta_instagram_id</source>
-                <target>Wird durch „Meta verbinden“ ausgefüllt: das mit der Seite verknüpfte professionelle Instagram-Konto.</target>
+                <target>Wird durch „Verbinden“ auf der Kachel „Facebook und Instagram“ unter „Verbindungen“ ausgefüllt: das mit der Seite verknüpfte professionelle Instagram-Konto.</target>
             </trans-unit>
             <trans-unit id="JO8h3d6">
                 <source>description.social_meta_instagram_username</source>
-                <target>Wird durch „Meta verbinden“ ausgefüllt: der Name des mit der Seite verknüpften Instagram-Kontos, angezeigt unter „Verbindungen“.</target>
+                <target>Wird durch „Verbinden“ auf der Kachel „Facebook und Instagram“ ausgefüllt: der Name des mit der Seite verknüpften Instagram-Kontos, angezeigt unter „Verbindungen“.</target>
             </trans-unit>
             <trans-unit id="u6Xslj2">
                 <source>description.social_meta_page_id</source>
-                <target>Wird durch „Meta verbinden“ ausgefüllt: die Seite, auf der die Beiträge erscheinen. Bei der Verbindung ausgewählt, wenn das Konto mehrere Seiten verwaltet.</target>
+                <target>Wird durch „Verbinden“ auf der Kachel „Facebook und Instagram“ unter „Verbindungen“ ausgefüllt: die Seite, auf der die Beiträge erscheinen. Bei der Verbindung ausgewählt, wenn das Konto mehrere Seiten verwaltet.</target>
             </trans-unit>
             <trans-unit id="4scQM3r">
                 <source>description.social_meta_page_name</source>
-                <target>Wird durch „Meta verbinden“ ausgefüllt: der Name der Seite, angezeigt unter „Verbindungen“.</target>
+                <target>Wird durch „Verbinden“ auf der Kachel „Facebook und Instagram“ ausgefüllt: der Name der Seite, angezeigt unter „Verbindungen“.</target>
             </trans-unit>
             <trans-unit id="_0D94rb">
                 <source>description.social_meta_page_token</source>
-                <target>Wird durch „Meta verbinden“ ausgefüllt. Es läuft nicht ab, außer bei einer Passwortänderung oder wenn die App entfernt wird.</target>
+                <target>Wird durch „Verbinden“ auf der Kachel „Facebook und Instagram“ unter „Verbindungen“ ausgefüllt. Es läuft nicht ab, außer bei einer Passwortänderung oder wenn die App entfernt wird.</target>
             </trans-unit>
             <trans-unit id="Eg.B5hh">
                 <source>description.social_pinterest_access_token</source>

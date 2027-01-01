@@ -1,5 +1,14 @@
 # Changelog
 
+## v2.53.0
+
+Interface in twelve more languages
+
+- Interface in Greek, Romanian, Czech, Slovak, Hungarian, Bulgarian, Croatian, Slovenian, Estonian, Latvian, Lithuanian and Icelandic, the spoken narrations staying in English, French and Spanish (01/01/2027)
+- LinkedIn reminder email in English and Spanish: screen and buttons quoted under their real names (01/01/2027)
+- Settings filled by a connection: button, tile and screen quoted under their real names, in every language (01/01/2027)
+- Google guided project: help procedure quoted under its real title in German, Dutch, Norwegian, Swedish, Danish and Polish (01/01/2027)
+
 ## v2.52.1
 
 CI actions up to date
